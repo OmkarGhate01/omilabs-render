@@ -1,0 +1,51 @@
+{
+ "id": "carry-police",
+ "url": "https://www.youtube.com/watch?v=-9w6bMTcnWg",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-police-c01.mp4",
+   "start": 1000,
+   "len": 80,
+   "score": 9,
+   "title": "CarryMinati Lost It at a CHEAT Car in GTA 6 😡 #shorts",
+   "pri": 4,
+   "hook": "Ye gaadi CHEAT hai bhai 😡",
+   "thumb": "CHEAT CAR?!"
+  },
+  {
+   "file": "gta-carry-police-c02.mp4",
+   "start": 7362,
+   "len": 85,
+   "score": 9,
+   "title": "CarryMinati Starts a $10 MILLION Robbery in GTA 6 💰 #shorts",
+   "pri": 4,
+   "hook": "10 MILLION ki robbery 💰",
+   "thumb": "$10 MILLION ROBBERY"
+  },
+  {
+   "file": "gta-carry-police-c03.mp4",
+   "start": 8718,
+   "len": 70,
+   "score": 8,
+   "title": "This Car Made CarryMinati Lose the Race 😭 #shorts",
+   "pri": 4,
+   "hook": "Is gaadi ne race harwa di 😭",
+   "thumb": "LOST THE RACE"
+  },
+  {
+   "file": "gta-carry-police-c04.mp4",
+   "start": 9852,
+   "len": 60,
+   "score": 8,
+   "title": "CarryMinati Found the Fastest Car in GTA 6 🏎️ #shorts",
+   "pri": 4,
+   "hook": "Garage ki sabse FAST gaadi 🏎️",
+   "thumb": "FASTEST CAR"
+  }
+ ]
+}
