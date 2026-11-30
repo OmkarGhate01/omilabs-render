@@ -1,0 +1,31 @@
+{
+ "id": "carry-glitch",
+ "url": "https://www.youtube.com/watch?v=j5n6Syio8tM",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-glitch-c01.mp4",
+   "start": 11430,
+   "len": 100,
+   "score": 10,
+   "title": "CarryMinati Got $1.2 BILLION in GTA 6?! 🤯 #shorts",
+   "pri": 4,
+   "hook": "1.2 BILLION dollar?! Game khatam 🤯",
+   "thumb": "$1.2 BILLION?!"
+  },
+  {
+   "file": "gta-carry-glitch-c02.mp4",
+   "start": 13905,
+   "len": 60,
+   "score": 8,
+   "title": "A GTA 6 Glitch Saved CarryMinati 😂 #shorts",
+   "pri": 4,
+   "hook": "Glitch ne bacha liya 😂",
+   "thumb": "GLITCH SAVED HIM"
+  }
+ ]
+}
