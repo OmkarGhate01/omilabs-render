@@ -1,0 +1,1195 @@
+{
+ "id": "av14",
+ "format": "long",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "accent": "#F2542D",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "series": "ELEVENLABS SCRIBE",
+ "search_kw": "Scribe v3",
+ "title": "ElevenLabs Scribe v3: AI Transcription Explained",
+ "thumb": {
+  "a": "Scribe v3",
+  "b": "",
+  "top": "ELEVENLABS NEW",
+  "hook": "27% FEWER ERRORS",
+  "accent": "#F2542D",
+  "colorA": "#111111"
+ },
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Transcript mein galtiyan?",
+    "brand": "Scribe v3",
+    "pill": "NEW MODEL",
+    "stat": "27%",
+    "sub": "कम word errors"
+   },
+   "say": "आपकी audio का transcript गलतियों से भरा आता है? ElevenLabs का नया Scribe v3 इसे fix करने आया है।",
+   "hl": [
+    "Scribe",
+    "v3",
+    "गलतियों"
+   ],
+   "chip": "Scribe"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "गलत transcript = घंटों manual editing",
+    "good": "सही transcript = subtitles, notes, data तुरंत"
+   },
+   "say": "गलत transcript मतलब घंटों की manual editing। सही transcript मतलब subtitles, meeting notes और call data, तुरंत।",
+   "hl": [
+    "editing",
+    "तुरंत"
+   ],
+   "chip": "editing"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Scribe v3 क्या है",
+     "v2 से क्या बेहतर",
+     "Hindi में कैसा",
+     "Features",
+     "App और API में use",
+     "Price और limits",
+     "Verdict"
+    ]
+   },
+   "say": "आज सात चीज़ें: Scribe v3 क्या है, क्या बेहतर हुआ, Hindi में कैसा है, features, use कैसे करें, price, और आखिर में verdict।",
+   "hl": [
+    "सात",
+    "verdict"
+   ],
+   "chip": "सात"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "इस video का base",
+    "rows": [
+     [
+      "Source",
+      "ElevenLabs blog + docs"
+     ],
+     [
+      "Launch",
+      "10 Nov 2026"
+     ],
+     [
+      "Checked",
+      "1 Dec 2026"
+     ]
+    ]
+   },
+   "say": "हर बात ElevenLabs के official blog, docs और pricing page से है। Launch दस November दो हज़ार छब्बीस को हुआ।",
+   "hl": [
+    "official",
+    "docs"
+   ],
+   "chip": "official"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Scribe v3 क्या है"
+   },
+   "say": "Chapter एक: Scribe v3 असल में है क्या।",
+   "hl": [
+    "क्या"
+   ],
+   "chip": "क्या"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Audio / Video",
+     "Scribe v3",
+     "Text + timestamps"
+    ]
+   },
+   "say": "Scribe, ElevenLabs का speech to text model है। Audio या video दो, और text वापस मिलता है, timestamps के साथ।",
+   "hl": [
+    "speech",
+    "text"
+   ],
+   "chip": "speech"
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "book",
+     "title": "Scribe v3",
+     "rows": [
+      [
+       "Type",
+       "batch"
+      ],
+      [
+       "For",
+       "recorded files"
+      ],
+      [
+       "Model id",
+       "scribe_v3"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "bolt",
+     "title": "Scribe v3 Live",
+     "rows": [
+      [
+       "Type",
+       "realtime"
+      ],
+      [
+       "For",
+       "live calls, agents"
+      ],
+      [
+       "Model id",
+       "scribe_v3_live"
+      ]
+     ]
+    },
+    "accentB": "#2F6BFF"
+   },
+   "say": "इसके दो versions हैं। Scribe v3 recorded files के लिए, और Scribe v3 Live realtime के लिए, जैसे live calls और voice agents।",
+   "hl": [
+    "Live",
+    "realtime"
+   ],
+   "chip": "Live"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "कहाँ काम आता है",
+    "rows": [
+     [
+      "Creators",
+      "subtitles, captions"
+     ],
+     [
+      "Business",
+      "meetings, call recordings"
+     ],
+     [
+      "Developers",
+      "voice agents, apps"
+     ]
+    ]
+   },
+   "say": "Creators के लिए subtitles, business के लिए meetings और call recordings, और developers के लिए voice agents।",
+   "hl": [
+    "subtitles",
+    "agents"
+   ],
+   "chip": "subtitles"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Scribe = translator",
+    "good": "Scribe = जो बोला वही लिखता है"
+   },
+   "say": "एक बात साफ़ कर दूँ: Scribe translate नहीं करता। जिस भाषा में बोला गया, उसी में लिखता है।",
+   "hl": [
+    "translate",
+    "नहीं"
+   ],
+   "chip": "translate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Default model",
+    "rows": [
+     [
+      "Website",
+      "Scribe v3 default"
+     ],
+     [
+      "App",
+      "v3 और v3 Live default"
+     ],
+     [
+      "Switch",
+      "बस model_id बदलो"
+     ]
+    ]
+   },
+   "say": "Website और app पर अब यही default है। और API में v2 से v3 पर जाने के लिए सिर्फ model id बदलना है।",
+   "hl": [
+    "default",
+    "model"
+   ],
+   "chip": "default"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "v2 से क्या बेहतर"
+   },
+   "say": "Chapter दो: Scribe v2 से कितना बेहतर है।",
+   "hl": [
+    "बेहतर"
+   ],
+   "chip": "बेहतर"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "27%",
+    "label": "Scribe v3: Scribe v2 से कम word errors"
+   },
+   "say": "ElevenLabs के test में Scribe v3 में, Scribe v2 से सत्ताईस percent कम word errors आए।",
+   "hl": [
+    "सत्ताईस",
+    "errors"
+   ],
+   "chip": "सत्ताईस"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Word error rate (कम = बेहतर)",
+    "cols": [
+     "Scribe v2",
+     "Scribe v3"
+    ],
+    "rows": [
+     {
+      "k": "FLEURS, 102 languages",
+      "v": [
+       "16.94%",
+       "12.38%"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Diarization errors",
+      "v": [
+       "base",
+       "12% कम"
+      ],
+      "win": 1
+     },
+     {
+      "k": "3+ speakers",
+      "v": [
+       "base",
+       "17% कम"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "say": "Error rate सोलह point नौ चार से घटकर बारह point तीन आठ percent। और speakers पहचानने में बारह percent कम गलतियाँ।",
+   "hl": [
+    "बारह",
+    "speakers"
+   ],
+   "chip": "बारह"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Batch: language gains",
+    "rows": [
+     [
+      "German",
+      "42% बेहतर"
+     ],
+     [
+      "Spanish",
+      "35% बेहतर"
+     ],
+     [
+      "Tamil",
+      "29% बेहतर"
+     ],
+     [
+      "English",
+      "23% बेहतर"
+     ]
+    ]
+   },
+   "say": "कुछ languages में फर्क और बड़ा है: German बयालीस, Spanish पैंतीस, Tamil उनतीस, और English तेईस percent बेहतर।",
+   "hl": [
+    "Tamil",
+    "English"
+   ],
+   "chip": "Tamil"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "43%",
+    "label": "Scribe v3 Live: v2 Realtime से कम errors"
+   },
+   "say": "Live version में तो और बड़ा jump है: Scribe v2 Realtime से तैंतालीस percent कम errors।",
+   "hl": [
+    "तैंतालीस",
+    "Live"
+   ],
+   "chip": "तैंतालीस"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Live diarization",
+    "rows": [
+     [
+      "English DER",
+      "3.1%"
+     ],
+     [
+      "दूसरे realtime models",
+      "5.9% से 7.3%"
+     ]
+    ]
+   },
+   "say": "Live में कौन बोल रहा है, ये पहचानने की error English में तीन point एक percent, दूसरे realtime models में छह से सात percent।",
+   "hl": [
+    "कौन",
+    "बोल"
+   ],
+   "chip": "कौन"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "ये numbers = हर audio की guarantee",
+    "good": "ये ElevenLabs के अपने tests हैं"
+   },
+   "say": "पर ध्यान रखो, ये सारे numbers ElevenLabs के अपने tests के हैं। आपकी audio पर result अलग हो सकता है, इसलिए खुद test करो।",
+   "hl": [
+    "tests",
+    "test"
+   ],
+   "chip": "tests"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Hindi में कैसा है"
+   },
+   "say": "Chapter तीन: Hindi और Indian languages में कैसा है।",
+   "hl": [
+    "Hindi"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "36%",
+    "label": "Hindi: Scribe v3 Live में semantic errors कम"
+   },
+   "say": "Hindi के लिए अच्छी खबर: Scribe v3 Live में Hindi की semantic errors छत्तीस percent कम हुईं।",
+   "hl": [
+    "Hindi",
+    "छत्तीस"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Languages",
+    "rows": [
+     [
+      "Support",
+      "90+ languages"
+     ],
+     [
+      "Hindi",
+      "हाँ (hin)"
+     ],
+     [
+      "Tamil batch",
+      "29% बेहतर"
+     ]
+    ]
+   },
+   "say": "Scribe नब्बे से ज़्यादा languages support करता है, जिसमें Hindi है, और Tamil में batch accuracy उनतीस percent बेहतर हुई।",
+   "hl": [
+    "नब्बे",
+    "Hindi"
+   ],
+   "chip": "नब्बे"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Hinglish audio",
+    "rows": [
+     [
+      "Live",
+      "multilingual mode"
+     ],
+     [
+      "मतलब",
+      "बीच sentence में language switch"
+     ],
+     [
+      "Batch",
+      "secondary language codes"
+     ]
+    ]
+   },
+   "say": "Hinglish वालों के लिए: Live में multilingual mode है, जो बीच sentence में भाषा बदलने को handle करता है। Batch में secondary language दे सकते हो।",
+   "hl": [
+    "multilingual",
+    "Hinglish"
+   ],
+   "chip": "multilingual"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "सिर्फ English demo देखकर फैसला",
+    "good": "अपनी Hindi call recording पर test"
+   },
+   "say": "Tip: English demo देखकर फैसला मत करो। अपनी असली Hindi call recording डालकर देखो, कितना सही आता है।",
+   "hl": [
+    "Hindi",
+    "test"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Features"
+   },
+   "say": "Chapter चार: features, जो असल में काम आते हैं।",
+   "hl": [
+    "features"
+   ],
+   "chip": "features"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Speaker diarization",
+    "rows": [
+     [
+      "Batch",
+      "32 speakers तक"
+     ],
+     [
+      "Live",
+      "diarize = true"
+     ],
+     [
+      "Speaker names",
+      "अभी free, सब plans"
+     ]
+    ]
+   },
+   "say": "Diarization से पता चलता है कौन बोल रहा है, batch में बत्तीस speakers तक। और speaker names feature अभी सब plans पे free है।",
+   "hl": [
+    "बत्तीस",
+    "names"
+   ],
+   "chip": "बत्तीस"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Timestamps",
+    "rows": [
+     [
+      "Level",
+      "हर word का time"
+     ],
+     [
+      "Use",
+      "subtitles, search"
+     ],
+     [
+      "Export",
+      "SRT, DOCX, PDF"
+     ]
+    ]
+   },
+   "say": "हर word का timestamp मिलता है, इसलिए subtitles बनाना आसान। Export में SRT, DOCX और PDF मिलते हैं।",
+   "hl": [
+    "timestamp",
+    "SRT"
+   ],
+   "chip": "timestamp"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Audio event tags",
+    "rows": [
+     [
+      "क्या",
+      "हँसी, तालियाँ जैसी आवाज़ें"
+     ],
+     [
+      "कहाँ",
+      "Tag audio events toggle"
+     ]
+    ]
+   },
+   "say": "Audio event tagging भी है: हँसी या तालियाँ जैसी आवाज़ें transcript में tag हो जाती हैं।",
+   "hl": [
+    "हँसी",
+    "tag"
+   ],
+   "chip": "हँसी"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Keyterm prompting",
+    "rows": [
+     [
+      "क्या",
+      "brand, नाम, technical words"
+     ],
+     [
+      "Batch",
+      "1,000 keyterms तक"
+     ],
+     [
+      "Live",
+      "50 keyterms तक"
+     ]
+    ]
+   },
+   "say": "Keyterm prompting सबसे काम का feature है। अपने brand और नाम पहले से दो, batch में एक हज़ार तक, Live में पचास तक।",
+   "hl": [
+    "Keyterm",
+    "brand"
+   ],
+   "chip": "Keyterm"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Entity detection (नाम, नंबर)",
+     "Numbers: digits या words",
+     "Webhooks (async results)",
+     "Multichannel: 5 channels तक"
+    ]
+   },
+   "say": "और भी हैं: entity detection, numbers को digits या words में लिखना, webhooks, और पाँच channels तक multichannel audio।",
+   "hl": [
+    "entity",
+    "webhooks"
+   ],
+   "chip": "entity"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Live extras",
+    "rows": [
+     [
+      "Turn prediction",
+      "बात कब खत्म हुई"
+     ],
+     [
+      "Keyterm library",
+      "10,000 terms तक"
+     ]
+    ]
+   },
+   "say": "Live में turn prediction है, जो समझता है बोलने वाले की बात कब खत्म हुई। और दस हज़ार terms तक की keyterm library।",
+   "hl": [
+    "turn",
+    "library"
+   ],
+   "chip": "turn"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "कैसे use करें"
+   },
+   "say": "Chapter पाँच: app में और API में कैसे use करें।",
+   "hl": [
+    "use"
+   ],
+   "chip": "use"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Dashboard",
+     "Speech to Text",
+     "Transcribe files",
+     "Upload",
+     "Export"
+    ]
+   },
+   "say": "App में: Speech to Text page खोलो, Transcribe files दबाओ, file upload करो, और ready होने पर Export।",
+   "hl": [
+    "Transcribe",
+    "Export"
+   ],
+   "chip": "Transcribe"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Upload के options",
+    "rows": [
+     [
+      "Language",
+      "Detect (default)"
+     ],
+     [
+      "Audio events",
+      "toggle"
+     ],
+     [
+      "Keyterms",
+      "अपने words"
+     ]
+    ]
+   },
+   "say": "Upload के समय language detect पर छोड़ सकते हो, audio events on कर सकते हो, और अपने keyterms डाल सकते हो।",
+   "hl": [
+    "language",
+    "keyterms"
+   ],
+   "chip": "language"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Files",
+    "rows": [
+     [
+      "Audio",
+      "mp3, wav, m4a, flac..."
+     ],
+     [
+      "Video",
+      "mp4, mov, mkv, webm..."
+     ],
+     [
+      "API limit",
+      "5 GB, 15 घंटे"
+     ]
+    ]
+   },
+   "say": "Audio और video दोनों चलते हैं: mp3, wav, mp4, mov वगैरह। API में एक file पाँच GB और पंद्रह घंटे तक।",
+   "hl": [
+    "video",
+    "पंद्रह"
+   ],
+   "chip": "video"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "API: batch",
+    "rows": [
+     [
+      "Endpoint",
+      "POST /v1/speech-to-text"
+     ],
+     [
+      "model_id",
+      "scribe_v3"
+     ],
+     [
+      "Long files",
+      "8 min chunks, parallel"
+     ]
+    ]
+   },
+   "say": "API में batch के लिए speech to text endpoint पर model id scribe v3 भेजो। लंबी files आठ minute के टुकड़ों में parallel चलती हैं।",
+   "hl": [
+    "API",
+    "endpoint"
+   ],
+   "chip": "API"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "API: realtime",
+    "rows": [
+     [
+      "Connect",
+      "WebSocket /v1/speech-to-text/realtime"
+     ],
+     [
+      "model_id",
+      "scribe_v3_live"
+     ],
+     [
+      "Browser",
+      "single-use token"
+     ]
+    ]
+   },
+   "say": "Realtime के लिए WebSocket से जुड़ो, model id scribe v3 live। Browser से चलाना है तो single use token बनाओ।",
+   "hl": [
+    "WebSocket",
+    "token"
+   ],
+   "chip": "WebSocket"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "SDK में हर नया Live feature",
+    "good": "Turn prediction, multilingual: WebSocket से"
+   },
+   "say": "एक limit: turn prediction, multilingual mode और keyterm library अभी official SDKs में नहीं हैं, इनके लिए सीधा WebSocket use करो।",
+   "hl": [
+    "SDKs",
+    "WebSocket"
+   ],
+   "chip": "SDKs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Voice agents में",
+    "rows": [
+     [
+      "कहाँ",
+      "Agent settings → ASR"
+     ],
+     [
+      "Model",
+      "Scribe v3 Live"
+     ],
+     [
+      "Medical",
+      "सिर्फ ElevenAgents में"
+     ]
+    ]
+   },
+   "say": "ElevenLabs voice agent बना रहे हो, तो agent settings में speech recognition model Scribe v3 Live चुनो।",
+   "hl": [
+    "agent",
+    "Live"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Price और limits"
+   },
+   "say": "Chapter छह: price कितना है, और limits क्या हैं।",
+   "hl": [
+    "price"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "API price (per hour of audio)",
+    "cols": [
+     "Scribe v3",
+     "Scribe v3 Live"
+    ],
+    "rows": [
+     {
+      "k": "Base",
+      "v": [
+       "$0.20",
+       "$0.22"
+      ]
+     },
+     {
+      "k": "Keyterm prompting",
+      "v": [
+       "+$0.05",
+       "+$0.05"
+      ]
+     },
+     {
+      "k": "v2 से फर्क",
+      "v": [
+       "same price",
+       "same price"
+      ]
+     }
+    ]
+   },
+   "say": "API पर Scribe v3 बीस cents प्रति घंटा, Live बाईस cents। Price v2 जितना ही है, यानी accuracy बढ़ी पर दाम नहीं।",
+   "hl": [
+    "बीस",
+    "cents"
+   ],
+   "chip": "बीस"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Plans (monthly)",
+    "rows": [
+     [
+      "Free",
+      "है (limits के साथ)"
+     ],
+     [
+      "Starter",
+      "$6"
+     ],
+     [
+      "Creator",
+      "$22"
+     ],
+     [
+      "Pro",
+      "$99"
+     ]
+    ]
+   },
+   "say": "Plans में free tier है, फिर Starter छह dollar, Creator बाईस dollar, और Pro निन्यानवे dollar महीना।",
+   "hl": [
+    "free",
+    "Starter"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "सोचना: silence free है",
+    "good": "Billing में silence भी गिना जाता है"
+   },
+   "say": "ध्यान दो: billing में silence भी गिना जाता है। तो लंबे खाली हिस्से पहले काट दो, पैसे बचेंगे।",
+   "hl": [
+    "silence",
+    "पैसे"
+   ],
+   "chip": "silence"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Translate नहीं करता",
+     "कुछ Live features SDK में नहीं",
+     "Data residency में speaker names नहीं",
+     "Numbers = ElevenLabs के tests"
+    ]
+   },
+   "say": "Limits याद रखो: translate नहीं करता, कुछ Live features SDK में नहीं, data residency में speaker names नहीं, और numbers company के अपने tests के हैं।",
+   "hl": [
+    "Limits",
+    "translate"
+   ],
+   "chip": "Limits"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Real examples"
+   },
+   "say": "Chapter सात: तीन real examples, कैसे use करें।",
+   "hl": [
+    "examples"
+   ],
+   "chip": "examples"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "YouTube creator",
+    "rows": [
+     [
+      "Task",
+      "Hinglish video के subtitles"
+     ],
+     [
+      "Steps",
+      "upload → keyterms → SRT"
+     ]
+    ]
+   },
+   "say": "Example एक: YouTube creator। Video upload करो, अपने channel और product के नाम keyterms में डालो, और SRT export करके YouTube पे लगाओ।",
+   "hl": [
+    "SRT",
+    "keyterms"
+   ],
+   "chip": "SRT"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Sales team",
+    "rows": [
+     [
+      "Task",
+      "रोज़ की call recordings"
+     ],
+     [
+      "Use",
+      "diarization + entity detection"
+     ]
+    ]
+   },
+   "say": "Example दो: sales team की call recordings। Diarization से agent और customer अलग दिखेंगे, और entity detection से नाम और नंबर निकलेंगे।",
+   "hl": [
+    "Diarization",
+    "नंबर"
+   ],
+   "chip": "Diarization"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Voice agent builder",
+    "rows": [
+     [
+      "Task",
+      "Hindi calling agent"
+     ],
+     [
+      "Use",
+      "Scribe v3 Live + turn prediction"
+     ]
+    ]
+   },
+   "say": "Example तीन: Hindi calling agent। Scribe v3 Live लगाओ, ताकि caller की बात जल्दी और सही समझ आए।",
+   "hl": [
+    "Live",
+    "Hindi"
+   ],
+   "chip": "Live"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले दिन 1,000 घंटे की audio",
+    "good": "पहले 10 files पे test, फिर scale"
+   },
+   "say": "और सीधे हज़ारों घंटे की audio मत डालो। पहले दस files पे test करो, गलतियाँ देखो, फिर scale करो।",
+   "hl": [
+    "test",
+    "scale"
+   ],
+   "chip": "test"
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Common गलतियाँ"
+   },
+   "say": "Chapter आठ: तीन गलतियाँ जो लोग करते हैं।",
+   "hl": [
+    "गलतियाँ"
+   ],
+   "chip": "गलतियाँ"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Transcript को बिना पढ़े publish",
+    "good": "ज़रूरी नाम और नंबर एक बार check"
+   },
+   "say": "पहली गलती: transcript बिना पढ़े publish करना। नाम, नंबर और dates एक बार ज़रूर check करो।",
+   "hl": [
+    "check",
+    "गलती"
+   ],
+   "chip": "check"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Language हमेशा auto पर",
+    "good": "Mixed audio में language बताओ"
+   },
+   "say": "दूसरी गलती: mixed language audio में भी सब auto पे छोड़ना। Hindi English मिली है, तो language settings खुद दो।",
+   "hl": [
+    "language",
+    "Hindi"
+   ],
+   "chip": "language"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "API key सीधे browser code में",
+    "good": "Browser के लिए single-use token"
+   },
+   "say": "तीसरी गलती: API key सीधा website के code में डाल देना। Browser के लिए हमेशा single use token use करो।",
+   "hl": [
+    "token",
+    "key"
+   ],
+   "chip": "token"
+  },
+  {
+   "tag": "CH9",
+   "v": "chapter",
+   "d": {
+    "num": 9,
+    "title": "Verdict"
+   },
+   "say": "आखिरी chapter: verdict, किसे लेना चाहिए।",
+   "hl": [
+    "verdict"
+   ],
+   "chip": "verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Creator",
+      "when": "Subtitles + SRT, app से"
+     },
+     {
+      "who": "Business",
+      "when": "Calls + meetings, speakers"
+     },
+     {
+      "who": "Developer",
+      "when": "Live + agents, API"
+     }
+    ]
+   },
+   "say": "Creators subtitles के लिए app से use करो। Business call recordings और meetings के लिए। Developers Live model को agents में लगाओ।",
+   "hl": [
+    "Creators",
+    "Developers"
+   ],
+   "chip": "Creators"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "v2 use करते हो → model_id बदलो",
+     "Hindi audio → पहले test",
+     "Brand names → keyterms",
+     "Silence → पहले काटो"
+    ]
+   },
+   "say": "Recap: v2 वाले बस model id बदलो, Hindi audio पर पहले test करो, brand names keyterms में डालो, और silence पहले काटो।",
+   "hl": [
+    "Recap",
+    "keyterms"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "say": "आप Scribe किस काम के लिए use करोगे? Comment करो, और AI tools Hinglish में समझने के लिए Omilabs subscribe करो।",
+   "hl": [
+    "Comment",
+    "subscribe"
+   ],
+   "chip": "Comment"
+  }
+ ]
+}

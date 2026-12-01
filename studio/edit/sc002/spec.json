@@ -1,0 +1,125 @@
+{
+ "id": "sc002",
+ "series": "ELEVENLABS SCRIBE",
+ "title": "ElevenLabs SRT: Subtitles from Any Video",
+ "search_kw": "ElevenLabs SRT",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#F2542D",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Subtitles banane mein ghante?",
+    "brand": "ElevenLabs",
+    "pill": "SRT",
+    "stat": "1",
+    "sub": "click export"
+   },
+   "say": "Video के subtitles बनाने में घंटों लग जाते हैं?",
+   "hl": [
+    "subtitles",
+    "घंटों"
+   ],
+   "chip": "subtitles"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Scribe v3",
+    "rows": [
+     [
+      "Input",
+      "mp4, mov, mkv, webm"
+     ],
+     [
+      "Output",
+      "हर word का timestamp"
+     ]
+    ]
+   },
+   "say": "ElevenLabs Scribe v3 में सीधा video डालो, हर word का timestamp मिलता है।",
+   "hl": [
+    "video",
+    "timestamp"
+   ],
+   "chip": "video"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Speech to Text",
+     "Transcribe files",
+     "Upload video",
+     "Export SRT"
+    ]
+   },
+   "say": "Transcribe files दबाओ, video upload करो, फिर Export में SRT चुनो।",
+   "hl": [
+    "Export",
+    "SRT"
+   ],
+   "chip": "Export"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "नाम सही चाहिए?",
+    "rows": [
+     [
+      "Keyterms",
+      "brand, नाम पहले दो"
+     ],
+     [
+      "Events",
+      "हँसी, तालियाँ tag"
+     ]
+    ]
+   },
+   "say": "Upload से पहले brand और नाम keyterms में डालो, spelling सही आएगी।",
+   "hl": [
+    "keyterms",
+    "spelling"
+   ],
+   "chip": "keyterms"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Scribe = translator",
+    "good": "जो भाषा बोली, वही subtitles"
+   },
+   "say": "ध्यान रहे, ये translate नहीं करता, जो भाषा बोली वही लिखता है।",
+   "hl": [
+    "translate",
+    "नहीं"
+   ],
+   "chip": "translate"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "90+",
+    "label": "languages, Hindi भी"
+   },
+   "say": "नब्बे से ज़्यादा languages, Hindi भी। अब subtitles में घंटे क्यों?",
+   "hl": [
+    "नब्बे",
+    "subtitles"
+   ],
+   "chip": "नब्बे"
+  }
+ ]
+}

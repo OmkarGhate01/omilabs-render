@@ -1,0 +1,135 @@
+{
+ "id": "sc003",
+ "series": "ELEVENLABS SCRIBE",
+ "title": "Transcript Gets Names Wrong? Use Keyterm Prompting",
+ "search_kw": "keyterm prompting",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#F2542D",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Transcript mein naam galat",
+    "brand": "ElevenLabs Scribe",
+    "pill": "FIX",
+    "stat": "1,000",
+    "sub": "keyterms तक"
+   },
+   "say": "AI transcript में आपका brand या customer का नाम गलत लिखा आता है?",
+   "hl": [
+    "नाम",
+    "गलत"
+   ],
+   "chip": "नाम"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Keyterm prompting",
+    "rows": [
+     [
+      "क्या",
+      "पहले से words की list"
+     ],
+     [
+      "Example",
+      "brand, शहर, product"
+     ]
+    ]
+   },
+   "say": "Fix है keyterm prompting: ज़रूरी words की list पहले दो।",
+   "hl": [
+    "keyterm",
+    "list"
+   ],
+   "chip": "keyterm"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Limit",
+    "rows": [
+     [
+      "Batch (Scribe v3)",
+      "1,000 keyterms"
+     ],
+     [
+      "Live",
+      "50 keyterms"
+     ]
+    ]
+   },
+   "say": "Scribe v3 batch में एक हज़ार keyterms तक, Live में पचास तक।",
+   "hl": [
+    "हज़ार",
+    "पचास"
+   ],
+   "chip": "हज़ार"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Transcribe files",
+     "Keyterms डालो",
+     "Upload",
+     "Check"
+    ]
+   },
+   "say": "App में upload के समय keyterms डालो, API में keyterms parameter।",
+   "hl": [
+    "keyterms",
+    "API"
+   ],
+   "chip": "keyterms"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cost",
+    "rows": [
+     [
+      "Extra",
+      "$0.05 / घंटा"
+     ],
+     [
+      "Base v3",
+      "$0.20 / घंटा"
+     ]
+    ]
+   },
+   "say": "इसका extra cost पाँच cents प्रति घंटा है।",
+   "hl": [
+    "पाँच",
+    "cents"
+   ],
+   "chip": "पाँच"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर word keyterm में",
+    "good": "सिर्फ नाम और rare words"
+   },
+   "say": "हर word मत डालो, सिर्फ नाम और rare words। फिर नाम गलत नहीं आएगा।",
+   "hl": [
+    "नाम",
+    "rare"
+   ],
+   "chip": "नाम"
+  }
+ ]
+}
