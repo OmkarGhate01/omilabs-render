@@ -14,3 +14,14 @@ Google web search shows our videos for these queries. Some have no dedicated vid
 | 8 | Multilingual / Hindi Voice Agent Test | test hindi voice agents (3, 5), multilingual voice bot, dialect ai calling agent |
 | 9 | ElevenLabs Subtitles / Video to Text | elevenlabs srt, subtitles elevenlabs, elevenlabs video to text |
 | 10 | DLT Compliance for AI Calling in India | dlt compliance ai voice calling (2, 47) |
+
+## From Google Search Console (web search, 3 months to 29 Nov 2026) — priority for the next Omilabs videos
+Impressions grew from ~29/day (late Oct) to ~307/day (late Nov); 6,761 impressions, 32 clicks (CTR 0.47%), average position ~15.
+People search for these, but Omilabs ranks low or has no dedicated video:
+1. "ai voice calling agent india" (114 imp, pos 93) + "best ai calling agent india" (83, pos 83) → long: "Best AI Calling Agent in India 2026: Bolna vs Exotel vs others" (price ₹/$, quality test, Hindi support, best-for, alternatives, scorecard).
+2. "bolna pricing" (36, pos 20) + "bolna ai pricing" → Short + long refresh: real per-minute cost in ₹ from official pricing page.
+3. "voice ai latency" (42, pos 23) + "voice agent latency" (14, pos 22) → troubleshooting Short "AI call mein 2 sec delay? Fix".
+4. "exotel vs bolna ai" (17, pos 12) → comparison Short/long.
+5. "how voice ai integrates with crm systems" (pos 1.9) / "how to connect ai voice bots to crm" (pos 19) → long "AI voice agent ko CRM se kaise jodein".
+6. "ai booking agent" (34, pos 67) + "automated phone booking system" (19, pos 63) → Short "AI se appointment booking calls".
+Packaging: put the exact search phrase at the start of the title; e001 ranks #4.8 for "elevenapi"/"eleven api" but gets ~0 clicks → titles must lead with the searched words.
