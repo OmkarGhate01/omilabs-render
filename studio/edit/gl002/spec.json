@@ -1,0 +1,124 @@
+{
+ "id": "gl002",
+ "series": "GEMINI LIVE",
+ "title": "Gemini Live Translate: Hindi in Real Time",
+ "search_kw": "Gemini Live Translate",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#1A73E8",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Language samajh nahi aati?",
+    "brand": "Live Translate",
+    "pill": "NEW",
+    "stat": "70+",
+    "sub": "languages"
+   },
+   "say": "सामने वाले की भाषा समझ नहीं आती? AI अब कान में translate करेगा।",
+   "hl": [
+    "भाषा",
+    "translate"
+   ],
+   "chip": "भाषा"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "70+",
+    "label": "Gemini 4 Live Translate: languages"
+   },
+   "say": "Google का Gemini 4 Live Translate, सत्तर से ज़्यादा languages।",
+   "hl": [
+    "सत्तर",
+    "Translate"
+   ],
+   "chip": "सत्तर"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले: 3 sec से ज़्यादा wait",
+    "good": "अब: 2 sec से कम"
+   },
+   "say": "Translation शुरू होने का wait तीन second से घटकर दो second से कम।",
+   "hl": [
+    "दो",
+    "wait"
+   ],
+   "chip": "दो"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Hindi",
+    "rows": [
+     [
+      "Improved",
+      "English ↔ Hindi"
+     ],
+     [
+      "Problem था",
+      "word order अलग"
+     ]
+    ]
+   },
+   "say": "English और Hindi का word order अलग है, उसकी accuracy सुधारी गई।",
+   "hl": [
+    "Hindi",
+    "accuracy"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Google Translate app",
+     "कोई भी headphones",
+     "Live सुनो"
+    ]
+   },
+   "say": "Google Translate app खोलो, कोई भी headphones लगाओ, और live सुनो।",
+   "hl": [
+    "Translate",
+    "headphones"
+   ],
+   "chip": "Translate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Test करो",
+    "rows": [
+     [
+      "Android, iOS",
+      "globally"
+     ],
+     [
+      "आप",
+      "अपनी Hindi बोलकर देखो"
+     ]
+    ]
+   },
+   "say": "अपनी Hindi बोलकर देखो, क्या अब भी भाषा समझ नहीं आती?",
+   "hl": [
+    "Hindi",
+    "भाषा"
+   ],
+   "chip": "Hindi"
+  }
+ ]
+}

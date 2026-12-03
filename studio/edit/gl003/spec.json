@@ -1,0 +1,141 @@
+{
+ "id": "gl003",
+ "series": "GEMINI LIVE",
+ "title": "Gemini Live Can Now Watch Your Screen",
+ "search_kw": "Gemini Live",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#1A73E8",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI ko screen dikhani hai?",
+    "brand": "Gemini 4 Live",
+    "pill": "PREVIEW",
+    "stat": "Video",
+    "sub": "proactive"
+   },
+   "say": "हर बार AI को screen का screenshot भेजते हो? अब ज़रूरत नहीं।",
+   "hl": [
+    "screen",
+    "AI"
+   ],
+   "chip": "screen"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Proactive video",
+    "rows": [
+     [
+      "देखता है",
+      "live camera या screen"
+     ],
+     [
+      "बोलता है",
+      "जब scene बदले"
+     ]
+    ]
+   },
+   "say": "Gemini 4 Live live camera या screen देखता है, और scene बदले तो खुद बोलता है।",
+   "hl": [
+    "camera",
+    "बोलता"
+   ],
+   "chip": "camera"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Tool use",
+    "rows": [
+     [
+      "पहले",
+      "तुरंत जवाब"
+     ],
+     [
+      "पीछे",
+      "tool का काम parallel"
+     ]
+    ]
+   },
+   "say": "Tool वाला काम हो, तो पहले तुरंत बताता है, काम पीछे parallel चलता है।",
+   "hl": [
+    "तुरंत",
+    "parallel"
+   ],
+   "chip": "तुरंत"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "AI Studio",
+     "Live",
+     "Proactive video toggle",
+     "Screen share"
+    ]
+   },
+   "say": "AI Studio में Live खोलो, proactive video toggle on करो, screen share करो।",
+   "hl": [
+    "toggle",
+    "Studio"
+   ],
+   "chip": "toggle"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Limit",
+    "rows": [
+     [
+      "Live API",
+      "अभी preview"
+     ],
+     [
+      "Business API",
+      "coming soon"
+     ]
+    ]
+   },
+   "say": "Live API में ये अभी preview है, production से पहले test करो।",
+   "hl": [
+    "preview",
+    "test"
+   ],
+   "chip": "preview"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Safety",
+    "rows": [
+     [
+      "Audio",
+      "SynthID watermark"
+     ]
+    ]
+   },
+   "say": "तो अगली बार screenshot नहीं, सीधे screen दिखाओ।",
+   "hl": [
+    "screen",
+    "screenshot"
+   ],
+   "chip": "screen"
+  }
+ ]
+}

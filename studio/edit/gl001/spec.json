@@ -1,0 +1,131 @@
+{
+ "id": "gl001",
+ "series": "GEMINI LIVE",
+ "title": "Gemini 4 Live: AI Voice That Replies in 0.39s",
+ "search_kw": "Gemini 4 Live",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#1A73E8",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI voice reply mein delay?",
+    "brand": "Gemini 4 Live",
+    "pill": "NEW",
+    "stat": "0.39s",
+    "sub": "पहला जवाब"
+   },
+   "say": "AI से बात करो और जवाब में लंबा pause आता है?",
+   "hl": [
+    "pause",
+    "AI"
+   ],
+   "chip": "pause"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "0.39s",
+    "label": "Gemini 4 Live: initial latency"
+   },
+   "say": "Google का नया Gemini 4 Live, शुरुआती latency शून्य दशमलव तीन नौ second।",
+   "hl": [
+    "Gemini",
+    "latency"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले: 1 second से ज़्यादा",
+    "good": "अब: 3 गुना से तेज़ पहली आवाज़"
+   },
+   "say": "पहले ये एक second से ज़्यादा था, अब पहली आवाज़ तीन गुना से तेज़।",
+   "hl": [
+    "तीन",
+    "तेज़"
+   ],
+   "chip": "तीन"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Speed trick",
+    "rows": [
+     [
+      "Simple बात",
+      "low thinking"
+     ],
+     [
+      "मुश्किल काम",
+      "high thinking"
+     ]
+    ]
+   },
+   "say": "Simple बातों के लिए thinking low रखो, जवाब और तेज़।",
+   "hl": [
+    "thinking",
+    "low"
+   ],
+   "chip": "thinking"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "कहाँ try करें",
+    "rows": [
+     [
+      "App",
+      "Gemini Live"
+     ],
+     [
+      "Developers",
+      "AI Studio (preview)"
+     ]
+    ]
+   },
+   "say": "Gemini app में Gemini Live, या developers AI Studio में try करो।",
+   "hl": [
+    "Gemini",
+    "Studio"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "ध्यान दो",
+    "rows": [
+     [
+      "Numbers",
+      "Google के tests"
+     ],
+     [
+      "API price",
+      "अभी published नहीं"
+     ]
+    ]
+   },
+   "say": "Numbers Google के tests हैं। तो खुद check करो, pause सच में गया या नहीं।",
+   "hl": [
+    "pause",
+    "check"
+   ],
+   "chip": "pause"
+  }
+ ]
+}
