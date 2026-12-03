@@ -1,0 +1,41 @@
+{
+ "id": "carry-fastcar",
+ "url": "https://www.youtube.com/watch?v=zw30FfQruzU",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-fastcar-c01.mp4",
+   "start": 145,
+   "len": 110,
+   "score": 9,
+   "title": "GTA 6 Fastest Supercar: CarryMinati Takes It for a Spin 🏎️ #shorts",
+   "pri": 4,
+   "hook": "Sabse fast gaadi mil gayi 🏎️",
+   "thumb": "FASTEST CAR?!"
+  },
+  {
+   "file": "gta-carry-fastcar-c02.mp4",
+   "start": 465,
+   "len": 115,
+   "score": 9,
+   "title": "CarryMinati's Hazmat Suit Mission Went Wrong in GTA 6 ☣️ #shorts",
+   "pri": 4,
+   "hook": "Mission ekdum fail 😭",
+   "thumb": "HAZMAT FAIL"
+  },
+  {
+   "file": "gta-carry-fastcar-c03.mp4",
+   "start": 820,
+   "len": 90,
+   "score": 9,
+   "title": "Lucia Held at Gunpoint in GTA 6 😳 CarryMinati Reacts #shorts",
+   "pri": 4,
+   "hook": "Lucia ke sar pe gun 😳",
+   "thumb": "LUCIA IN DANGER"
+  }
+ ]
+}
