@@ -1,0 +1,7634 @@
+{
+ "id": "av15b",
+ "series": "GEMINI LIVE",
+ "title": "Gemini 4 Live: Google's Fastest AI Voice Explained",
+ "accent": "#1A73E8",
+ "watermark": "omilabs",
+ "audio": "av15b/voice.wav",
+ "duration": 414.338,
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI voice ka delay?",
+    "brand": "Gemini 4 Live",
+    "pill": "NEW MODEL",
+    "stat": "0.39s",
+    "sub": "पहला जवाब"
+   },
+   "start": 0.0,
+   "end": 8.171,
+   "words": [
+    {
+     "t": "AI",
+     "s": 0.0,
+     "e": 0.358,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 0.358,
+     "e": 0.558,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 0.558,
+     "e": 0.883,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 0.883,
+     "e": 1.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 1.258,
+     "e": 1.458,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 1.458,
+     "e": 1.921,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 1.921,
+     "e": 2.083,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लंबा",
+     "s": 2.083,
+     "e": 2.446,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pause",
+     "s": 2.446,
+     "e": 2.858,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 3.771,
+     "e": 4.208,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 4.208,
+     "e": 4.383,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नया",
+     "s": 4.383,
+     "e": 4.733,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 4.746,
+     "e": 5.321,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "4",
+     "s": 5.358,
+     "e": 5.671,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 5.671,
+     "e": 6.046,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यही",
+     "s": 6.046,
+     "e": 6.383,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fix",
+     "s": 6.383,
+     "e": 6.696,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करने",
+     "s": 6.708,
+     "e": 7.033,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आया",
+     "s": 7.033,
+     "e": 7.296,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 7.758,
+     "e": 8.083,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Delay = user बीच में काट देता है",
+    "good": "Fast reply = असली बातचीत जैसा"
+   },
+   "start": 8.171,
+   "end": 18.658,
+   "words": [
+    {
+     "t": "Voice",
+     "s": 8.171,
+     "e": 8.48,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 8.555,
+     "e": 8.905,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 8.918,
+     "e": 9.08,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "delay",
+     "s": 9.08,
+     "e": 9.443,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "सबसे",
+     "s": 9.443,
+     "e": 9.905,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़ी",
+     "s": 9.905,
+     "e": 10.205,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "problem",
+     "s": 10.205,
+     "e": 10.693,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 10.693,
+     "e": 11.03,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 12.368,
+     "e": 12.855,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देर",
+     "s": 12.855,
+     "e": 13.155,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 13.155,
+     "e": 13.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आए",
+     "s": 13.455,
+     "e": 13.743,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 13.743,
+     "e": 13.93,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "user",
+     "s": 13.93,
+     "e": 14.393,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीच",
+     "s": 14.393,
+     "e": 14.768,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 14.78,
+     "e": 14.968,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोल",
+     "s": 14.968,
+     "e": 15.268,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देता",
+     "s": 15.268,
+     "e": 15.655,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 15.655,
+     "e": 15.918,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 16.18,
+     "e": 16.343,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बातचीत",
+     "s": 16.355,
+     "e": 16.98,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "टूट",
+     "s": 16.98,
+     "e": 17.293,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "जाती",
+     "s": 17.305,
+     "e": 17.705,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 17.705,
+     "e": 18.03,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Gemini 4 Live क्या है",
+     "पहले से क्या बेहतर",
+     "Live Translate",
+     "Features",
+     "कहाँ use करें",
+     "Price और limits",
+     "Verdict"
+    ]
+   },
+   "start": 18.658,
+   "end": 27.46,
+   "words": [
+    {
+     "t": "आज",
+     "s": 18.658,
+     "e": 18.867,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सात",
+     "s": 18.904,
+     "e": 19.279,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "चीज़ें",
+     "s": 19.279,
+     "e": 19.779,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 19.817,
+     "e": 20.054,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 20.054,
+     "e": 20.342,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 20.342,
+     "e": 20.629,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 20.767,
+     "e": 21.004,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बेहतर",
+     "s": 21.004,
+     "e": 21.429,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हुआ",
+     "s": 21.429,
+     "e": 21.779,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 22.017,
+     "e": 22.392,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 22.392,
+     "e": 23.067,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "features",
+     "s": 23.192,
+     "e": 23.829,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कहाँ",
+     "s": 23.979,
+     "e": 24.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 24.304,
+     "e": 24.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करें",
+     "s": 24.604,
+     "e": 25.029,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 25.192,
+     "e": 25.554,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 25.617,
+     "e": 25.817,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 25.817,
+     "e": 26.267,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 26.429,
+     "e": 26.592,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "verdict",
+     "s": 26.629,
+     "e": 27.129,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "इस video का base",
+    "rows": [
+     [
+      "Source",
+      "Google का official blog"
+     ],
+     [
+      "Launch",
+      "2 Dec 2026"
+     ],
+     [
+      "Checked",
+      "3 Dec 2026"
+     ]
+    ]
+   },
+   "start": 27.46,
+   "end": 33.161,
+   "words": [
+    {
+     "t": "हर",
+     "s": 27.46,
+     "e": 27.577,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 27.59,
+     "e": 27.915,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 27.927,
+     "e": 28.327,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 28.327,
+     "e": 28.477,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "official",
+     "s": 28.527,
+     "e": 29.052,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "blog",
+     "s": 29.052,
+     "e": 29.377,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 29.377,
+     "e": 29.602,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 29.602,
+     "e": 29.865,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 30.102,
+     "e": 30.34,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 30.34,
+     "e": 30.552,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 30.552,
+     "e": 31.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 31.177,
+     "e": 31.427,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हज़ार",
+     "s": 31.427,
+     "e": 31.802,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छब्बीस",
+     "s": 31.802,
+     "e": 32.377,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 32.39,
+     "e": 32.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आया",
+     "s": 32.527,
+     "e": 32.877,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Gemini 4 Live क्या है"
+   },
+   "start": 33.161,
+   "end": 36.58,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 33.161,
+     "e": 33.585,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 33.685,
+     "e": 33.935,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 34.06,
+     "e": 34.622,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 34.647,
+     "e": 34.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 34.947,
+     "e": 35.285,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असल",
+     "s": 35.297,
+     "e": 35.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 35.61,
+     "e": 35.797,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 35.797,
+     "e": 35.997,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 35.997,
+     "e": 36.272,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "आप बोलो",
+     "Gemini 4 Live",
+     "आवाज़ में जवाब"
+    ]
+   },
+   "start": 36.58,
+   "end": 46.912,
+   "words": [
+    {
+     "t": "Gemini",
+     "s": 36.58,
+     "e": 37.101,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 37.126,
+     "e": 37.426,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 37.426,
+     "e": 37.764,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 37.851,
+     "e": 38.064,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speech",
+     "s": 38.064,
+     "e": 38.526,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "to",
+     "s": 38.551,
+     "e": 38.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speech",
+     "s": 38.689,
+     "e": 39.126,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "model",
+     "s": 39.126,
+     "e": 39.564,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 39.564,
+     "e": 39.901,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 41.251,
+     "e": 41.501,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलते",
+     "s": 41.514,
+     "e": 42.014,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 42.014,
+     "e": 42.289,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 42.389,
+     "e": 42.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 42.614,
+     "e": 42.851,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सीधे",
+     "s": 42.851,
+     "e": 43.289,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 43.351,
+     "e": 43.826,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 43.826,
+     "e": 44.164,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "real",
+     "s": 44.414,
+     "e": 44.764,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 44.764,
+     "e": 45.064,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 45.064,
+     "e": 45.214,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 45.226,
+     "e": 45.651,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देता",
+     "s": 45.651,
+     "e": 46.026,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 46.026,
+     "e": 46.351,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "chat",
+     "title": "Gemini 4 Live",
+     "rows": [
+      [
+       "काम",
+       "बातचीत, voice agents"
+      ],
+      [
+       "पहले था",
+       "Gemini 3.8 Live"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "globe",
+     "title": "Gemini 4 Live Translate",
+     "rows": [
+      [
+       "काम",
+       "live translation"
+      ],
+      [
+       "पहले था",
+       "Gemini 3.5 Live Translate"
+      ]
+     ]
+    },
+    "accentB": "#F2542D"
+   },
+   "start": 46.912,
+   "end": 56.561,
+   "words": [
+    {
+     "t": "Launch",
+     "s": 46.912,
+     "e": 47.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 47.308,
+     "e": 47.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 47.483,
+     "e": 47.708,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "models",
+     "s": 47.708,
+     "e": 48.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 48.233,
+     "e": 48.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 49.658,
+     "e": 50.221,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 50.246,
+     "e": 50.571,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 50.571,
+     "e": 50.921,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बातचीत",
+     "s": 50.921,
+     "e": 51.571,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 51.596,
+     "e": 51.721,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 51.746,
+     "e": 52.108,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 52.408,
+     "e": 52.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 52.583,
+     "e": 53.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 53.183,
+     "e": 53.508,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 53.508,
+     "e": 53.833,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 53.833,
+     "e": 54.496,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "live",
+     "s": 54.646,
+     "e": 55.021,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "translation",
+     "s": 55.033,
+     "e": 55.733,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 55.771,
+     "e": 55.933,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 55.958,
+     "e": 56.283,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पुराना तरीका: speech → text → model → voice",
+    "good": "Speech to speech: एक ही model, सीधी आवाज़"
+   },
+   "start": 56.561,
+   "end": 66.956,
+   "words": [
+    {
+     "t": "पुराने",
+     "s": 56.561,
+     "e": 56.913,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 56.913,
+     "e": 57.263,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bots",
+     "s": 57.263,
+     "e": 57.651,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 57.651,
+     "e": 57.813,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 57.888,
+     "e": 58.351,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 58.351,
+     "e": 58.763,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "text",
+     "s": 58.788,
+     "e": 59.138,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनती",
+     "s": 59.151,
+     "e": 59.563,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "थी",
+     "s": 59.576,
+     "e": 59.851,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 60.151,
+     "e": 60.301,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 60.301,
+     "e": 60.776,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 60.926,
+     "e": 61.101,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दोबारा",
+     "s": 61.101,
+     "e": 61.601,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 61.651,
+     "e": 62.176,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Speech",
+     "s": 63.113,
+     "e": 63.538,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "to",
+     "s": 63.551,
+     "e": 63.688,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speech",
+     "s": 63.688,
+     "e": 64.176,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 64.188,
+     "e": 64.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 64.426,
+     "e": 64.651,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सब",
+     "s": 64.651,
+     "e": 64.938,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 65.038,
+     "e": 65.263,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 65.263,
+     "e": 65.663,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 65.663,
+     "e": 66.051,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 66.051,
+     "e": 66.351,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "किसके लिए",
+    "rows": [
+     [
+      "आम user",
+      "Gemini app में Gemini Live"
+     ],
+     [
+      "Developer",
+      "AI Studio, Live API"
+     ],
+     [
+      "Business",
+      "voice agents, support"
+     ]
+    ]
+   },
+   "start": 66.956,
+   "end": 76.099,
+   "words": [
+    {
+     "t": "आम",
+     "s": 66.956,
+     "e": 67.144,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "users",
+     "s": 67.169,
+     "e": 67.669,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 67.669,
+     "e": 67.856,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 67.894,
+     "e": 68.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 68.169,
+     "e": 68.394,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 68.394,
+     "e": 68.931,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "app",
+     "s": 68.944,
+     "e": 69.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 69.181,
+     "e": 69.381,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 69.381,
+     "e": 69.656,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "developers",
+     "s": 69.881,
+     "e": 70.594,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 70.594,
+     "e": 70.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 70.819,
+     "e": 71.069,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 71.169,
+     "e": 71.519,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 71.519,
+     "e": 72.106,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 72.156,
+     "e": 72.369,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 72.369,
+     "e": 72.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 72.806,
+     "e": 73.344,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 73.344,
+     "e": 73.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 73.719,
+     "e": 73.919,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "business",
+     "s": 73.919,
+     "e": 74.394,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 74.419,
+     "e": 74.569,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 74.619,
+     "e": 74.806,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 74.806,
+     "e": 75.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 75.244,
+     "e": 75.769,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "क्या बेहतर हुआ"
+   },
+   "start": 76.099,
+   "end": 79.236,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 76.099,
+     "e": 76.535,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 76.535,
+     "e": 76.835,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पिछले",
+     "s": 76.885,
+     "e": 77.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 77.335,
+     "e": 77.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 77.76,
+     "e": 77.948,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 77.948,
+     "e": 78.185,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बेहतर",
+     "s": 78.185,
+     "e": 78.598,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "हुआ",
+     "s": 78.598,
+     "e": 78.923,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "0.39s",
+    "label": "Initial latency (पहले एक second से ज़्यादा)"
+   },
+   "start": 79.236,
+   "end": 88.039,
+   "words": [
+    {
+     "t": "सबसे",
+     "s": 79.236,
+     "e": 79.646,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़ा",
+     "s": 79.646,
+     "e": 79.946,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बदलाव",
+     "s": 79.946,
+     "e": 80.471,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speed",
+     "s": 80.471,
+     "e": 80.934,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शुरुआती",
+     "s": 81.959,
+     "e": 82.546,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "latency",
+     "s": 82.584,
+     "e": 83.221,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "शून्य",
+     "s": 83.234,
+     "e": 83.571,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दशमलव",
+     "s": 83.609,
+     "e": 84.209,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 84.221,
+     "e": 84.546,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नौ",
+     "s": 84.546,
+     "e": 84.784,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 84.784,
+     "e": 85.271,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 85.421,
+     "e": 85.846,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 85.846,
+     "e": 86.046,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 86.146,
+     "e": 86.371,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 86.371,
+     "e": 86.809,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 86.809,
+     "e": 86.996,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 86.996,
+     "e": 87.421,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "थी",
+     "s": 87.446,
+     "e": 87.771,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "3x+",
+    "label": "Time to first audio: Gemini 3.8 Live से तेज़"
+   },
+   "start": 88.039,
+   "end": 96.454,
+   "words": [
+    {
+     "t": "Google",
+     "s": 88.039,
+     "e": 88.416,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 88.416,
+     "e": 88.566,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मुताबिक",
+     "s": 88.566,
+     "e": 89.091,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहली",
+     "s": 89.091,
+     "e": 89.491,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 89.528,
+     "e": 90.103,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आने",
+     "s": 90.153,
+     "e": 90.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 90.428,
+     "e": 90.616,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 90.628,
+     "e": 91.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 91.228,
+     "e": 91.803,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "3.8",
+     "s": 91.891,
+     "e": 93.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 93.078,
+     "e": 93.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 93.428,
+     "e": 93.616,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 93.641,
+     "e": 93.928,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "गुना",
+     "s": 93.966,
+     "e": 94.266,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 94.266,
+     "e": 94.491,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 94.491,
+     "e": 94.666,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 94.666,
+     "e": 95.091,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तेज़",
+     "s": 95.091,
+     "e": 95.453,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 95.566,
+     "e": 95.903,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Tau Voice v2 score (ज़्यादा = बेहतर)",
+    "cols": [
+     "3.8 Live",
+     "4 Live"
+    ],
+    "rows": [
+     {
+      "k": "Score",
+      "v": [
+       "65.1%",
+       "79.6%"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Thinking",
+      "v": [
+       "-",
+       "adjustable"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "start": 96.454,
+   "end": 103.391,
+   "words": [
+    {
+     "t": "Reasoning",
+     "s": 96.454,
+     "e": 96.883,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 96.883,
+     "e": 97.22,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Tau",
+     "s": 97.258,
+     "e": 97.558,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Voice",
+     "s": 97.558,
+     "e": 97.958,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "v2",
+     "s": 97.958,
+     "e": 98.408,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 98.408,
+     "e": 98.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "score",
+     "s": 98.583,
+     "e": 98.983,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पैंसठ",
+     "s": 98.983,
+     "e": 99.508,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 99.52,
+     "e": 99.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 100.008,
+     "e": 100.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 100.233,
+     "e": 100.42,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बढ़कर",
+     "s": 100.42,
+     "e": 100.908,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "उन्यासी",
+     "s": 100.995,
+     "e": 101.508,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "point",
+     "s": 101.545,
+     "e": 101.883,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छह",
+     "s": 101.933,
+     "e": 102.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "percent",
+     "s": 102.195,
+     "e": 102.633,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 102.633,
+     "e": 102.783,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गया",
+     "s": 102.783,
+     "e": 103.12,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Thinking levels",
+    "rows": [
+     [
+      "High",
+      "multi-step काम"
+     ],
+     [
+      "Low",
+      "simple बातचीत, तेज़"
+     ]
+    ]
+   },
+   "start": 103.391,
+   "end": 112.638,
+   "words": [
+    {
+     "t": "Thinking",
+     "s": 103.391,
+     "e": 103.784,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "level",
+     "s": 103.784,
+     "e": 104.147,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 104.147,
+     "e": 104.334,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "adjust",
+     "s": 104.359,
+     "e": 104.884,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होता",
+     "s": 104.884,
+     "e": 105.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 105.272,
+     "e": 105.584,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मुश्किल",
+     "s": 106.959,
+     "e": 107.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 107.434,
+     "e": 107.684,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 107.709,
+     "e": 107.884,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 107.909,
+     "e": 108.147,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 108.147,
+     "e": 108.509,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 108.747,
+     "e": 108.909,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simple",
+     "s": 108.909,
+     "e": 109.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बातचीत",
+     "s": 109.397,
+     "e": 110.009,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 110.022,
+     "e": 110.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 110.222,
+     "e": 110.434,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "low",
+     "s": 110.447,
+     "e": 110.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ताकि",
+     "s": 110.884,
+     "e": 111.284,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 111.297,
+     "e": 111.734,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तेज़",
+     "s": 111.734,
+     "e": 112.059,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आए",
+     "s": 112.059,
+     "e": 112.384,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "ये numbers = हर app की guarantee",
+    "good": "ये Google के अपने tests हैं"
+   },
+   "start": 112.638,
+   "end": 122.036,
+   "words": [
+    {
+     "t": "पर",
+     "s": 112.638,
+     "e": 112.751,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "याद",
+     "s": 112.751,
+     "e": 113.076,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रखो",
+     "s": 113.076,
+     "e": 113.513,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 113.676,
+     "e": 113.851,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सारे",
+     "s": 113.851,
+     "e": 114.251,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "numbers",
+     "s": 114.251,
+     "e": 114.813,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 114.813,
+     "e": 115.238,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 115.238,
+     "e": 115.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 115.451,
+     "e": 115.838,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tests",
+     "s": 115.838,
+     "e": 116.251,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "के",
+     "s": 116.251,
+     "e": 116.463,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 116.463,
+     "e": 117.276,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपके",
+     "s": 118.201,
+     "e": 118.613,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 118.638,
+     "e": 118.888,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 118.888,
+     "e": 119.063,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "result",
+     "s": 119.063,
+     "e": 119.501,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अलग",
+     "s": 119.526,
+     "e": 119.813,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 119.813,
+     "e": 119.976,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकता",
+     "s": 119.976,
+     "e": 120.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 120.413,
+     "e": 120.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 120.863,
+     "e": 121.113,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 121.163,
+     "e": 121.426,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 121.438,
+     "e": 121.801,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Live Translate"
+   },
+   "start": 122.036,
+   "end": 125.061,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 122.036,
+     "e": 122.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 122.485,
+     "e": 122.86,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 122.96,
+     "e": 123.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 123.547,
+     "e": 123.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 123.847,
+     "e": 124.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 124.172,
+     "e": 124.86,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "70+",
+    "label": "languages में live speech translation"
+   },
+   "start": 125.061,
+   "end": 131.484,
+   "words": [
+    {
+     "t": "Live",
+     "s": 125.061,
+     "e": 125.375,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 125.375,
+     "e": 126.062,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "सत्तर",
+     "s": 126.087,
+     "e": 126.55,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "से",
+     "s": 126.55,
+     "e": 126.75,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 126.75,
+     "e": 127.2,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "languages",
+     "s": 127.2,
+     "e": 127.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 127.887,
+     "e": 128.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोली",
+     "s": 128.075,
+     "e": 128.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हुई",
+     "s": 128.462,
+     "e": 128.712,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 128.75,
+     "e": 129.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 129.112,
+     "e": 129.275,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "live",
+     "s": 129.275,
+     "e": 129.55,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "translate",
+     "s": 129.562,
+     "e": 130.15,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 130.162,
+     "e": 130.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 130.587,
+     "e": 130.887,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Translation शुरू होने का wait",
+    "cols": [
+     "पहले",
+     "अब"
+    ],
+    "rows": [
+     {
+      "k": "Wait",
+      "v": [
+       "3 sec से ज़्यादा",
+       "2 sec से कम"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "start": 131.484,
+   "end": 137.374,
+   "words": [
+    {
+     "t": "पहले",
+     "s": 131.484,
+     "e": 131.734,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "translation",
+     "s": 131.772,
+     "e": 132.559,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शुरू",
+     "s": 132.559,
+     "e": 132.897,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होने",
+     "s": 132.897,
+     "e": 133.209,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 133.209,
+     "e": 133.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 133.484,
+     "e": 133.759,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "second",
+     "s": 133.759,
+     "e": 134.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 134.197,
+     "e": 134.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 134.397,
+     "e": 134.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लगते",
+     "s": 134.822,
+     "e": 135.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "थे",
+     "s": 135.222,
+     "e": 135.509,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अब",
+     "s": 135.822,
+     "e": 135.997,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 135.997,
+     "e": 136.197,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 136.197,
+     "e": 136.609,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 136.609,
+     "e": 136.784,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कम",
+     "s": 136.784,
+     "e": 137.109,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Hindi वालों के लिए",
+    "rows": [
+     [
+      "Improved",
+      "English ↔ Hindi"
+     ],
+     [
+      "क्यों मुश्किल था",
+      "word order अलग"
+     ]
+    ]
+   },
+   "start": 137.374,
+   "end": 146.332,
+   "words": [
+    {
+     "t": "Hindi",
+     "s": 137.374,
+     "e": 137.642,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "वालों",
+     "s": 137.667,
+     "e": 138.005,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 138.017,
+     "e": 138.18,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 138.217,
+     "e": 138.467,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खास",
+     "s": 138.517,
+     "e": 138.867,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 138.867,
+     "e": 139.217,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "English",
+     "s": 139.367,
+     "e": 139.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 139.905,
+     "e": 140.105,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hindi",
+     "s": 140.105,
+     "e": 140.517,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 140.517,
+     "e": 140.692,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "word",
+     "s": 140.692,
+     "e": 141.03,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "order",
+     "s": 141.117,
+     "e": 141.505,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अलग",
+     "s": 141.555,
+     "e": 141.855,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होता",
+     "s": 141.855,
+     "e": 142.23,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 142.23,
+     "e": 142.48,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 142.767,
+     "e": 142.93,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 142.93,
+     "e": 143.355,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ने",
+     "s": 143.355,
+     "e": 143.517,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसी",
+     "s": 143.592,
+     "e": 143.855,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 143.88,
+     "e": 144.03,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "accuracy",
+     "s": 144.067,
+     "e": 144.817,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बेहतर",
+     "s": 144.817,
+     "e": 145.217,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 145.217,
+     "e": 145.467,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 145.467,
+     "e": 145.792,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Echo handling",
+    "rows": [
+     [
+      "Problem",
+      "अपनी आवाज़ दोबारा translate"
+     ],
+     [
+      "Fix",
+      "बेहतर echo handling"
+     ]
+    ]
+   },
+   "start": 146.332,
+   "end": 153.913,
+   "words": [
+    {
+     "t": "Echo",
+     "s": 146.332,
+     "e": 146.571,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "handling",
+     "s": 146.596,
+     "e": 147.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 147.158,
+     "e": 147.358,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सुधरी",
+     "s": 147.358,
+     "e": 147.846,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 147.846,
+     "e": 148.108,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यानी",
+     "s": 148.396,
+     "e": 148.733,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 148.758,
+     "e": 149.183,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speaker",
+     "s": 149.183,
+     "e": 149.721,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 149.721,
+     "e": 149.933,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आई",
+     "s": 149.983,
+     "e": 150.271,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपनी",
+     "s": 150.321,
+     "e": 150.746,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ही",
+     "s": 150.746,
+     "e": 150.896,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 150.996,
+     "e": 151.521,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 151.521,
+     "e": 151.671,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दोबारा",
+     "s": 151.671,
+     "e": 152.208,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "translate",
+     "s": 152.208,
+     "e": 152.883,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 152.883,
+     "e": 153.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 153.158,
+     "e": 153.646,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "कहाँ मिलेगा",
+    "rows": [
+     [
+      "Google Translate app",
+      "Android, iOS, globally"
+     ],
+     [
+      "Headphones",
+      "कोई भी"
+     ],
+     [
+      "Meet",
+      "eligible subscribers"
+     ]
+    ]
+   },
+   "start": 153.913,
+   "end": 162.882,
+   "words": [
+    {
+     "t": "Google",
+     "s": 153.913,
+     "e": 154.301,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 154.301,
+     "e": 154.939,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "app",
+     "s": 155.014,
+     "e": 155.264,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 155.264,
+     "e": 155.476,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Android",
+     "s": 155.476,
+     "e": 156.051,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 156.151,
+     "e": 156.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "iOS",
+     "s": 156.426,
+     "e": 156.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 156.939,
+     "e": 157.189,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कोई",
+     "s": 157.401,
+     "e": 157.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 157.726,
+     "e": 157.901,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "headphones",
+     "s": 157.901,
+     "e": 158.539,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "लगाकर",
+     "s": 158.539,
+     "e": 159.076,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Meet",
+     "s": 160.076,
+     "e": 160.389,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 160.414,
+     "e": 160.601,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eligible",
+     "s": 160.664,
+     "e": 161.226,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribers",
+     "s": 161.226,
+     "e": 162.114,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 162.114,
+     "e": 162.289,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 162.301,
+     "e": 162.601,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Intelligent eyewear",
+    "rows": [
+     [
+      "Shelves पर",
+      "10 Dec 2026"
+     ],
+     [
+      "Translate",
+      "पहले US और Korea"
+     ]
+    ]
+   },
+   "start": 162.882,
+   "end": 170.728,
+   "words": [
+    {
+     "t": "Google",
+     "s": 162.882,
+     "e": 163.269,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 163.269,
+     "e": 163.432,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "intelligent",
+     "s": 163.507,
+     "e": 164.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eyewear",
+     "s": 164.232,
+     "e": 164.719,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "दस",
+     "s": 164.719,
+     "e": 164.982,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 164.982,
+     "e": 165.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 165.594,
+     "e": 165.819,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आ",
+     "s": 165.844,
+     "e": 165.957,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रहे",
+     "s": 165.957,
+     "e": 166.232,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 166.232,
+     "e": 166.569,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "उनमें",
+     "s": 166.894,
+     "e": 167.182,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "translate",
+     "s": 167.182,
+     "e": 167.832,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 167.832,
+     "e": 168.232,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 168.244,
+     "e": 168.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "US",
+     "s": 168.594,
+     "e": 169.032,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 169.107,
+     "e": 169.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Korea",
+     "s": 169.307,
+     "e": 169.769,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 169.782,
+     "e": 169.944,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मिलेगा",
+     "s": 169.944,
+     "e": 170.419,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Features"
+   },
+   "start": 170.728,
+   "end": 174.545,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 170.728,
+     "e": 171.164,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चार",
+     "s": 171.189,
+     "e": 171.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "features",
+     "s": 171.614,
+     "e": 172.264,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "जो",
+     "s": 172.277,
+     "e": 172.539,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असल",
+     "s": 172.539,
+     "e": 172.864,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 172.864,
+     "e": 173.027,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 173.027,
+     "e": 173.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 173.339,
+     "e": 173.539,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 173.539,
+     "e": 174.339,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Proactive video",
+    "rows": [
+     [
+      "क्या",
+      "camera या screen देखता है"
+     ],
+     [
+      "कब बोलता",
+      "scene बदले तब"
+     ],
+     [
+      "Status",
+      "Live API में preview"
+     ]
+    ]
+   },
+   "start": 174.545,
+   "end": 181.953,
+   "words": [
+    {
+     "t": "Proactive",
+     "s": 174.545,
+     "e": 175.096,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 175.096,
+     "e": 175.621,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 175.721,
+     "e": 176.159,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपका",
+     "s": 176.234,
+     "e": 176.646,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "camera",
+     "s": 176.671,
+     "e": 177.121,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "या",
+     "s": 177.121,
+     "e": 177.309,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "screen",
+     "s": 177.309,
+     "e": 177.771,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "देखता",
+     "s": 177.771,
+     "e": 178.259,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 178.259,
+     "e": 178.509,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 178.821,
+     "e": 178.996,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "scene",
+     "s": 178.996,
+     "e": 179.334,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बदलने",
+     "s": 179.334,
+     "e": 179.809,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 179.809,
+     "e": 180.021,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 180.046,
+     "e": 180.309,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोल",
+     "s": 180.309,
+     "e": 180.584,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पड़ता",
+     "s": 180.609,
+     "e": 181.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 181.034,
+     "e": 181.346,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Real test",
+    "rows": [
+     [
+      "Aira",
+      "proactive video prototype test"
+     ],
+     [
+      "Status",
+      "testing, launch नहीं"
+     ]
+    ]
+   },
+   "start": 181.953,
+   "end": 190.847,
+   "words": [
+    {
+     "t": "Aira",
+     "s": 181.953,
+     "e": 182.166,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "नाम",
+     "s": 182.166,
+     "e": 182.491,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 182.516,
+     "e": 182.653,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "company",
+     "s": 182.653,
+     "e": 183.241,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसका",
+     "s": 183.241,
+     "e": 183.566,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "proactive",
+     "s": 183.578,
+     "e": 184.216,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 184.216,
+     "e": 184.653,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prototype",
+     "s": 184.653,
+     "e": 185.341,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 185.378,
+     "e": 185.603,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कर",
+     "s": 185.628,
+     "e": 185.803,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रही",
+     "s": 185.803,
+     "e": 186.128,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 186.128,
+     "e": 186.441,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यानी",
+     "s": 187.728,
+     "e": 188.128,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 188.166,
+     "e": 188.528,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "testing",
+     "s": 188.528,
+     "e": 188.991,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 188.991,
+     "e": 189.253,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पूरा",
+     "s": 189.453,
+     "e": 189.803,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "launch",
+     "s": 189.803,
+     "e": 190.216,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 190.216,
+     "e": 190.603,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Tool use",
+    "rows": [
+     [
+      "पहले",
+      "user को तुरंत जवाब"
+     ],
+     [
+      "साथ में",
+      "tool का काम parallel"
+     ]
+    ]
+   },
+   "start": 190.847,
+   "end": 199.138,
+   "words": [
+    {
+     "t": "Tool",
+     "s": 190.847,
+     "e": 191.045,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 191.045,
+     "e": 191.357,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 191.357,
+     "e": 191.595,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 191.657,
+     "e": 192.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 192.082,
+     "e": 192.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "user",
+     "s": 192.495,
+     "e": 192.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 192.895,
+     "e": 193.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तुरंत",
+     "s": 193.082,
+     "e": 193.457,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "बताता",
+     "s": 193.47,
+     "e": 193.982,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 193.982,
+     "e": 194.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कि",
+     "s": 194.445,
+     "e": 194.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 194.595,
+     "e": 194.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 194.92,
+     "e": 195.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रहा",
+     "s": 195.082,
+     "e": 195.395,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 195.395,
+     "e": 195.645,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 195.92,
+     "e": 196.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पीछे",
+     "s": 196.107,
+     "e": 196.507,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tool",
+     "s": 196.532,
+     "e": 196.832,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 196.845,
+     "e": 197.007,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 197.007,
+     "e": 197.307,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "parallel",
+     "s": 197.32,
+     "e": 197.782,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "चलता",
+     "s": 197.795,
+     "e": 198.207,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 198.22,
+     "e": 198.52,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "2,000+",
+    "label": "preset voices (AI Studio + Live API)"
+   },
+   "start": 199.138,
+   "end": 206.249,
+   "words": [
+    {
+     "t": "Developers",
+     "s": 199.138,
+     "e": 199.843,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 199.843,
+     "e": 200.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 200.043,
+     "e": 200.293,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 200.293,
+     "e": 200.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हज़ार",
+     "s": 200.556,
+     "e": 200.943,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "से",
+     "s": 200.943,
+     "e": 201.143,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 201.143,
+     "e": 201.568,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preset",
+     "s": 201.581,
+     "e": 202.081,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voices",
+     "s": 202.081,
+     "e": 202.631,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 202.631,
+     "e": 202.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 203.218,
+     "e": 203.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 203.556,
+     "e": 204.143,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 204.181,
+     "e": 204.393,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 204.393,
+     "e": 204.743,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 204.818,
+     "e": 205.356,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दोनों",
+     "s": 205.356,
+     "e": 205.706,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 205.706,
+     "e": 206.043,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Custom voice",
+    "rows": [
+     [
+      "किसके लिए",
+      "Tier 3 projects"
+     ],
+     [
+      "शर्त",
+      "verbal consent verification"
+     ]
+    ]
+   },
+   "start": 206.249,
+   "end": 214.264,
+   "words": [
+    {
+     "t": "Custom",
+     "s": 206.249,
+     "e": 206.621,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "voice",
+     "s": 206.621,
+     "e": 206.983,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 206.983,
+     "e": 207.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बना",
+     "s": 207.158,
+     "e": 207.458,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकते",
+     "s": 207.458,
+     "e": 207.846,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 207.858,
+     "e": 208.121,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 208.258,
+     "e": 208.496,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 208.496,
+     "e": 208.883,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Tier",
+     "s": 208.883,
+     "e": 209.183,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "3",
+     "s": 209.208,
+     "e": 209.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "projects",
+     "s": 209.521,
+     "e": 210.021,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 210.033,
+     "e": 210.208,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 210.246,
+     "e": 210.521,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 210.821,
+     "e": 210.996,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलकर",
+     "s": 211.021,
+     "e": 211.508,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "consent",
+     "s": 211.521,
+     "e": 212.046,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "verify",
+     "s": 212.096,
+     "e": 212.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करना",
+     "s": 212.608,
+     "e": 212.971,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पड़ता",
+     "s": 213.008,
+     "e": 213.383,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 213.383,
+     "e": 213.683,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Gemini app accents",
+    "rows": [
+     [
+      "Local accents",
+      "India, US, UK"
+     ],
+     [
+      "और",
+      "Indonesia, Korea, Brazil"
+     ]
+    ]
+   },
+   "start": 214.264,
+   "end": 220.035,
+   "words": [
+    {
+     "t": "Gemini",
+     "s": 214.264,
+     "e": 214.772,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 214.822,
+     "e": 215.084,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 215.084,
+     "e": 215.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "local",
+     "s": 215.272,
+     "e": 215.709,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "accent",
+     "s": 215.772,
+     "e": 216.259,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "वाली",
+     "s": 216.322,
+     "e": 216.659,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voices",
+     "s": 216.672,
+     "e": 217.184,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आई",
+     "s": 217.197,
+     "e": 217.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 217.459,
+     "e": 217.759,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जिसमें",
+     "s": 217.972,
+     "e": 218.409,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "India",
+     "s": 218.472,
+     "e": 218.884,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 218.884,
+     "e": 219.134,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 219.134,
+     "e": 219.459,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Safety",
+    "rows": [
+     [
+      "Watermark",
+      "SynthID (सुनाई नहीं देता)"
+     ],
+     [
+      "कहाँ",
+      "दोनों models की हर audio"
+     ]
+    ]
+   },
+   "start": 220.035,
+   "end": 229.325,
+   "words": [
+    {
+     "t": "Safety",
+     "s": 220.035,
+     "e": 220.498,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 220.51,
+     "e": 220.71,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 220.76,
+     "e": 220.998,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दोनों",
+     "s": 220.998,
+     "e": 221.385,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "models",
+     "s": 221.385,
+     "e": 221.91,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 221.91,
+     "e": 222.085,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हर",
+     "s": 222.085,
+     "e": 222.348,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "audio",
+     "s": 222.435,
+     "e": 222.798,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 222.798,
+     "e": 223.035,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "SynthID",
+     "s": 223.098,
+     "e": 224.423,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "watermark",
+     "s": 224.423,
+     "e": 225.148,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 225.16,
+     "e": 225.448,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 225.723,
+     "e": 225.935,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सुनाई",
+     "s": 225.935,
+     "e": 226.373,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 226.373,
+     "e": 226.685,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देता",
+     "s": 226.685,
+     "e": 227.048,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 227.073,
+     "e": 227.248,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहचाना",
+     "s": 227.248,
+     "e": 227.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जा",
+     "s": 227.848,
+     "e": 228.01,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकता",
+     "s": 228.01,
+     "e": 228.448,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 228.448,
+     "e": 228.748,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "कहाँ use करें"
+   },
+   "start": 229.325,
+   "end": 232.608,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 229.325,
+     "e": 229.73,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पाँच",
+     "s": 229.73,
+     "e": 230.143,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसे",
+     "s": 230.218,
+     "e": 230.505,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कहाँ",
+     "s": 230.505,
+     "e": 230.93,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "और",
+     "s": 230.993,
+     "e": 231.193,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कैसे",
+     "s": 231.218,
+     "e": 231.655,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 231.655,
+     "e": 231.955,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करें",
+     "s": 231.955,
+     "e": 232.418,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Gemini app",
+     "Gemini Live",
+     "बोलो"
+    ]
+   },
+   "start": 232.608,
+   "end": 239.076,
+   "words": [
+    {
+     "t": "सबसे",
+     "s": 232.608,
+     "e": 233.0,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आसान",
+     "s": 233.088,
+     "e": 233.55,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तरीका",
+     "s": 233.563,
+     "e": 234.088,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 234.25,
+     "e": 234.813,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "app",
+     "s": 234.875,
+     "e": 235.163,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खोलो",
+     "s": 235.163,
+     "e": 235.613,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 235.738,
+     "e": 236.3,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Live",
+     "s": 236.325,
+     "e": 236.638,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "शुरू",
+     "s": 236.638,
+     "e": 236.925,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 236.925,
+     "e": 237.338,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 237.5,
+     "e": 237.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलना",
+     "s": 237.7,
+     "e": 238.15,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शुरू",
+     "s": 238.15,
+     "e": 238.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 238.425,
+     "e": 238.838,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "AI Studio",
+     "Live",
+     "Voice चुनो",
+     "Test"
+    ]
+   },
+   "start": 239.076,
+   "end": 245.152,
+   "words": [
+    {
+     "t": "Developer",
+     "s": 239.076,
+     "e": 239.629,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 239.629,
+     "e": 239.867,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 239.867,
+     "e": 240.092,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 240.167,
+     "e": 240.567,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 240.567,
+     "e": 241.029,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 241.042,
+     "e": 241.217,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 241.217,
+     "e": 241.579,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खोलो",
+     "s": 241.592,
+     "e": 242.054,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 242.179,
+     "e": 242.529,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चुनो",
+     "s": 242.529,
+     "e": 242.904,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 243.104,
+     "e": 243.229,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 243.367,
+     "e": 243.692,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 243.692,
+     "e": 244.054,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 244.067,
+     "e": 244.267,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 244.267,
+     "e": 244.542,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 244.567,
+     "e": 244.904,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Live API",
+    "rows": [
+     [
+      "Status",
+      "preview"
+     ],
+     [
+      "Docs",
+      "ai.google.dev, Live API"
+     ],
+     [
+      "Partners",
+      "LiveKit, Agora, Stream"
+     ]
+    ]
+   },
+   "start": 245.152,
+   "end": 255.242,
+   "words": [
+    {
+     "t": "App",
+     "s": 245.152,
+     "e": 245.323,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाना",
+     "s": 245.336,
+     "e": 245.823,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 245.823,
+     "e": 246.073,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 246.073,
+     "e": 246.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 246.273,
+     "e": 246.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 246.886,
+     "e": 247.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 247.273,
+     "e": 247.836,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "है",
+     "s": 247.836,
+     "e": 248.098,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 248.336,
+     "e": 248.573,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 248.598,
+     "e": 248.986,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 248.998,
+     "e": 249.348,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LiveKit",
+     "s": 250.298,
+     "e": 250.786,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Agora",
+     "s": 250.911,
+     "e": 251.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 251.548,
+     "e": 251.736,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Stream",
+     "s": 251.736,
+     "e": 252.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जैसे",
+     "s": 252.198,
+     "e": 252.548,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "partners",
+     "s": 252.573,
+     "e": 253.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 253.286,
+     "e": 253.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "support",
+     "s": 253.473,
+     "e": 253.973,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करते",
+     "s": 253.986,
+     "e": 254.398,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 254.411,
+     "e": 255.148,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Antigravity voice mode",
+    "rows": [
+     [
+      "कहाँ",
+      "desktop app + CLI"
+     ],
+     [
+      "क्या",
+      "बोलकर coding steer करो"
+     ],
+     [
+      "बड़े actions",
+      "फिर भी click चाहिए"
+     ]
+    ]
+   },
+   "start": 255.242,
+   "end": 263.26,
+   "words": [
+    {
+     "t": "Google",
+     "s": 255.242,
+     "e": 255.618,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Antigravity",
+     "s": 255.668,
+     "e": 256.581,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 256.593,
+     "e": 256.756,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 256.756,
+     "e": 257.131,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "mode",
+     "s": 257.131,
+     "e": 257.443,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 257.443,
+     "e": 257.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलकर",
+     "s": 257.881,
+     "e": 258.406,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 258.406,
+     "e": 258.756,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीच",
+     "s": 258.756,
+     "e": 259.093,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 259.093,
+     "e": 259.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "steer",
+     "s": 259.281,
+     "e": 259.681,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कर",
+     "s": 259.681,
+     "e": 259.881,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकते",
+     "s": 259.881,
+     "e": 260.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 260.281,
+     "e": 260.518,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 260.693,
+     "e": 260.881,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़े",
+     "s": 260.893,
+     "e": 261.193,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "actions",
+     "s": 261.256,
+     "e": 261.756,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 261.768,
+     "e": 261.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 261.993,
+     "e": 262.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "click",
+     "s": 262.231,
+     "e": 262.468,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "चाहिए",
+     "s": 262.493,
+     "e": 262.993,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Search Live",
+    "rows": [
+     [
+      "नया",
+      "आवाज़ के साथ screen पर visuals"
+     ],
+     [
+      "Rollout",
+      "आने वाले हफ्तों में"
+     ]
+    ]
+   },
+   "start": 263.26,
+   "end": 270.596,
+   "words": [
+    {
+     "t": "Search",
+     "s": 263.26,
+     "e": 263.612,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Live",
+     "s": 263.612,
+     "e": 263.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 263.95,
+     "e": 264.162,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अब",
+     "s": 264.175,
+     "e": 264.387,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 264.45,
+     "e": 264.975,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 264.975,
+     "e": 265.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 265.1,
+     "e": 265.475,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "screen",
+     "s": 265.562,
+     "e": 266.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 266.025,
+     "e": 266.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "visuals",
+     "s": 266.237,
+     "e": 266.825,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 266.825,
+     "e": 267.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आएँगे",
+     "s": 267.05,
+     "e": 267.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 267.9,
+     "e": 268.137,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आने",
+     "s": 268.2,
+     "e": 268.487,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वाले",
+     "s": 268.5,
+     "e": 268.825,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हफ्तों",
+     "s": 268.825,
+     "e": 269.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 269.25,
+     "e": 269.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rollout",
+     "s": 269.412,
+     "e": 269.912,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होगा",
+     "s": 269.912,
+     "e": 270.287,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Price और limits"
+   },
+   "start": 270.596,
+   "end": 273.968,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 270.596,
+     "e": 271.041,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छह",
+     "s": 271.079,
+     "e": 271.391,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 271.516,
+     "e": 271.904,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "और",
+     "s": 271.954,
+     "e": 272.154,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 272.154,
+     "e": 272.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ईमानदारी",
+     "s": 272.754,
+     "e": 273.404,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 273.404,
+     "e": 273.691,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price (3 Dec 2026)",
+    "rows": [
+     [
+      "Gemini app",
+      "Gemini Live सबके लिए"
+     ],
+     [
+      "API price",
+      "अभी published नहीं"
+     ],
+     [
+      "Model id",
+      "अभी docs में नहीं"
+     ]
+    ]
+   },
+   "start": 273.968,
+   "end": 286.147,
+   "words": [
+    {
+     "t": "Price",
+     "s": 273.968,
+     "e": 274.264,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "की",
+     "s": 274.264,
+     "e": 274.427,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 274.427,
+     "e": 274.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 274.877,
+     "e": 275.439,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 275.489,
+     "e": 275.752,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 275.752,
+     "e": 275.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 275.939,
+     "e": 276.477,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 276.502,
+     "e": 276.789,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सबके",
+     "s": 276.789,
+     "e": 277.239,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 277.264,
+     "e": 277.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 277.527,
+     "e": 277.852,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 279.152,
+     "e": 279.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 279.414,
+     "e": 279.939,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 279.939,
+     "e": 280.102,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 280.139,
+     "e": 280.552,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "और",
+     "s": 280.614,
+     "e": 280.827,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 280.827,
+     "e": 281.277,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "id",
+     "s": 281.314,
+     "e": 281.802,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 282.077,
+     "e": 282.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 282.314,
+     "e": 282.927,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तक",
+     "s": 282.927,
+     "e": 283.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "official",
+     "s": 283.239,
+     "e": 283.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pricing",
+     "s": 283.802,
+     "e": 284.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 284.314,
+     "e": 284.639,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 284.664,
+     "e": 284.877,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 284.877,
+     "e": 285.227,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 285.227,
+     "e": 285.564,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Blog पढ़कर budget fix करना",
+    "good": "Pricing page पर official rate का wait"
+   },
+   "start": 286.147,
+   "end": 294.421,
+   "words": [
+    {
+     "t": "इसलिए",
+     "s": 286.147,
+     "e": 286.57,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किसी",
+     "s": 286.57,
+     "e": 286.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वेबसाइट",
+     "s": 286.97,
+     "e": 287.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 287.57,
+     "e": 287.732,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अंदाज़े",
+     "s": 287.732,
+     "e": 288.27,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 288.27,
+     "e": 288.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "budget",
+     "s": 288.495,
+     "e": 288.957,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "मत",
+     "s": 288.957,
+     "e": 289.207,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाओ",
+     "s": 289.207,
+     "e": 289.707,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Official",
+     "s": 290.682,
+     "e": 291.207,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "pricing",
+     "s": 291.232,
+     "e": 291.757,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 291.757,
+     "e": 292.157,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 292.17,
+     "e": 292.395,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rate",
+     "s": 292.395,
+     "e": 292.732,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आने",
+     "s": 292.782,
+     "e": 293.07,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 293.07,
+     "e": 293.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इंतज़ार",
+     "s": 293.295,
+     "e": 293.795,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 293.795,
+     "e": 294.182,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Developers के लिए अभी preview",
+     "Business API: coming soon",
+     "Eyewear translate: पहले US, Korea",
+     "Benchmarks = Google के tests"
+    ]
+   },
+   "start": 294.421,
+   "end": 303.04,
+   "words": [
+    {
+     "t": "Limits",
+     "s": 294.421,
+     "e": 294.847,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "developers",
+     "s": 294.922,
+     "e": 295.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 295.66,
+     "e": 295.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 295.835,
+     "e": 296.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 296.147,
+     "e": 296.46,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 296.472,
+     "e": 296.872,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "है",
+     "s": 296.872,
+     "e": 297.16,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "business",
+     "s": 297.372,
+     "e": 297.835,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 297.91,
+     "e": 298.46,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coming",
+     "s": 298.472,
+     "e": 298.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "soon",
+     "s": 298.822,
+     "e": 299.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 299.197,
+     "e": 299.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 299.772,
+     "e": 299.935,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "numbers",
+     "s": 299.96,
+     "e": 300.497,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 300.522,
+     "e": 300.897,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 300.91,
+     "e": 301.085,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 301.11,
+     "e": 301.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tests",
+     "s": 301.497,
+     "e": 301.872,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 301.885,
+     "e": 302.085,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 302.085,
+     "e": 302.91,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "जो पता नहीं",
+    "rows": [
+     [
+      "Gemini 4 Live languages",
+      "blog में count नहीं"
+     ],
+     [
+      "Meet translate",
+      "सिर्फ eligible plans"
+     ]
+    ]
+   },
+   "start": 303.04,
+   "end": 311.67,
+   "words": [
+    {
+     "t": "और",
+     "s": 303.04,
+     "e": 303.163,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 303.188,
+     "e": 303.738,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 303.75,
+     "e": 304.05,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 304.05,
+     "e": 304.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कितनी",
+     "s": 304.413,
+     "e": 304.813,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "languages",
+     "s": 304.85,
+     "e": 305.538,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलता",
+     "s": 305.538,
+     "e": 306.038,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 306.038,
+     "e": 306.3,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 306.588,
+     "e": 306.775,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "blog",
+     "s": 306.775,
+     "e": 307.138,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 307.138,
+     "e": 307.313,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साफ़",
+     "s": 307.313,
+     "e": 307.7,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 307.7,
+     "e": 307.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिखा",
+     "s": 307.988,
+     "e": 308.35,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hindi",
+     "s": 309.388,
+     "e": 309.75,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "पर",
+     "s": 309.763,
+     "e": 309.975,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 309.975,
+     "e": 310.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 310.425,
+     "e": 310.7,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 310.763,
+     "e": 311.038,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 311.063,
+     "e": 311.425,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Real examples"
+   },
+   "start": 311.67,
+   "end": 314.409,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 311.67,
+     "e": 312.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सात",
+     "s": 312.075,
+     "e": 312.463,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 312.55,
+     "e": 312.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "real",
+     "s": 312.913,
+     "e": 313.25,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "examples",
+     "s": 313.3,
+     "e": 314.113,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Student / traveller",
+    "rows": [
+     [
+      "Task",
+      "दूसरी भाषा में बात"
+     ],
+     [
+      "Use",
+      "Translate app + headphones"
+     ]
+    ]
+   },
+   "start": 314.409,
+   "end": 324.22,
+   "words": [
+    {
+     "t": "Example",
+     "s": 314.409,
+     "e": 314.955,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 315.03,
+     "e": 315.293,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दूसरे",
+     "s": 315.405,
+     "e": 315.88,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शहर",
+     "s": 315.88,
+     "e": 316.255,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 316.255,
+     "e": 316.455,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देश",
+     "s": 316.455,
+     "e": 316.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 316.83,
+     "e": 317.005,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 317.005,
+     "e": 317.318,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करनी",
+     "s": 317.33,
+     "e": 317.668,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 317.668,
+     "e": 318.005,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 319.305,
+     "e": 319.98,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "app",
+     "s": 320.043,
+     "e": 320.318,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खोलो",
+     "s": 320.33,
+     "e": 320.78,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "headphones",
+     "s": 320.868,
+     "e": 321.468,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "लगाओ",
+     "s": 321.468,
+     "e": 321.993,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 322.243,
+     "e": 322.443,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "live",
+     "s": 322.443,
+     "e": 322.793,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "translation",
+     "s": 322.805,
+     "e": 323.568,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सुनो",
+     "s": 323.568,
+     "e": 323.98,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Voice agent builder",
+    "rows": [
+     [
+      "Task",
+      "fast customer support agent"
+     ],
+     [
+      "Use",
+      "Live API + low thinking"
+     ]
+    ]
+   },
+   "start": 324.22,
+   "end": 334.486,
+   "words": [
+    {
+     "t": "Example",
+     "s": 324.22,
+     "e": 324.808,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 324.808,
+     "e": 325.083,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "customer",
+     "s": 325.17,
+     "e": 325.708,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "support",
+     "s": 325.708,
+     "e": 326.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 326.258,
+     "e": 326.658,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 326.72,
+     "e": 327.145,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Live",
+     "s": 328.083,
+     "e": 328.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 328.558,
+     "e": 329.108,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 329.108,
+     "e": 329.295,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाओ",
+     "s": 329.295,
+     "e": 329.783,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simple",
+     "s": 329.983,
+     "e": 330.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सवालों",
+     "s": 330.483,
+     "e": 330.995,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 330.995,
+     "e": 331.183,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 331.208,
+     "e": 331.433,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thinking",
+     "s": 331.445,
+     "e": 331.945,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "low",
+     "s": 331.945,
+     "e": 332.12,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "रखो",
+     "s": 332.133,
+     "e": 332.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ताकि",
+     "s": 332.695,
+     "e": 333.095,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 333.12,
+     "e": 333.57,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तेज़",
+     "s": 333.57,
+     "e": 333.908,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आए",
+     "s": 333.92,
+     "e": 334.245,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Creator / helper app",
+    "rows": [
+     [
+      "Task",
+      "screen देखकर मदद"
+     ],
+     [
+      "Use",
+      "Proactive video (preview)"
+     ]
+    ]
+   },
+   "start": 334.486,
+   "end": 343.136,
+   "words": [
+    {
+     "t": "Example",
+     "s": 334.486,
+     "e": 335.103,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 335.103,
+     "e": 335.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "screen",
+     "s": 335.503,
+     "e": 336.015,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 336.015,
+     "e": 336.215,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "camera",
+     "s": 336.228,
+     "e": 336.64,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देखकर",
+     "s": 336.64,
+     "e": 337.215,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मदद",
+     "s": 337.24,
+     "e": 337.59,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करने",
+     "s": 337.653,
+     "e": 337.953,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वाला",
+     "s": 337.953,
+     "e": 338.278,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 338.378,
+     "e": 338.728,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Proactive",
+     "s": 339.615,
+     "e": 340.203,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "video",
+     "s": 340.203,
+     "e": 340.653,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसी",
+     "s": 340.69,
+     "e": 340.99,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 341.003,
+     "e": 341.178,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 341.215,
+     "e": 341.44,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 341.44,
+     "e": 341.703,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 341.953,
+     "e": 342.203,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 342.215,
+     "e": 342.603,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 342.615,
+     "e": 342.94,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले दिन production में डालना",
+    "good": "पहले 20 real calls पर test"
+   },
+   "start": 343.136,
+   "end": 350.922,
+   "words": [
+    {
+     "t": "पर",
+     "s": 343.136,
+     "e": 343.224,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 343.236,
+     "e": 343.649,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 343.661,
+     "e": 344.049,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 344.049,
+     "e": 344.211,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सीधे",
+     "s": 344.211,
+     "e": 344.636,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "production",
+     "s": 344.661,
+     "e": 345.186,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 345.186,
+     "e": 345.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मत",
+     "s": 345.361,
+     "e": 345.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "डालो",
+     "s": 345.636,
+     "e": 346.111,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 347.099,
+     "e": 347.424,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीस",
+     "s": 347.461,
+     "e": 347.824,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असली",
+     "s": 347.861,
+     "e": 348.199,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "calls",
+     "s": 348.199,
+     "e": 348.624,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 348.624,
+     "e": 348.836,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 348.836,
+     "e": 349.136,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करो",
+     "s": 349.149,
+     "e": 349.536,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 349.724,
+     "e": 349.911,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "scale",
+     "s": 349.911,
+     "e": 350.261,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 350.311,
+     "e": 350.686,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Common गलतियाँ"
+   },
+   "start": 350.922,
+   "end": 354.187,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 350.922,
+     "e": 351.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आठ",
+     "s": 351.417,
+     "e": 351.705,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 351.83,
+     "e": 352.142,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलतियाँ",
+     "s": 352.192,
+     "e": 352.742,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "जो",
+     "s": 352.742,
+     "e": 352.992,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लोग",
+     "s": 352.992,
+     "e": 353.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करेंगे",
+     "s": 353.317,
+     "e": 353.88,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Google का benchmark = मेरा result",
+    "good": "अपने users के साथ test"
+   },
+   "start": 354.187,
+   "end": 361.937,
+   "words": [
+    {
+     "t": "पहली",
+     "s": 354.187,
+     "e": 354.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलती",
+     "s": 354.462,
+     "e": 354.925,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 354.975,
+     "e": 355.437,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 355.437,
+     "e": 355.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "benchmark",
+     "s": 355.587,
+     "e": 356.287,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "को",
+     "s": 356.312,
+     "e": 356.525,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपना",
+     "s": 356.562,
+     "e": 356.962,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "result",
+     "s": 356.962,
+     "e": 357.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मान",
+     "s": 357.412,
+     "e": 357.712,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लेना",
+     "s": 357.737,
+     "e": 358.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 359.125,
+     "e": 359.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असली",
+     "s": 359.575,
+     "e": 359.975,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "users",
+     "s": 359.975,
+     "e": 360.487,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 360.487,
+     "e": 360.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 360.625,
+     "e": 360.975,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 361.037,
+     "e": 361.325,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 361.337,
+     "e": 361.687,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर सवाल पर high thinking",
+    "good": "Simple सवाल पर low thinking"
+   },
+   "start": 361.937,
+   "end": 369.504,
+   "words": [
+    {
+     "t": "दूसरी",
+     "s": 361.937,
+     "e": 362.369,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलती",
+     "s": 362.369,
+     "e": 362.857,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हर",
+     "s": 362.894,
+     "e": 363.144,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सवाल",
+     "s": 363.144,
+     "e": 363.569,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 363.569,
+     "e": 363.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 363.769,
+     "e": 364.069,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thinking",
+     "s": 364.069,
+     "e": 364.607,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "इससे",
+     "s": 365.607,
+     "e": 365.969,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 365.969,
+     "e": 366.444,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "धीमा",
+     "s": 366.444,
+     "e": 366.857,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "होगा",
+     "s": 366.857,
+     "e": 367.232,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simple",
+     "s": 367.482,
+     "e": 367.982,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बातों",
+     "s": 367.982,
+     "e": 368.369,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 368.369,
+     "e": 368.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "low",
+     "s": 368.594,
+     "e": 368.832,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रखो",
+     "s": 368.832,
+     "e": 369.244,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "किसी और की आवाज़ बिना permission",
+    "good": "Custom voice सिर्फ consent के साथ"
+   },
+   "start": 369.504,
+   "end": 377.871,
+   "words": [
+    {
+     "t": "तीसरी",
+     "s": 369.504,
+     "e": 369.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलती",
+     "s": 369.843,
+     "e": 370.293,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किसी",
+     "s": 370.355,
+     "e": 370.793,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 370.805,
+     "e": 371.055,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 371.068,
+     "e": 371.255,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 371.305,
+     "e": 371.818,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "बिना",
+     "s": 371.818,
+     "e": 372.118,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "permission",
+     "s": 372.143,
+     "e": 372.693,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "copy",
+     "s": 372.718,
+     "e": 373.043,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करना",
+     "s": 373.068,
+     "e": 373.505,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Custom",
+     "s": 374.518,
+     "e": 374.943,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 374.943,
+     "e": 375.305,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 375.305,
+     "e": 375.493,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "verbal",
+     "s": 375.493,
+     "e": 375.98,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "consent",
+     "s": 375.98,
+     "e": 376.505,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "ज़रूरी",
+     "s": 376.53,
+     "e": 376.968,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 376.968,
+     "e": 377.28,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH9",
+   "v": "chapter",
+   "d": {
+    "num": 9,
+    "title": "Verdict"
+   },
+   "start": 377.871,
+   "end": 381.351,
+   "words": [
+    {
+     "t": "आखिरी",
+     "s": 377.871,
+     "e": 378.284,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chapter",
+     "s": 378.321,
+     "e": 378.834,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "verdict",
+     "s": 378.946,
+     "e": 379.471,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "किसे",
+     "s": 379.609,
+     "e": 379.934,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 379.934,
+     "e": 380.234,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करना",
+     "s": 380.234,
+     "e": 380.584,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चाहिए",
+     "s": 380.596,
+     "e": 381.059,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Gemini app + Translate app"
+     },
+     {
+      "who": "Creator",
+      "when": "AI Studio में voices test"
+     },
+     {
+      "who": "Business",
+      "when": "API GA और price का wait"
+     }
+    ]
+   },
+   "start": 381.351,
+   "end": 393.443,
+   "words": [
+    {
+     "t": "Students",
+     "s": 381.351,
+     "e": 381.844,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Gemini",
+     "s": 381.856,
+     "e": 382.431,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 382.469,
+     "e": 382.744,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 382.769,
+     "e": 382.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Translate",
+     "s": 382.956,
+     "e": 383.656,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 383.719,
+     "e": 383.944,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 383.944,
+     "e": 384.244,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 384.244,
+     "e": 384.619,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Creators",
+     "s": 385.581,
+     "e": 386.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 386.269,
+     "e": 386.656,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 386.656,
+     "e": 387.131,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 387.131,
+     "e": 387.319,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voices",
+     "s": 387.319,
+     "e": 387.856,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 387.856,
+     "e": 388.119,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 388.131,
+     "e": 388.494,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Business",
+     "s": 389.456,
+     "e": 389.994,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 390.131,
+     "e": 390.744,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 390.744,
+     "e": 390.919,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "official",
+     "s": 390.981,
+     "e": 391.506,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 391.519,
+     "e": 391.919,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आने",
+     "s": 391.981,
+     "e": 392.269,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तक",
+     "s": 392.269,
+     "e": 392.494,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "wait",
+     "s": 392.494,
+     "e": 392.819,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 392.819,
+     "e": 393.206,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Delay problem → 0.39s claim",
+     "Hindi translate → खुद test",
+     "API → preview, price pending",
+     "हर audio → SynthID"
+    ]
+   },
+   "start": 393.443,
+   "end": 403.709,
+   "words": [
+    {
+     "t": "Recap",
+     "s": 393.443,
+     "e": 393.947,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "delay",
+     "s": 394.01,
+     "e": 394.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कम",
+     "s": 394.372,
+     "e": 394.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हुआ",
+     "s": 394.61,
+     "e": 394.935,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hindi",
+     "s": 395.247,
+     "e": 395.572,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "translate",
+     "s": 395.585,
+     "e": 396.297,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बेहतर",
+     "s": 396.31,
+     "e": 396.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हुआ",
+     "s": 396.76,
+     "e": 397.06,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 397.072,
+     "e": 397.297,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 397.322,
+     "e": 397.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 397.635,
+     "e": 397.922,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 397.935,
+     "e": 398.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 398.51,
+     "e": 399.085,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 399.11,
+     "e": 399.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 399.447,
+     "e": 399.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 399.822,
+     "e": 400.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 400.41,
+     "e": 400.585,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हर",
+     "s": 400.597,
+     "e": 400.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "audio",
+     "s": 400.947,
+     "e": 401.285,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 401.285,
+     "e": 401.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "SynthID",
+     "s": 401.51,
+     "e": 402.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 402.81,
+     "e": 403.135,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "start": 403.709,
+   "end": 414.338,
+   "words": [
+    {
+     "t": "आप",
+     "s": 403.709,
+     "e": 403.884,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 403.909,
+     "e": 404.422,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "4",
+     "s": 404.447,
+     "e": 404.734,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 404.734,
+     "e": 405.084,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किस",
+     "s": 405.097,
+     "e": 405.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 405.397,
+     "e": 405.634,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 405.634,
+     "e": 405.809,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 405.809,
+     "e": 406.109,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करोगे",
+     "s": 406.109,
+     "e": 406.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Comment",
+     "s": 407.622,
+     "e": 408.009,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करो",
+     "s": 408.022,
+     "e": 408.409,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 408.584,
+     "e": 408.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 408.847,
+     "e": 409.184,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 409.209,
+     "e": 409.584,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hinglish",
+     "s": 409.584,
+     "e": 410.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 410.172,
+     "e": 410.359,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "समझने",
+     "s": 410.359,
+     "e": 410.909,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 410.909,
+     "e": 411.097,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 411.134,
+     "e": 411.359,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Omilabs",
+     "s": 411.447,
+     "e": 412.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribe",
+     "s": 412.084,
+     "e": 412.734,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 412.747,
+     "e": 413.097,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  }
+ ]
+}
