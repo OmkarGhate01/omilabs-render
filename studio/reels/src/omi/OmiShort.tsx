@@ -89,7 +89,7 @@ export const Hook: React.FC<{ d: any; accent: string; first?: boolean }> = ({ d,
       {d.problem ? (
         // v3 rule: the problem is readable on frame 0 (no fade-in), 2–6 words
         <div style={{ marginBottom: 26, fontSize: 64, fontWeight: 800, lineHeight: 1.08, color: "#fff" }}>
-          {d.problem}<span style={{ color: accent }}>?</span>
+          {String(d.problem).replace(/[?？]+\s*$/, "")}<span style={{ color: accent }}>?</span>
         </div>
       ) : null}
       <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
@@ -99,7 +99,7 @@ export const Hook: React.FC<{ d: any; accent: string; first?: boolean }> = ({ d,
       <div style={{ marginTop: 22, display: "inline-block", padding: "8px 18px", borderRadius: 999, border: `2px solid ${accent}`, color: accent, fontSize: 24, fontWeight: 700, letterSpacing: 3 }}>{d.pill}</div>
       <div style={{ marginTop: 34, borderRadius: 24, padding: "26px 30px", background: "rgba(255,255,255,.06)", border: "1px solid rgba(255,255,255,.12)" }}>
         <div style={{ fontSize: 22, letterSpacing: 3, opacity: 0.6, fontWeight: 600 }}>{(d.sub || "").toUpperCase()}</div>
-        <div style={{ fontSize: 96, fontWeight: 800, lineHeight: 1.05 }}>{isNum ? (num % 1 ? n.toFixed(1) : Math.round(n)) : d.stat}{unit ? <span style={{ fontSize: 48, opacity: 0.7 }}> {unit}</span> : null}</div>
+        <div style={{ fontSize: 96, fontWeight: 800, lineHeight: 1.05 }}>{isNum ? (num % 1 ? n.toFixed(Math.max(1, (String(d.stat).replace(/,/g, "").match(/^\d*\.(\d+)/) || ["", ""])[1].length)) : Math.round(n)) : d.stat}{unit ? <span style={{ fontSize: 48, opacity: 0.7 }}> {unit}</span> : null}</div>
       </div>
     </Float>
   );

@@ -1,0 +1,1109 @@
+{
+ "id": "av15b",
+ "format": "long",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "accent": "#1A73E8",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "series": "GEMINI LIVE",
+ "search_kw": "Gemini 4 Live",
+ "title": "Gemini 4 Live: Google's Fastest AI Voice Explained",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI voice ka delay?",
+    "brand": "Gemini 4 Live",
+    "pill": "NEW MODEL",
+    "stat": "0.39s",
+    "sub": "पहला जवाब"
+   },
+   "say": "AI से बात करो और जवाब में लंबा pause? Google का नया Gemini 4 Live यही fix करने आया है।",
+   "hl": [
+    "Gemini",
+    "pause"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Delay = user बीच में काट देता है",
+    "good": "Fast reply = असली बातचीत जैसा"
+   },
+   "say": "Voice AI में delay सबसे बड़ी problem है। जवाब देर से आए तो user बीच में बोल देता है, और बातचीत टूट जाती है।",
+   "hl": [
+    "delay",
+    "टूट"
+   ],
+   "chip": "delay"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Gemini 4 Live क्या है",
+     "पहले से क्या बेहतर",
+     "Live Translate",
+     "Features",
+     "कहाँ use करें",
+     "Price और limits",
+     "Verdict"
+    ]
+   },
+   "say": "आज सात चीज़ें: ये क्या है, क्या बेहतर हुआ, Live Translate, features, कहाँ use करें, price और limits, और verdict।",
+   "hl": [
+    "सात",
+    "verdict"
+   ],
+   "chip": "सात"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "इस video का base",
+    "rows": [
+     [
+      "Source",
+      "Google का official blog"
+     ],
+     [
+      "Launch",
+      "2 Dec 2026"
+     ],
+     [
+      "Checked",
+      "3 Dec 2026"
+     ]
+    ]
+   },
+   "say": "हर बात Google के official blog से है, जो दो December दो हज़ार छब्बीस को आया।",
+   "hl": [
+    "official",
+    "blog"
+   ],
+   "chip": "official"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Gemini 4 Live क्या है"
+   },
+   "say": "Chapter एक: Gemini 4 Live असल में है क्या।",
+   "hl": [
+    "क्या"
+   ],
+   "chip": "क्या"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "आप बोलो",
+     "Gemini 4 Live",
+     "आवाज़ में जवाब"
+    ]
+   },
+   "say": "Gemini 4 Live एक speech to speech model है। आप बोलते हो, और ये सीधे आवाज़ में, real time में जवाब देता है।",
+   "hl": [
+    "speech",
+    "real"
+   ],
+   "chip": "speech"
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "chat",
+     "title": "Gemini 4 Live",
+     "rows": [
+      [
+       "काम",
+       "बातचीत, voice agents"
+      ],
+      [
+       "पहले था",
+       "Gemini 3.8 Live"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "globe",
+     "title": "Gemini 4 Live Translate",
+     "rows": [
+      [
+       "काम",
+       "live translation"
+      ],
+      [
+       "पहले था",
+       "Gemini 3.5 Live Translate"
+      ]
+     ]
+    },
+    "accentB": "#F2542D"
+   },
+   "say": "Launch में दो models हैं। Gemini 4 Live बातचीत के लिए, और Gemini 4 Live Translate, live translation के लिए।",
+   "hl": [
+    "दो",
+    "Translate"
+   ],
+   "chip": "दो"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पुराना तरीका: speech → text → model → voice",
+    "good": "Speech to speech: एक ही model, सीधी आवाज़"
+   },
+   "say": "पुराने voice bots में आवाज़ पहले text बनती थी, फिर जवाब, फिर दोबारा आवाज़। Speech to speech में ये सब एक model करता है।",
+   "hl": [
+    "speech",
+    "model"
+   ],
+   "chip": "speech"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "किसके लिए",
+    "rows": [
+     [
+      "आम user",
+      "Gemini app में Gemini Live"
+     ],
+     [
+      "Developer",
+      "AI Studio, Live API"
+     ],
+     [
+      "Business",
+      "voice agents, support"
+     ]
+    ]
+   },
+   "say": "आम users के लिए ये Gemini app में है, developers के लिए AI Studio और Live API में, और business के लिए voice agents।",
+   "hl": [
+    "Gemini",
+    "developers"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "क्या बेहतर हुआ"
+   },
+   "say": "Chapter दो: पिछले model से क्या बेहतर हुआ।",
+   "hl": [
+    "बेहतर"
+   ],
+   "chip": "बेहतर"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "0.39s",
+    "label": "Initial latency (पहले एक second से ज़्यादा)"
+   },
+   "say": "सबसे बड़ा बदलाव speed। शुरुआती latency शून्य दशमलव तीन नौ second, पहले ये एक second से ज़्यादा थी।",
+   "hl": [
+    "latency",
+    "second"
+   ],
+   "chip": "latency"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "3x+",
+    "label": "Time to first audio: Gemini 3.8 Live से तेज़"
+   },
+   "say": "Google के मुताबिक पहली आवाज़ आने का time, Gemini 3.8 Live से तीन गुना से भी ज़्यादा तेज़ है।",
+   "hl": [
+    "तीन",
+    "तेज़"
+   ],
+   "chip": "तीन"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Tau Voice v2 score (ज़्यादा = बेहतर)",
+    "cols": [
+     "3.8 Live",
+     "4 Live"
+    ],
+    "rows": [
+     {
+      "k": "Score",
+      "v": [
+       "65.1%",
+       "79.6%"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Thinking",
+      "v": [
+       "-",
+       "adjustable"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "say": "Reasoning test Tau Voice v2 में score पैंसठ point एक से बढ़कर उन्यासी point छह percent हो गया।",
+   "hl": [
+    "उन्यासी",
+    "score"
+   ],
+   "chip": "उन्यासी"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Thinking levels",
+    "rows": [
+     [
+      "High",
+      "multi-step काम"
+     ],
+     [
+      "Low",
+      "simple बातचीत, तेज़"
+     ]
+    ]
+   },
+   "say": "Thinking level भी adjust होता है। मुश्किल काम के लिए high, और simple बातचीत के लिए low, ताकि जवाब तेज़ आए।",
+   "hl": [
+    "Thinking",
+    "high"
+   ],
+   "chip": "Thinking"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "ये numbers = हर app की guarantee",
+    "good": "ये Google के अपने tests हैं"
+   },
+   "say": "पर याद रखो, ये सारे numbers Google के अपने tests के हैं। आपके app में result अलग हो सकता है, खुद test करो।",
+   "hl": [
+    "tests",
+    "test"
+   ],
+   "chip": "tests"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Live Translate"
+   },
+   "say": "Chapter तीन: Gemini 4 Live Translate।",
+   "hl": [
+    "Translate"
+   ],
+   "chip": "Translate"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "70+",
+    "label": "languages में live speech translation"
+   },
+   "say": "Live Translate सत्तर से ज़्यादा languages में बोली हुई बात को live translate करता है।",
+   "hl": [
+    "सत्तर",
+    "translate"
+   ],
+   "chip": "सत्तर"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Translation शुरू होने का wait",
+    "cols": [
+     "पहले",
+     "अब"
+    ],
+    "rows": [
+     {
+      "k": "Wait",
+      "v": [
+       "3 sec से ज़्यादा",
+       "2 sec से कम"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "say": "पहले translation शुरू होने में तीन second से ज़्यादा लगते थे, अब दो second से कम।",
+   "hl": [
+    "तीन",
+    "दो"
+   ],
+   "chip": "तीन"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Hindi वालों के लिए",
+    "rows": [
+     [
+      "Improved",
+      "English ↔ Hindi"
+     ],
+     [
+      "क्यों मुश्किल था",
+      "word order अलग"
+     ]
+    ]
+   },
+   "say": "Hindi वालों के लिए खास बात: English और Hindi में word order अलग होता है, और Google ने इसी की accuracy बेहतर की है।",
+   "hl": [
+    "Hindi",
+    "word"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Echo handling",
+    "rows": [
+     [
+      "Problem",
+      "अपनी आवाज़ दोबारा translate"
+     ],
+     [
+      "Fix",
+      "बेहतर echo handling"
+     ]
+    ]
+   },
+   "say": "Echo handling भी सुधरी है, यानी model speaker से आई अपनी ही आवाज़ को दोबारा translate नहीं करता।",
+   "hl": [
+    "Echo",
+    "दोबारा"
+   ],
+   "chip": "Echo"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "कहाँ मिलेगा",
+    "rows": [
+     [
+      "Google Translate app",
+      "Android, iOS, globally"
+     ],
+     [
+      "Headphones",
+      "कोई भी"
+     ],
+     [
+      "Meet",
+      "eligible subscribers"
+     ]
+    ]
+   },
+   "say": "Google Translate app में Android और iOS पर, कोई भी headphones लगाकर। Meet में eligible subscribers के लिए।",
+   "hl": [
+    "Translate",
+    "headphones"
+   ],
+   "chip": "Translate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Intelligent eyewear",
+    "rows": [
+     [
+      "Shelves पर",
+      "10 Dec 2026"
+     ],
+     [
+      "Translate",
+      "पहले US और Korea"
+     ]
+    ]
+   },
+   "say": "Google के intelligent eyewear दस December को आ रहे हैं, उनमें translate पहले सिर्फ US और Korea में मिलेगा।",
+   "hl": [
+    "eyewear",
+    "Korea"
+   ],
+   "chip": "eyewear"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Features"
+   },
+   "say": "Chapter चार: features जो असल में काम के हैं।",
+   "hl": [
+    "features"
+   ],
+   "chip": "features"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Proactive video",
+    "rows": [
+     [
+      "क्या",
+      "camera या screen देखता है"
+     ],
+     [
+      "कब बोलता",
+      "scene बदले तब"
+     ],
+     [
+      "Status",
+      "Live API में preview"
+     ]
+    ]
+   },
+   "say": "Proactive video: model आपका camera या screen देखता है, और scene बदलने पर खुद बोल पड़ता है।",
+   "hl": [
+    "camera",
+    "screen"
+   ],
+   "chip": "camera"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Real test",
+    "rows": [
+     [
+      "Aira",
+      "proactive video prototype test"
+     ],
+     [
+      "Status",
+      "testing, launch नहीं"
+     ]
+    ]
+   },
+   "say": "Aira नाम की company इसका proactive video prototype test कर रही है। यानी अभी testing है, पूरा launch नहीं।",
+   "hl": [
+    "Aira",
+    "testing"
+   ],
+   "chip": "Aira"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Tool use",
+    "rows": [
+     [
+      "पहले",
+      "user को तुरंत जवाब"
+     ],
+     [
+      "साथ में",
+      "tool का काम parallel"
+     ]
+    ]
+   },
+   "say": "Tool use में, model पहले user को तुरंत बताता है कि काम हो रहा है, और पीछे tool का काम parallel चलता है।",
+   "hl": [
+    "तुरंत",
+    "parallel"
+   ],
+   "chip": "तुरंत"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "2,000+",
+    "label": "preset voices (AI Studio + Live API)"
+   },
+   "say": "Developers के लिए दो हज़ार से ज़्यादा preset voices हैं, AI Studio और Live API दोनों में।",
+   "hl": [
+    "हज़ार",
+    "voices"
+   ],
+   "chip": "हज़ार"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Custom voice",
+    "rows": [
+     [
+      "किसके लिए",
+      "Tier 3 projects"
+     ],
+     [
+      "शर्त",
+      "verbal consent verification"
+     ]
+    ]
+   },
+   "say": "Custom voice भी बना सकते हो, पर सिर्फ Tier 3 projects के लिए, और बोलकर consent verify करना पड़ता है।",
+   "hl": [
+    "Custom",
+    "consent"
+   ],
+   "chip": "Custom"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Gemini app accents",
+    "rows": [
+     [
+      "Local accents",
+      "India, US, UK"
+     ],
+     [
+      "और",
+      "Indonesia, Korea, Brazil"
+     ]
+    ]
+   },
+   "say": "Gemini app में local accent वाली voices आई हैं, जिसमें India भी है।",
+   "hl": [
+    "accent",
+    "India"
+   ],
+   "chip": "accent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Safety",
+    "rows": [
+     [
+      "Watermark",
+      "SynthID (सुनाई नहीं देता)"
+     ],
+     [
+      "कहाँ",
+      "दोनों models की हर audio"
+     ]
+    ]
+   },
+   "say": "Safety के लिए दोनों models की हर audio में SynthID watermark है, जो सुनाई नहीं देता पर पहचाना जा सकता है।",
+   "hl": [
+    "SynthID",
+    "watermark"
+   ],
+   "chip": "SynthID"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "कहाँ use करें"
+   },
+   "say": "Chapter पाँच: इसे कहाँ और कैसे use करें।",
+   "hl": [
+    "कहाँ"
+   ],
+   "chip": "कहाँ"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Gemini app",
+     "Gemini Live",
+     "बोलो"
+    ]
+   },
+   "say": "सबसे आसान तरीका: Gemini app खोलो, Gemini Live शुरू करो, और बोलना शुरू करो।",
+   "hl": [
+    "Gemini",
+    "Live"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "AI Studio",
+     "Live",
+     "Voice चुनो",
+     "Test"
+    ]
+   },
+   "say": "Developer हो तो AI Studio में Live खोलो, voice चुनो, और अपने prompt पर test करो।",
+   "hl": [
+    "Studio",
+    "test"
+   ],
+   "chip": "Studio"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Live API",
+    "rows": [
+     [
+      "Status",
+      "preview"
+     ],
+     [
+      "Docs",
+      "ai.google.dev, Live API"
+     ],
+     [
+      "Partners",
+      "LiveKit, Agora, Stream"
+     ]
+    ]
+   },
+   "say": "App बनाना है तो Gemini Live API है, अभी preview में। LiveKit, Agora और Stream जैसे partners भी support करते हैं।",
+   "hl": [
+    "API",
+    "preview"
+   ],
+   "chip": "API"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Antigravity voice mode",
+    "rows": [
+     [
+      "कहाँ",
+      "desktop app + CLI"
+     ],
+     [
+      "क्या",
+      "बोलकर coding steer करो"
+     ],
+     [
+      "बड़े actions",
+      "फिर भी click चाहिए"
+     ]
+    ]
+   },
+   "say": "Google Antigravity में voice mode है: बोलकर काम बीच में steer कर सकते हो, पर बड़े actions के लिए click चाहिए।",
+   "hl": [
+    "Antigravity",
+    "click"
+   ],
+   "chip": "Antigravity"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Search Live",
+    "rows": [
+     [
+      "नया",
+      "आवाज़ के साथ screen पर visuals"
+     ],
+     [
+      "Rollout",
+      "आने वाले हफ्तों में"
+     ]
+    ]
+   },
+   "say": "Search Live में अब आवाज़ के साथ screen पर visuals भी आएँगे, जो आने वाले हफ्तों में rollout होगा।",
+   "hl": [
+    "Search",
+    "visuals"
+   ],
+   "chip": "Search"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Price और limits"
+   },
+   "say": "Chapter छह: price और limits, ईमानदारी से।",
+   "hl": [
+    "price"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price (3 Dec 2026)",
+    "rows": [
+     [
+      "Gemini app",
+      "Gemini Live सबके लिए"
+     ],
+     [
+      "API price",
+      "अभी published नहीं"
+     ],
+     [
+      "Model id",
+      "अभी docs में नहीं"
+     ]
+    ]
+   },
+   "say": "Price की बात: Gemini app में Gemini Live सबके लिए है। पर API का price और model id, तीन December तक official pricing page पर नहीं है।",
+   "hl": [
+    "price",
+    "API"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Blog पढ़कर budget fix करना",
+    "good": "Pricing page पर official rate का wait"
+   },
+   "say": "इसलिए किसी वेबसाइट के अंदाज़े पर budget मत बनाओ। Official pricing page पर rate आने का इंतज़ार करो।",
+   "hl": [
+    "budget",
+    "Official"
+   ],
+   "chip": "budget"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Developers के लिए अभी preview",
+     "Business API: coming soon",
+     "Eyewear translate: पहले US, Korea",
+     "Benchmarks = Google के tests"
+    ]
+   },
+   "say": "Limits: developers के लिए अभी preview है, business API coming soon है, और numbers Google के अपने tests के हैं।",
+   "hl": [
+    "preview",
+    "Limits"
+   ],
+   "chip": "preview"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "जो पता नहीं",
+    "rows": [
+     [
+      "Gemini 4 Live languages",
+      "blog में count नहीं"
+     ],
+     [
+      "Meet translate",
+      "सिर्फ eligible plans"
+     ]
+    ]
+   },
+   "say": "और Gemini 4 Live कितनी languages बोलता है, ये blog में साफ़ नहीं लिखा। Hindi पर पहले खुद test करो।",
+   "hl": [
+    "Hindi",
+    "test"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Real examples"
+   },
+   "say": "Chapter सात: तीन real examples।",
+   "hl": [
+    "examples"
+   ],
+   "chip": "examples"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Student / traveller",
+    "rows": [
+     [
+      "Task",
+      "दूसरी भाषा में बात"
+     ],
+     [
+      "Use",
+      "Translate app + headphones"
+     ]
+    ]
+   },
+   "say": "Example एक: दूसरे शहर या देश में बात करनी है। Translate app खोलो, headphones लगाओ, और live translation सुनो।",
+   "hl": [
+    "Translate",
+    "headphones"
+   ],
+   "chip": "Translate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Voice agent builder",
+    "rows": [
+     [
+      "Task",
+      "fast customer support agent"
+     ],
+     [
+      "Use",
+      "Live API + low thinking"
+     ]
+    ]
+   },
+   "say": "Example दो: customer support voice agent। Live API से बनाओ, simple सवालों के लिए thinking low रखो, ताकि जवाब तेज़ आए।",
+   "hl": [
+    "agent",
+    "low"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Creator / helper app",
+    "rows": [
+     [
+      "Task",
+      "screen देखकर मदद"
+     ],
+     [
+      "Use",
+      "Proactive video (preview)"
+     ]
+    ]
+   },
+   "say": "Example तीन: screen या camera देखकर मदद करने वाला app। Proactive video इसी के लिए है, अभी preview में।",
+   "hl": [
+    "Proactive",
+    "screen"
+   ],
+   "chip": "Proactive"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले दिन production में डालना",
+    "good": "पहले 20 real calls पर test"
+   },
+   "say": "पर preview model को सीधे production में मत डालो। पहले बीस असली calls पर test करो, फिर scale करो।",
+   "hl": [
+    "test",
+    "preview"
+   ],
+   "chip": "test"
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Common गलतियाँ"
+   },
+   "say": "Chapter आठ: तीन गलतियाँ जो लोग करेंगे।",
+   "hl": [
+    "गलतियाँ"
+   ],
+   "chip": "गलतियाँ"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Google का benchmark = मेरा result",
+    "good": "अपने users के साथ test"
+   },
+   "say": "पहली गलती: Google के benchmark को अपना result मान लेना। अपने असली users के साथ test करो।",
+   "hl": [
+    "benchmark",
+    "test"
+   ],
+   "chip": "benchmark"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर सवाल पर high thinking",
+    "good": "Simple सवाल पर low thinking"
+   },
+   "say": "दूसरी गलती: हर सवाल पर high thinking। इससे जवाब धीमा होगा, simple बातों पर low रखो।",
+   "hl": [
+    "thinking",
+    "धीमा"
+   ],
+   "chip": "thinking"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "किसी और की आवाज़ बिना permission",
+    "good": "Custom voice सिर्फ consent के साथ"
+   },
+   "say": "तीसरी गलती: किसी और की आवाज़ बिना permission copy करना। Custom voice में verbal consent ज़रूरी है।",
+   "hl": [
+    "consent",
+    "आवाज़"
+   ],
+   "chip": "consent"
+  },
+  {
+   "tag": "CH9",
+   "v": "chapter",
+   "d": {
+    "num": 9,
+    "title": "Verdict"
+   },
+   "say": "आखिरी chapter: verdict, किसे use करना चाहिए।",
+   "hl": [
+    "verdict"
+   ],
+   "chip": "verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Gemini app + Translate app"
+     },
+     {
+      "who": "Creator",
+      "when": "AI Studio में voices test"
+     },
+     {
+      "who": "Business",
+      "when": "API GA और price का wait"
+     }
+    ]
+   },
+   "say": "Students Gemini app और Translate app use करो। Creators AI Studio में voices test करो। Business, API का official price आने तक wait करो।",
+   "hl": [
+    "Students",
+    "Business"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Delay problem → 0.39s claim",
+     "Hindi translate → खुद test",
+     "API → preview, price pending",
+     "हर audio → SynthID"
+    ]
+   },
+   "say": "Recap: delay कम हुआ, Hindi translate बेहतर हुआ पर खुद test करो, API अभी preview है, और हर audio में SynthID है।",
+   "hl": [
+    "Recap",
+    "Hindi"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "say": "आप Gemini 4 Live किस काम में use करोगे? Comment करो, और AI tools Hinglish में समझने के लिए Omilabs subscribe करो।",
+   "hl": [
+    "Comment",
+    "subscribe"
+   ],
+   "chip": "Comment"
+  }
+ ],
+ "thumb": {
+  "a": "Gemini 4 Live",
+  "b": "",
+  "top": "GOOGLE NEW",
+  "hook": "0.39 SEC REPLIES",
+  "accent": "#1A73E8",
+  "colorA": "#111111"
+ }
+}

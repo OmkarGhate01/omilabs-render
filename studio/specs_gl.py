@@ -16,7 +16,7 @@ def b(v, d, say, *hl):
 
 
 LONG = {}
-LONG["av15"] = dict(
+LONG["av15b"] = dict(
     series="GEMINI LIVE", music="ELEVENLABS V4", search_kw="Gemini 4 Live",
     title="Gemini 4 Live: Google's Fastest AI Voice Explained",
     beats=[
@@ -137,7 +137,7 @@ LONG["av15"] = dict(
 )
 
 SHORTS = {}
-SHORTS["gl001"] = ("Gemini 4 Live: AI Voice That Replies in 0.39s", "Gemini 4 Live", [
+SHORTS["gl001b"] = ("Gemini 4 Live: AI Voice That Replies in 0.39s", "Gemini 4 Live", [
   b("hook", dict(problem="AI voice reply mein delay?", brand="Gemini 4 Live", pill="NEW", stat="0.39s", sub="पहला जवाब"),
     "AI से बात करो और जवाब में लंबा pause आता है?", "pause", "AI"),
   b("stat", dict(value="0.39s", label="Gemini 4 Live: initial latency"),
@@ -151,7 +151,7 @@ SHORTS["gl001"] = ("Gemini 4 Live: AI Voice That Replies in 0.39s", "Gemini 4 Li
   b("card", dict(icon="warning", title="ध्यान दो", rows=[["Numbers", "Google के tests"], ["API price", "अभी published नहीं"]]),
     "Numbers Google के tests हैं। तो खुद check करो, pause सच में गया या नहीं।", "pause", "check"),
 ])
-SHORTS["gl002"] = ("Gemini Live Translate: Hindi in Real Time", "Gemini Live Translate", [
+SHORTS["gl002b"] = ("Gemini Live Translate: Hindi in Real Time", "Gemini Live Translate", [
   b("hook", dict(problem="Language samajh nahi aati?", brand="Live Translate", pill="NEW", stat="70+", sub="languages"),
     "सामने वाले की भाषा समझ नहीं आती? AI अब कान में translate करेगा।", "भाषा", "translate"),
   b("stat", dict(value="70+", label="Gemini 4 Live Translate: languages"),
@@ -165,7 +165,7 @@ SHORTS["gl002"] = ("Gemini Live Translate: Hindi in Real Time", "Gemini Live Tra
   b("card", dict(icon="check", title="Test करो", rows=[["Android, iOS", "globally"], ["आप", "अपनी Hindi बोलकर देखो"]]),
     "अपनी Hindi बोलकर देखो, क्या अब भी भाषा समझ नहीं आती?", "Hindi", "भाषा"),
 ])
-SHORTS["gl003"] = ("Gemini Live Can Now Watch Your Screen", "Gemini Live", [
+SHORTS["gl003b"] = ("Gemini Live Can Now Watch Your Screen", "Gemini Live", [
   b("hook", dict(problem="AI ko screen dikhani hai?", brand="Gemini 4 Live", pill="PREVIEW", stat="Video", sub="proactive"),
     "हर बार AI को screen का screenshot भेजते हो? अब ज़रूरत नहीं।", "screen", "AI"),
   b("card", dict(icon="video", title="Proactive video", rows=[["देखता है", "live camera या screen"], ["बोलता है", "जब scene बदले"]]),
