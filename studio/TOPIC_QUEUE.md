@@ -25,3 +25,9 @@ People search for these, but Omilabs ranks low or has no dedicated video:
 5. "how voice ai integrates with crm systems" (pos 1.9) / "how to connect ai voice bots to crm" (pos 19) → long "AI voice agent ko CRM se kaise jodein".
 6. "ai booking agent" (34, pos 67) + "automated phone booking system" (19, pos 63) → Short "AI se appointment booking calls".
 Packaging: put the exact search phrase at the start of the title; e001 ranks #4.8 for "elevenapi"/"eleven api" but gets ~0 clicks → titles must lead with the searched words.
+
+## From The Batch newsletter (Omkar, 4 Dec 2026) — fact-check each from the official source before writing
+1. **Long + 2 Shorts: "What Is an Agent Harness? Build One (Simple Explainer)"**. Best fit for the channel (AI agents). Cover: LLM + tools + guardrails + memory, the file-organizer example, how a voice agent is also a harness (Bolna/ElevenAgents). Source: deeplearning.ai/courses/agent-harness-engineering (free course by Andrew Ng) + its OpenWorker Harness SDK repo. Credit the course; no copied material.
+2. **Long + Short: "GPT-6.2 Astra vs GPT-6.2 Sol: Price, Speed, Which to Use"**. Trending model news. Price per 1M tokens in $ and ₹, the >272K-token surcharge, Ultrafast mode cost, 5 reasoning levels, best-for verdict. Source: OpenAI's announcement + API pricing page, Artificial Analysis for benchmarks (cite).
+3. **Short: "AI Just Helped Prove a 167-Year-Old Math Problem?"** (Riemann Hypothesis, Claude + Lean). Must say "claimed, Lean-verified, human review ongoing" — no overclaiming. Source: Anthropic/Alpöge announcement + Lean/Mathlib check.
+Skipped (off-niche): Java4Shell security bug, VeriPhy video-physics paper.
