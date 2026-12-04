@@ -1,0 +1,41 @@
+{
+ "id": "carry-possessed",
+ "url": "https://www.youtube.com/watch?v=oG2Fee420MA",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-possessed-c01.mp4",
+   "start": 296,
+   "len": 75,
+   "score": 10,
+   "title": "Lucia Got POSSESSED in GTA 6 😈 CarryMinati Freaks Out #shorts",
+   "pri": 4,
+   "hook": "Lucia ko kya ho gaya?! 😈",
+   "thumb": "LUCIA POSSESSED?!"
+  },
+  {
+   "file": "gta-carry-possessed-c02.mp4",
+   "start": 655,
+   "len": 85,
+   "score": 9,
+   "title": "GTA 6 Secret Well: CarryMinati Thinks It's a Trap 😳 #shorts",
+   "pri": 4,
+   "hook": "Yeh trap hai kya? 😳",
+   "thumb": "SECRET WELL TRAP"
+  },
+  {
+   "file": "gta-carry-possessed-c03.mp4",
+   "start": 978,
+   "len": 90,
+   "score": 8,
+   "title": "CarryMinati's Night Boat Mission in GTA 6 🚤 #shorts",
+   "pri": 4,
+   "hook": "Raat ko boat pe... darr lag raha 🚤",
+   "thumb": "NIGHT BOAT MISSION"
+  }
+ ]
+}
