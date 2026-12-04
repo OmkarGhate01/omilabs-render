@@ -42,3 +42,9 @@
 - Thumbnails: hook-first, 2-4 huge words naming the problem ("AGENT CUTS OFF?", "STOP THIS MISTAKE"), one face/object, high contrast. Honest: the video must deliver what the thumbnail says.
 - Long videos: 6-8 min, retention-first. Open with the problem in 5 s, a new hook or payoff every 20-30 s, show the fix live, no padding.
 - Shorts: problem on frame 0, Hinglish narration, English title with the search keyword.
+
+## Viral audit (4 Dec 2026) — applies to every new Short and long video
+- Studio data: Omilabs Shorts get 85.6% of views from search and only 11.3% from the Shorts feed; average viewed 33.7%, stayed-to-watch 48.3%. The feed is not picking them up.
+- Short: the problem as on-screen text on frame 0, the answer starts by second 3, total 20–30 s, ends looping back to frame 0 (no outro). Target stayed-to-watch ≥60%.
+- Vary the visual format from Short to Short (screen walkthrough, big-number card, before/after audio, myth vs fact), never the same template twice in a row.
+- Long: give the answer in the first 30 s, 4–6 min, chapters in the description. Long CTR is 3.8% and average view duration 1:13: the title leads with the searched words, and the thumbnail has ≤4 words.
