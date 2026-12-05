@@ -148,16 +148,14 @@ SHORTS["ah002"] = ("AGENT HARNESS", ACC, "AI Agent Touched the Wrong File? Add G
   b("card", dict(icon="book", title="Source", rows=[["Course", "Agent Harness Engineering"], ["Example", "file organizer agent"]]),
     "तीन rules, और agent फिर कभी गलत file नहीं छुएगा।", "rules", "गलत"),
 ])
-SHORTS["g6001"] = ("GPT-6.2", "#10A37F", "GPT-6.2 Astra vs Sol: 4x Price Difference", "GPT-6.2", [
+SHORTS["g6001b"] = ("GPT-6.2", "#10A37F", "GPT-6.2 Astra vs Sol: 4x Price Difference", "GPT-6.2", [
   b("hook", dict(problem="Astra ya Sol, kaun?", brand="GPT-6.2", pill="API PRICE", stat="4x", sub="price gap"),
     "GPT-6.2 Astra या Sol, कौन सा लो? गलत चुना तो चार गुना bill।", "चार", "bill"),
-  b("table", dict(title="Per 1M tokens (Standard API)", cols=["Astra", "Sol"], rows=[
-      dict(k="Input", v=["$8", "$2"], win=1), dict(k="Output", v=["$40", "$10"], win=1)]),
+  b("card", dict(icon="wallet", title="Per 1M tokens (Standard API)", rows=[["Astra", "$8 input, $40 output"], ["Sol", "$2 input, $10 output"]]),
     "Astra: input आठ dollar, output चालीस। Sol: दो और दस। Per million tokens।", "Astra", "Sol"),
   b("stat", dict(value="~₹3,400", label="Astra output, 1M tokens (approx, ₹85/$)"),
     "रुपयों में Astra output करीब चौंतीस सौ, Sol करीब साढ़े आठ सौ।", "रुपयों", "Sol"),
-  b("duo", dict(a=dict(icon="star", title="Astra", rows=[["OpenAI", "most demanding tasks"]]),
-                b=dict(icon="bolt", title="Sol", rows=[["OpenAI", "complex work, lower cost"]]), accentB="#F2542D"),
+  b("versus", dict(bad="Astra: most demanding tasks", good="Sol: complex work, lower cost"),
     "OpenAI के हिसाब से Astra सबसे मुश्किल काम के लिए, Sol कम cost पर complex काम।", "Astra", "Sol"),
   b("card", dict(icon="wallet", title="Bill बचाओ", rows=[["Cached input", "Astra $0.40, Sol $0.10"], ["Reasoning", "medium से शुरू"]]),
     "Cached input सस्ता है, और reasoning medium से शुरू करो।", "Cached", "medium"),

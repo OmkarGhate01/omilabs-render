@@ -1,5 +1,5 @@
 {
- "id": "g6001",
+ "id": "g6001b",
  "series": "GPT-6.2",
  "title": "GPT-6.2 Astra vs Sol: 4x Price Difference",
  "search_kw": "GPT-6.2",
@@ -28,31 +28,20 @@
    "chip": "चार"
   },
   {
-   "tag": "TABLE",
-   "v": "table",
+   "tag": "CARD",
+   "v": "card",
    "d": {
+    "icon": "wallet",
     "title": "Per 1M tokens (Standard API)",
-    "cols": [
-     "Astra",
-     "Sol"
-    ],
     "rows": [
-     {
-      "k": "Input",
-      "v": [
-       "$8",
-       "$2"
-      ],
-      "win": 1
-     },
-     {
-      "k": "Output",
-      "v": [
-       "$40",
-       "$10"
-      ],
-      "win": 1
-     }
+     [
+      "Astra",
+      "$8 input, $40 output"
+     ],
+     [
+      "Sol",
+      "$2 input, $10 output"
+     ]
     ]
    },
    "say": "Astra: input आठ dollar, output चालीस। Sol: दो और दस। Per million tokens।",
@@ -77,30 +66,11 @@
    "chip": "रुपयों"
   },
   {
-   "tag": "DUO",
-   "v": "duo",
+   "tag": "VERSUS",
+   "v": "versus",
    "d": {
-    "a": {
-     "icon": "star",
-     "title": "Astra",
-     "rows": [
-      [
-       "OpenAI",
-       "most demanding tasks"
-      ]
-     ]
-    },
-    "b": {
-     "icon": "bolt",
-     "title": "Sol",
-     "rows": [
-      [
-       "OpenAI",
-       "complex work, lower cost"
-      ]
-     ]
-    },
-    "accentB": "#F2542D"
+    "bad": "Astra: most demanding tasks",
+    "good": "Sol: complex work, lower cost"
    },
    "say": "OpenAI के हिसाब से Astra सबसे मुश्किल काम के लिए, Sol कम cost पर complex काम।",
    "hl": [
