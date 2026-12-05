@@ -1,0 +1,5788 @@
+{
+ "id": "av16",
+ "series": "AGENT HARNESS",
+ "title": "What Is an Agent Harness? AI Agents Explained",
+ "accent": "#7C3AED",
+ "watermark": "omilabs",
+ "audio": "av16/voice.wav",
+ "duration": 327.833,
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "LLM sirf baat karta hai?",
+    "brand": "Agent Harness",
+    "pill": "AI AGENTS",
+    "stat": "LLM + Loop",
+    "sub": "= Agent"
+   },
+   "start": 0.0,
+   "end": 8.602,
+   "words": [
+    {
+     "t": "ChatGPT",
+     "s": 0.0,
+     "e": 0.789,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जैसा",
+     "s": 0.789,
+     "e": 1.227,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 1.302,
+     "e": 2.064,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 2.064,
+     "e": 2.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 2.414,
+     "e": 2.852,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देता",
+     "s": 2.852,
+     "e": 3.239,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 3.239,
+     "e": 3.489,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 3.652,
+     "e": 3.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 3.964,
+     "e": 4.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 4.177,
+     "e": 4.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "उसे",
+     "s": 5.714,
+     "e": 6.002,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 6.089,
+     "e": 6.502,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "बनाता",
+     "s": 6.502,
+     "e": 7.027,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 7.027,
+     "e": 7.252,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 7.427,
+     "e": 7.652,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 7.652,
+     "e": 8.277,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "LLM अकेला: सिर्फ text जवाब",
+    "good": "LLM + harness: actions लेता है"
+   },
+   "start": 8.602,
+   "end": 17.012,
+   "words": [
+    {
+     "t": "सीधा",
+     "s": 8.602,
+     "e": 8.96,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 8.972,
+     "e": 9.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 9.497,
+     "e": 10.022,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 10.022,
+     "e": 10.222,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 10.222,
+     "e": 10.547,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "है",
+     "s": 10.547,
+     "e": 10.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 10.81,
+     "e": 11.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 11.197,
+     "e": 11.997,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 12.047,
+     "e": 12.21,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चारों",
+     "s": 12.247,
+     "e": 12.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तरफ",
+     "s": 12.61,
+     "e": 12.96,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिखा",
+     "s": 12.96,
+     "e": 13.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जाता",
+     "s": 13.322,
+     "e": 13.685,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 13.685,
+     "e": 13.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ताकि",
+     "s": 14.172,
+     "e": 14.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 14.61,
+     "e": 14.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपके",
+     "s": 14.897,
+     "e": 15.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 15.335,
+     "e": 15.547,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "actions",
+     "s": 15.622,
+     "e": 16.16,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "ले",
+     "s": 16.172,
+     "e": 16.297,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सके",
+     "s": 16.297,
+     "e": 16.76,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Request",
+     "LLM सोचता है",
+     "Tool चलाओ",
+     "Result वापस",
+     "फिर LLM"
+    ]
+   },
+   "start": 17.012,
+   "end": 25.686,
+   "words": [
+    {
+     "t": "आपका",
+     "s": 17.012,
+     "e": 17.337,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 17.362,
+     "e": 17.687,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 17.787,
+     "e": 18.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 18.625,
+     "e": 18.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 18.787,
+     "e": 19.087,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 19.087,
+     "e": 19.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 19.412,
+     "e": 19.725,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 19.737,
+     "e": 19.937,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "call",
+     "s": 19.937,
+     "e": 20.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 20.237,
+     "e": 20.65,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 20.65,
+     "e": 20.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 21.25,
+     "e": 21.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 21.525,
+     "e": 22.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 22.35,
+     "e": 22.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "decide",
+     "s": 22.675,
+     "e": 23.15,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 23.162,
+     "e": 23.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 23.587,
+     "e": 23.837,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कि",
+     "s": 24.037,
+     "e": 24.2,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अगला",
+     "s": 24.2,
+     "e": 24.6,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "step",
+     "s": 24.6,
+     "e": 24.925,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 24.987,
+     "e": 25.162,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 25.162,
+     "e": 25.475,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Harness क्या है",
+     "Loop और tools",
+     "Guardrails",
+     "Memory",
+     "Voice agents से connection",
+     "शुरू कैसे करें",
+     "गलतियाँ"
+    ]
+   },
+   "start": 25.686,
+   "end": 34.69,
+   "words": [
+    {
+     "t": "आज",
+     "s": 25.686,
+     "e": 25.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सात",
+     "s": 25.933,
+     "e": 26.308,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "चीज़ें",
+     "s": 26.308,
+     "e": 26.795,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 26.858,
+     "e": 27.383,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 27.383,
+     "e": 27.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 27.608,
+     "e": 27.883,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 28.12,
+     "e": 28.433,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 28.458,
+     "e": 28.658,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 28.67,
+     "e": 29.133,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 29.258,
+     "e": 30.033,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "memory",
+     "s": 30.22,
+     "e": 30.808,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 31.083,
+     "e": 31.458,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 31.533,
+     "e": 31.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 31.983,
+     "e": 32.145,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "connection",
+     "s": 32.145,
+     "e": 32.745,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शुरुआत",
+     "s": 32.845,
+     "e": 33.433,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 33.645,
+     "e": 33.808,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलतियाँ",
+     "s": 33.833,
+     "e": 34.395,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "इस video का base",
+    "rows": [
+     [
+      "Course",
+      "Agent Harness Engineering"
+     ],
+     [
+      "By",
+      "DeepLearning.AI, Andrew Ng"
+     ],
+     [
+      "Updated",
+      "3 Dec 2026"
+     ]
+    ]
+   },
+   "start": 34.69,
+   "end": 43.724,
+   "words": [
+    {
+     "t": "ये",
+     "s": 34.69,
+     "e": 34.861,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सब",
+     "s": 34.861,
+     "e": 35.173,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "DeepLearning",
+     "s": 35.173,
+     "e": 35.923,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 35.923,
+     "e": 36.248,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 36.323,
+     "e": 36.686,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 36.698,
+     "e": 36.861,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नए",
+     "s": 36.861,
+     "e": 37.136,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "short",
+     "s": 37.136,
+     "e": 37.536,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "course",
+     "s": 37.548,
+     "e": 38.011,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Agent",
+     "s": 38.348,
+     "e": 38.761,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Harness",
+     "s": 38.761,
+     "e": 39.311,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Engineering",
+     "s": 39.386,
+     "e": 39.986,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 39.986,
+     "e": 40.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "based",
+     "s": 40.198,
+     "e": 40.586,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 40.586,
+     "e": 40.861,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 41.136,
+     "e": 41.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Andrew",
+     "s": 41.423,
+     "e": 41.848,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Ng",
+     "s": 41.873,
+     "e": 42.248,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पढ़ाते",
+     "s": 42.286,
+     "e": 42.811,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 42.836,
+     "e": 43.598,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Harness क्या है"
+   },
+   "start": 43.724,
+   "end": 46.463,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 43.724,
+     "e": 44.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 44.225,
+     "e": 44.463,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 44.588,
+     "e": 45.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असल",
+     "s": 45.15,
+     "e": 45.45,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 45.45,
+     "e": 45.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 45.625,
+     "e": 45.85,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 45.85,
+     "e": 46.125,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Course की definition",
+    "rows": [
+     [
+      "Harness",
+      "LLM के चारों तरफ का code"
+     ],
+     [
+      "काम",
+      "LLM को actions लेने देना"
+     ]
+    ]
+   },
+   "start": 46.463,
+   "end": 55.527,
+   "words": [
+    {
+     "t": "Course",
+     "s": 46.463,
+     "e": 46.739,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 46.739,
+     "e": 46.914,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "definition",
+     "s": 46.914,
+     "e": 47.639,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 47.926,
+     "e": 48.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 48.314,
+     "e": 48.901,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 48.901,
+     "e": 49.126,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 49.126,
+     "e": 49.464,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 49.464,
+     "e": 49.751,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 49.976,
+     "e": 50.239,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 50.326,
+     "e": 50.589,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 50.664,
+     "e": 51.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 51.464,
+     "e": 51.639,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चारों",
+     "s": 51.676,
+     "e": 52.039,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तरफ",
+     "s": 52.039,
+     "e": 52.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "wrap",
+     "s": 52.414,
+     "e": 52.701,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करते",
+     "s": 52.714,
+     "e": 53.076,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 53.089,
+     "e": 53.351,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ताकि",
+     "s": 53.526,
+     "e": 53.926,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 53.926,
+     "e": 54.114,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "actions",
+     "s": 54.139,
+     "e": 54.664,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "ले",
+     "s": 54.676,
+     "e": 54.814,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सके",
+     "s": 54.814,
+     "e": 55.276,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Harness = कोई नया model",
+    "good": "Harness = आपका code + tools"
+   },
+   "start": 55.527,
+   "end": 65.267,
+   "words": [
+    {
+     "t": "Harness",
+     "s": 55.527,
+     "e": 56.008,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कोई",
+     "s": 56.008,
+     "e": 56.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नया",
+     "s": 56.308,
+     "e": 56.633,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 56.633,
+     "e": 57.058,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "नहीं",
+     "s": 57.058,
+     "e": 57.371,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 57.371,
+     "e": 57.696,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 59.083,
+     "e": 59.296,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपका",
+     "s": 59.383,
+     "e": 59.808,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 59.833,
+     "e": 60.146,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 60.146,
+     "e": 60.471,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 60.746,
+     "e": 60.921,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अक्सर",
+     "s": 61.008,
+     "e": 61.421,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 61.421,
+     "e": 61.621,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 61.633,
+     "e": 62.021,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 62.021,
+     "e": 62.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 62.558,
+     "e": 62.796,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपको",
+     "s": 62.883,
+     "e": 63.283,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 63.283,
+     "e": 63.546,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाने",
+     "s": 63.558,
+     "e": 63.996,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पड़ते",
+     "s": 64.021,
+     "e": 64.396,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 64.408,
+     "e": 65.133,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "chat",
+     "title": "LLM",
+     "rows": [
+      [
+       "करता है",
+       "सोचना, decide करना"
+      ],
+      [
+       "नहीं करता",
+       "file, API, call"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "bolt",
+     "title": "Harness",
+     "rows": [
+      [
+       "करता है",
+       "tool चलाना, loop"
+      ],
+      [
+       "रखता है",
+       "rules, memory"
+      ]
+     ]
+    },
+    "accentB": "#F2542D"
+   },
+   "start": 65.267,
+   "end": 74.984,
+   "words": [
+    {
+     "t": "LLM",
+     "s": 65.267,
+     "e": 66.038,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सोचता",
+     "s": 66.038,
+     "e": 66.638,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 66.638,
+     "e": 66.875,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "decide",
+     "s": 66.888,
+     "e": 67.363,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करता",
+     "s": 67.375,
+     "e": 67.788,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 67.788,
+     "e": 68.113,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Harness",
+     "s": 69.475,
+     "e": 70.013,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असली",
+     "s": 70.063,
+     "e": 70.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 70.425,
+     "e": 70.713,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 70.738,
+     "e": 71.15,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 71.15,
+     "e": 71.4,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tool",
+     "s": 71.563,
+     "e": 71.838,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाना",
+     "s": 71.838,
+     "e": 72.35,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 72.588,
+     "e": 72.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाना",
+     "s": 72.913,
+     "e": 73.438,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 73.663,
+     "e": 73.838,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rules",
+     "s": 73.838,
+     "e": 74.25,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "रखना",
+     "s": 74.25,
+     "e": 74.675,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Agent बदलो तो क्या बदलता है",
+    "rows": [
+     [
+      "ज़्यादातर",
+      "instructions"
+     ],
+     [
+      "और",
+      "tools"
+     ]
+    ]
+   },
+   "start": 74.984,
+   "end": 83.063,
+   "words": [
+    {
+     "t": "Course",
+     "s": 74.984,
+     "e": 75.285,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 75.285,
+     "e": 75.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 75.547,
+     "e": 75.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 75.81,
+     "e": 76.135,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 76.172,
+     "e": 76.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "line",
+     "s": 76.335,
+     "e": 76.697,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 76.922,
+     "e": 77.16,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 77.235,
+     "e": 77.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 77.66,
+     "e": 77.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दूसरे",
+     "s": 77.885,
+     "e": 78.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 78.422,
+     "e": 78.785,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 78.785,
+     "e": 79.01,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादातर",
+     "s": 79.01,
+     "e": 79.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 79.685,
+     "e": 80.072,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "instructions",
+     "s": 80.122,
+     "e": 80.922,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "और",
+     "s": 81.01,
+     "e": 81.21,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 81.222,
+     "e": 81.597,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "बदलते",
+     "s": 81.597,
+     "e": 82.135,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 82.172,
+     "e": 82.935,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Loop और tools"
+   },
+   "start": 83.063,
+   "end": 86.906,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 83.063,
+     "e": 83.501,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 83.501,
+     "e": 83.789,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 83.889,
+     "e": 84.251,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "और",
+     "s": 84.276,
+     "e": 84.489,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 84.501,
+     "e": 84.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कैसे",
+     "s": 84.939,
+     "e": 85.326,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 85.326,
+     "e": 85.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करते",
+     "s": 85.639,
+     "e": 86.039,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 86.039,
+     "e": 86.801,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Example: file organizer",
+    "rows": [
+     [
+      "Problem",
+      "गंदा Downloads folder"
+     ],
+     [
+      "Goal",
+      "files को subfolders में"
+     ]
+    ]
+   },
+   "start": 86.906,
+   "end": 95.181,
+   "words": [
+    {
+     "t": "Course",
+     "s": 86.906,
+     "e": 87.199,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 87.199,
+     "e": 87.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "example",
+     "s": 87.399,
+     "e": 88.099,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 88.274,
+     "e": 88.524,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गंदा",
+     "s": 88.524,
+     "e": 88.936,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Downloads",
+     "s": 88.949,
+     "e": 89.649,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "folder",
+     "s": 89.649,
+     "e": 90.161,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 90.574,
+     "e": 90.749,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 90.849,
+     "e": 91.236,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 91.236,
+     "e": 91.424,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "files",
+     "s": 91.424,
+     "e": 91.911,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subfolders",
+     "s": 91.961,
+     "e": 92.886,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 92.899,
+     "e": 93.086,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "organize",
+     "s": 93.174,
+     "e": 93.836,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करनी",
+     "s": 93.836,
+     "e": 94.211,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 94.211,
+     "e": 95.049,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "list_dir: folder में क्या है",
+     "mk_dir: नया folder",
+     "move_file: file shift"
+    ]
+   },
+   "start": 95.181,
+   "end": 104.093,
+   "words": [
+    {
+     "t": "इसके",
+     "s": 95.181,
+     "e": 95.482,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 95.519,
+     "e": 95.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 95.807,
+     "e": 96.144,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 96.169,
+     "e": 96.594,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "list",
+     "s": 96.707,
+     "e": 97.057,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dir",
+     "s": 97.119,
+     "e": 97.732,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 97.732,
+     "e": 97.932,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "folder",
+     "s": 97.932,
+     "e": 98.432,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "देखो",
+     "s": 98.432,
+     "e": 98.907,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "mk",
+     "s": 99.194,
+     "e": 99.582,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dir",
+     "s": 99.632,
+     "e": 100.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 100.257,
+     "e": 100.482,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नया",
+     "s": 100.482,
+     "e": 100.832,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "folder",
+     "s": 100.832,
+     "e": 101.294,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "बनाओ",
+     "s": 101.294,
+     "e": 101.807,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "move",
+     "s": 101.869,
+     "e": 102.219,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "file",
+     "s": 102.244,
+     "e": 102.619,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 102.619,
+     "e": 102.794,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "file",
+     "s": 102.807,
+     "e": 103.157,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "shift",
+     "s": 103.157,
+     "e": 103.469,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 103.494,
+     "e": 103.844,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "LLM: list_dir चलाओ",
+     "Harness चलाता है",
+     "File list वापस",
+     "LLM: mk_dir"
+    ]
+   },
+   "start": 104.093,
+   "end": 114.925,
+   "words": [
+    {
+     "t": "LLM",
+     "s": 104.093,
+     "e": 104.85,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलता",
+     "s": 104.85,
+     "e": 105.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 105.325,
+     "e": 105.55,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 105.563,
+     "e": 105.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dir",
+     "s": 105.963,
+     "e": 106.538,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाओ",
+     "s": 106.563,
+     "e": 107.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Harness",
+     "s": 108.063,
+     "e": 108.588,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tool",
+     "s": 108.588,
+     "e": 108.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाता",
+     "s": 108.863,
+     "e": 109.388,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 109.388,
+     "e": 109.65,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "result",
+     "s": 109.9,
+     "e": 110.363,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "वापस",
+     "s": 110.363,
+     "e": 110.813,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देता",
+     "s": 110.813,
+     "e": 111.213,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 111.213,
+     "e": 111.475,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 111.8,
+     "e": 111.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 112.075,
+     "e": 112.888,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अगला",
+     "s": 112.925,
+     "e": 113.313,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "step",
+     "s": 113.313,
+     "e": 113.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चुनता",
+     "s": 113.663,
+     "e": 114.063,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 114.063,
+     "e": 114.375,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Loop कब रुकता है",
+    "rows": [
+     [
+      "जब",
+      "LLM कहे काम पूरा"
+     ],
+     [
+      "तब",
+      "user को final जवाब"
+     ]
+    ]
+   },
+   "start": 114.925,
+   "end": 122.832,
+   "words": [
+    {
+     "t": "ये",
+     "s": 114.925,
+     "e": 115.097,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 115.122,
+     "e": 115.384,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "तब",
+     "s": 115.397,
+     "e": 115.672,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तक",
+     "s": 115.684,
+     "e": 115.909,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलता",
+     "s": 115.922,
+     "e": 116.359,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 116.372,
+     "e": 116.622,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जब",
+     "s": 116.747,
+     "e": 117.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तक",
+     "s": 117.047,
+     "e": 117.309,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 117.372,
+     "e": 118.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ना",
+     "s": 118.197,
+     "e": 118.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कहे",
+     "s": 118.372,
+     "e": 118.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कि",
+     "s": 118.784,
+     "e": 118.859,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 118.934,
+     "e": 119.234,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पूरा",
+     "s": 119.247,
+     "e": 119.609,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 119.872,
+     "e": 120.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "user",
+     "s": 120.047,
+     "e": 120.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 120.447,
+     "e": 120.634,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "final",
+     "s": 120.634,
+     "e": 121.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 121.122,
+     "e": 121.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जाता",
+     "s": 121.522,
+     "e": 121.909,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 121.909,
+     "e": 122.234,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर step आप hard-code करो",
+    "good": "LLM अगला step खुद चुने"
+   },
+   "start": 122.832,
+   "end": 131.242,
+   "words": [
+    {
+     "t": "फर्क",
+     "s": 122.832,
+     "e": 123.052,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "समझो",
+     "s": 123.052,
+     "e": 123.577,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "normal",
+     "s": 123.602,
+     "e": 124.152,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "script",
+     "s": 124.152,
+     "e": 124.527,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 124.552,
+     "e": 124.727,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हर",
+     "s": 124.727,
+     "e": 124.965,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "step",
+     "s": 124.965,
+     "e": 125.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 125.365,
+     "e": 125.615,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिखते",
+     "s": 125.615,
+     "e": 126.04,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 126.04,
+     "e": 126.327,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Agent",
+     "s": 127.277,
+     "e": 127.74,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 127.74,
+     "e": 127.952,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 128.015,
+     "e": 128.815,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अगला",
+     "s": 128.84,
+     "e": 129.24,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "step",
+     "s": 129.24,
+     "e": 129.602,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 129.64,
+     "e": 129.865,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "चुनता",
+     "s": 129.89,
+     "e": 130.327,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 130.327,
+     "e": 130.652,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Guardrails"
+   },
+   "start": 131.242,
+   "end": 134.287,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 131.242,
+     "e": 131.678,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 131.678,
+     "e": 132.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 132.103,
+     "e": 132.866,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "यानी",
+     "s": 133.016,
+     "e": 133.378,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "safety",
+     "s": 133.378,
+     "e": 134.003,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Agent को पूरी छूट",
+    "good": "Agent + guardrails"
+   },
+   "start": 134.287,
+   "end": 143.082,
+   "words": [
+    {
+     "t": "जो",
+     "s": 134.287,
+     "e": 134.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 134.584,
+     "e": 135.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "files",
+     "s": 135.034,
+     "e": 135.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "move",
+     "s": 135.522,
+     "e": 135.834,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कर",
+     "s": 135.834,
+     "e": 136.022,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकता",
+     "s": 136.022,
+     "e": 136.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 136.447,
+     "e": 136.697,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 136.947,
+     "e": 137.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलत",
+     "s": 137.172,
+     "e": 137.522,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "file",
+     "s": 137.522,
+     "e": 137.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 137.847,
+     "e": 138.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छू",
+     "s": 138.059,
+     "e": 138.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकता",
+     "s": 138.197,
+     "e": 138.659,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 138.659,
+     "e": 138.972,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसीलिए",
+     "s": 140.297,
+     "e": 140.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 140.822,
+     "e": 141.559,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "ज़रूरी",
+     "s": 141.559,
+     "e": 141.997,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 141.997,
+     "e": 142.797,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Guardrail 1",
+    "rows": [
+     [
+      "Block",
+      "sensitive files पढ़ना"
+     ]
+    ]
+   },
+   "start": 143.082,
+   "end": 147.173,
+   "words": [
+    {
+     "t": "पहला",
+     "s": 143.082,
+     "e": 143.37,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrail",
+     "s": 143.37,
+     "e": 144.045,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sensitive",
+     "s": 144.132,
+     "e": 144.807,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "files",
+     "s": 144.807,
+     "e": 145.27,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 145.27,
+     "e": 145.432,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पढ़ना",
+     "s": 145.432,
+     "e": 145.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ही",
+     "s": 145.895,
+     "e": 146.057,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "block",
+     "s": 146.07,
+     "e": 146.407,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "कर",
+     "s": 146.407,
+     "e": 146.62,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 146.62,
+     "e": 146.932,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Guardrail 2",
+    "rows": [
+     [
+      "Redact",
+      "API keys"
+     ],
+     [
+      "कब",
+      "LLM देखे उससे पहले"
+     ]
+    ]
+   },
+   "start": 147.173,
+   "end": 153.809,
+   "words": [
+    {
+     "t": "दूसरा",
+     "s": 147.173,
+     "e": 147.618,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 147.755,
+     "e": 148.305,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "keys",
+     "s": 148.318,
+     "e": 148.705,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "को",
+     "s": 148.705,
+     "e": 148.943,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 148.993,
+     "e": 149.818,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तक",
+     "s": 149.818,
+     "e": 150.043,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहुँचने",
+     "s": 150.043,
+     "e": 150.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 150.593,
+     "e": 150.793,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 150.793,
+     "e": 151.193,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ही",
+     "s": 151.23,
+     "e": 151.38,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "redact",
+     "s": 151.38,
+     "e": 151.843,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "कर",
+     "s": 151.855,
+     "e": 152.08,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 152.08,
+     "e": 152.38,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यानी",
+     "s": 152.505,
+     "e": 152.88,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छुपा",
+     "s": 152.893,
+     "e": 153.28,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 153.28,
+     "e": 153.568,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Guardrail 3",
+    "rows": [
+     [
+      "Approval",
+      "confidential file move से पहले"
+     ],
+     [
+      "कौन",
+      "इंसान, यानी आप"
+     ]
+    ]
+   },
+   "start": 153.809,
+   "end": 159.077,
+   "words": [
+    {
+     "t": "तीसरा",
+     "s": 153.809,
+     "e": 154.21,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "confidential",
+     "s": 154.273,
+     "e": 155.185,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "file",
+     "s": 155.185,
+     "e": 155.51,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "move",
+     "s": 155.51,
+     "e": 155.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करने",
+     "s": 155.848,
+     "e": 156.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 156.198,
+     "e": 156.398,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 156.398,
+     "e": 156.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 156.898,
+     "e": 157.285,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपसे",
+     "s": 157.373,
+     "e": 157.785,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "approval",
+     "s": 157.798,
+     "e": 158.31,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "माँगे",
+     "s": 158.31,
+     "e": 158.785,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Prompt में लिखा: 'keys मत देखो'",
+    "good": "Code में block: LLM तक पहुँचे ही नहीं"
+   },
+   "start": 159.077,
+   "end": 168.471,
+   "words": [
+    {
+     "t": "ध्यान",
+     "s": 159.077,
+     "e": 159.448,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 159.448,
+     "e": 159.711,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 159.748,
+     "e": 159.973,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rules",
+     "s": 159.998,
+     "e": 160.373,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 160.373,
+     "e": 160.761,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 160.773,
+     "e": 160.936,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "request",
+     "s": 160.936,
+     "e": 161.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 161.448,
+     "e": 161.886,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 162.123,
+     "e": 162.636,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 162.636,
+     "e": 162.773,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 162.786,
+     "e": 163.098,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 163.111,
+     "e": 163.248,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लगते",
+     "s": 163.248,
+     "e": 163.648,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 163.673,
+     "e": 164.398,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Code",
+     "s": 165.286,
+     "e": 165.573,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "वाला",
+     "s": 165.573,
+     "e": 165.936,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rule",
+     "s": 165.936,
+     "e": 166.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 166.273,
+     "e": 166.698,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भरोसेमंद",
+     "s": 166.711,
+     "e": 167.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 167.473,
+     "e": 167.848,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Memory"
+   },
+   "start": 168.471,
+   "end": 170.204,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 168.471,
+     "e": 168.913,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चार",
+     "s": 168.938,
+     "e": 169.263,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "memory",
+     "s": 169.325,
+     "e": 169.938,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bookmark",
+    "title": "Memory example",
+    "rows": [
+     [
+      "पहली बार",
+      "पूछो: files कैसे organize करूँ?"
+     ],
+     [
+      "अगली बार",
+      "वही preference use"
+     ]
+    ]
+   },
+   "start": 170.204,
+   "end": 178.854,
+   "words": [
+    {
+     "t": "File",
+     "s": 170.204,
+     "e": 170.499,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "organizer",
+     "s": 170.587,
+     "e": 171.362,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहली",
+     "s": 171.362,
+     "e": 171.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 171.762,
+     "e": 172.037,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पूछता",
+     "s": 172.049,
+     "e": 172.612,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "है",
+     "s": 172.612,
+     "e": 172.874,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कि",
+     "s": 173.074,
+     "e": 173.187,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "files",
+     "s": 173.224,
+     "e": 173.724,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कैसे",
+     "s": 173.724,
+     "e": 174.124,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "organize",
+     "s": 174.199,
+     "e": 174.812,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करूँ",
+     "s": 174.812,
+     "e": 175.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 175.424,
+     "e": 175.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अगली",
+     "s": 175.649,
+     "e": 175.999,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 176.037,
+     "e": 176.312,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वही",
+     "s": 176.312,
+     "e": 176.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preference",
+     "s": 176.637,
+     "e": 177.199,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "याद",
+     "s": 177.237,
+     "e": 177.549,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "रखता",
+     "s": 177.549,
+     "e": 177.974,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 177.974,
+     "e": 178.287,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर बार वही सवाल",
+    "good": "एक बार पूछो, याद रखो"
+   },
+   "start": 178.854,
+   "end": 186.329,
+   "words": [
+    {
+     "t": "बिना",
+     "s": 178.854,
+     "e": 179.151,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "memory",
+     "s": 179.151,
+     "e": 179.739,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "agent",
+     "s": 179.951,
+     "e": 180.389,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हर",
+     "s": 180.389,
+     "e": 180.626,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 180.639,
+     "e": 180.951,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वही",
+     "s": 180.951,
+     "e": 181.264,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सवाल",
+     "s": 181.264,
+     "e": 181.676,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पूछेगा",
+     "s": 181.676,
+     "e": 182.301,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Memory",
+     "s": 183.326,
+     "e": 183.801,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "से",
+     "s": 183.801,
+     "e": 184.014,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "user",
+     "s": 184.014,
+     "e": 184.439,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 184.439,
+     "e": 184.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 184.626,
+     "e": 184.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बचता",
+     "s": 184.964,
+     "e": 185.389,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 185.389,
+     "e": 185.714,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Context compaction",
+    "rows": [
+     [
+      "Problem",
+      "लंबी बातचीत, context भर जाता है"
+     ],
+     [
+      "Course में",
+      "context compaction topic"
+     ]
+    ]
+   },
+   "start": 186.329,
+   "end": 195.385,
+   "words": [
+    {
+     "t": "लंबे",
+     "s": 186.329,
+     "e": 186.642,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 186.642,
+     "e": 186.967,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 186.967,
+     "e": 187.129,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "context",
+     "s": 187.129,
+     "e": 187.679,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "भर",
+     "s": 187.704,
+     "e": 187.929,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जाता",
+     "s": 187.929,
+     "e": 188.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 188.317,
+     "e": 188.617,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Course",
+     "s": 190.004,
+     "e": 190.342,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 190.342,
+     "e": 190.504,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "context",
+     "s": 190.504,
+     "e": 191.042,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "compaction",
+     "s": 191.067,
+     "e": 191.729,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 191.729,
+     "e": 191.904,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cover",
+     "s": 191.904,
+     "e": 192.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 192.317,
+     "e": 192.617,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यानी",
+     "s": 192.929,
+     "e": 193.267,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पुरानी",
+     "s": 193.279,
+     "e": 193.742,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बातों",
+     "s": 193.767,
+     "e": 194.154,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 194.154,
+     "e": 194.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छोटा",
+     "s": 194.329,
+     "e": 194.679,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करना",
+     "s": 194.679,
+     "e": 195.079,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Voice agents से connection"
+   },
+   "start": 195.385,
+   "end": 199.02,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 195.385,
+     "e": 195.784,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पाँच",
+     "s": 195.784,
+     "e": 196.221,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसका",
+     "s": 196.296,
+     "e": 196.646,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 196.646,
+     "e": 197.034,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "agents",
+     "s": 197.096,
+     "e": 197.571,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 197.571,
+     "e": 197.771,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 197.771,
+     "e": 198.021,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लेना",
+     "s": 198.021,
+     "e": 198.359,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देना",
+     "s": 198.359,
+     "e": 198.734,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Caller बोलता है",
+     "LLM",
+     "Tool: booking / CRM",
+     "आवाज़ में जवाब"
+    ]
+   },
+   "start": 199.02,
+   "end": 208.041,
+   "words": [
+    {
+     "t": "Omilabs",
+     "s": 199.02,
+     "e": 199.531,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 199.531,
+     "e": 199.743,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हम",
+     "s": 199.743,
+     "e": 199.968,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जो",
+     "s": 200.006,
+     "e": 200.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 200.206,
+     "e": 200.593,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "agents",
+     "s": 200.668,
+     "e": 201.118,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाते",
+     "s": 201.118,
+     "e": 201.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 201.606,
+     "e": 201.881,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 202.106,
+     "e": 202.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 202.368,
+     "e": 202.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यही",
+     "s": 202.556,
+     "e": 202.843,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pattern",
+     "s": 202.868,
+     "e": 203.456,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 203.456,
+     "e": 203.718,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 203.931,
+     "e": 204.681,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 204.793,
+     "e": 205.131,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 205.256,
+     "e": 205.606,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 205.731,
+     "e": 205.918,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rules",
+     "s": 205.931,
+     "e": 206.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बस",
+     "s": 206.456,
+     "e": 206.743,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीच",
+     "s": 206.743,
+     "e": 207.043,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 207.093,
+     "e": 207.256,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आवाज़",
+     "s": 207.256,
+     "e": 207.743,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "chat",
+     "title": "Bolna / ElevenLabs Agents",
+     "rows": [
+      [
+       "Prompt",
+       "= instructions"
+      ],
+      [
+       "Function calls",
+       "= tools"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "lock",
+     "title": "आपकी settings",
+     "rows": [
+      [
+       "Limits, transfer",
+       "= guardrails"
+      ],
+      [
+       "Call history",
+       "= memory"
+      ]
+     ]
+    },
+    "accentB": "#F2542D"
+   },
+   "start": 208.041,
+   "end": 217.1,
+   "words": [
+    {
+     "t": "Bolna",
+     "s": 208.041,
+     "e": 208.476,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 208.476,
+     "e": 208.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ElevenLabs",
+     "s": 208.751,
+     "e": 209.526,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Agents",
+     "s": 209.601,
+     "e": 210.101,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 210.101,
+     "e": 210.276,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 210.276,
+     "e": 210.663,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "instructions",
+     "s": 210.726,
+     "e": 211.501,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 211.513,
+     "e": 211.776,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "function",
+     "s": 212.113,
+     "e": 212.601,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "calls",
+     "s": 212.626,
+     "e": 213.013,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 213.038,
+     "e": 213.338,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 213.338,
+     "e": 213.688,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 214.026,
+     "e": 214.188,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "call",
+     "s": 214.188,
+     "e": 214.526,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "settings",
+     "s": 214.526,
+     "e": 215.001,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 215.001,
+     "e": 215.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जैसी",
+     "s": 215.663,
+     "e": 216.126,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 216.126,
+     "e": 216.963,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Voice agent fail = model खराब",
+    "good": "अक्सर harness की कमी"
+   },
+   "start": 217.1,
+   "end": 225.994,
+   "words": [
+    {
+     "t": "इसलिए",
+     "s": 217.1,
+     "e": 217.512,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 217.612,
+     "e": 218.0,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलत",
+     "s": 218.037,
+     "e": 218.4,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 218.425,
+     "e": 218.7,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करे",
+     "s": 218.737,
+     "e": 219.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 219.212,
+     "e": 219.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 219.425,
+     "e": 219.8,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 219.8,
+     "e": 220.25,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 220.25,
+     "e": 220.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "blame",
+     "s": 220.425,
+     "e": 220.8,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "मत",
+     "s": 220.8,
+     "e": 221.037,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 221.062,
+     "e": 221.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अक्सर",
+     "s": 222.412,
+     "e": 222.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tool",
+     "s": 222.8,
+     "e": 223.15,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rule",
+     "s": 223.212,
+     "e": 223.55,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 223.562,
+     "e": 223.725,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "memory",
+     "s": 223.725,
+     "e": 224.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "की",
+     "s": 224.262,
+     "e": 224.387,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कमी",
+     "s": 224.425,
+     "e": 224.75,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "होती",
+     "s": 224.75,
+     "e": 225.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 225.1,
+     "e": 225.412,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "शुरू कैसे करें"
+   },
+   "start": 225.994,
+   "end": 228.529,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 225.994,
+     "e": 226.408,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छह",
+     "s": 226.446,
+     "e": 226.771,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 226.908,
+     "e": 227.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शुरू",
+     "s": 227.158,
+     "e": 227.471,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "कैसे",
+     "s": 227.496,
+     "e": 227.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करें",
+     "s": 227.871,
+     "e": 228.321,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Course details",
+    "rows": [
+     [
+      "Level",
+      "Beginner"
+     ],
+     [
+      "Length",
+      "करीब 1 घंटा, 5 video lessons"
+     ],
+     [
+      "Extra",
+      "code example + quiz"
+     ]
+    ]
+   },
+   "start": 228.529,
+   "end": 235.756,
+   "words": [
+    {
+     "t": "Course",
+     "s": 228.529,
+     "e": 228.817,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "beginner",
+     "s": 228.817,
+     "e": 229.38,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "level",
+     "s": 229.38,
+     "e": 229.717,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 229.717,
+     "e": 229.917,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 229.917,
+     "e": 230.18,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करीब",
+     "s": 230.405,
+     "e": 230.792,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 230.867,
+     "e": 231.105,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "घंटा",
+     "s": 231.105,
+     "e": 231.605,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पाँच",
+     "s": 231.767,
+     "e": 232.13,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 232.13,
+     "e": 232.542,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "lessons",
+     "s": 232.542,
+     "e": 233.055,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 233.23,
+     "e": 233.442,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 233.455,
+     "e": 233.755,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "example",
+     "s": 233.792,
+     "e": 234.43,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 234.505,
+     "e": 234.68,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 234.78,
+     "e": 235.005,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "quiz",
+     "s": 235.005,
+     "e": 235.455,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Wrap an LLM with a harness",
+     "Why harness engineering",
+     "Guardrails",
+     "Memory",
+     "Practice build with Andrew"
+    ]
+   },
+   "start": 235.756,
+   "end": 244.214,
+   "words": [
+    {
+     "t": "Lessons",
+     "s": 235.756,
+     "e": 236.249,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "LLM",
+     "s": 236.324,
+     "e": 237.149,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 237.161,
+     "e": 237.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "harness",
+     "s": 237.324,
+     "e": 237.899,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 237.899,
+     "e": 238.074,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "wrap",
+     "s": 238.074,
+     "e": 238.374,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करना",
+     "s": 238.386,
+     "e": 238.811,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्यों",
+     "s": 239.011,
+     "e": 239.274,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़रूरी",
+     "s": 239.274,
+     "e": 239.699,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 239.699,
+     "e": 239.949,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 240.161,
+     "e": 240.924,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "memory",
+     "s": 241.036,
+     "e": 241.624,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 241.874,
+     "e": 242.036,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Andrew",
+     "s": 242.124,
+     "e": 242.474,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 242.499,
+     "e": 242.661,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 242.661,
+     "e": 242.999,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "practice",
+     "s": 243.024,
+     "e": 243.549,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "build",
+     "s": 243.549,
+     "e": 243.911,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "SDK",
+    "rows": [
+     [
+      "नाम",
+      "OpenWorker Harness SDK"
+     ],
+     [
+      "Type",
+      "open source"
+     ],
+     [
+      "Site",
+      "openworker.com"
+     ]
+    ]
+   },
+   "start": 244.214,
+   "end": 251.544,
+   "words": [
+    {
+     "t": "Course",
+     "s": 244.214,
+     "e": 244.513,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 244.513,
+     "e": 244.688,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 244.776,
+     "e": 245.163,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "source",
+     "s": 245.163,
+     "e": 245.601,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "OpenWorker",
+     "s": 245.676,
+     "e": 246.376,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Harness",
+     "s": 246.376,
+     "e": 246.951,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "SDK",
+     "s": 247.026,
+     "e": 247.651,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 247.651,
+     "e": 247.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होता",
+     "s": 247.963,
+     "e": 248.326,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 248.326,
+     "e": 248.576,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जिसकी",
+     "s": 248.851,
+     "e": 249.238,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "site",
+     "s": 249.263,
+     "e": 249.626,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 249.626,
+     "e": 249.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "openworker",
+     "s": 249.976,
+     "e": 250.663,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "dot",
+     "s": 250.663,
+     "e": 250.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "com",
+     "s": 250.988,
+     "e": 251.338,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Course page",
+      "price साफ़ नहीं लिखा"
+     ],
+     [
+      "Platform",
+      "free trial + paid plan"
+     ]
+    ]
+   },
+   "start": 251.544,
+   "end": 261.272,
+   "words": [
+    {
+     "t": "Price",
+     "s": 251.544,
+     "e": 251.881,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "course",
+     "s": 251.944,
+     "e": 252.356,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 252.356,
+     "e": 252.744,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 252.769,
+     "e": 253.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इस",
+     "s": 253.094,
+     "e": 253.306,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "course",
+     "s": 253.319,
+     "e": 253.694,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 253.706,
+     "e": 253.856,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 253.881,
+     "e": 254.256,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "साफ़",
+     "s": 254.256,
+     "e": 254.631,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 254.631,
+     "e": 254.894,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिखा",
+     "s": 254.906,
+     "e": 255.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Platform",
+     "s": 256.331,
+     "e": 256.969,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 256.969,
+     "e": 257.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 257.194,
+     "e": 257.469,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "trial",
+     "s": 257.494,
+     "e": 258.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 258.056,
+     "e": 258.256,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "paid",
+     "s": 258.256,
+     "e": 258.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plan",
+     "s": 258.606,
+     "e": 258.994,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 258.994,
+     "e": 259.269,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "join",
+     "s": 259.444,
+     "e": 259.831,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 259.831,
+     "e": 260.019,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 260.019,
+     "e": 260.406,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "check",
+     "s": 260.431,
+     "e": 260.656,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 260.656,
+     "e": 261.031,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "1 task चुनो",
+     "2-3 tools",
+     "Loop",
+     "1 guardrail",
+     "Test"
+    ]
+   },
+   "start": 261.272,
+   "end": 268.828,
+   "words": [
+    {
+     "t": "मेरी",
+     "s": 261.272,
+     "e": 261.535,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सलाह",
+     "s": 261.535,
+     "e": 262.073,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 262.21,
+     "e": 262.435,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छोटा",
+     "s": 262.46,
+     "e": 262.898,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "task",
+     "s": 262.898,
+     "e": 263.26,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "चुनो",
+     "s": 263.285,
+     "e": 263.698,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 263.785,
+     "e": 264.048,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 264.048,
+     "e": 264.348,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 264.41,
+     "e": 264.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 264.81,
+     "e": 265.135,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 265.285,
+     "e": 265.598,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाओ",
+     "s": 265.598,
+     "e": 266.135,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 266.26,
+     "e": 266.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrail",
+     "s": 266.485,
+     "e": 267.073,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "लगाओ",
+     "s": 267.073,
+     "e": 267.573,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 267.673,
+     "e": 267.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 267.898,
+     "e": 268.21,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 268.223,
+     "e": 268.585,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "गलतियाँ"
+   },
+   "start": 268.828,
+   "end": 270.906,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 268.828,
+     "e": 269.229,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सात",
+     "s": 269.229,
+     "e": 269.616,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 269.691,
+     "e": 269.991,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलतियाँ",
+     "s": 270.041,
+     "e": 270.579,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले दिन 20 tools",
+    "good": "2-3 tools से शुरुआत"
+   },
+   "start": 270.906,
+   "end": 278.545,
+   "words": [
+    {
+     "t": "पहली",
+     "s": 270.906,
+     "e": 271.131,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलती",
+     "s": 271.156,
+     "e": 271.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 271.668,
+     "e": 272.081,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ही",
+     "s": 272.093,
+     "e": 272.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दिन",
+     "s": 272.281,
+     "e": 272.481,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीस",
+     "s": 272.543,
+     "e": 272.881,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 272.881,
+     "e": 273.256,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "दे",
+     "s": 273.256,
+     "e": 273.443,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देना",
+     "s": 273.443,
+     "e": 273.806,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 274.831,
+     "e": 275.643,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "confuse",
+     "s": 275.668,
+     "e": 276.256,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "होगा",
+     "s": 276.256,
+     "e": 276.643,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 276.831,
+     "e": 277.118,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 277.118,
+     "e": 277.431,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 277.443,
+     "e": 277.631,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "शुरू",
+     "s": 277.631,
+     "e": 277.906,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 277.906,
+     "e": 278.306,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Delete / move बिना approval",
+    "good": "खतरनाक action पर approval"
+   },
+   "start": 278.545,
+   "end": 286.256,
+   "words": [
+    {
+     "t": "दूसरी",
+     "s": 278.545,
+     "e": 278.951,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलती",
+     "s": 278.964,
+     "e": 279.439,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "delete",
+     "s": 279.501,
+     "e": 279.951,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 279.976,
+     "e": 280.201,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "move",
+     "s": 280.201,
+     "e": 280.539,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जैसे",
+     "s": 280.539,
+     "e": 280.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खतरनाक",
+     "s": 280.964,
+     "e": 281.576,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "actions",
+     "s": 281.626,
+     "e": 282.164,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बिना",
+     "s": 282.164,
+     "e": 282.476,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "approval",
+     "s": 282.526,
+     "e": 283.026,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "के",
+     "s": 283.039,
+     "e": 283.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इंसान",
+     "s": 284.326,
+     "e": 284.839,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 284.851,
+     "e": 285.014,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 285.014,
+     "e": 285.351,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 285.364,
+     "e": 285.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रखो",
+     "s": 285.514,
+     "e": 285.976,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Keys और passwords LLM को दिखाना",
+    "good": "LLM से पहले redact"
+   },
+   "start": 286.256,
+   "end": 294.39,
+   "words": [
+    {
+     "t": "तीसरी",
+     "s": 286.256,
+     "e": 286.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "गलती",
+     "s": 286.607,
+     "e": 287.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 287.232,
+     "e": 287.819,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "keys",
+     "s": 287.844,
+     "e": 288.269,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 288.332,
+     "e": 288.532,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "passwords",
+     "s": 288.544,
+     "e": 289.332,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सीधे",
+     "s": 289.394,
+     "e": 289.819,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 289.907,
+     "e": 290.669,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 290.669,
+     "e": 290.832,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दिखाना",
+     "s": 290.832,
+     "e": 291.394,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हमेशा",
+     "s": 292.407,
+     "e": 292.932,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 292.932,
+     "e": 293.332,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "redact",
+     "s": 293.332,
+     "e": 293.782,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करो",
+     "s": 293.794,
+     "e": 294.157,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "start": 294.39,
+   "end": 296.776,
+   "words": [
+    {
+     "t": "आखिरी",
+     "s": 294.39,
+     "e": 294.825,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chapter",
+     "s": 294.85,
+     "e": 295.363,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किसके",
+     "s": 295.488,
+     "e": 295.913,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 295.95,
+     "e": 296.163,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 296.163,
+     "e": 296.45,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Course से concept + file organizer"
+     },
+     {
+      "who": "Creator",
+      "when": "छोटा personal agent, 2-3 tools"
+     },
+     {
+      "who": "Business",
+      "when": "Voice agent में guardrails + approval"
+     }
+    ]
+   },
+   "start": 296.776,
+   "end": 307.962,
+   "words": [
+    {
+     "t": "Student",
+     "s": 296.776,
+     "e": 297.238,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "course",
+     "s": 297.238,
+     "e": 297.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 297.625,
+     "e": 297.813,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "concept",
+     "s": 297.825,
+     "e": 298.388,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सीखो",
+     "s": 298.425,
+     "e": 298.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Creator",
+     "s": 299.975,
+     "e": 300.475,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छोटा",
+     "s": 300.5,
+     "e": 300.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "personal",
+     "s": 300.875,
+     "e": 301.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 301.488,
+     "e": 301.838,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाओ",
+     "s": 301.838,
+     "e": 302.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Business",
+     "s": 303.3,
+     "e": 303.775,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 303.813,
+     "e": 304.163,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "voice",
+     "s": 304.163,
+     "e": 304.575,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 304.638,
+     "e": 305.05,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 305.05,
+     "e": 305.25,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 305.25,
+     "e": 306.05,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 306.163,
+     "e": 306.35,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "approval",
+     "s": 306.438,
+     "e": 306.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पक्के",
+     "s": 306.95,
+     "e": 307.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 307.325,
+     "e": 307.713,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Harness = LLM के चारों तरफ code",
+     "Loop + tools = actions",
+     "Guardrails code में",
+     "Memory = कम सवाल"
+    ]
+   },
+   "start": 307.962,
+   "end": 317.142,
+   "words": [
+    {
+     "t": "Recap",
+     "s": 307.962,
+     "e": 308.499,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "harness",
+     "s": 308.511,
+     "e": 309.061,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "LLM",
+     "s": 309.136,
+     "e": 309.911,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 309.961,
+     "e": 310.111,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चारों",
+     "s": 310.136,
+     "e": 310.511,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तरफ",
+     "s": 310.511,
+     "e": 310.861,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 310.861,
+     "e": 311.024,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 311.024,
+     "e": 311.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 311.349,
+     "e": 311.624,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 311.999,
+     "e": 312.311,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 312.349,
+     "e": 312.536,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 312.536,
+     "e": 312.936,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 312.936,
+     "e": 313.099,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "actions",
+     "s": 313.174,
+     "e": 313.749,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "guardrails",
+     "s": 313.899,
+     "e": 314.574,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 314.599,
+     "e": 314.874,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 314.886,
+     "e": 315.149,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 315.299,
+     "e": 315.486,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "memory",
+     "s": 315.499,
+     "e": 315.999,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 315.999,
+     "e": 316.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कम",
+     "s": 316.199,
+     "e": 316.424,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सवाल",
+     "s": 316.424,
+     "e": 316.874,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "start": 317.142,
+   "end": 327.833,
+   "words": [
+    {
+     "t": "आप",
+     "s": 317.142,
+     "e": 317.329,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपना",
+     "s": 317.379,
+     "e": 317.754,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहला",
+     "s": 317.754,
+     "e": 318.154,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 318.229,
+     "e": 318.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किस",
+     "s": 318.604,
+     "e": 318.892,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 318.892,
+     "e": 319.129,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 319.129,
+     "e": 319.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 319.329,
+     "e": 319.504,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाओगे",
+     "s": 319.504,
+     "e": 320.104,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Comment",
+     "s": 321.117,
+     "e": 321.504,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करो",
+     "s": 321.517,
+     "e": 321.904,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 322.079,
+     "e": 322.242,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 322.342,
+     "e": 322.679,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 322.704,
+     "e": 323.079,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hinglish",
+     "s": 323.079,
+     "e": 323.667,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 323.667,
+     "e": 323.854,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "समझने",
+     "s": 323.854,
+     "e": 324.404,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 324.404,
+     "e": 324.592,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 324.629,
+     "e": 324.854,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Omilabs",
+     "s": 324.942,
+     "e": 325.529,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribe",
+     "s": 325.579,
+     "e": 326.229,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 326.242,
+     "e": 326.592,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  }
+ ]
+}
