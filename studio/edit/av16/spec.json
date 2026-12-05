@@ -1,0 +1,875 @@
+{
+ "id": "av16",
+ "format": "long",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "accent": "#7C3AED",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "series": "AGENT HARNESS",
+ "search_kw": "Agent Harness",
+ "title": "What Is an Agent Harness? AI Agents Explained",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "LLM sirf baat karta hai?",
+    "brand": "Agent Harness",
+    "pill": "AI AGENTS",
+    "stat": "LLM + Loop",
+    "sub": "= Agent"
+   },
+   "say": "ChatGPT जैसा LLM सिर्फ जवाब देता है, काम नहीं करता? उसे agent बनाता है एक harness।",
+   "hl": [
+    "harness",
+    "agent"
+   ],
+   "chip": "harness"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "LLM अकेला: सिर्फ text जवाब",
+    "good": "LLM + harness: actions लेता है"
+   },
+   "say": "सीधा जवाब: harness वो code है जो LLM के चारों तरफ लिखा जाता है, ताकि वो आपके लिए actions ले सके।",
+   "hl": [
+    "code",
+    "actions"
+   ],
+   "chip": "code"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Request",
+     "LLM सोचता है",
+     "Tool चलाओ",
+     "Result वापस",
+     "फिर LLM"
+    ]
+   },
+   "say": "आपका code LLM को बार बार loop में call करता है, और LLM खुद decide करता है कि अगला step क्या हो।",
+   "hl": [
+    "loop",
+    "decide"
+   ],
+   "chip": "loop"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Harness क्या है",
+     "Loop और tools",
+     "Guardrails",
+     "Memory",
+     "Voice agents से connection",
+     "शुरू कैसे करें",
+     "गलतियाँ"
+    ]
+   },
+   "say": "आज सात चीज़ें: harness क्या है, loop और tools, guardrails, memory, voice agents से connection, शुरुआत, और गलतियाँ।",
+   "hl": [
+    "सात",
+    "guardrails"
+   ],
+   "chip": "सात"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "इस video का base",
+    "rows": [
+     [
+      "Course",
+      "Agent Harness Engineering"
+     ],
+     [
+      "By",
+      "DeepLearning.AI, Andrew Ng"
+     ],
+     [
+      "Updated",
+      "3 Dec 2026"
+     ]
+    ]
+   },
+   "say": "ये सब DeepLearning.AI के नए short course, Agent Harness Engineering पर based है, जो Andrew Ng पढ़ाते हैं।",
+   "hl": [
+    "Andrew",
+    "course"
+   ],
+   "chip": "Andrew"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Harness क्या है"
+   },
+   "say": "Chapter एक: harness असल में है क्या।",
+   "hl": [
+    "क्या"
+   ],
+   "chip": "क्या"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Course की definition",
+    "rows": [
+     [
+      "Harness",
+      "LLM के चारों तरफ का code"
+     ],
+     [
+      "काम",
+      "LLM को actions लेने देना"
+     ]
+    ]
+   },
+   "say": "Course की definition: agent harness वो code है जो आप LLM के चारों तरफ wrap करते हो, ताकि वो actions ले सके।",
+   "hl": [
+    "wrap",
+    "actions"
+   ],
+   "chip": "wrap"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Harness = कोई नया model",
+    "good": "Harness = आपका code + tools"
+   },
+   "say": "Harness कोई नया model नहीं है। ये आपका code है, और अक्सर वो tools भी, जो आपको खुद बनाने पड़ते हैं।",
+   "hl": [
+    "model",
+    "tools"
+   ],
+   "chip": "model"
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "chat",
+     "title": "LLM",
+     "rows": [
+      [
+       "करता है",
+       "सोचना, decide करना"
+      ],
+      [
+       "नहीं करता",
+       "file, API, call"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "bolt",
+     "title": "Harness",
+     "rows": [
+      [
+       "करता है",
+       "tool चलाना, loop"
+      ],
+      [
+       "रखता है",
+       "rules, memory"
+      ]
+     ]
+    },
+    "accentB": "#F2542D"
+   },
+   "say": "LLM सोचता और decide करता है। Harness असली काम करता है: tool चलाना, loop चलाना, और rules रखना।",
+   "hl": [
+    "decide",
+    "rules"
+   ],
+   "chip": "decide"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Agent बदलो तो क्या बदलता है",
+    "rows": [
+     [
+      "ज़्यादातर",
+      "instructions"
+     ],
+     [
+      "और",
+      "tools"
+     ]
+    ]
+   },
+   "say": "Course की एक काम की line: एक agent से दूसरे agent में ज़्यादातर सिर्फ instructions और tools बदलते हैं।",
+   "hl": [
+    "instructions",
+    "tools"
+   ],
+   "chip": "instructions"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Loop और tools"
+   },
+   "say": "Chapter दो: loop और tools कैसे काम करते हैं।",
+   "hl": [
+    "loop"
+   ],
+   "chip": "loop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Example: file organizer",
+    "rows": [
+     [
+      "Problem",
+      "गंदा Downloads folder"
+     ],
+     [
+      "Goal",
+      "files को subfolders में"
+     ]
+    ]
+   },
+   "say": "Course का example: एक गंदा Downloads folder, और agent को files subfolders में organize करनी हैं।",
+   "hl": [
+    "Downloads",
+    "organize"
+   ],
+   "chip": "Downloads"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "list_dir: folder में क्या है",
+     "mk_dir: नया folder",
+     "move_file: file shift"
+    ]
+   },
+   "say": "इसके लिए तीन tools: list dir से folder देखो, mk dir से नया folder बनाओ, move file से file shift करो।",
+   "hl": [
+    "tools",
+    "folder"
+   ],
+   "chip": "tools"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "LLM: list_dir चलाओ",
+     "Harness चलाता है",
+     "File list वापस",
+     "LLM: mk_dir"
+    ]
+   },
+   "say": "LLM बोलता है list dir चलाओ। Harness tool चलाता है, result वापस देता है, और LLM अगला step चुनता है।",
+   "hl": [
+    "Harness",
+    "result"
+   ],
+   "chip": "Harness"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Loop कब रुकता है",
+    "rows": [
+     [
+      "जब",
+      "LLM कहे काम पूरा"
+     ],
+     [
+      "तब",
+      "user को final जवाब"
+     ]
+    ]
+   },
+   "say": "ये loop तब तक चलता है जब तक LLM ना कहे कि काम पूरा, फिर user को final जवाब जाता है।",
+   "hl": [
+    "loop",
+    "पूरा"
+   ],
+   "chip": "loop"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर step आप hard-code करो",
+    "good": "LLM अगला step खुद चुने"
+   },
+   "say": "फर्क समझो: normal script में हर step आप लिखते हो। Agent में LLM अगला step खुद चुनता है।",
+   "hl": [
+    "script",
+    "खुद"
+   ],
+   "chip": "script"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Guardrails"
+   },
+   "say": "Chapter तीन: guardrails, यानी safety।",
+   "hl": [
+    "guardrails"
+   ],
+   "chip": "guardrails"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Agent को पूरी छूट",
+    "good": "Agent + guardrails"
+   },
+   "say": "जो agent files move कर सकता है, वो गलत file भी छू सकता है। इसीलिए guardrails ज़रूरी हैं।",
+   "hl": [
+    "guardrails",
+    "गलत"
+   ],
+   "chip": "guardrails"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Guardrail 1",
+    "rows": [
+     [
+      "Block",
+      "sensitive files पढ़ना"
+     ]
+    ]
+   },
+   "say": "पहला guardrail: sensitive files को पढ़ना ही block कर दो।",
+   "hl": [
+    "block",
+    "sensitive"
+   ],
+   "chip": "block"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Guardrail 2",
+    "rows": [
+     [
+      "Redact",
+      "API keys"
+     ],
+     [
+      "कब",
+      "LLM देखे उससे पहले"
+     ]
+    ]
+   },
+   "say": "दूसरा: API keys को LLM तक पहुँचने से पहले ही redact कर दो, यानी छुपा दो।",
+   "hl": [
+    "keys",
+    "redact"
+   ],
+   "chip": "keys"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Guardrail 3",
+    "rows": [
+     [
+      "Approval",
+      "confidential file move से पहले"
+     ],
+     [
+      "कौन",
+      "इंसान, यानी आप"
+     ]
+    ]
+   },
+   "say": "तीसरा: confidential file move करने से पहले agent आपसे approval माँगे।",
+   "hl": [
+    "approval",
+    "confidential"
+   ],
+   "chip": "approval"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Prompt में लिखा: 'keys मत देखो'",
+    "good": "Code में block: LLM तक पहुँचे ही नहीं"
+   },
+   "say": "ध्यान दो: ये rules prompt में request नहीं, harness के code में लगते हैं। Code वाला rule ज़्यादा भरोसेमंद है।",
+   "hl": [
+    "code",
+    "prompt"
+   ],
+   "chip": "code"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Memory"
+   },
+   "say": "Chapter चार: memory।",
+   "hl": [
+    "memory"
+   ],
+   "chip": "memory"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bookmark",
+    "title": "Memory example",
+    "rows": [
+     [
+      "पहली बार",
+      "पूछो: files कैसे organize करूँ?"
+     ],
+     [
+      "अगली बार",
+      "वही preference use"
+     ]
+    ]
+   },
+   "say": "File organizer पहली बार पूछता है कि files कैसे organize करूँ, और अगली बार वही preference याद रखता है।",
+   "hl": [
+    "पूछता",
+    "याद"
+   ],
+   "chip": "पूछता"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर बार वही सवाल",
+    "good": "एक बार पूछो, याद रखो"
+   },
+   "say": "बिना memory, agent हर बार वही सवाल पूछेगा। Memory से user का time बचता है।",
+   "hl": [
+    "memory",
+    "सवाल"
+   ],
+   "chip": "memory"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Context compaction",
+    "rows": [
+     [
+      "Problem",
+      "लंबी बातचीत, context भर जाता है"
+     ],
+     [
+      "Course में",
+      "context compaction topic"
+     ]
+    ]
+   },
+   "say": "लंबे काम में context भर जाता है। Course में context compaction भी cover है, यानी पुरानी बातों को छोटा करना।",
+   "hl": [
+    "context",
+    "compaction"
+   ],
+   "chip": "context"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Voice agents से connection"
+   },
+   "say": "Chapter पाँच: इसका voice agents से क्या लेना देना।",
+   "hl": [
+    "voice"
+   ],
+   "chip": "voice"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Caller बोलता है",
+     "LLM",
+     "Tool: booking / CRM",
+     "आवाज़ में जवाब"
+    ]
+   },
+   "say": "Omilabs पर हम जो voice agents बनाते हैं, वो भी यही pattern है: LLM, tools, loop, और rules, बस बीच में आवाज़।",
+   "hl": [
+    "voice",
+    "pattern"
+   ],
+   "chip": "voice"
+  },
+  {
+   "tag": "DUO",
+   "v": "duo",
+   "d": {
+    "a": {
+     "icon": "chat",
+     "title": "Bolna / ElevenLabs Agents",
+     "rows": [
+      [
+       "Prompt",
+       "= instructions"
+      ],
+      [
+       "Function calls",
+       "= tools"
+      ]
+     ]
+    },
+    "b": {
+     "icon": "lock",
+     "title": "आपकी settings",
+     "rows": [
+      [
+       "Limits, transfer",
+       "= guardrails"
+      ],
+      [
+       "Call history",
+       "= memory"
+      ]
+     ]
+    },
+    "accentB": "#F2542D"
+   },
+   "say": "Bolna या ElevenLabs Agents में prompt instructions है, function calls tools हैं, और call settings guardrails जैसी हैं।",
+   "hl": [
+    "prompt",
+    "tools"
+   ],
+   "chip": "prompt"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Voice agent fail = model खराब",
+    "good": "अक्सर harness की कमी"
+   },
+   "say": "इसलिए agent गलत काम करे तो सिर्फ model को blame मत करो। अक्सर tool, rule या memory की कमी होती है।",
+   "hl": [
+    "blame",
+    "कमी"
+   ],
+   "chip": "blame"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "शुरू कैसे करें"
+   },
+   "say": "Chapter छह: आप शुरू कैसे करें।",
+   "hl": [
+    "शुरू"
+   ],
+   "chip": "शुरू"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Course details",
+    "rows": [
+     [
+      "Level",
+      "Beginner"
+     ],
+     [
+      "Length",
+      "करीब 1 घंटा, 5 video lessons"
+     ],
+     [
+      "Extra",
+      "code example + quiz"
+     ]
+    ]
+   },
+   "say": "Course beginner level का है: करीब एक घंटा, पाँच video lessons, एक code example और एक quiz।",
+   "hl": [
+    "Beginner",
+    "घंटा"
+   ],
+   "chip": "Beginner"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Wrap an LLM with a harness",
+     "Why harness engineering",
+     "Guardrails",
+     "Memory",
+     "Practice build with Andrew"
+    ]
+   },
+   "say": "Lessons: LLM को harness में wrap करना, क्यों ज़रूरी है, guardrails, memory, और Andrew के साथ practice build।",
+   "hl": [
+    "Lessons",
+    "practice"
+   ],
+   "chip": "Lessons"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "SDK",
+    "rows": [
+     [
+      "नाम",
+      "OpenWorker Harness SDK"
+     ],
+     [
+      "Type",
+      "open source"
+     ],
+     [
+      "Site",
+      "openworker.com"
+     ]
+    ]
+   },
+   "say": "Course में open source OpenWorker Harness SDK use होता है, जिसकी site है openworker dot com।",
+   "hl": [
+    "OpenWorker",
+    "open"
+   ],
+   "chip": "OpenWorker"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Course page",
+      "price साफ़ नहीं लिखा"
+     ],
+     [
+      "Platform",
+      "free trial + paid plan"
+     ]
+    ]
+   },
+   "say": "Price: course page पर इस course का price साफ़ नहीं लिखा। Platform पर free trial और paid plan है, join से पहले check करो।",
+   "hl": [
+    "price",
+    "check"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "1 task चुनो",
+     "2-3 tools",
+     "Loop",
+     "1 guardrail",
+     "Test"
+    ]
+   },
+   "say": "मेरी सलाह: एक छोटा task चुनो, दो तीन tools दो, loop बनाओ, एक guardrail लगाओ, और test करो।",
+   "hl": [
+    "task",
+    "guardrail"
+   ],
+   "chip": "task"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "गलतियाँ"
+   },
+   "say": "Chapter सात: तीन गलतियाँ।",
+   "hl": [
+    "गलतियाँ"
+   ],
+   "chip": "गलतियाँ"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "पहले दिन 20 tools",
+    "good": "2-3 tools से शुरुआत"
+   },
+   "say": "पहली गलती: पहले ही दिन बीस tools दे देना। LLM confuse होगा, दो तीन से शुरू करो।",
+   "hl": [
+    "tools",
+    "confuse"
+   ],
+   "chip": "tools"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Delete / move बिना approval",
+    "good": "खतरनाक action पर approval"
+   },
+   "say": "दूसरी गलती: delete या move जैसे खतरनाक actions बिना approval के। इंसान को loop में रखो।",
+   "hl": [
+    "approval",
+    "खतरनाक"
+   ],
+   "chip": "approval"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Keys और passwords LLM को दिखाना",
+    "good": "LLM से पहले redact"
+   },
+   "say": "तीसरी गलती: API keys और passwords सीधे LLM को दिखाना। हमेशा पहले redact करो।",
+   "hl": [
+    "redact",
+    "keys"
+   ],
+   "chip": "redact"
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "say": "आखिरी chapter: किसके लिए क्या।",
+   "hl": [
+    "verdict"
+   ],
+   "chip": "verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Course से concept + file organizer"
+     },
+     {
+      "who": "Creator",
+      "when": "छोटा personal agent, 2-3 tools"
+     },
+     {
+      "who": "Business",
+      "when": "Voice agent में guardrails + approval"
+     }
+    ]
+   },
+   "say": "Student course से concept सीखो। Creator छोटा personal agent बनाओ। Business अपने voice agent में guardrails और approval पक्के करो।",
+   "hl": [
+    "Student",
+    "Business"
+   ],
+   "chip": "Student"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Harness = LLM के चारों तरफ code",
+     "Loop + tools = actions",
+     "Guardrails code में",
+     "Memory = कम सवाल"
+    ]
+   },
+   "say": "Recap: harness LLM के चारों तरफ का code है, loop और tools से actions, guardrails code में, और memory से कम सवाल।",
+   "hl": [
+    "Recap",
+    "harness"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "say": "आप अपना पहला agent किस काम के लिए बनाओगे? Comment करो, और AI tools Hinglish में समझने के लिए Omilabs subscribe करो।",
+   "hl": [
+    "Comment",
+    "subscribe"
+   ],
+   "chip": "Comment"
+  }
+ ],
+ "thumb": {
+  "a": "Agent Harness",
+  "b": "",
+  "top": "AI AGENTS",
+  "hook": "LLM CAN NOT ACT",
+  "accent": "#7C3AED",
+  "colorA": "#111111"
+ }
+}

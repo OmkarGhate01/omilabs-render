@@ -1,0 +1,129 @@
+{
+ "id": "ah002",
+ "series": "AGENT HARNESS",
+ "title": "AI Agent Touched the Wrong File? Add Guardrails",
+ "search_kw": "AI Agent",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#7C3AED",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent ne galat file chhui?",
+    "brand": "Guardrails",
+    "pill": "SAFETY",
+    "stat": "3",
+    "sub": "rules"
+   },
+   "say": "AI agent ने गलत file छू दी, या API key देख ली?",
+   "hl": [
+    "गलत",
+    "key"
+   ],
+   "chip": "गलत"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Rule 1",
+    "rows": [
+     [
+      "Block",
+      "sensitive files पढ़ना"
+     ]
+    ]
+   },
+   "say": "Rule एक: sensitive files पढ़ना code में block करो।",
+   "hl": [
+    "block",
+    "sensitive"
+   ],
+   "chip": "block"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Rule 2",
+    "rows": [
+     [
+      "Redact",
+      "API keys, LLM से पहले"
+     ]
+    ]
+   },
+   "say": "Rule दो: API keys LLM तक पहुँचने से पहले redact करो।",
+   "hl": [
+    "redact",
+    "keys"
+   ],
+   "chip": "redact"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Rule 3",
+    "rows": [
+     [
+      "Approval",
+      "confidential file move से पहले"
+     ]
+    ]
+   },
+   "say": "Rule तीन: confidential file move से पहले आपसे approval।",
+   "hl": [
+    "approval",
+    "confidential"
+   ],
+   "chip": "approval"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Prompt में 'please मत करो'",
+    "good": "Harness code में block"
+   },
+   "say": "Prompt में please लिखना काफी नहीं, rule harness के code में लगाओ।",
+   "hl": [
+    "code",
+    "Prompt"
+   ],
+   "chip": "code"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Source",
+    "rows": [
+     [
+      "Course",
+      "Agent Harness Engineering"
+     ],
+     [
+      "Example",
+      "file organizer agent"
+     ]
+    ]
+   },
+   "say": "तीन rules, और agent फिर कभी गलत file नहीं छुएगा।",
+   "hl": [
+    "rules",
+    "गलत"
+   ],
+   "chip": "rules"
+  }
+ ]
+}

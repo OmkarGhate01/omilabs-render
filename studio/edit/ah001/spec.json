@@ -1,0 +1,127 @@
+{
+ "id": "ah001",
+ "series": "AGENT HARNESS",
+ "title": "Why Your AI Agent Talks But Never Acts",
+ "search_kw": "AI Agent",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#7C3AED",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI agent kaam nahi karta?",
+    "brand": "Agent Harness",
+    "pill": "FIX",
+    "stat": "Loop",
+    "sub": "+ tools"
+   },
+   "say": "आपका AI agent सिर्फ बातें करता है, कोई काम नहीं करता?",
+   "hl": [
+    "काम",
+    "agent"
+   ],
+   "chip": "काम"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "LLM अकेला = सिर्फ text",
+    "good": "LLM + harness = actions"
+   },
+   "say": "क्योंकि LLM अकेला सिर्फ text देता है। उसे harness चाहिए।",
+   "hl": [
+    "harness",
+    "text"
+   ],
+   "chip": "harness"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Harness",
+    "rows": [
+     [
+      "क्या",
+      "LLM के चारों तरफ code"
+     ],
+     [
+      "काम",
+      "loop में call + tools"
+     ]
+    ]
+   },
+   "say": "Harness वो code है जो LLM को loop में call करता है।",
+   "hl": [
+    "code",
+    "loop"
+   ],
+   "chip": "code"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "LLM: tool चलाओ",
+     "Code चलाता है",
+     "Result वापस"
+    ]
+   },
+   "say": "LLM बोलता है कौन सा tool, आपका code चलाता है, result वापस।",
+   "hl": [
+    "tool",
+    "result"
+   ],
+   "chip": "tool"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "list_dir",
+     "mk_dir",
+     "move_file"
+    ]
+   },
+   "say": "File organizer के लिए बस तीन tools: list, make dir, move।",
+   "hl": [
+    "तीन",
+    "tools"
+   ],
+   "chip": "तीन"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Source",
+    "rows": [
+     [
+      "Course",
+      "Agent Harness Engineering"
+     ],
+     [
+      "By",
+      "DeepLearning.AI"
+     ]
+    ]
+   },
+   "say": "तो agent बातें ही क्यों करता है? Tools और loop दो, काम करेगा।",
+   "hl": [
+    "Tools",
+    "loop"
+   ],
+   "chip": "Tools"
+  }
+ ]
+}
