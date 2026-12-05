@@ -1,5 +1,5 @@
 {
- "id": "g6001b",
+ "id": "g6001c",
  "series": "GPT-6.2",
  "title": "GPT-6.2 Astra vs Sol: 4x Price Difference",
  "search_kw": "GPT-6.2",
@@ -66,11 +66,21 @@
    "chip": "रुपयों"
   },
   {
-   "tag": "VERSUS",
-   "v": "versus",
+   "tag": "CARD",
+   "v": "card",
    "d": {
-    "bad": "Astra: most demanding tasks",
-    "good": "Sol: complex work, lower cost"
+    "icon": "star",
+    "title": "OpenAI: kaun kis kaam ka",
+    "rows": [
+     [
+      "Astra",
+      "most demanding tasks"
+     ],
+     [
+      "Sol",
+      "complex work, lower cost"
+     ]
+    ]
    },
    "say": "OpenAI के हिसाब से Astra सबसे मुश्किल काम के लिए, Sol कम cost पर complex काम।",
    "hl": [
