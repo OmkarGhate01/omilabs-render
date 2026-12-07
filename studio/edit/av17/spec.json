@@ -1,0 +1,844 @@
+{
+ "id": "av17",
+ "format": "long",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "accent": "#FF9900",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "series": "AMAZON ERGO",
+ "search_kw": "Amazon Ergo",
+ "title": "Amazon Ergo Explained: 1.1T Open AI Model",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Coding AI ka bill zyada?",
+    "brand": "Amazon Ergo",
+    "pill": "NEW MODEL",
+    "stat": "$3",
+    "sub": "per 1M output"
+   },
+   "say": "Coding AI का bill ज़्यादा आ रहा है? Amazon का नया Ergo output के तीन dollar per million लेता है।",
+   "hl": [
+    "Ergo",
+    "तीन"
+   ],
+   "chip": "Ergo"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "बंद model: सिर्फ API से",
+    "good": "Ergo: weights download भी, API भी"
+   },
+   "say": "सीधा जवाब: Ergo एक open weight model है। Weights free में download करो, या Amazon Bedrock पर API से चलाओ।",
+   "hl": [
+    "open",
+    "download"
+   ],
+   "chip": "open"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Ergo किस काम का",
+    "rows": [
+     [
+      "Focus",
+      "software engineering"
+     ],
+     [
+      "और",
+      "agentic workflows"
+     ]
+    ]
+   },
+   "say": "Amazon के हिसाब से ये software engineering और agentic workflows के लिए बना है, यानी code लिखना और agents चलाना।",
+   "hl": [
+    "software",
+    "agents"
+   ],
+   "chip": "software"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Ergo क्या है",
+     "Size और context",
+     "Price",
+     "Speed",
+     "License",
+     "कैसे use करें",
+     "Limits",
+     "Verdict"
+    ]
+   },
+   "say": "आज आठ चीज़ें: Ergo क्या है, size, price, speed, license, use कैसे करें, limits, और verdict।",
+   "hl": [
+    "आठ",
+    "verdict"
+   ],
+   "chip": "आठ"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Ergo क्या है"
+   },
+   "say": "Chapter एक: Ergo असल में क्या है।",
+   "hl": [
+    "Ergo"
+   ],
+   "chip": "Ergo"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Amazon Ergo",
+    "rows": [
+     [
+      "By",
+      "Amazon (AWS)"
+     ],
+     [
+      "Type",
+      "open weight model"
+     ],
+     [
+      "Page",
+      "aws.amazon.com/products/ergo"
+     ]
+    ]
+   },
+   "say": "Ergo Amazon का frontier open weight model है, जिसका official page दो December को update हुआ।",
+   "hl": [
+    "Amazon",
+    "open"
+   ],
+   "chip": "Amazon"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Open weight = पूरी तरह free, कोई rule नहीं",
+    "good": "Open weight = weights मिलते हैं, license के rules के साथ"
+   },
+   "say": "ध्यान दो: open weight का मतलब weights मिलते हैं, पर license के rules फिर भी लागू होते हैं।",
+   "hl": [
+    "weights",
+    "license"
+   ],
+   "chip": "weights"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Claude Code",
+     "OpenAI Codex",
+     "OpenCode",
+     "Kiro"
+    ]
+   },
+   "say": "Amazon कहता है Ergo, Claude Code, OpenAI Codex, OpenCode और Kiro जैसे coding tools के साथ काम करता है।",
+   "hl": [
+    "Claude",
+    "Kiro"
+   ],
+   "chip": "Claude"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Size और context"
+   },
+   "say": "Chapter दो: size और context window।",
+   "hl": [
+    "size"
+   ],
+   "chip": "size"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "1.1T",
+    "label": "Total parameters (mixture of experts)"
+   },
+   "say": "Ergo में कुल एक point एक trillion parameters हैं। ये mixture of experts model है।",
+   "hl": [
+    "trillion",
+    "experts"
+   ],
+   "chip": "trillion"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "55B",
+    "label": "Active parameters per token"
+   },
+   "say": "पर हर token पर सिर्फ पचपन billion parameters active होते हैं। इसीलिए ये बड़ा होकर भी fast चलता है।",
+   "hl": [
+    "पचपन",
+    "active"
+   ],
+   "chip": "पचपन"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Context",
+    "rows": [
+     [
+      "Max input (context)",
+      "1M tokens"
+     ],
+     [
+      "Max output",
+      "128K tokens"
+     ]
+    ]
+   },
+   "say": "Context window एक million tokens का है, और एक जवाब में max एक लाख अट्ठाईस हज़ार tokens output।",
+   "hl": [
+    "million",
+    "output"
+   ],
+   "chip": "million"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "बड़ा codebase टुकड़ों में भेजो",
+    "good": "1M context में बड़ा हिस्सा एक साथ"
+   },
+   "say": "Coding में इसका फायदा: बड़े codebase का बड़ा हिस्सा एक साथ model को दे सकते हो।",
+   "hl": [
+    "codebase",
+    "साथ"
+   ],
+   "chip": "codebase"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Price"
+   },
+   "say": "Chapter तीन: price, जो सबसे बड़ी बात है।",
+   "hl": [
+    "price"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Amazon Bedrock, per 1M tokens",
+    "cols": [
+     "USD",
+     "₹ approx"
+    ],
+    "rows": [
+     {
+      "k": "Input",
+      "v": [
+       "$1",
+       "~₹85"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Cached input",
+      "v": [
+       "$0.03",
+       "~₹2.6"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Output",
+      "v": [
+       "$3",
+       "~₹255"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "Bedrock पर price: input एक dollar, cached input तीन cent, और output तीन dollar, per million tokens।",
+   "hl": [
+    "dollar",
+    "cached"
+   ],
+   "chip": "dollar"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "रुपयों में (approx, ₹85/$)",
+    "rows": [
+     [
+      "Input 1M",
+      "करीब ₹85"
+     ],
+     [
+      "Output 1M",
+      "करीब ₹255"
+     ]
+    ]
+   },
+   "say": "रुपयों में, पचासी रुपये per dollar लें, तो input करीब पचासी रुपये और output करीब ढाई सौ पचपन रुपये।",
+   "hl": [
+    "पचासी",
+    "रुपये"
+   ],
+   "chip": "पचासी"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Output price, per 1M tokens (list price)",
+    "cols": [
+     "Ergo",
+     "GPT-6.2 Sol"
+    ],
+    "rows": [
+     {
+      "k": "Input",
+      "v": [
+       "$1",
+       "$2"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Output",
+      "v": [
+       "$3",
+       "$10"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "Compare करो: OpenAI का GPT छह point दो Sol output के दस dollar लेता है। Ergo तीन। ये सिर्फ list price है, quality अलग बात है।",
+   "hl": [
+    "दस",
+    "quality"
+   ],
+   "chip": "दस"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Example: 1 महीना, 10M input + 2M output",
+    "cols": [
+     "Ergo",
+     "GPT-6.2 Sol"
+    ],
+    "rows": [
+     {
+      "k": "USD",
+      "v": [
+       "$16",
+       "$40"
+      ],
+      "win": 0
+     },
+     {
+      "k": "₹ approx",
+      "v": [
+       "~₹1,360",
+       "~₹3,400"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "Example: महीने में एक करोड़ input और बीस लाख output tokens। Ergo पर सोलह dollar, Sol पर चालीस। ये सिर्फ list price का हिसाब है।",
+   "hl": [
+    "सोलह",
+    "चालीस"
+   ],
+   "chip": "सोलह"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Bill बचाने का तरीका",
+    "rows": [
+     [
+      "Cached input",
+      "$0.03, normal से बहुत सस्ता"
+     ],
+     [
+      "Use",
+      "बार बार वही codebase / prompt"
+     ]
+    ]
+   },
+   "say": "Tip: एक ही codebase या prompt बार बार भेजते हो, तो cached input सिर्फ तीन cent है।",
+   "hl": [
+    "cached",
+    "cent"
+   ],
+   "chip": "cached"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "सस्ता देखकर सीधे production",
+    "good": "पहले अपने 10-20 tasks पर test"
+   },
+   "say": "पर सस्ता देखकर सीधे production में मत डालो। पहले अपने दस बीस असली tasks पर test करो।",
+   "hl": [
+    "production",
+    "test"
+   ],
+   "chip": "production"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Speed"
+   },
+   "say": "Chapter चार: speed।",
+   "hl": [
+    "speed"
+   ],
+   "chip": "speed"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "400/s",
+    "label": "Output tokens per second, Amazon Bedrock"
+   },
+   "say": "Amazon के हिसाब से Bedrock पर Ergo चार सौ output tokens per second देता है।",
+   "hl": [
+    "चार",
+    "second"
+   ],
+   "chip": "चार"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "2,200/s",
+    "label": "Turbo mode (limited preview)"
+   },
+   "say": "और Turbo mode में बाईस सौ tokens per second, पर ये अभी limited preview में है, सबको नहीं मिलता।",
+   "hl": [
+    "Turbo",
+    "preview"
+   ],
+   "chip": "Turbo"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Agent हर step पर wait",
+    "good": "Fast output = agent loop जल्दी"
+   },
+   "say": "Agents के लिए speed ज़रूरी है, क्योंकि agent loop में model बार बार call होता है।",
+   "hl": [
+    "loop",
+    "speed"
+   ],
+   "chip": "loop"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "License"
+   },
+   "say": "Chapter पाँच: license, जिसे लोग skip कर देते हैं।",
+   "hl": [
+    "license"
+   ],
+   "chip": "license"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Amazon Ergo Open-Weights License",
+    "rows": [
+     [
+      "Download",
+      "Hugging Face, free"
+     ],
+     [
+      "Commercial use",
+      "allowed, license + AUP के साथ"
+     ]
+    ]
+   },
+   "say": "Weights Hugging Face पर free download हैं, और commercial use allowed है, license और acceptable use policy के साथ।",
+   "hl": [
+    "Hugging",
+    "commercial"
+   ],
+   "chip": "Hugging"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "$20M वाला rule",
+    "rows": [
+     [
+      "कब",
+      "आप Ergo को API service की तरह बेचो"
+     ],
+     [
+      "और",
+      "revenue 12 महीने में $20M से ऊपर"
+     ],
+     [
+      "तब",
+      "Amazon से अलग agreement"
+     ]
+    ]
+   },
+   "say": "एक rule: अगर आप Ergo को model as a service बेचते हो, और revenue बीस million dollar से ऊपर है, तो अलग agreement चाहिए।",
+   "hl": [
+    "agreement",
+    "बीस"
+   ],
+   "chip": "agreement"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "ये rule किस पर लागू नहीं",
+    "rows": [
+     [
+      "अपना app / agent",
+      "Ergo अंदर use करो"
+     ],
+     [
+      "Rule",
+      "सिर्फ model-as-a-service बेचने पर"
+     ]
+    ]
+   },
+   "say": "यानी आप अपने app या agent के अंदर Ergo use करो, तो ये बीस million वाला rule लागू नहीं, वो सिर्फ model as a service बेचने पर है।",
+   "hl": [
+    "app",
+    "service"
+   ],
+   "chip": "app"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Safety rules हटाने के लिए fine-tune",
+    "good": "Content moderation जैसे काम के लिए tune"
+   },
+   "say": "Fine tuning SageMaker AI पर होती है, पर safety alignment जानबूझकर हटाना allowed नहीं है।",
+   "hl": [
+    "SageMaker",
+    "safety"
+   ],
+   "chip": "SageMaker"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "कैसे use करें"
+   },
+   "say": "Chapter छह: आप इसे कैसे use करो।",
+   "hl": [
+    "use"
+   ],
+   "chip": "use"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "AWS account",
+     "Amazon Bedrock",
+     "Ergo चुनो",
+     "API call",
+     "Coding tool से जोड़ो"
+    ]
+   },
+   "say": "सबसे आसान रास्ता: AWS account, फिर Amazon Bedrock, वहाँ Ergo चुनो, और API से अपने coding tool में जोड़ो।",
+   "hl": [
+    "Bedrock",
+    "API"
+   ],
+   "chip": "Bedrock"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Hugging Face",
+     "amazon-fmr/ergo",
+     "Weights download",
+     "अपने server पर"
+    ]
+   },
+   "say": "दूसरा रास्ता: Hugging Face पर amazon fmr slash ergo से weights download करके अपने server पर चलाओ।",
+   "hl": [
+    "Hugging",
+    "server"
+   ],
+   "chip": "Hugging"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Laptop पर 1.1T model",
+    "good": "बड़ा GPU server या Bedrock"
+   },
+   "say": "पर सच बोलूँ तो एक point एक trillion parameters normal laptop के बस का नहीं। ज़्यादातर लोगों के लिए Bedrock आसान है।",
+   "hl": [
+    "laptop",
+    "Bedrock"
+   ],
+   "chip": "laptop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Bedrock पर data",
+    "rows": [
+     [
+      "Data retention",
+      "zero"
+     ],
+     [
+      "Training",
+      "आपका data use नहीं"
+     ],
+     [
+      "Outputs",
+      "IP indemnification"
+     ]
+    ]
+   },
+   "say": "Bedrock पर Amazon कहता है: zero data retention, आपका data training में नहीं, और output पर IP indemnification।",
+   "hl": [
+    "zero",
+    "training"
+   ],
+   "chip": "zero"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "सीधे पूरा codebase दे दो",
+    "good": "छोटी repo से शुरू, फिर बढ़ाओ"
+   },
+   "say": "मेरी सलाह: पहले एक छोटी repo पर try करो, results देखो, फिर बड़े codebase पर ले जाओ।",
+   "hl": [
+    "छोटी",
+    "results"
+   ],
+   "chip": "छोटी"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Benchmarks और limits"
+   },
+   "say": "Chapter सात: benchmarks और limits।",
+   "hl": [
+    "limits"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Amazon का claim",
+    "rows": [
+     [
+      "US open weight models में",
+      "7 coding benchmarks पर #1"
+     ],
+     [
+      "सभी compared open weight में",
+      "7 में से 4 पर #1"
+     ]
+    ]
+   },
+   "say": "Amazon का claim: US के open weight models में सातों coding benchmarks पर पहला, और सब open models में सात में से चार पर।",
+   "hl": [
+    "claim",
+    "सात"
+   ],
+   "chip": "claim"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Company का benchmark = पक्का सच",
+    "good": "अपने code पर खुद test करो"
+   },
+   "say": "ये Amazon के अपने tests हैं। Decision से पहले अपने code पर खुद test करो।",
+   "hl": [
+    "अपने",
+    "test"
+   ],
+   "chip": "अपने"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Hindi / languages: page पर नहीं लिखा",
+     "Turbo mode: सिर्फ limited preview",
+     "Local run: बहुत बड़ा hardware",
+     "Focus: coding, chat नहीं"
+    ]
+   },
+   "say": "Limits: languages या Hindi support page पर नहीं लिखा, Turbo अभी preview में, local चलाना भारी, और focus coding पर है।",
+   "hl": [
+    "Hindi",
+    "coding"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "say": "आखिरी chapter: किसके लिए क्या।",
+   "hl": [
+    "verdict"
+   ],
+   "chip": "verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Bedrock पर छोटा coding test, cost कम"
+     },
+     {
+      "who": "Creator / dev",
+      "when": "Coding agent का सस्ता backend"
+     },
+     {
+      "who": "Business",
+      "when": "AWS पर हो तो data + IAM के साथ"
+     }
+    ]
+   },
+   "say": "Student छोटे coding tests करो। Developer इसे सस्ता coding agent backend बनाओ। Business पहले से AWS पर है तो सबसे आसान।",
+   "hl": [
+    "Student",
+    "Business"
+   ],
+   "chip": "Student"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "1.1T total, 55B active",
+     "1M context",
+     "$1 in / $3 out",
+     "Weights free, license पढ़ो"
+    ]
+   },
+   "say": "Recap: एक point एक trillion parameters, एक million context, एक और तीन dollar price, और weights free, पर license पढ़ो।",
+   "hl": [
+    "Recap",
+    "license"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "say": "आप Ergo को किस coding tool के साथ try करोगे? Comment करो, और AI tools Hinglish में समझने के लिए Omilabs subscribe करो।",
+   "hl": [
+    "Comment",
+    "subscribe"
+   ],
+   "chip": "Comment"
+  }
+ ],
+ "thumb": {
+  "a": "Amazon Ergo",
+  "b": "",
+  "top": "AMAZON NEW",
+  "hook": "FREE TO DOWNLOAD",
+  "accent": "#FF9900",
+  "colorA": "#111111"
+ }
+}

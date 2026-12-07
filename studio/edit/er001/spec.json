@@ -1,0 +1,141 @@
+{
+ "id": "er001",
+ "series": "AMAZON ERGO",
+ "title": "Amazon Ergo Price: $1 Input, $3 Output",
+ "search_kw": "Amazon Ergo",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#FF9900",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Coding AI bill zyada?",
+    "brand": "Amazon Ergo",
+    "pill": "API PRICE",
+    "stat": "$3",
+    "sub": "per 1M output"
+   },
+   "say": "Coding AI का bill ज़्यादा आ रहा है? Amazon Ergo देखो।",
+   "hl": [
+    "bill",
+    "Ergo"
+   ],
+   "chip": "bill"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Bedrock, per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$1"
+     ],
+     [
+      "Output",
+      "$3"
+     ],
+     [
+      "Cached",
+      "$0.03"
+     ]
+    ]
+   },
+   "say": "Input एक dollar, output तीन dollar, cached तीन cent, per million।",
+   "hl": [
+    "एक",
+    "तीन"
+   ],
+   "chip": "एक"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "~₹255",
+    "label": "Output, 1M tokens (approx, ₹85/$)"
+   },
+   "say": "रुपयों में output करीब ढाई सौ पचपन रुपये।",
+   "hl": [
+    "रुपये",
+    "ढाई"
+   ],
+   "chip": "रुपये"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "List price compare",
+    "rows": [
+     [
+      "Ergo output",
+      "$3"
+     ],
+     [
+      "GPT-6.2 Sol output",
+      "$10"
+     ]
+    ]
+   },
+   "say": "GPT छह point दो Sol का output दस dollar है, Ergo का तीन।",
+   "hl": [
+    "दस",
+    "तीन"
+   ],
+   "chip": "दस"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Ergo",
+    "rows": [
+     [
+      "Focus",
+      "coding + agents"
+     ],
+     [
+      "Context",
+      "1M tokens"
+     ]
+    ]
+   },
+   "say": "Focus coding और agents पर, context एक million tokens।",
+   "hl": [
+    "coding",
+    "million"
+   ],
+   "chip": "coding"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "AWS",
+      "aws.amazon.com/products/ergo"
+     ]
+    ]
+   },
+   "say": "तो अगली बार coding AI का bill देखो, Ergo test किया?",
+   "hl": [
+    "bill",
+    "Ergo"
+   ],
+   "chip": "bill"
+  }
+ ]
+}

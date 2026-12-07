@@ -1,0 +1,137 @@
+{
+ "id": "er002",
+ "series": "AMAZON ERGO",
+ "title": "Amazon Ergo License: Free for Business?",
+ "search_kw": "Amazon Ergo",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#FF9900",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Free model, business allowed?",
+    "brand": "Amazon Ergo",
+    "pill": "LICENSE",
+    "stat": "$20M",
+    "sub": "rule"
+   },
+   "say": "Amazon Ergo free download है, पर business में use कर सकते हो?",
+   "hl": [
+    "free",
+    "business"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Download",
+    "rows": [
+     [
+      "Kahan",
+      "Hugging Face"
+     ],
+     [
+      "Price",
+      "weights free"
+     ]
+    ]
+   },
+   "say": "हाँ, weights Hugging Face पर free download हैं।",
+   "hl": [
+    "free",
+    "Hugging"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Commercial use",
+    "rows": [
+     [
+      "Allowed",
+      "license + AUP के साथ"
+     ]
+    ]
+   },
+   "say": "Commercial use allowed है, license और use policy के साथ।",
+   "hl": [
+    "allowed",
+    "license"
+   ],
+   "chip": "allowed"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "एक rule",
+    "rows": [
+     [
+      "अगर",
+      "Ergo को API service बेचो"
+     ],
+     [
+      "और",
+      "revenue $20M+ / 12 महीने"
+     ]
+    ]
+   },
+   "say": "पर Ergo को API service बेचो और revenue बीस million dollar से ऊपर हो,",
+   "hl": [
+    "service",
+    "बीस"
+   ],
+   "chip": "service"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "बिना बात किए बेचना",
+    "good": "Amazon से अलग agreement"
+   },
+   "say": "तो Amazon से अलग agreement चाहिए।",
+   "hl": [
+    "agreement",
+    "अलग"
+   ],
+   "chip": "agreement"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Safety",
+    "rows": [
+     [
+      "Fine-tune",
+      "allowed"
+     ],
+     [
+      "Safety हटाना",
+      "allowed नहीं"
+     ]
+    ]
+   },
+   "say": "Fine tune कर सकते हो, safety हटाना मना। तो free है या नहीं? Rules पढ़ो।",
+   "hl": [
+    "safety",
+    "Rules"
+   ],
+   "chip": "safety"
+  }
+ ]
+}

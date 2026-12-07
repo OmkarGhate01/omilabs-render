@@ -1,0 +1,151 @@
+{
+ "id": "ma001",
+ "series": "CLAUDE AGENTS",
+ "title": "Claude Managed Agents on AWS: No Extra Fee",
+ "search_kw": "Claude Managed Agents",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+8%",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent data bahar jaata hai?",
+    "brand": "Claude Managed Agents",
+    "pill": "AWS",
+    "stat": "₹0",
+    "sub": "extra fee"
+   },
+   "say": "Company का AI agent data बाहर भेजेगा, ये डर है?",
+   "hl": [
+    "data",
+    "डर"
+   ],
+   "chip": "data"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "New: 2 Dec 2026",
+    "rows": [
+     [
+      "Claude Managed Agents",
+      "Amazon Bedrock पर"
+     ],
+     [
+      "Status",
+      "public preview"
+     ]
+    ]
+   },
+   "say": "अब Claude Managed Agents Amazon Bedrock पर public preview में है।",
+   "hl": [
+    "Bedrock",
+    "preview"
+   ],
+   "chip": "Bedrock"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Data कहाँ रहता है",
+    "rows": [
+     [
+      "Prompts, memory, history",
+      "AWS के अंदर"
+     ],
+     [
+      "Tools + code",
+      "आपके AWS account में"
+     ]
+    ]
+   },
+   "say": "Prompts, memory, history AWS में, और tools आपके अपने account में।",
+   "hl": [
+    "AWS",
+    "account"
+   ],
+   "chip": "AWS"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Control",
+    "rows": [
+     [
+      "Access",
+      "IAM policies"
+     ],
+     [
+      "Logs",
+      "CloudTrail"
+     ],
+     [
+      "Sandbox",
+      "1 container per session"
+     ]
+    ]
+   },
+   "say": "Access IAM से, logs CloudTrail में, हर session का अलग container।",
+   "hl": [
+    "IAM",
+    "container"
+   ],
+   "chip": "IAM"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Managed Agents",
+      "कोई extra charge नहीं"
+     ],
+     [
+      "आप देते हो",
+      "Claude usage + AWS resources"
+     ]
+    ]
+   },
+   "say": "Managed Agents का extra charge नहीं, बस model और AWS का bill।",
+   "hl": [
+    "extra",
+    "bill"
+   ],
+   "chip": "extra"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "Anthropic",
+      "claude.com, 2 Dec 2026"
+     ]
+    ]
+   },
+   "say": "तो data बाहर जाने का डर? अब agent आपके AWS में चलता है।",
+   "hl": [
+    "डर",
+    "AWS"
+   ],
+   "chip": "डर"
+  }
+ ]
+}
