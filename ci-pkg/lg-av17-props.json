@@ -1,0 +1,5801 @@
+{
+ "id": "av17",
+ "series": "AMAZON ERGO",
+ "title": "Amazon Ergo Explained: 1.1T Open AI Model",
+ "accent": "#FF9900",
+ "watermark": "omilabs",
+ "audio": "av17/voice.wav",
+ "duration": 320.167,
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Coding AI ka bill zyada?",
+    "brand": "Amazon Ergo",
+    "pill": "NEW MODEL",
+    "stat": "$3",
+    "sub": "per 1M output"
+   },
+   "start": 0.0,
+   "end": 8.78,
+   "words": [
+    {
+     "t": "Coding",
+     "s": 0.0,
+     "e": 0.319,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 0.381,
+     "e": 0.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 0.731,
+     "e": 0.906,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bill",
+     "s": 0.906,
+     "e": 1.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादा",
+     "s": 1.169,
+     "e": 1.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आ",
+     "s": 1.581,
+     "e": 1.694,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रहा",
+     "s": 1.694,
+     "e": 1.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 1.969,
+     "e": 2.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Amazon",
+     "s": 3.644,
+     "e": 4.194,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 4.231,
+     "e": 4.381,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नया",
+     "s": 4.381,
+     "e": 4.719,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 4.781,
+     "e": 5.231,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "output",
+     "s": 5.256,
+     "e": 5.794,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 5.806,
+     "e": 5.994,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 6.094,
+     "e": 6.381,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 6.381,
+     "e": 6.806,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 6.806,
+     "e": 7.069,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 7.069,
+     "e": 7.531,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लेता",
+     "s": 7.556,
+     "e": 7.894,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 7.894,
+     "e": 8.206,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "बंद model: सिर्फ API से",
+    "good": "Ergo: weights download भी, API भी"
+   },
+   "start": 8.78,
+   "end": 18.513,
+   "words": [
+    {
+     "t": "सीधा",
+     "s": 8.78,
+     "e": 9.142,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 9.167,
+     "e": 9.629,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 9.767,
+     "e": 10.217,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 10.279,
+     "e": 10.517,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 10.554,
+     "e": 10.942,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "weight",
+     "s": 10.942,
+     "e": 11.267,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 11.267,
+     "e": 11.717,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 11.717,
+     "e": 12.067,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Weights",
+     "s": 13.454,
+     "e": 13.867,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 13.892,
+     "e": 14.154,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 14.154,
+     "e": 14.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "download",
+     "s": 14.304,
+     "e": 14.904,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 14.917,
+     "e": 15.292,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 15.504,
+     "e": 15.704,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Amazon",
+     "s": 15.779,
+     "e": 16.279,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Bedrock",
+     "s": 16.279,
+     "e": 16.729,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 16.729,
+     "e": 16.954,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 17.042,
+     "e": 17.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 17.604,
+     "e": 17.792,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाओ",
+     "s": 17.817,
+     "e": 18.317,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Ergo किस काम का",
+    "rows": [
+     [
+      "Focus",
+      "software engineering"
+     ],
+     [
+      "और",
+      "agentic workflows"
+     ]
+    ]
+   },
+   "start": 18.513,
+   "end": 27.386,
+   "words": [
+    {
+     "t": "Amazon",
+     "s": 18.513,
+     "e": 18.978,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 18.99,
+     "e": 19.153,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हिसाब",
+     "s": 19.153,
+     "e": 19.603,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 19.603,
+     "e": 19.853,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 19.853,
+     "e": 20.065,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "software",
+     "s": 20.09,
+     "e": 20.828,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "engineering",
+     "s": 20.915,
+     "e": 21.59,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 21.753,
+     "e": 21.928,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agentic",
+     "s": 22.04,
+     "e": 22.603,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "workflows",
+     "s": 22.603,
+     "e": 23.315,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 23.315,
+     "e": 23.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 23.528,
+     "e": 23.728,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बना",
+     "s": 23.728,
+     "e": 24.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 24.065,
+     "e": 24.315,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "यानी",
+     "s": 24.603,
+     "e": 24.94,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "code",
+     "s": 24.965,
+     "e": 25.29,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिखना",
+     "s": 25.353,
+     "e": 25.765,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 25.828,
+     "e": 25.978,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 26.09,
+     "e": 26.578,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "चलाना",
+     "s": 26.59,
+     "e": 27.103,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Ergo क्या है",
+     "Size और context",
+     "Price",
+     "Speed",
+     "License",
+     "कैसे use करें",
+     "Limits",
+     "Verdict"
+    ]
+   },
+   "start": 27.386,
+   "end": 35.026,
+   "words": [
+    {
+     "t": "आज",
+     "s": 27.386,
+     "e": 27.57,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आठ",
+     "s": 27.67,
+     "e": 27.932,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "चीज़ें",
+     "s": 27.957,
+     "e": 28.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 28.545,
+     "e": 28.945,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 28.945,
+     "e": 29.22,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 29.22,
+     "e": 29.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "size",
+     "s": 29.645,
+     "e": 30.145,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 30.357,
+     "e": 30.732,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speed",
+     "s": 30.807,
+     "e": 31.27,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "license",
+     "s": 31.357,
+     "e": 32.02,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 32.157,
+     "e": 32.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कैसे",
+     "s": 32.47,
+     "e": 32.845,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करें",
+     "s": 32.845,
+     "e": 33.27,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 33.37,
+     "e": 33.832,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 33.97,
+     "e": 34.145,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "verdict",
+     "s": 34.182,
+     "e": 34.695,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Ergo क्या है"
+   },
+   "start": 35.026,
+   "end": 37.874,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 35.026,
+     "e": 35.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 35.528,
+     "e": 35.778,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 35.891,
+     "e": 36.303,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "असल",
+     "s": 36.303,
+     "e": 36.653,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 36.653,
+     "e": 36.828,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 36.828,
+     "e": 37.116,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 37.116,
+     "e": 37.453,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Amazon Ergo",
+    "rows": [
+     [
+      "By",
+      "Amazon (AWS)"
+     ],
+     [
+      "Type",
+      "open weight model"
+     ],
+     [
+      "Page",
+      "aws.amazon.com/products/ergo"
+     ]
+    ]
+   },
+   "start": 37.874,
+   "end": 45.129,
+   "words": [
+    {
+     "t": "Ergo",
+     "s": 37.874,
+     "e": 38.216,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Amazon",
+     "s": 38.253,
+     "e": 38.828,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "का",
+     "s": 38.853,
+     "e": 39.003,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "frontier",
+     "s": 39.003,
+     "e": 39.591,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 39.691,
+     "e": 40.041,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "weight",
+     "s": 40.041,
+     "e": 40.391,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 40.391,
+     "e": 40.828,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 40.828,
+     "e": 41.103,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जिसका",
+     "s": 41.441,
+     "e": 41.853,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "official",
+     "s": 41.928,
+     "e": 42.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 42.491,
+     "e": 42.891,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 42.916,
+     "e": 43.153,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 43.153,
+     "e": 43.728,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 43.728,
+     "e": 43.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "update",
+     "s": 43.953,
+     "e": 44.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हुआ",
+     "s": 44.478,
+     "e": 44.828,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Open weight = पूरी तरह free, कोई rule नहीं",
+    "good": "Open weight = weights मिलते हैं, license के rules के साथ"
+   },
+   "start": 45.129,
+   "end": 52.003,
+   "words": [
+    {
+     "t": "ध्यान",
+     "s": 45.129,
+     "e": 45.499,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 45.499,
+     "e": 45.762,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 45.899,
+     "e": 46.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weight",
+     "s": 46.274,
+     "e": 46.612,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 46.649,
+     "e": 46.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मतलब",
+     "s": 46.799,
+     "e": 47.274,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weights",
+     "s": 47.274,
+     "e": 47.687,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "मिलते",
+     "s": 47.687,
+     "e": 48.074,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 48.087,
+     "e": 48.362,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 48.587,
+     "e": 48.799,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "license",
+     "s": 48.799,
+     "e": 49.387,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 49.387,
+     "e": 49.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rules",
+     "s": 49.549,
+     "e": 49.924,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 49.937,
+     "e": 50.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 50.174,
+     "e": 50.362,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लागू",
+     "s": 50.374,
+     "e": 50.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होते",
+     "s": 50.737,
+     "e": 51.087,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 51.112,
+     "e": 51.874,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Claude Code",
+     "OpenAI Codex",
+     "OpenCode",
+     "Kiro"
+    ]
+   },
+   "start": 52.003,
+   "end": 60.825,
+   "words": [
+    {
+     "t": "Amazon",
+     "s": 52.003,
+     "e": 52.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कहता",
+     "s": 52.491,
+     "e": 52.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 52.916,
+     "e": 53.116,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 53.178,
+     "e": 53.628,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Claude",
+     "s": 53.866,
+     "e": 54.166,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Code",
+     "s": 54.203,
+     "e": 54.553,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "OpenAI",
+     "s": 54.778,
+     "e": 55.366,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Codex",
+     "s": 55.366,
+     "e": 55.928,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "OpenCode",
+     "s": 56.241,
+     "e": 56.941,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 57.053,
+     "e": 57.241,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kiro",
+     "s": 57.253,
+     "e": 57.641,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "जैसे",
+     "s": 57.641,
+     "e": 57.991,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 58.003,
+     "e": 58.403,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 58.441,
+     "e": 58.766,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 58.778,
+     "e": 58.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 58.916,
+     "e": 59.228,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "काम",
+     "s": 59.278,
+     "e": 59.553,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करता",
+     "s": 59.578,
+     "e": 59.966,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 59.966,
+     "e": 60.253,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Size और context"
+   },
+   "start": 60.825,
+   "end": 63.688,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 60.825,
+     "e": 61.252,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 61.252,
+     "e": 61.539,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "size",
+     "s": 61.602,
+     "e": 62.089,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "और",
+     "s": 62.139,
+     "e": 62.339,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "context",
+     "s": 62.339,
+     "e": 62.914,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "window",
+     "s": 62.914,
+     "e": 63.414,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "1.1T",
+    "label": "Total parameters (mixture of experts)"
+   },
+   "start": 63.688,
+   "end": 71.439,
+   "words": [
+    {
+     "t": "Ergo",
+     "s": 63.688,
+     "e": 64.022,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 64.047,
+     "e": 64.222,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कुल",
+     "s": 64.222,
+     "e": 64.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 64.572,
+     "e": 64.797,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 64.797,
+     "e": 65.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 65.272,
+     "e": 65.497,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "trillion",
+     "s": 65.497,
+     "e": 65.909,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "parameters",
+     "s": 65.909,
+     "e": 66.672,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 66.672,
+     "e": 67.534,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 68.459,
+     "e": 68.672,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "mixture",
+     "s": 68.672,
+     "e": 69.222,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 69.222,
+     "e": 69.434,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "experts",
+     "s": 69.484,
+     "e": 70.072,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 70.072,
+     "e": 70.484,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 70.484,
+     "e": 70.822,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "55B",
+    "label": "Active parameters per token"
+   },
+   "start": 71.439,
+   "end": 80.501,
+   "words": [
+    {
+     "t": "पर",
+     "s": 71.439,
+     "e": 71.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हर",
+     "s": 71.527,
+     "e": 71.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "token",
+     "s": 71.789,
+     "e": 72.202,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 72.214,
+     "e": 72.452,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 72.477,
+     "e": 72.902,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पचपन",
+     "s": 72.902,
+     "e": 73.339,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "billion",
+     "s": 73.352,
+     "e": 73.764,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "parameters",
+     "s": 73.764,
+     "e": 74.502,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "active",
+     "s": 74.577,
+     "e": 74.989,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "होते",
+     "s": 74.989,
+     "e": 75.327,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 75.364,
+     "e": 76.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसीलिए",
+     "s": 76.964,
+     "e": 77.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 77.514,
+     "e": 77.752,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़ा",
+     "s": 77.752,
+     "e": 78.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होकर",
+     "s": 78.077,
+     "e": 78.477,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भी",
+     "s": 78.477,
+     "e": 78.677,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fast",
+     "s": 78.677,
+     "e": 79.089,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलता",
+     "s": 79.127,
+     "e": 79.552,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 79.552,
+     "e": 79.877,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Context",
+    "rows": [
+     [
+      "Max input (context)",
+      "1M tokens"
+     ],
+     [
+      "Max output",
+      "128K tokens"
+     ]
+    ]
+   },
+   "start": 80.501,
+   "end": 88.052,
+   "words": [
+    {
+     "t": "Context",
+     "s": 80.501,
+     "e": 80.961,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "window",
+     "s": 80.998,
+     "e": 81.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 81.473,
+     "e": 81.711,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 81.711,
+     "e": 82.186,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tokens",
+     "s": 82.186,
+     "e": 82.686,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 82.686,
+     "e": 82.873,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 82.873,
+     "e": 83.136,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 83.448,
+     "e": 83.611,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 83.723,
+     "e": 83.948,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जवाब",
+     "s": 83.961,
+     "e": 84.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 84.436,
+     "e": 84.623,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "max",
+     "s": 84.623,
+     "e": 85.048,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 85.136,
+     "e": 85.373,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लाख",
+     "s": 85.386,
+     "e": 85.711,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अट्ठाईस",
+     "s": 85.711,
+     "e": 86.336,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हज़ार",
+     "s": 86.336,
+     "e": 86.698,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 86.698,
+     "e": 87.186,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 87.248,
+     "e": 87.773,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "बड़ा codebase टुकड़ों में भेजो",
+    "good": "1M context में बड़ा हिस्सा एक साथ"
+   },
+   "start": 88.052,
+   "end": 93.807,
+   "words": [
+    {
+     "t": "Coding",
+     "s": 88.052,
+     "e": 88.346,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 88.346,
+     "e": 88.559,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसका",
+     "s": 88.596,
+     "e": 88.909,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फायदा",
+     "s": 88.909,
+     "e": 89.409,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़े",
+     "s": 89.534,
+     "e": 89.859,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "codebase",
+     "s": 89.859,
+     "e": 90.484,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "का",
+     "s": 90.509,
+     "e": 90.659,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़ा",
+     "s": 90.659,
+     "e": 90.971,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हिस्सा",
+     "s": 90.971,
+     "e": 91.421,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 91.509,
+     "e": 91.746,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 91.746,
+     "e": 92.096,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 92.134,
+     "e": 92.559,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 92.559,
+     "e": 92.721,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दे",
+     "s": 92.721,
+     "e": 92.896,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सकते",
+     "s": 92.896,
+     "e": 93.309,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 93.309,
+     "e": 93.584,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Price"
+   },
+   "start": 93.807,
+   "end": 97.648,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 93.807,
+     "e": 94.243,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 94.243,
+     "e": 94.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 94.656,
+     "e": 95.106,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "जो",
+     "s": 95.343,
+     "e": 95.568,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सबसे",
+     "s": 95.568,
+     "e": 96.018,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़ी",
+     "s": 96.018,
+     "e": 96.331,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 96.331,
+     "e": 96.631,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 96.631,
+     "e": 97.006,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Amazon Bedrock, per 1M tokens",
+    "cols": [
+     "USD",
+     "₹ approx"
+    ],
+    "rows": [
+     {
+      "k": "Input",
+      "v": [
+       "$1",
+       "~₹85"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Cached input",
+      "v": [
+       "$0.03",
+       "~₹2.6"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Output",
+      "v": [
+       "$3",
+       "~₹255"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "start": 97.648,
+   "end": 105.261,
+   "words": [
+    {
+     "t": "Bedrock",
+     "s": 97.648,
+     "e": 98.027,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 98.027,
+     "e": 98.227,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 98.227,
+     "e": 98.677,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 98.802,
+     "e": 99.227,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 99.315,
+     "e": 99.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 99.54,
+     "e": 100.04,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "cached",
+     "s": 100.277,
+     "e": 100.615,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 100.69,
+     "e": 101.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 101.09,
+     "e": 101.44,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cent",
+     "s": 101.44,
+     "e": 101.802,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 102.065,
+     "e": 102.227,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 102.277,
+     "e": 102.727,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 102.727,
+     "e": 103.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 103.102,
+     "e": 103.552,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "per",
+     "s": 103.79,
+     "e": 103.927,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 103.927,
+     "e": 104.39,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 104.39,
+     "e": 104.977,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "रुपयों में (approx, ₹85/$)",
+    "rows": [
+     [
+      "Input 1M",
+      "करीब ₹85"
+     ],
+     [
+      "Output 1M",
+      "करीब ₹255"
+     ]
+    ]
+   },
+   "start": 105.261,
+   "end": 112.943,
+   "words": [
+    {
+     "t": "रुपयों",
+     "s": 105.261,
+     "e": 105.612,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 105.612,
+     "e": 105.875,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पचासी",
+     "s": 105.937,
+     "e": 106.487,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "रुपये",
+     "s": 106.487,
+     "e": 106.825,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 106.85,
+     "e": 107.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 107.075,
+     "e": 107.487,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लें",
+     "s": 107.487,
+     "e": 107.8,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 107.95,
+     "e": 108.162,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 108.212,
+     "e": 108.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करीब",
+     "s": 108.65,
+     "e": 109.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पचासी",
+     "s": 109.025,
+     "e": 109.587,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "रुपये",
+     "s": 109.587,
+     "e": 110.0,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 110.087,
+     "e": 110.275,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 110.362,
+     "e": 110.862,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करीब",
+     "s": 110.875,
+     "e": 111.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ढाई",
+     "s": 111.262,
+     "e": 111.562,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सौ",
+     "s": 111.562,
+     "e": 111.775,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पचपन",
+     "s": 111.775,
+     "e": 112.225,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रुपये",
+     "s": 112.225,
+     "e": 112.675,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Output price, per 1M tokens (list price)",
+    "cols": [
+     "Ergo",
+     "GPT-6.2 Sol"
+    ],
+    "rows": [
+     {
+      "k": "Input",
+      "v": [
+       "$1",
+       "$2"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Output",
+      "v": [
+       "$3",
+       "$10"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "start": 112.943,
+   "end": 125.684,
+   "words": [
+    {
+     "t": "Compare",
+     "s": 112.943,
+     "e": 113.363,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 113.363,
+     "e": 113.75,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "OpenAI",
+     "s": 113.863,
+     "e": 114.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 114.5,
+     "e": 114.688,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "GPT",
+     "s": 114.688,
+     "e": 115.4,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छह",
+     "s": 115.438,
+     "e": 115.7,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 115.713,
+     "e": 116.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दो",
+     "s": 116.15,
+     "e": 116.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Sol",
+     "s": 116.413,
+     "e": 116.788,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 116.788,
+     "e": 117.263,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 117.275,
+     "e": 117.45,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दस",
+     "s": 117.45,
+     "e": 117.738,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "dollar",
+     "s": 117.738,
+     "e": 118.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लेता",
+     "s": 118.138,
+     "e": 118.488,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 118.488,
+     "e": 118.8,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 120.125,
+     "e": 120.525,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 120.525,
+     "e": 120.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 121.825,
+     "e": 122.038,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 122.05,
+     "e": 122.438,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 122.438,
+     "e": 122.738,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 122.775,
+     "e": 123.175,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 123.175,
+     "e": 123.438,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "quality",
+     "s": 123.638,
+     "e": 124.113,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "अलग",
+     "s": 124.125,
+     "e": 124.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बात",
+     "s": 124.413,
+     "e": 124.738,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 124.738,
+     "e": 125.088,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Example: 1 महीना, 10M input + 2M output",
+    "cols": [
+     "Ergo",
+     "GPT-6.2 Sol"
+    ],
+    "rows": [
+     {
+      "k": "USD",
+      "v": [
+       "$16",
+       "$40"
+      ],
+      "win": 0
+     },
+     {
+      "k": "₹ approx",
+      "v": [
+       "~₹1,360",
+       "~₹3,400"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "start": 125.684,
+   "end": 137.949,
+   "words": [
+    {
+     "t": "Example",
+     "s": 125.684,
+     "e": 126.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "महीने",
+     "s": 126.345,
+     "e": 126.795,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 126.795,
+     "e": 126.995,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 127.07,
+     "e": 127.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करोड़",
+     "s": 127.308,
+     "e": 127.695,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 127.783,
+     "e": 128.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 128.333,
+     "e": 128.508,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीस",
+     "s": 128.52,
+     "e": 128.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लाख",
+     "s": 128.895,
+     "e": 129.195,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 129.208,
+     "e": 129.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 129.795,
+     "e": 130.345,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 131.283,
+     "e": 131.62,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 131.633,
+     "e": 131.845,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सोलह",
+     "s": 131.845,
+     "e": 132.258,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "dollar",
+     "s": 132.258,
+     "e": 132.783,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Sol",
+     "s": 132.908,
+     "e": 133.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 133.245,
+     "e": 133.458,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चालीस",
+     "s": 133.458,
+     "e": 134.02,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 134.945,
+     "e": 135.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 135.183,
+     "e": 135.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 135.583,
+     "e": 135.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 135.933,
+     "e": 136.32,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 136.333,
+     "e": 136.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हिसाब",
+     "s": 136.483,
+     "e": 136.945,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 136.945,
+     "e": 137.295,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Bill बचाने का तरीका",
+    "rows": [
+     [
+      "Cached input",
+      "$0.03, normal से बहुत सस्ता"
+     ],
+     [
+      "Use",
+      "बार बार वही codebase / prompt"
+     ]
+    ]
+   },
+   "start": 137.949,
+   "end": 144.491,
+   "words": [
+    {
+     "t": "Tip",
+     "s": 137.949,
+     "e": 138.112,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 138.237,
+     "e": 138.487,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ही",
+     "s": 138.499,
+     "e": 138.637,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "codebase",
+     "s": 138.637,
+     "e": 139.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 139.349,
+     "e": 139.537,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 139.537,
+     "e": 139.899,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 139.924,
+     "e": 140.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 140.237,
+     "e": 140.537,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भेजते",
+     "s": 140.537,
+     "e": 141.049,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 141.049,
+     "e": 141.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 141.512,
+     "e": 141.712,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cached",
+     "s": 141.724,
+     "e": 142.087,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "input",
+     "s": 142.162,
+     "e": 142.562,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 142.562,
+     "e": 142.949,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 142.949,
+     "e": 143.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cent",
+     "s": 143.274,
+     "e": 143.574,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 143.574,
+     "e": 143.937,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "सस्ता देखकर सीधे production",
+    "good": "पहले अपने 10-20 tasks पर test"
+   },
+   "start": 144.491,
+   "end": 152.137,
+   "words": [
+    {
+     "t": "पर",
+     "s": 144.491,
+     "e": 144.579,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सस्ता",
+     "s": 144.579,
+     "e": 145.004,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देखकर",
+     "s": 145.004,
+     "e": 145.566,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सीधे",
+     "s": 145.754,
+     "e": 146.166,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "production",
+     "s": 146.191,
+     "e": 146.729,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 146.729,
+     "e": 146.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मत",
+     "s": 146.916,
+     "e": 147.154,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "डालो",
+     "s": 147.191,
+     "e": 147.666,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 148.666,
+     "e": 148.979,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 149.066,
+     "e": 149.441,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "दस",
+     "s": 149.441,
+     "e": 149.754,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीस",
+     "s": 149.754,
+     "e": 150.104,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "असली",
+     "s": 150.141,
+     "e": 150.516,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tasks",
+     "s": 150.541,
+     "e": 151.029,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 151.029,
+     "e": 151.229,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 151.229,
+     "e": 151.516,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 151.529,
+     "e": 151.891,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Speed"
+   },
+   "start": 152.137,
+   "end": 153.756,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 152.137,
+     "e": 152.582,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चार",
+     "s": 152.607,
+     "e": 152.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speed",
+     "s": 152.982,
+     "e": 153.432,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "400/s",
+    "label": "Output tokens per second, Amazon Bedrock"
+   },
+   "start": 153.756,
+   "end": 159.841,
+   "words": [
+    {
+     "t": "Amazon",
+     "s": 153.756,
+     "e": 154.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 154.218,
+     "e": 154.381,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हिसाब",
+     "s": 154.381,
+     "e": 154.843,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 154.843,
+     "e": 155.056,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Bedrock",
+     "s": 155.056,
+     "e": 155.506,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 155.506,
+     "e": 155.743,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 155.831,
+     "e": 156.243,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चार",
+     "s": 156.268,
+     "e": 156.593,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "सौ",
+     "s": 156.593,
+     "e": 156.856,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 156.881,
+     "e": 157.406,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 157.456,
+     "e": 157.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 157.943,
+     "e": 158.156,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 158.156,
+     "e": 158.531,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "देता",
+     "s": 158.543,
+     "e": 158.943,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 158.943,
+     "e": 159.256,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "2,200/s",
+    "label": "Turbo mode (limited preview)"
+   },
+   "start": 159.841,
+   "end": 166.86,
+   "words": [
+    {
+     "t": "और",
+     "s": 159.841,
+     "e": 159.952,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Turbo",
+     "s": 159.989,
+     "e": 160.439,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "mode",
+     "s": 160.439,
+     "e": 160.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 160.777,
+     "e": 160.952,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बाईस",
+     "s": 160.952,
+     "e": 161.427,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सौ",
+     "s": 161.427,
+     "e": 161.664,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 161.664,
+     "e": 162.152,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 162.164,
+     "e": 162.364,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 162.364,
+     "e": 162.827,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 162.964,
+     "e": 163.202,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 163.202,
+     "e": 163.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 163.427,
+     "e": 163.764,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limited",
+     "s": 163.814,
+     "e": 164.239,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 164.239,
+     "e": 164.639,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 164.639,
+     "e": 164.839,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 164.839,
+     "e": 165.089,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सबको",
+     "s": 165.377,
+     "e": 165.814,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 165.814,
+     "e": 166.114,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "मिलता",
+     "s": 166.114,
+     "e": 166.564,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Agent हर step पर wait",
+    "good": "Fast output = agent loop जल्दी"
+   },
+   "start": 166.86,
+   "end": 172.969,
+   "words": [
+    {
+     "t": "Agents",
+     "s": 166.86,
+     "e": 167.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 167.322,
+     "e": 167.484,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 167.522,
+     "e": 167.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speed",
+     "s": 167.747,
+     "e": 168.184,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "ज़रूरी",
+     "s": 168.184,
+     "e": 168.609,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 168.609,
+     "e": 168.859,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्योंकि",
+     "s": 169.097,
+     "e": 169.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 169.572,
+     "e": 169.959,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "loop",
+     "s": 169.959,
+     "e": 170.284,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "में",
+     "s": 170.284,
+     "e": 170.484,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 170.484,
+     "e": 170.909,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 170.909,
+     "e": 171.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बार",
+     "s": 171.172,
+     "e": 171.434,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "call",
+     "s": 171.434,
+     "e": 171.734,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होता",
+     "s": 171.734,
+     "e": 172.097,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 172.097,
+     "e": 172.397,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "License"
+   },
+   "start": 172.969,
+   "end": 177.222,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 172.969,
+     "e": 173.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पाँच",
+     "s": 173.372,
+     "e": 173.784,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "license",
+     "s": 173.847,
+     "e": 174.534,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "जिसे",
+     "s": 174.709,
+     "e": 175.084,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लोग",
+     "s": 175.097,
+     "e": 175.409,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "skip",
+     "s": 175.409,
+     "e": 175.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कर",
+     "s": 175.784,
+     "e": 175.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "देते",
+     "s": 175.947,
+     "e": 176.309,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 176.334,
+     "e": 177.072,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Amazon Ergo Open-Weights License",
+    "rows": [
+     [
+      "Download",
+      "Hugging Face, free"
+     ],
+     [
+      "Commercial use",
+      "allowed, license + AUP के साथ"
+     ]
+    ]
+   },
+   "start": 177.222,
+   "end": 185.712,
+   "words": [
+    {
+     "t": "Weights",
+     "s": 177.222,
+     "e": 177.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hugging",
+     "s": 177.581,
+     "e": 178.043,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Face",
+     "s": 178.043,
+     "e": 178.431,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 178.431,
+     "e": 178.656,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 178.668,
+     "e": 178.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "download",
+     "s": 178.956,
+     "e": 179.518,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 179.518,
+     "e": 179.893,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 180.193,
+     "e": 180.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "commercial",
+     "s": 180.393,
+     "e": 181.043,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 181.043,
+     "e": 181.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "allowed",
+     "s": 181.368,
+     "e": 181.743,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 181.743,
+     "e": 182.031,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "license",
+     "s": 182.293,
+     "e": 182.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 183.031,
+     "e": 183.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "acceptable",
+     "s": 183.281,
+     "e": 184.068,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 184.068,
+     "e": 184.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "policy",
+     "s": 184.381,
+     "e": 184.843,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 184.856,
+     "e": 185.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 185.006,
+     "e": 185.381,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "$20M वाला rule",
+    "rows": [
+     [
+      "कब",
+      "आप Ergo को API service की तरह बेचो"
+     ],
+     [
+      "और",
+      "revenue 12 महीने में $20M से ऊपर"
+     ],
+     [
+      "तब",
+      "Amazon से अलग agreement"
+     ]
+    ]
+   },
+   "start": 185.712,
+   "end": 194.989,
+   "words": [
+    {
+     "t": "एक",
+     "s": 185.712,
+     "e": 185.845,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rule",
+     "s": 185.895,
+     "e": 186.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अगर",
+     "s": 186.283,
+     "e": 186.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 186.683,
+     "e": 186.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 187.02,
+     "e": 187.408,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 187.433,
+     "e": 187.595,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 187.595,
+     "e": 188.095,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "as",
+     "s": 188.17,
+     "e": 188.433,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 188.433,
+     "e": 188.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "service",
+     "s": 188.483,
+     "e": 188.995,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बेचते",
+     "s": 188.995,
+     "e": 189.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हो",
+     "s": 189.47,
+     "e": 189.745,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 190.02,
+     "e": 190.195,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "revenue",
+     "s": 190.208,
+     "e": 190.683,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीस",
+     "s": 190.683,
+     "e": 191.008,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 191.008,
+     "e": 191.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 191.47,
+     "e": 191.908,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 191.908,
+     "e": 192.108,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ऊपर",
+     "s": 192.133,
+     "e": 192.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 192.495,
+     "e": 192.783,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 192.983,
+     "e": 193.195,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अलग",
+     "s": 193.22,
+     "e": 193.533,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agreement",
+     "s": 193.57,
+     "e": 194.17,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "चाहिए",
+     "s": 194.183,
+     "e": 194.72,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "ये rule किस पर लागू नहीं",
+    "rows": [
+     [
+      "अपना app / agent",
+      "Ergo अंदर use करो"
+     ],
+     [
+      "Rule",
+      "सिर्फ model-as-a-service बेचने पर"
+     ]
+    ]
+   },
+   "start": 194.989,
+   "end": 205.32,
+   "words": [
+    {
+     "t": "यानी",
+     "s": 194.989,
+     "e": 195.312,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 195.412,
+     "e": 195.674,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 195.674,
+     "e": 196.087,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 196.087,
+     "e": 196.349,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "या",
+     "s": 196.349,
+     "e": 196.562,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 196.649,
+     "e": 197.012,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 197.024,
+     "e": 197.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अंदर",
+     "s": 197.212,
+     "e": 197.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 197.687,
+     "e": 198.074,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 198.074,
+     "e": 198.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 198.412,
+     "e": 198.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 198.949,
+     "e": 199.162,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ये",
+     "s": 199.162,
+     "e": 199.399,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बीस",
+     "s": 199.399,
+     "e": 199.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 199.737,
+     "e": 200.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वाला",
+     "s": 200.174,
+     "e": 200.562,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rule",
+     "s": 200.562,
+     "e": 200.849,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लागू",
+     "s": 200.849,
+     "e": 201.224,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 201.224,
+     "e": 201.662,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "वो",
+     "s": 201.849,
+     "e": 202.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सिर्फ",
+     "s": 202.062,
+     "e": 202.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 202.412,
+     "e": 202.862,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "as",
+     "s": 202.949,
+     "e": 203.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 203.212,
+     "e": 203.274,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "service",
+     "s": 203.274,
+     "e": 203.774,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "बेचने",
+     "s": 203.774,
+     "e": 204.199,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 204.199,
+     "e": 204.399,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 204.399,
+     "e": 204.774,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Safety rules हटाने के लिए fine-tune",
+    "good": "Content moderation जैसे काम के लिए tune"
+   },
+   "start": 205.32,
+   "end": 212.792,
+   "words": [
+    {
+     "t": "Fine",
+     "s": 205.32,
+     "e": 205.615,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tuning",
+     "s": 205.615,
+     "e": 206.04,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "SageMaker",
+     "s": 206.04,
+     "e": 206.84,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "AI",
+     "s": 206.94,
+     "e": 207.252,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 207.265,
+     "e": 207.465,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "होती",
+     "s": 207.465,
+     "e": 207.852,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 207.852,
+     "e": 208.09,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 208.415,
+     "e": 208.552,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "safety",
+     "s": 208.552,
+     "e": 209.09,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "alignment",
+     "s": 209.102,
+     "e": 209.752,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जानबूझकर",
+     "s": 209.802,
+     "e": 210.59,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हटाना",
+     "s": 210.59,
+     "e": 211.09,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "allowed",
+     "s": 211.152,
+     "e": 211.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 211.552,
+     "e": 211.89,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 211.89,
+     "e": 212.227,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "कैसे use करें"
+   },
+   "start": 212.792,
+   "end": 215.597,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 212.792,
+     "e": 213.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छह",
+     "s": 213.25,
+     "e": 213.6,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आप",
+     "s": 213.675,
+     "e": 213.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसे",
+     "s": 214.0,
+     "e": 214.275,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कैसे",
+     "s": 214.275,
+     "e": 214.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 214.675,
+     "e": 214.987,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करो",
+     "s": 214.987,
+     "e": 215.362,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "AWS account",
+     "Amazon Bedrock",
+     "Ergo चुनो",
+     "API call",
+     "Coding tool से जोड़ो"
+    ]
+   },
+   "start": 215.597,
+   "end": 224.651,
+   "words": [
+    {
+     "t": "सबसे",
+     "s": 215.597,
+     "e": 215.977,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आसान",
+     "s": 216.065,
+     "e": 216.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रास्ता",
+     "s": 216.54,
+     "e": 217.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AWS",
+     "s": 217.227,
+     "e": 218.115,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "account",
+     "s": 218.14,
+     "e": 218.615,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 218.852,
+     "e": 219.027,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Amazon",
+     "s": 219.115,
+     "e": 219.615,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Bedrock",
+     "s": 219.615,
+     "e": 220.152,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "वहाँ",
+     "s": 220.315,
+     "e": 220.665,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 220.727,
+     "e": 221.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चुनो",
+     "s": 221.127,
+     "e": 221.49,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 221.652,
+     "e": 221.815,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 221.915,
+     "e": 222.452,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 222.452,
+     "e": 222.665,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 222.69,
+     "e": 223.065,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 223.077,
+     "e": 223.49,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tool",
+     "s": 223.515,
+     "e": 223.74,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 223.752,
+     "e": 223.94,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जोड़ो",
+     "s": 223.952,
+     "e": 224.402,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Hugging Face",
+     "amazon-fmr/ergo",
+     "Weights download",
+     "अपने server पर"
+    ]
+   },
+   "start": 224.651,
+   "end": 232.942,
+   "words": [
+    {
+     "t": "दूसरा",
+     "s": 224.651,
+     "e": 225.061,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "रास्ता",
+     "s": 225.061,
+     "e": 225.586,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hugging",
+     "s": 225.673,
+     "e": 226.136,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Face",
+     "s": 226.136,
+     "e": 226.536,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 226.536,
+     "e": 226.748,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "amazon",
+     "s": 226.836,
+     "e": 227.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fmr",
+     "s": 227.536,
+     "e": 228.411,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "slash",
+     "s": 228.411,
+     "e": 228.886,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ergo",
+     "s": 228.961,
+     "e": 229.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 229.361,
+     "e": 229.586,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weights",
+     "s": 229.586,
+     "e": 229.998,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "download",
+     "s": 230.023,
+     "e": 230.623,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करके",
+     "s": 230.661,
+     "e": 231.098,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 231.123,
+     "e": 231.523,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "server",
+     "s": 231.523,
+     "e": 231.973,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 231.986,
+     "e": 232.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाओ",
+     "s": 232.223,
+     "e": 232.723,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Laptop पर 1.1T model",
+    "good": "बड़ा GPU server या Bedrock"
+   },
+   "start": 232.942,
+   "end": 242.892,
+   "words": [
+    {
+     "t": "पर",
+     "s": 232.942,
+     "e": 233.055,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सच",
+     "s": 233.08,
+     "e": 233.367,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बोलूँ",
+     "s": 233.392,
+     "e": 233.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 233.83,
+     "e": 234.03,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 234.105,
+     "e": 234.342,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 234.342,
+     "e": 234.755,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 234.83,
+     "e": 235.042,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "trillion",
+     "s": 235.042,
+     "e": 235.492,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "parameters",
+     "s": 235.492,
+     "e": 236.292,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "normal",
+     "s": 236.355,
+     "e": 236.867,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "laptop",
+     "s": 236.867,
+     "e": 237.48,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "के",
+     "s": 237.492,
+     "e": 237.667,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बस",
+     "s": 237.667,
+     "e": 237.93,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 237.955,
+     "e": 238.067,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 238.067,
+     "e": 238.517,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ज़्यादातर",
+     "s": 239.455,
+     "e": 240.092,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लोगों",
+     "s": 240.092,
+     "e": 240.48,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 240.492,
+     "e": 240.667,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 240.705,
+     "e": 240.93,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Bedrock",
+     "s": 240.93,
+     "e": 241.405,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "आसान",
+     "s": 241.467,
+     "e": 241.967,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 241.967,
+     "e": 242.317,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Bedrock पर data",
+    "rows": [
+     [
+      "Data retention",
+      "zero"
+     ],
+     [
+      "Training",
+      "आपका data use नहीं"
+     ],
+     [
+      "Outputs",
+      "IP indemnification"
+     ]
+    ]
+   },
+   "start": 242.892,
+   "end": 251.681,
+   "words": [
+    {
+     "t": "Bedrock",
+     "s": 242.892,
+     "e": 243.247,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 243.247,
+     "e": 243.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Amazon",
+     "s": 243.509,
+     "e": 244.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "कहता",
+     "s": 244.047,
+     "e": 244.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 244.472,
+     "e": 244.709,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "zero",
+     "s": 245.009,
+     "e": 245.359,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "data",
+     "s": 245.384,
+     "e": 245.784,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "retention",
+     "s": 245.784,
+     "e": 246.434,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आपका",
+     "s": 246.822,
+     "e": 247.222,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "data",
+     "s": 247.234,
+     "e": 247.609,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "training",
+     "s": 247.609,
+     "e": 248.059,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 248.059,
+     "e": 248.234,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 248.234,
+     "e": 248.672,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 248.897,
+     "e": 249.072,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 249.122,
+     "e": 249.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 249.597,
+     "e": 249.809,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "IP",
+     "s": 249.884,
+     "e": 250.334,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "indemnification",
+     "s": 250.409,
+     "e": 251.409,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "सीधे पूरा codebase दे दो",
+    "good": "छोटी repo से शुरू, फिर बढ़ाओ"
+   },
+   "start": 251.681,
+   "end": 258.488,
+   "words": [
+    {
+     "t": "मेरी",
+     "s": 251.681,
+     "e": 251.945,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सलाह",
+     "s": 251.945,
+     "e": 252.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 252.47,
+     "e": 252.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 252.995,
+     "e": 253.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "छोटी",
+     "s": 253.27,
+     "e": 253.695,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "repo",
+     "s": 253.695,
+     "e": 254.032,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 254.045,
+     "e": 254.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 254.257,
+     "e": 254.57,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 254.57,
+     "e": 254.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "results",
+     "s": 255.182,
+     "e": 255.72,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "देखो",
+     "s": 255.732,
+     "e": 256.207,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "फिर",
+     "s": 256.407,
+     "e": 256.582,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बड़े",
+     "s": 256.595,
+     "e": 256.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "codebase",
+     "s": 256.895,
+     "e": 257.507,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 257.507,
+     "e": 257.72,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ले",
+     "s": 257.72,
+     "e": 257.845,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "जाओ",
+     "s": 257.907,
+     "e": 258.282,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Benchmarks और limits"
+   },
+   "start": 258.488,
+   "end": 261.218,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 258.488,
+     "e": 258.879,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सात",
+     "s": 258.879,
+     "e": 259.266,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "benchmarks",
+     "s": 259.316,
+     "e": 260.141,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 260.204,
+     "e": 260.416,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 260.416,
+     "e": 260.904,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Amazon का claim",
+    "rows": [
+     [
+      "US open weight models में",
+      "7 coding benchmarks पर #1"
+     ],
+     [
+      "सभी compared open weight में",
+      "7 में से 4 पर #1"
+     ]
+    ]
+   },
+   "start": 261.218,
+   "end": 270.397,
+   "words": [
+    {
+     "t": "Amazon",
+     "s": 261.218,
+     "e": 261.685,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "का",
+     "s": 261.71,
+     "e": 261.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "claim",
+     "s": 261.86,
+     "e": 262.297,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "US",
+     "s": 262.397,
+     "e": 262.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 262.847,
+     "e": 263.01,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 263.01,
+     "e": 263.36,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weight",
+     "s": 263.372,
+     "e": 263.722,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "models",
+     "s": 263.722,
+     "e": 264.285,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 264.285,
+     "e": 264.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सातों",
+     "s": 264.597,
+     "e": 265.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 265.06,
+     "e": 265.497,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "benchmarks",
+     "s": 265.497,
+     "e": 266.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 266.272,
+     "e": 266.46,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहला",
+     "s": 266.46,
+     "e": 266.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 267.26,
+     "e": 267.422,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सब",
+     "s": 267.435,
+     "e": 267.722,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 267.797,
+     "e": 268.097,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "models",
+     "s": 268.11,
+     "e": 268.647,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 268.647,
+     "e": 268.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सात",
+     "s": 268.822,
+     "e": 269.172,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 269.172,
+     "e": 269.36,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 269.36,
+     "e": 269.535,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चार",
+     "s": 269.585,
+     "e": 269.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 269.847,
+     "e": 270.11,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Company का benchmark = पक्का सच",
+    "good": "अपने code पर खुद test करो"
+   },
+   "start": 270.397,
+   "end": 277.451,
+   "words": [
+    {
+     "t": "ये",
+     "s": 270.397,
+     "e": 270.582,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Amazon",
+     "s": 270.644,
+     "e": 271.219,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 271.232,
+     "e": 271.407,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 271.407,
+     "e": 271.819,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tests",
+     "s": 271.832,
+     "e": 272.307,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "हैं",
+     "s": 272.307,
+     "e": 273.044,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Decision",
+     "s": 274.082,
+     "e": 274.607,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 274.607,
+     "e": 274.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 274.769,
+     "e": 275.244,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अपने",
+     "s": 275.269,
+     "e": 275.682,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "code",
+     "s": 275.694,
+     "e": 276.019,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 276.019,
+     "e": 276.244,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "खुद",
+     "s": 276.244,
+     "e": 276.532,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 276.594,
+     "e": 276.832,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 276.844,
+     "e": 277.207,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Hindi / languages: page पर नहीं लिखा",
+     "Turbo mode: सिर्फ limited preview",
+     "Local run: बहुत बड़ा hardware",
+     "Focus: coding, chat नहीं"
+    ]
+   },
+   "start": 277.451,
+   "end": 286.544,
+   "words": [
+    {
+     "t": "Limits",
+     "s": 277.451,
+     "e": 277.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "languages",
+     "s": 277.908,
+     "e": 278.671,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "या",
+     "s": 278.671,
+     "e": 278.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hindi",
+     "s": 278.883,
+     "e": 279.246,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "support",
+     "s": 279.246,
+     "e": 279.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 279.758,
+     "e": 280.146,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 280.146,
+     "e": 280.371,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "नहीं",
+     "s": 280.371,
+     "e": 280.696,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिखा",
+     "s": 280.721,
+     "e": 281.083,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Turbo",
+     "s": 281.421,
+     "e": 281.833,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "अभी",
+     "s": 281.833,
+     "e": 282.146,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "preview",
+     "s": 282.171,
+     "e": 282.546,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 282.546,
+     "e": 282.771,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "local",
+     "s": 282.871,
+     "e": 283.296,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "चलाना",
+     "s": 283.333,
+     "e": 283.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "भारी",
+     "s": 283.758,
+     "e": 284.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 284.371,
+     "e": 284.521,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "focus",
+     "s": 284.558,
+     "e": 285.033,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 285.071,
+     "e": 285.396,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 285.408,
+     "e": 285.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 285.608,
+     "e": 285.983,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "start": 286.544,
+   "end": 288.93,
+   "words": [
+    {
+     "t": "आखिरी",
+     "s": 286.544,
+     "e": 286.979,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chapter",
+     "s": 287.004,
+     "e": 287.517,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किसके",
+     "s": 287.642,
+     "e": 288.067,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 288.104,
+     "e": 288.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "क्या",
+     "s": 288.317,
+     "e": 288.604,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Bedrock पर छोटा coding test, cost कम"
+     },
+     {
+      "who": "Creator / dev",
+      "when": "Coding agent का सस्ता backend"
+     },
+     {
+      "who": "Business",
+      "when": "AWS पर हो तो data + IAM के साथ"
+     }
+    ]
+   },
+   "start": 288.93,
+   "end": 300.347,
+   "words": [
+    {
+     "t": "Student",
+     "s": 288.93,
+     "e": 289.398,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "छोटे",
+     "s": 289.423,
+     "e": 289.836,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 289.836,
+     "e": 290.248,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tests",
+     "s": 290.261,
+     "e": 290.686,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 290.686,
+     "e": 291.036,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Developer",
+     "s": 292.011,
+     "e": 292.673,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "इसे",
+     "s": 292.761,
+     "e": 293.036,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सस्ता",
+     "s": 293.036,
+     "e": 293.486,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 293.498,
+     "e": 293.911,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 293.986,
+     "e": 294.386,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "backend",
+     "s": 294.386,
+     "e": 294.898,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "बनाओ",
+     "s": 294.898,
+     "e": 295.386,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Business",
+     "s": 296.361,
+     "e": 296.811,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पहले",
+     "s": 296.811,
+     "e": 297.186,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "से",
+     "s": 297.186,
+     "e": 297.423,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AWS",
+     "s": 297.436,
+     "e": 298.373,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 298.373,
+     "e": 298.586,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "है",
+     "s": 298.586,
+     "e": 298.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तो",
+     "s": 298.861,
+     "e": 299.073,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "सबसे",
+     "s": 299.073,
+     "e": 299.536,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "आसान",
+     "s": 299.573,
+     "e": 300.086,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "1.1T total, 55B active",
+     "1M context",
+     "$1 in / $3 out",
+     "Weights free, license पढ़ो"
+    ]
+   },
+   "start": 300.347,
+   "end": 309.388,
+   "words": [
+    {
+     "t": "Recap",
+     "s": 300.347,
+     "e": 300.878,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "एक",
+     "s": 300.99,
+     "e": 301.215,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 301.215,
+     "e": 301.628,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 301.703,
+     "e": 301.915,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "trillion",
+     "s": 301.915,
+     "e": 302.365,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "parameters",
+     "s": 302.365,
+     "e": 303.203,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 303.44,
+     "e": 303.665,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 303.665,
+     "e": 304.128,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "context",
+     "s": 304.153,
+     "e": 304.715,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "एक",
+     "s": 304.978,
+     "e": 305.203,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 305.203,
+     "e": 305.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "तीन",
+     "s": 305.428,
+     "e": 305.765,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 305.79,
+     "e": 306.19,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 306.203,
+     "e": 306.665,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 306.878,
+     "e": 307.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weights",
+     "s": 307.053,
+     "e": 307.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 307.503,
+     "e": 307.778,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "पर",
+     "s": 307.978,
+     "e": 308.128,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "license",
+     "s": 308.128,
+     "e": 308.728,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "पढ़ो",
+     "s": 308.728,
+     "e": 309.128,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "start": 309.388,
+   "end": 320.167,
+   "words": [
+    {
+     "t": "आप",
+     "s": 309.388,
+     "e": 309.563,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ergo",
+     "s": 309.626,
+     "e": 310.001,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "को",
+     "s": 310.001,
+     "e": 310.176,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "किस",
+     "s": 310.176,
+     "e": 310.463,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 310.488,
+     "e": 310.788,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tool",
+     "s": 310.788,
+     "e": 311.038,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 311.076,
+     "e": 311.226,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "साथ",
+     "s": 311.226,
+     "e": 311.576,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 311.626,
+     "e": 311.926,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "करोगे",
+     "s": 311.926,
+     "e": 312.426,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Comment",
+     "s": 313.451,
+     "e": 313.838,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "करो",
+     "s": 313.851,
+     "e": 314.238,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "और",
+     "s": 314.413,
+     "e": 314.576,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 314.676,
+     "e": 315.013,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 315.038,
+     "e": 315.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hinglish",
+     "s": 315.413,
+     "e": 316.001,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "में",
+     "s": 316.001,
+     "e": 316.188,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "समझने",
+     "s": 316.188,
+     "e": 316.738,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "के",
+     "s": 316.738,
+     "e": 316.926,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "लिए",
+     "s": 316.963,
+     "e": 317.188,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Omilabs",
+     "s": 317.276,
+     "e": 317.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribe",
+     "s": 317.913,
+     "e": 318.563,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "करो",
+     "s": 318.576,
+     "e": 318.926,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  }
+ ]
+}
