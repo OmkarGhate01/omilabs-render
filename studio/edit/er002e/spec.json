@@ -1,0 +1,138 @@
+{
+ "id": "er002e",
+ "series": "AMAZON ERGO",
+ "title": "Amazon Ergo License: Free for Business?",
+ "search_kw": "Amazon Ergo",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#FF9900",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Free model, business use?",
+    "brand": "Amazon Ergo",
+    "pill": "LICENSE",
+    "stat": "$20M",
+    "sub": "rule"
+   },
+   "say": "Amazon Ergo is free to download. But can your business use it?",
+   "hl": [
+    "free",
+    "business"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Download",
+    "rows": [
+     [
+      "Where",
+      "Hugging Face"
+     ],
+     [
+      "Price",
+      "weights are free"
+     ]
+    ]
+   },
+   "say": "Yes. The weights are free to download on Hugging Face.",
+   "hl": [
+    "free",
+    "Hugging"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Commercial use",
+    "rows": [
+     [
+      "Allowed",
+      "under the license + AUP"
+     ]
+    ]
+   },
+   "say": "Commercial use is allowed, under the license and use policy.",
+   "hl": [
+    "allowed",
+    "license"
+   ],
+   "chip": "allowed"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "One rule",
+    "rows": [
+     [
+      "If",
+      "you sell Ergo as an API service"
+     ],
+     [
+      "And",
+      "revenue is over $20M / 12 months"
+     ]
+    ]
+   },
+   "say": "But if you sell Ergo as an API service, with revenue over twenty million dollars,",
+   "hl": [
+    "service",
+    "twenty"
+   ],
+   "chip": "service"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Selling without asking",
+    "good": "Separate agreement with Amazon"
+   },
+   "say": "you need a separate agreement with Amazon.",
+   "hl": [
+    "agreement",
+    "separate"
+   ],
+   "chip": "agreement"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Safety",
+    "rows": [
+     [
+      "Fine-tune",
+      "allowed"
+     ],
+     [
+      "Removing safety",
+      "not allowed"
+     ]
+    ]
+   },
+   "say": "Fine tuning is fine, removing safety is not. So, is it free? Read the rules.",
+   "hl": [
+    "safety",
+    "rules"
+   ],
+   "chip": "safety"
+  }
+ ]
+}

@@ -48,3 +48,7 @@
 - Short: the problem as on-screen text on frame 0, the answer starts by second 3, total 20–30 s, ends looping back to frame 0 (no outro). Target stayed-to-watch ≥60%.
 - Vary the visual format from Short to Short (screen walkthrough, big-number card, before/after audio, myth vs fact), never the same template twice in a row.
 - Long: give the answer in the first 30 s, 4–6 min, chapters in the description. Long CTR is 3.8% and average view duration 1:13: the title leads with the searched words, and the thumbnail has ≤4 words.
+
+## Language update (Omkar, 8 Dec 2026)
+- **Shorts: English only** — English narration (Edge TTS `en-US-AndrewNeural`, `lang: "en"`) with English word-timed subtitles burned in (the Shorts engine's live caption line). Card text in English too. See `specs_en.py`.
+- Long videos stay Hinglish until Omkar says otherwise.

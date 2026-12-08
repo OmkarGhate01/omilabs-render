@@ -1,0 +1,142 @@
+{
+ "id": "er001e",
+ "series": "AMAZON ERGO",
+ "title": "Amazon Ergo Price: $1 Input, $3 Output",
+ "search_kw": "Amazon Ergo",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#FF9900",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Coding AI bill too high?",
+    "brand": "Amazon Ergo",
+    "pill": "API PRICE",
+    "stat": "$3",
+    "sub": "per 1M output"
+   },
+   "say": "Is your coding AI bill too high? Look at Amazon Ergo.",
+   "hl": [
+    "bill",
+    "Ergo"
+   ],
+   "chip": "bill"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Bedrock, per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$1"
+     ],
+     [
+      "Output",
+      "$3"
+     ],
+     [
+      "Cached",
+      "$0.03"
+     ]
+    ]
+   },
+   "say": "One dollar input, three dollars output, three cents cached, per million tokens.",
+   "hl": [
+    "three",
+    "cached"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "~₹255",
+    "label": "Output, 1M tokens (approx, ₹85/$)"
+   },
+   "say": "In rupees, output is about two hundred fifty five.",
+   "hl": [
+    "rupees",
+    "output"
+   ],
+   "chip": "rupees"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "List price compare",
+    "rows": [
+     [
+      "Ergo output",
+      "$3"
+     ],
+     [
+      "GPT-6.2 Sol output",
+      "$10"
+     ]
+    ]
+   },
+   "say": "GPT six point two Sol charges ten dollars for output. Ergo charges three.",
+   "hl": [
+    "ten",
+    "three"
+   ],
+   "chip": "ten"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Ergo",
+    "rows": [
+     [
+      "Focus",
+      "coding + agents"
+     ],
+     [
+      "Context",
+      "1M tokens"
+     ]
+    ]
+   },
+   "say": "It is built for coding and agents, with a one million token context.",
+   "hl": [
+    "coding",
+    "million"
+   ],
+   "chip": "coding"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "AWS",
+      "aws.amazon.com/products/ergo"
+     ]
+    ]
+   },
+   "say": "So next time your coding AI bill is high, have you tested Ergo?",
+   "hl": [
+    "bill",
+    "Ergo"
+   ],
+   "chip": "bill"
+  }
+ ]
+}

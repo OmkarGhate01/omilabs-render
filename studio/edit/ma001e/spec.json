@@ -1,0 +1,152 @@
+{
+ "id": "ma001e",
+ "series": "CLAUDE AGENTS",
+ "title": "Claude Managed Agents on AWS: No Extra Fee",
+ "search_kw": "Claude Managed Agents",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "ELEVENLABS V4",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent data leaving AWS?",
+    "brand": "Claude Managed Agents",
+    "pill": "AWS",
+    "stat": "$0",
+    "sub": "extra fee"
+   },
+   "say": "Worried your company's AI agent will send data outside?",
+   "hl": [
+    "data",
+    "Worried"
+   ],
+   "chip": "data"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "New: 2 Dec 2026",
+    "rows": [
+     [
+      "Claude Managed Agents",
+      "on Amazon Bedrock"
+     ],
+     [
+      "Status",
+      "public preview"
+     ]
+    ]
+   },
+   "say": "Claude Managed Agents is now on Amazon Bedrock, in public preview.",
+   "hl": [
+    "Bedrock",
+    "preview"
+   ],
+   "chip": "Bedrock"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Where data stays",
+    "rows": [
+     [
+      "Prompts, memory, history",
+      "inside AWS"
+     ],
+     [
+      "Tools + code",
+      "in your own AWS account"
+     ]
+    ]
+   },
+   "say": "Prompts, memory and history stay in AWS. Tools run in your own account.",
+   "hl": [
+    "AWS",
+    "account"
+   ],
+   "chip": "AWS"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Control",
+    "rows": [
+     [
+      "Access",
+      "IAM policies"
+     ],
+     [
+      "Logs",
+      "CloudTrail"
+     ],
+     [
+      "Sandbox",
+      "1 container per session"
+     ]
+    ]
+   },
+   "say": "Access through IAM, logs in CloudTrail, one container per session.",
+   "hl": [
+    "IAM",
+    "container"
+   ],
+   "chip": "IAM"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Managed Agents",
+      "no extra charge"
+     ],
+     [
+      "You pay",
+      "Claude usage + AWS resources"
+     ]
+    ]
+   },
+   "say": "No extra charge for Managed Agents. You pay for the model and AWS.",
+   "hl": [
+    "extra",
+    "AWS"
+   ],
+   "chip": "extra"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "Anthropic",
+      "claude.com, 2 Dec 2026"
+     ]
+    ]
+   },
+   "say": "So, worried about data leaving? Now the agent runs in your AWS.",
+   "hl": [
+    "worried",
+    "AWS"
+   ],
+   "chip": "worried"
+  }
+ ]
+}
