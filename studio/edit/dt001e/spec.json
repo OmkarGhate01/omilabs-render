@@ -1,0 +1,121 @@
+{
+ "id": "dt001e",
+ "series": "CHATGPT DOTS",
+ "title": "ChatGPT Dots: The AI Agent That Never Stops",
+ "search_kw": "ChatGPT Dots",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Still doing every task yourself?",
+    "brand": "ChatGPT dots",
+    "pill": "NEW",
+    "stat": "24/7",
+    "sub": "always on"
+   },
+   "say": "Still doing every boring task yourself? ChatGPT dots work around the clock.",
+   "hl": [
+    "boring",
+    "dots"
+   ],
+   "chip": "boring"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Chat: answers when you ask",
+    "good": "Dot: keeps working on your goal"
+   },
+   "say": "A chat answers when you ask. A dot keeps working toward your goal.",
+   "hl": [
+    "chat",
+    "goal"
+   ],
+   "chip": "chat"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Each dot gets",
+    "rows": [
+     [
+      "Its own",
+      "cloud computer + browser"
+     ],
+     [
+      "Learns",
+      "from your feedback"
+     ]
+    ]
+   },
+   "say": "Each dot has its own cloud computer and browser, and learns from feedback.",
+   "hl": [
+    "computer",
+    "learns"
+   ],
+   "chip": "computer"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "10,000+",
+    "label": "Plugins it can connect"
+   },
+   "say": "It connects to over ten thousand plugins.",
+   "hl": [
+    "ten",
+    "plugins"
+   ],
+   "chip": "ten"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Find a better internet deal",
+     "Price-match after a drop",
+     "Morning brief"
+    ]
+   },
+   "say": "Find a better internet deal, ask for a price match, send a morning brief.",
+   "hl": [
+    "deal",
+    "brief"
+   ],
+   "chip": "deal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "OpenAI",
+      "Introducing dots, 2 Dec update"
+     ]
+    ]
+   },
+   "say": "So why are you still doing every boring task yourself?",
+   "hl": [
+    "boring",
+    "yourself"
+   ],
+   "chip": "boring"
+  }
+ ]
+}

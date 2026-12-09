@@ -1,0 +1,132 @@
+{
+ "id": "dt002e",
+ "series": "CHATGPT DOTS",
+ "title": "ChatGPT Dots Price: Do You Need Pro?",
+ "search_kw": "ChatGPT Dots",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Need Pro for dots?",
+    "brand": "ChatGPT dots",
+    "pill": "PRICE",
+    "stat": "Plus",
+    "sub": "now included"
+   },
+   "say": "Do you need ChatGPT Pro to get dots? Not anymore.",
+   "hl": [
+    "Pro",
+    "dots"
+   ],
+   "chip": "Pro"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Since 2 Dec 2026",
+    "rows": [
+     [
+      "Plus",
+      "worldwide"
+     ],
+     [
+      "Pro",
+      "yes"
+     ],
+     [
+      "Business",
+      "Standard + Premium"
+     ]
+    ]
+   },
+   "say": "Since December second, dots are on Plus worldwide, Pro, and Business.",
+   "hl": [
+    "Plus",
+    "Business"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "$0",
+    "label": "Extra fee listed for dots"
+   },
+   "say": "There is no separate price. Dots are included in the plan.",
+   "hl": [
+    "included",
+    "price"
+   ],
+   "chip": "included"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Talking to a dot uses your chat limit",
+    "good": "Dot chats don't count toward limits"
+   },
+   "say": "And chatting with your dot does not count toward your usage limits.",
+   "hl": [
+    "limits",
+    "not"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "But",
+    "rows": [
+     [
+      "Codex tasks it starts",
+      "count as usual"
+     ],
+     [
+      "Free / Go",
+      "not mentioned"
+     ]
+    ]
+   },
+   "say": "But Codex tasks it starts do count. Free and Go aren't mentioned.",
+   "hl": [
+    "Codex",
+    "Free"
+   ],
+   "chip": "Codex"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "OpenAI",
+      "openai.com, 2 Dec 2026"
+     ]
+    ]
+   },
+   "say": "So, do you still think you need Pro to get dots?",
+   "hl": [
+    "Pro",
+    "dots"
+   ],
+   "chip": "Pro"
+  }
+ ]
+}

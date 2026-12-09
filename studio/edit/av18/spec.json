@@ -1,0 +1,824 @@
+{
+ "id": "av18",
+ "format": "long",
+ "voice": "hi-IN-MadhurNeural",
+ "rate": "+0%",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "CHATGPT DOTS",
+ "search_kw": "ChatGPT Dots",
+ "title": "ChatGPT Dots Explained: AI Agent That Works 24/7",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Roz ke kaam khud kyon karo?",
+    "brand": "ChatGPT dots",
+    "pill": "NEW AGENT",
+    "stat": "24/7",
+    "sub": "always on"
+   },
+   "say": "रोज़ के bills, follow ups, research, सब खुद क्यों करो? ChatGPT का नया dot ये चौबीस घंटे करता है।",
+   "hl": [
+    "dot",
+    "चौबीस"
+   ],
+   "chip": "dot"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Chat: आप पूछो, तब जवाब",
+    "good": "Dot: खुद काम करता रहता है"
+   },
+   "say": "सीधा जवाब: dot एक always on agent है। Normal chat आपके पूछने पर चलता है, dot पीछे से काम करता रहता है।",
+   "hl": [
+    "always",
+    "पीछे"
+   ],
+   "chip": "always"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "2 Dec 2026",
+    "rows": [
+     [
+      "Dots अब",
+      "ChatGPT Plus पर भी"
+     ],
+     [
+      "Pehle",
+      "सिर्फ Pro + Business Premium"
+     ]
+    ]
+   },
+   "say": "दो December से dots ChatGPT Plus पर भी आ गए। पहले ये सिर्फ Pro और Business Premium में थे।",
+   "hl": [
+    "Plus",
+    "Pro"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Dot क्या है",
+     "क्या कर सकता है",
+     "Price",
+     "कैसे बनाएँ",
+     "Control और safety",
+     "Limits",
+     "Verdict"
+    ]
+   },
+   "say": "आज सात चीज़ें: dot क्या है, क्या कर सकता है, price, कैसे बनाएँ, control, limits, और verdict।",
+   "hl": [
+    "सात",
+    "verdict"
+   ],
+   "chip": "सात"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "Dot क्या है"
+   },
+   "say": "Chapter एक: dot असल में है क्या।",
+   "hl": [
+    "dot"
+   ],
+   "chip": "dot"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "एक dot",
+    "rows": [
+     [
+      "अपना",
+      "cloud computer + browser"
+     ],
+     [
+      "सीखता है",
+      "आपके feedback से"
+     ],
+     [
+      "काम",
+      "goals की तरफ, 24/7"
+     ]
+    ]
+   },
+   "say": "OpenAI के हिसाब से हर dot का अपना cloud computer और browser होता है, ये feedback से सीखता है, और goal पर लगातार काम करता है।",
+   "hl": [
+    "computer",
+    "feedback"
+   ],
+   "chip": "computer"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "हर बार नया prompt",
+    "good": "एक बार goal, dot याद रखता है"
+   },
+   "say": "फर्क ये है: chat में हर बार नया prompt देना पड़ता है। Dot को एक बार goal बताओ, वो आगे बढ़ता रहता है।",
+   "hl": [
+    "goal",
+    "आगे"
+   ],
+   "chip": "goal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Model",
+    "rows": [
+     [
+      "3 Nov 2026 update",
+      "GPT-6.1 Terra भी dots में"
+     ]
+    ]
+   },
+   "say": "तीन November के update में GPT छह point एक Terra भी उन models में जुड़ा जो dots चलाते हैं।",
+   "hl": [
+    "Terra",
+    "models"
+   ],
+   "chip": "Terra"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "ChatGPT",
+     "Slack",
+     "Teams",
+     "Voice call"
+    ]
+   },
+   "say": "Dot से आप ChatGPT में, Slack में, Teams में बात कर सकते हो, और voice call भी।",
+   "hl": [
+    "Slack",
+    "voice"
+   ],
+   "chip": "Slack"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "क्या कर सकता है"
+   },
+   "say": "Chapter दो: dot असल में क्या काम कर सकता है।",
+   "hl": [
+    "काम"
+   ],
+   "chip": "काम"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "10,000+",
+    "label": "Plugins in the dots directory"
+   },
+   "say": "Plugins से dot दस हज़ार से ज़्यादा apps से जुड़ सकता है, जैसे HubSpot, Figma, Atlassian।",
+   "hl": [
+    "हज़ार",
+    "apps"
+   ],
+   "chip": "हज़ार"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Internet bill बढ़ा? Better deal ढूँढो",
+     "TV सस्ता हुआ? Price-match / refund",
+     "Flat ढूँढना",
+     "हर सुबह का brief"
+    ]
+   },
+   "say": "OpenAI के examples: internet bill बढ़ा तो better deal, TV का price गिरा तो refund या price match, flat ढूँढना, और सुबह का brief।",
+   "hl": [
+    "bill",
+    "brief"
+   ],
+   "chip": "bill"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "रात भर lead research",
+     "Follow-up track + draft",
+     "Website + launch video"
+    ]
+   },
+   "say": "Creators और freelancers के लिए: रात भर lead research, follow ups track करके draft करना, website और launch video बनाना।",
+   "hl": [
+    "lead",
+    "follow"
+   ],
+   "chip": "lead"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Business examples",
+    "rows": [
+     [
+      "Engineers",
+      "bugs triage + Linear update"
+     ],
+     [
+      "Finance",
+      "budget गड़बड़ी flag"
+     ],
+     [
+      "Leaders",
+      "meeting prep"
+     ]
+    ]
+   },
+   "say": "Business में: engineers bugs triage करके Linear update करवाते हैं, finance team budget की गड़बड़ी पकड़ती है।",
+   "hl": [
+    "Linear",
+    "budget"
+   ],
+   "chip": "Linear"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Dot सब कुछ बिना पूछे कर देगा",
+    "good": "बड़े काम पर आपकी approval"
+   },
+   "say": "पर ध्यान दो: refund या purchase जैसे काम पर OpenAI approval माँगने की बात करता है। Dot सब कुछ बिना पूछे नहीं करता।",
+   "hl": [
+    "approval",
+    "पूछे"
+   ],
+   "chip": "approval"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Price"
+   },
+   "say": "Chapter तीन: price, सबसे ज़रूरी सवाल।",
+   "hl": [
+    "price"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Dots किस plan में (OpenAI, 2 Dec)",
+    "cols": [
+     "Dots",
+     "Note"
+    ],
+    "rows": [
+     {
+      "k": "Plus",
+      "v": [
+       "हाँ",
+       "worldwide"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Pro",
+      "v": [
+       "हाँ",
+       "+ text"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Business",
+      "v": [
+       "हाँ",
+       "Standard + Premium"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Enterprise",
+      "v": [
+       "default on",
+       "बिल 14 Jan से"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "Dots अब Plus, Pro, Business Standard और Business Premium पर हैं, और Enterprise पर default on।",
+   "hl": [
+    "Plus",
+    "Enterprise"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Extra पैसा?",
+    "rows": [
+     [
+      "Plus / Pro / Business",
+      "plan में included"
+     ],
+     [
+      "Usage",
+      "अभी temporarily extended"
+     ]
+    ]
+   },
+   "say": "अलग से कोई price नहीं लिखा। Dots इन plans में included हैं, और अभी usage temporarily बढ़ाया गया है।",
+   "hl": [
+    "included",
+    "temporarily"
+   ],
+   "chip": "included"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Enterprise",
+    "rows": [
+     [
+      "13 Jan 2027 तक",
+      "कोई extra charge नहीं"
+     ],
+     [
+      "14 Jan 2027 से",
+      "billing शुरू"
+     ]
+    ]
+   },
+   "say": "Enterprise के लिए तेरह January दो हज़ार सत्ताईस तक free, और चौदह January से billing शुरू।",
+   "hl": [
+    "तेरह",
+    "billing"
+   ],
+   "chip": "तेरह"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Dot से बात = chat limit खत्म",
+    "good": "Dot से बात limit में नहीं गिनी जाती"
+   },
+   "say": "अच्छी बात: dot से बातचीत ChatGPT की usage limit में नहीं गिनी जाती।",
+   "hl": [
+    "limit",
+    "नहीं"
+   ],
+   "chip": "limit"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "पर ये गिना जाता है",
+    "rows": [
+     [
+      "Dot ने शुरू किया Codex task",
+      "usage में गिना"
+     ],
+     [
+      "ChatGPT Work task",
+      "usage में गिना"
+     ]
+    ]
+   },
+   "say": "पर dot अगर Codex या ChatGPT Work में task शुरू करे, तो वो normal usage में गिना जाता है।",
+   "hl": [
+    "Codex",
+    "गिना"
+   ],
+   "chip": "Codex"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Free / Go plan?",
+    "rows": [
+     [
+      "OpenAI page",
+      "कोई ज़िक्र नहीं"
+     ],
+     [
+      "मतलब",
+      "अभी paid plans पर"
+     ]
+    ]
+   },
+   "say": "Free और Go plan का OpenAI के page पर कोई ज़िक्र नहीं। तो अभी ये paid plans की चीज़ है।",
+   "hl": [
+    "Free",
+    "paid"
+   ],
+   "chip": "Free"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "कैसे बनाएँ"
+   },
+   "say": "Chapter चार: अपना पहला dot कैसे बनाएँ।",
+   "hl": [
+    "बनाएँ"
+   ],
+   "chip": "बनाएँ"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Desktop app / browser",
+     "Dot बनाओ",
+     "Apps connect",
+     "Dot intro देगा",
+     "Mobile से message"
+    ]
+   },
+   "say": "Steps: ChatGPT desktop app या desktop browser में dot बनाओ, apps connect करो, dot अपना intro देगा, फिर mobile से message करो।",
+   "hl": [
+    "desktop",
+    "mobile"
+   ],
+   "chip": "desktop"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Phone से पहला dot",
+    "good": "पहला setup desktop पर"
+   },
+   "say": "ध्यान रहे, पहला setup desktop पर होता है। Mobile app setup के बाद message करने के लिए है।",
+   "hl": [
+    "desktop",
+    "Mobile"
+   ],
+   "chip": "desktop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "पहला goal ऐसा दो",
+    "rows": [
+     [
+      "छोटा",
+      "एक काम, साफ result"
+     ],
+     [
+      "Example",
+      "हर सुबह 8 बजे मेरा brief"
+     ]
+    ]
+   },
+   "say": "मेरी सलाह: पहला goal छोटा और साफ दो, जैसे हर सुबह आठ बजे मेरा brief भेजो।",
+   "hl": [
+    "छोटा",
+    "brief"
+   ],
+   "chip": "छोटा"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Plugins कम रखो",
+    "rows": [
+     [
+      "शुरू में",
+      "सिर्फ ज़रूरी apps"
+     ],
+     [
+      "बाद में",
+      "ज़रूरत पर जोड़ो"
+     ]
+    ]
+   },
+   "say": "और शुरू में सिर्फ ज़रूरी apps connect करो। Plugins बाद में जोड़ सकते हो, और हटा भी सकते हो।",
+   "hl": [
+    "ज़रूरी",
+    "हटा"
+   ],
+   "chip": "ज़रूरी"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Control और safety"
+   },
+   "say": "Chapter पाँच: control, जो सबसे ज़रूरी है।",
+   "hl": [
+    "control"
+   ],
+   "chip": "control"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Custom Rules",
+    "cols": [
+     "Action"
+    ],
+    "rows": [
+     {
+      "k": "Allow",
+      "v": [
+       "dot खुद कर ले"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Require approval",
+      "v": [
+       "पहले आपसे पूछे"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Block",
+      "v": [
+       "कभी न करे"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "Custom Rules से हर action को allow, approval required, या block कर सकते हो।",
+   "hl": [
+    "Rules",
+    "block"
+   ],
+   "chip": "Rules"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Activity View",
+    "rows": [
+     [
+      "दिखाता है",
+      "dot ने पीछे क्या किया"
+     ]
+    ]
+   },
+   "say": "Activity View में दिखता है कि dot ने background में क्या क्या किया।",
+   "hl": [
+    "Activity",
+    "background"
+   ],
+   "chip": "Activity"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "हमेशा आपके हाथ में",
+    "rows": [
+     [
+      "Password बदलना",
+      "सिर्फ आप"
+     ],
+     [
+      "Email भेजना",
+      "approve करने का option"
+     ]
+    ]
+   },
+   "say": "Password बदलने जैसे sensitive काम हमेशा आपके पास रहते हैं, और email भेजने से पहले approve करने का option है।",
+   "hl": [
+    "Password",
+    "approve"
+   ],
+   "chip": "Password"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Dot का काम = पक्का सही",
+    "good": "ज़रूरी काम खुद review करो"
+   },
+   "say": "OpenAI खुद कहता है dots गलती कर सकते हैं, तो ज़रूरी काम हमेशा review करो।",
+   "hl": [
+    "गलती",
+    "review"
+   ],
+   "chip": "गलती"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Limits"
+   },
+   "say": "Chapter छह: limits, जो जानना ज़रूरी है।",
+   "hl": [
+    "limits"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Wallet से खरीदारी",
+    "rows": [
+     [
+      "कहाँ",
+      "सिर्फ U.S."
+     ],
+     [
+      "कौन",
+      "Plus + Pro"
+     ],
+     [
+      "हर purchase",
+      "approval ज़रूरी"
+     ]
+    ]
+   },
+   "say": "ChatGPT Wallet से checkout अभी सिर्फ U.S. में Plus और Pro users के लिए है, और हर purchase पर approval।",
+   "hl": [
+    "Wallet",
+    "U.S."
+   ],
+   "chip": "Wallet"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Text से बात",
+    "rows": [
+     [
+      "iMessage / RCS",
+      "eligible Pro users"
+     ]
+    ]
+   },
+   "say": "Dot को text message से बात करना सिर्फ eligible Pro users के लिए है।",
+   "hl": [
+    "text",
+    "Pro"
+   ],
+   "chip": "text"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "कितने dots: page पर नहीं",
+     "रोज़ की limit: नहीं लिखी",
+     "Hindi support: नहीं लिखा",
+     "Free / Go: ज़िक्र नहीं"
+    ]
+   },
+   "say": "और ये बातें page पर नहीं लिखीं: कितने dots बना सकते हो, रोज़ की limit, और Hindi support। Try करके देखो।",
+   "hl": [
+    "नहीं",
+    "Hindi"
+   ],
+   "chip": "नहीं"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Verdict"
+   },
+   "say": "आखिरी chapter: किसके लिए क्या।",
+   "hl": [
+    "verdict"
+   ],
+   "chip": "verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Plus हो तो daily brief + study reminders"
+     },
+     {
+      "who": "Creator",
+      "when": "रात भर research + follow-ups"
+     },
+     {
+      "who": "Business",
+      "when": "Enterprise पर 13 Jan तक free trial जैसा"
+     }
+    ]
+   },
+   "say": "Student के पास Plus है तो daily brief से शुरू करो। Creator research और follow ups दो। Business Enterprise पर तेरह January तक बिना extra charge test करो।",
+   "hl": [
+    "Student",
+    "Business"
+   ],
+   "chip": "Student"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Always-on agent, अपना cloud computer",
+     "Plus, Pro, Business में included",
+     "Custom Rules से control",
+     "ज़रूरी काम review करो"
+    ]
+   },
+   "say": "Recap: dot एक always on agent है, Plus, Pro और Business में included, Custom Rules से control, और ज़रूरी काम review करो।",
+   "hl": [
+    "Recap",
+    "review"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment करो",
+    "follow": "Omilabs"
+   },
+   "say": "आप अपने dot को पहला कौन सा काम दोगे? Comment करो, और AI tools Hinglish में समझने के लिए Omilabs subscribe करो।",
+   "hl": [
+    "Comment",
+    "subscribe"
+   ],
+   "chip": "Comment"
+  }
+ ],
+ "thumb": {
+  "a": "ChatGPT dots",
+  "b": "",
+  "top": "OPENAI NEW",
+  "hook": "WORKS WHILE YOU SLEEP",
+  "accent": "#10A37F",
+  "colorA": "#111111"
+ }
+}

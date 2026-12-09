@@ -1,0 +1,124 @@
+{
+ "id": "dt003e",
+ "series": "CHATGPT DOTS",
+ "title": "Stop ChatGPT Dots Acting Without Asking",
+ "search_kw": "ChatGPT Dots",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI agent acting without asking?",
+    "brand": "ChatGPT dots",
+    "pill": "FIX",
+    "stat": "3",
+    "sub": "rule types"
+   },
+   "say": "Scared your ChatGPT dot will act without asking? Fix it in rules.",
+   "hl": [
+    "Scared",
+    "rules"
+   ],
+   "chip": "Scared"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Your dot",
+     "Custom Rules",
+     "Pick an action"
+    ]
+   },
+   "say": "Open your dot's Custom Rules and pick an action.",
+   "hl": [
+    "Custom",
+    "action"
+   ],
+   "chip": "Custom"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Allow",
+     "Require approval",
+     "Block"
+    ]
+   },
+   "say": "Set it to allow, require approval, or block.",
+   "hl": [
+    "approval",
+    "block"
+   ],
+   "chip": "approval"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Always yours",
+    "rows": [
+     [
+      "Changing passwords",
+      "stays with you"
+     ],
+     [
+      "Emails",
+      "approve before send"
+     ]
+    ]
+   },
+   "say": "Password changes always stay with you. Approve emails before they go.",
+   "hl": [
+    "Password",
+    "Approve"
+   ],
+   "chip": "Password"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Activity View",
+    "rows": [
+     [
+      "Shows",
+      "what it did in the background"
+     ]
+    ]
+   },
+   "say": "Activity View shows everything it did in the background.",
+   "hl": [
+    "Activity",
+    "background"
+   ],
+   "chip": "Activity"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Trust every result",
+    "good": "Review important work"
+   },
+   "say": "Dots can make mistakes. So is yours set to ask first?",
+   "hl": [
+    "mistakes",
+    "ask"
+   ],
+   "chip": "mistakes"
+  }
+ ]
+}
