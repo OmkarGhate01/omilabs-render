@@ -1,0 +1,825 @@
+{
+ "id": "av18e",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "CHATGPT DOTS",
+ "search_kw": "ChatGPT Dots",
+ "lang": "en",
+ "title": "ChatGPT Dots: Always-On AI Agent Explained",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Still doing every task yourself?",
+    "brand": "ChatGPT dots",
+    "pill": "NEW AGENT",
+    "stat": "24/7",
+    "sub": "always on"
+   },
+   "say": "Bills, follow-ups, research. Why are you still doing all of it yourself? ChatGPT's new dots work around the clock.",
+   "hl": [
+    "dots",
+    "clock"
+   ],
+   "chip": "dots"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Chat: answers only when you ask",
+    "good": "Dot: keeps working in the background"
+   },
+   "say": "Here is the short answer. A dot is an always-on agent. A normal chat waits for you. A dot keeps working in the background.",
+   "hl": [
+    "always-on",
+    "background"
+   ],
+   "chip": "always-on"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "2 Dec 2026",
+    "rows": [
+     [
+      "Dots now on",
+      "ChatGPT Plus too"
+     ],
+     [
+      "Before",
+      "Pro + Business Premium only"
+     ]
+    ]
+   },
+   "say": "Since December second, dots are on ChatGPT Plus. Before that, they were only on Pro and Business Premium.",
+   "hl": [
+    "Plus",
+    "Pro"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What a dot is",
+     "What it can do",
+     "Price",
+     "How to set one up",
+     "Control and safety",
+     "Limits",
+     "Verdict"
+    ]
+   },
+   "say": "Today, seven things: what a dot is, what it can do, the price, setup, control, limits, and my verdict.",
+   "hl": [
+    "seven",
+    "verdict"
+   ],
+   "chip": "seven"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What a dot is"
+   },
+   "say": "Chapter one. What exactly is a dot?",
+   "hl": [
+    "dot"
+   ],
+   "chip": "dot"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Each dot has",
+    "rows": [
+     [
+      "Its own",
+      "cloud computer + browser"
+     ],
+     [
+      "Learns",
+      "from your feedback"
+     ],
+     [
+      "Works",
+      "toward goals, 24/7"
+     ]
+    ]
+   },
+   "say": "According to OpenAI, every dot has its own cloud computer and browser. It learns from your feedback and works toward your goals around the clock.",
+   "hl": [
+    "computer",
+    "feedback"
+   ],
+   "chip": "computer"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "A new prompt every time",
+    "good": "Set a goal once, the dot keeps going"
+   },
+   "say": "The difference is simple. In a chat, you write a new prompt every time. With a dot, you set a goal once, and it keeps going.",
+   "hl": [
+    "goal",
+    "going"
+   ],
+   "chip": "goal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Models",
+    "rows": [
+     [
+      "3 Nov 2026 update",
+      "GPT-6.1 Terra added"
+     ]
+    ]
+   },
+   "say": "In the November third update, GPT six point one Terra was added to the models that power dots.",
+   "hl": [
+    "Terra",
+    "models"
+   ],
+   "chip": "Terra"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "ChatGPT",
+     "Slack",
+     "Teams",
+     "Voice call"
+    ]
+   },
+   "say": "You can talk to your dot in ChatGPT, in Slack, in Teams, and even on a voice call.",
+   "hl": [
+    "Slack",
+    "voice"
+   ],
+   "chip": "Slack"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "What it can do"
+   },
+   "say": "Chapter two. What can a dot actually do?",
+   "hl": [
+    "do"
+   ],
+   "chip": "do"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "10,000+",
+    "label": "Plugins in the dots directory"
+   },
+   "say": "Through plugins, a dot can connect to more than ten thousand apps, like HubSpot, Figma and Atlassian.",
+   "hl": [
+    "thousand",
+    "apps"
+   ],
+   "chip": "thousand"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Internet bill went up? Find a better deal",
+     "TV price dropped? Price-match or refund",
+     "Apartment hunting",
+     "A weekday morning brief"
+    ]
+   },
+   "say": "OpenAI's own examples: a better internet deal when your bill goes up, a refund or price match when a TV gets cheaper, apartment hunting, and a morning brief.",
+   "hl": [
+    "deal",
+    "brief"
+   ],
+   "chip": "deal"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Overnight lead research",
+     "Track and draft follow-ups",
+     "Build a website + launch video"
+    ]
+   },
+   "say": "For creators and freelancers: lead research overnight, tracking and drafting follow-ups, and building a website with a launch video.",
+   "hl": [
+    "research",
+    "follow-ups"
+   ],
+   "chip": "research"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Business examples",
+    "rows": [
+     [
+      "Engineers",
+      "triage bugs + update Linear"
+     ],
+     [
+      "Finance",
+      "flag budget discrepancies"
+     ],
+     [
+      "Leaders",
+      "meeting prep"
+     ]
+    ]
+   },
+   "say": "In business, engineers triage bugs and update Linear, and finance teams flag budget discrepancies at month end.",
+   "hl": [
+    "Linear",
+    "budget"
+   ],
+   "chip": "Linear"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "The dot does everything without asking",
+    "good": "Big actions wait for your approval"
+   },
+   "say": "But note this. For things like refunds or purchases, OpenAI describes asking for your approval first. A dot does not just do everything silently.",
+   "hl": [
+    "approval",
+    "silently"
+   ],
+   "chip": "approval"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Price"
+   },
+   "say": "Chapter three. The price, the question everyone asks.",
+   "hl": [
+    "price"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Which plans get dots (OpenAI, 2 Dec)",
+    "cols": [
+     "Dots",
+     "Note"
+    ],
+    "rows": [
+     {
+      "k": "Plus",
+      "v": [
+       "Yes",
+       "worldwide"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Pro",
+      "v": [
+       "Yes",
+       "+ text"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Business",
+      "v": [
+       "Yes",
+       "Standard + Premium"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Enterprise",
+      "v": [
+       "On by default",
+       "billed from 14 Jan"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "Dots are now on Plus, Pro, Business Standard and Business Premium, and turned on by default for Enterprise.",
+   "hl": [
+    "Plus",
+    "Enterprise"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Extra cost?",
+    "rows": [
+     [
+      "Plus / Pro / Business",
+      "included in the plan"
+     ],
+     [
+      "Usage",
+      "temporarily extended"
+     ]
+    ]
+   },
+   "say": "There is no separate price listed. Dots are included in these plans, and usage is temporarily extended right now.",
+   "hl": [
+    "included",
+    "extended"
+   ],
+   "chip": "included"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Enterprise",
+    "rows": [
+     [
+      "Until 13 Jan 2027",
+      "no additional charge"
+     ],
+     [
+      "From 14 Jan 2027",
+      "billing starts"
+     ]
+    ]
+   },
+   "say": "Enterprise customers pay nothing extra until January thirteenth, twenty twenty-seven. Billing starts on January fourteenth.",
+   "hl": [
+    "thirteenth",
+    "Billing"
+   ],
+   "chip": "thirteenth"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Talking to a dot uses up your chat limit",
+    "good": "Dot conversations don't count"
+   },
+   "say": "Good news: conversations with your dot do not count toward your ChatGPT usage limits.",
+   "hl": [
+    "limits",
+    "not"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "But these do count",
+    "rows": [
+     [
+      "Codex tasks it starts",
+      "normal usage"
+     ],
+     [
+      "ChatGPT Work tasks",
+      "normal usage"
+     ]
+    ]
+   },
+   "say": "But if the dot starts a task in Codex or ChatGPT Work, that counts as normal usage.",
+   "hl": [
+    "Codex",
+    "counts"
+   ],
+   "chip": "Codex"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Free or Go plan?",
+    "rows": [
+     [
+      "OpenAI's pages",
+      "not mentioned"
+     ],
+     [
+      "So for now",
+      "paid plans"
+     ]
+    ]
+   },
+   "say": "The Free and Go plans are not mentioned on OpenAI's pages. So for now, this is a paid-plan feature.",
+   "hl": [
+    "Free",
+    "paid"
+   ],
+   "chip": "Free"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Set one up"
+   },
+   "say": "Chapter four. How to set up your first dot.",
+   "hl": [
+    "set"
+   ],
+   "chip": "set"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Desktop app / browser",
+     "Create the dot",
+     "Connect apps",
+     "It introduces itself",
+     "Message from mobile"
+    ]
+   },
+   "say": "The steps: create your dot in the ChatGPT desktop app or a desktop browser, connect your apps, let it introduce itself, then message it from your phone.",
+   "hl": [
+    "desktop",
+    "phone"
+   ],
+   "chip": "desktop"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "First setup on your phone",
+    "good": "First setup on desktop"
+   },
+   "say": "Remember, the first setup happens on desktop. The mobile app is for messaging after that.",
+   "hl": [
+    "desktop",
+    "mobile"
+   ],
+   "chip": "desktop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Give it a small first goal",
+    "rows": [
+     [
+      "Small",
+      "one task, clear result"
+     ],
+     [
+      "Example",
+      "my brief every day at 8 AM"
+     ]
+    ]
+   },
+   "say": "My advice: make the first goal small and clear, like send me a brief every morning at eight.",
+   "hl": [
+    "small",
+    "brief"
+   ],
+   "chip": "small"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Keep plugins minimal",
+    "rows": [
+     [
+      "At first",
+      "only the apps you need"
+     ],
+     [
+      "Later",
+      "add more when needed"
+     ]
+    ]
+   },
+   "say": "And connect only the apps you need at first. You can add plugins later, and uninstall them too.",
+   "hl": [
+    "need",
+    "uninstall"
+   ],
+   "chip": "need"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Control and safety"
+   },
+   "say": "Chapter five. Control, the most important part.",
+   "hl": [
+    "Control"
+   ],
+   "chip": "Control"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Custom Rules",
+    "cols": [
+     "Action"
+    ],
+    "rows": [
+     {
+      "k": "Allow",
+      "v": [
+       "the dot just does it"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Require approval",
+      "v": [
+       "it asks you first"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Block",
+      "v": [
+       "it never does it"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "With Custom Rules, you can set each action to allow, require approval, or block.",
+   "hl": [
+    "Rules",
+    "block"
+   ],
+   "chip": "Rules"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Activity View",
+    "rows": [
+     [
+      "Shows",
+      "what the dot did in the background"
+     ]
+    ]
+   },
+   "say": "Activity View shows you everything the dot did in the background.",
+   "hl": [
+    "Activity",
+    "background"
+   ],
+   "chip": "Activity"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Always in your hands",
+    "rows": [
+     [
+      "Changing a password",
+      "only you"
+     ],
+     [
+      "Sending an email",
+      "option to approve first"
+     ]
+    ]
+   },
+   "say": "Sensitive tasks like changing a password always stay with you, and you can approve an email before it is sent.",
+   "hl": [
+    "password",
+    "approve"
+   ],
+   "chip": "password"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "The dot's work is always right",
+    "good": "Review important work yourself"
+   },
+   "say": "OpenAI itself says dots can still make mistakes. So always review important work.",
+   "hl": [
+    "mistakes",
+    "review"
+   ],
+   "chip": "mistakes"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Limits"
+   },
+   "say": "Chapter six. The limits you should know.",
+   "hl": [
+    "limits"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Buying with Wallet",
+    "rows": [
+     [
+      "Where",
+      "U.S. only"
+     ],
+     [
+      "Who",
+      "Plus + Pro"
+     ],
+     [
+      "Every purchase",
+      "needs approval"
+     ]
+    ]
+   },
+   "say": "Checkout with ChatGPT Wallet is only for Plus and Pro users in the U.S., and every purchase needs your approval.",
+   "hl": [
+    "Wallet",
+    "U.S."
+   ],
+   "chip": "Wallet"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Texting your dot",
+    "rows": [
+     [
+      "iMessage / RCS",
+      "eligible Pro users"
+     ]
+    ]
+   },
+   "say": "Texting your dot by message is only for eligible Pro users.",
+   "hl": [
+    "Texting",
+    "Pro"
+   ],
+   "chip": "Texting"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "How many dots: not stated",
+     "Daily limit: not stated",
+     "Language list: not stated",
+     "Free / Go: not mentioned"
+    ]
+   },
+   "say": "And these are not stated on the pages: how many dots you can make, the daily limit, and which languages are supported. Test it yourself.",
+   "hl": [
+    "not",
+    "Test"
+   ],
+   "chip": "not"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Verdict"
+   },
+   "say": "Last chapter. Who should use it, and how.",
+   "hl": [
+    "Verdict"
+   ],
+   "chip": "Verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "On Plus: daily brief + study reminders"
+     },
+     {
+      "who": "Creator",
+      "when": "Overnight research + follow-ups"
+     },
+     {
+      "who": "Business",
+      "when": "Enterprise: no extra charge until 13 Jan"
+     }
+    ]
+   },
+   "say": "Students on Plus, start with a daily brief. Creators, hand it research and follow-ups. Businesses on Enterprise, test it before billing starts on January fourteenth.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Always-on agent with its own cloud computer",
+     "Included in Plus, Pro and Business",
+     "Controlled with Custom Rules",
+     "Review important work"
+    ]
+   },
+   "say": "Recap: a dot is an always-on agent, included in Plus, Pro and Business, controlled with Custom Rules. And review anything important.",
+   "hl": [
+    "Recap",
+    "review"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "What is the first job you would give your dot? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "ChatGPT dots",
+  "b": "",
+  "top": "OPENAI NEW",
+  "hook": "WORKS WHILE YOU SLEEP",
+  "accent": "#10A37F",
+  "colorA": "#111111"
+ }
+}

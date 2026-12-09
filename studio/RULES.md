@@ -52,3 +52,8 @@
 ## Language update (Omkar, 8 Dec 2026)
 - **Shorts: English only** — English narration (Edge TTS `en-US-AndrewNeural`, `lang: "en"`) with English word-timed subtitles burned in (the Shorts engine's live caption line). Card text in English too. See `specs_en.py`.
 - Long videos stay Hinglish until Omkar says otherwise.
+
+## English only (Omkar, 9 Dec 2026) — overrides the Hinglish rules above
+- **Every new video is English only: Shorts AND long videos.** English narration (Edge TTS `en-US-AndrewNeural`, `lang: "en"`), English on-screen text, English titles, descriptions and thumbnails.
+- **No Hindi text anywhere:** no Devanagari script and no Hinglish/Roman-Hindi lines in narration, cards, chapters or captions.
+- Example: `specs_dt.py` (av18e long + dt001e–dt003e Shorts).
