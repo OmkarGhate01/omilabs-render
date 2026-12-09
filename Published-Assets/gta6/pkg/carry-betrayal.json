@@ -1,0 +1,51 @@
+{
+ "id": "carry-betrayal",
+ "url": "https://www.youtube.com/watch?v=_IYT-hvYfZ0",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-betrayal-c01.mp4",
+   "start": 1895,
+   "len": 50,
+   "score": 9,
+   "title": "GTA 6 Robbery Clean Getaway: CarryMinati Pulls It Off 🤑 #shorts",
+   "pri": 5,
+   "hook": "Nobody noticed... CLEAN GETAWAY 🤑",
+   "thumb": "CLEAN GETAWAY"
+  },
+  {
+   "file": "gta-carry-betrayal-c02.mp4",
+   "start": 1285,
+   "len": 60,
+   "score": 9,
+   "title": "GTA 6 Robbery Goes Wrong: Lucia's Crew Gets Spotted 🚁 CarryMinati #shorts",
+   "pri": 5,
+   "hook": "This is NOT the robbery he planned 🚁",
+   "thumb": "ROBBERY GONE WRONG"
+  },
+  {
+   "file": "gta-carry-betrayal-c03.mp4",
+   "start": 4425,
+   "len": 60,
+   "score": 9,
+   "title": "GTA 6 Store Robbery Gets Messy... Then a Clean Getaway 😳 CarryMinati #shorts",
+   "pri": 5,
+   "hook": "The robbery got messy 😳",
+   "thumb": "MESSY ROBBERY"
+  },
+  {
+   "file": "gta-carry-betrayal-c04.mp4",
+   "start": 2945,
+   "len": 60,
+   "score": 8,
+   "title": "GTA 6 Relationship Glitch: CarryMinati Maxes the Love Meter 💘 #shorts",
+   "pri": 5,
+   "hook": "The love meter glitch actually works 💘",
+   "thumb": "LOVE METER GLITCH"
+  }
+ ]
+}
