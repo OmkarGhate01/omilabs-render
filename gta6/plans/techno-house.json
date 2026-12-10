@@ -1,7 +1,47 @@
-{"id": "techno-house", "url": "https://www.youtube.com/watch?v=OpZYAej0GEM", "streamer": "Techno Gamerz", "channel": "https://www.youtube.com/@TechnoGamerzOfficial", "game": "GTA 6", "tpl": 2, "lang": "hi",
+{
+ "id": "techno-house",
+ "url": "https://www.youtube.com/watch?v=OpZYAej0GEM",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
  "clips": [
-  {"start": 451, "len": 60, "score": 9, "pri": 5, "title": "GTA 6 Train Robbery: Techno Gamerz Holds Up a Whole Train 🚆 #shorts", "hook": "He robbed a moving train... and got seen 🚆", "thumb": "TRAIN ROBBERY"},
-  {"start": 1206, "len": 60, "score": 9, "pri": 5, "title": "GTA 6 Gang Hideout Heist: Shootout With Lucia 🔫 Techno Gamerz #shorts", "hook": "Robbing a drug gang's hideout 🔫", "thumb": "GANG HIDEOUT HEIST"},
-  {"start": 1650, "len": 60, "score": 9, "pri": 5, "title": "GTA 6 Police Escape: Ditching the Mask So Cops Can't Tell 😎 Techno Gamerz #shorts", "hook": "Drop the mask... police won't know 😎", "thumb": "COPS FOOLED"},
-  {"start": 2414, "len": 60, "score": 8, "pri": 5, "title": "GTA 6 Ambush at the Old Motel: Gang Comes for the Hard Drive 😳 Techno Gamerz #shorts", "hook": "They came back for the hard drive 😳", "thumb": "AMBUSHED"}
- ]}
+  {
+   "start": 451,
+   "len": 60,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Train Robbery: Techno Gamerz Holds Up a Whole Train 🚆 #shorts",
+   "hook": "He robbed a moving train... and got seen 🚆",
+   "thumb": "TRAIN ROBBERY"
+  },
+  {
+   "start": 1206,
+   "len": 60,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Gang Hideout Heist: Shootout With Lucia 🔫 Techno Gamerz #shorts",
+   "hook": "Robbing a drug gang's hideout 🔫",
+   "thumb": "GANG HIDEOUT HEIST"
+  },
+  {
+   "start": 1650,
+   "len": 60,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Heist Getaway: Escaping by Boat With 2 Bags of Cash 💰 Techno Gamerz #shorts",
+   "hook": "Cops at the front... they left by the beach 💰",
+   "thumb": "BOAT GETAWAY"
+  },
+  {
+   "start": 2414,
+   "len": 60,
+   "score": 8,
+   "pri": 5,
+   "title": "GTA 6 Ambush at the Old Motel: Gang Comes for the Hard Drive 😳 Techno Gamerz #shorts",
+   "hook": "They came back for the hard drive 😳",
+   "thumb": "AMBUSHED"
+  }
+ ]
+}
