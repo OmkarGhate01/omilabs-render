@@ -1,0 +1,47 @@
+{
+ "id": "myth-hospital",
+ "url": "https://www.youtube.com/watch?v=5IzJZJafIR8",
+ "streamer": "Mythpat",
+ "channel": "https://www.youtube.com/@Mythpat",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 1431,
+   "len": 60,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Hospital Rescue: Breaking Jason Out Before the Cops Arrive 🏥 Mythpat #shorts",
+   "hook": "Jason is in the hospital... and the police are on the way 🏥",
+   "thumb": "RESCUE JASON"
+  },
+  {
+   "start": 847,
+   "len": 55,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Lucia Protects Jason: Shootout at the Hideout 🔫 Mythpat #shorts",
+   "hook": "Jason is down... Lucia has to hold them off alone 🔫",
+   "thumb": "PROTECT JASON"
+  },
+  {
+   "start": 1583,
+   "len": 50,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Hospital Escape: Lucia Knocks Out a Guard With a Bag 😂 Mythpat #shorts",
+   "hook": "No gun? She used the bag 😂",
+   "thumb": "BAG KNOCKOUT"
+  },
+  {
+   "start": 1007,
+   "len": 50,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Jason Gets Shot: Racing to Cal by Boat Before He Passes Out 😱 Mythpat #shorts",
+   "hook": "Jason is passing out... get him to Cal NOW 😱",
+   "thumb": "JASON SHOT"
+  }
+ ]
+}

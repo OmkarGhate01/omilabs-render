@@ -1,0 +1,47 @@
+{
+ "id": "techno-rob",
+ "url": "https://www.youtube.com/watch?v=oGzY5wIbEvA",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 2565,
+   "len": 60,
+   "score": 10,
+   "pri": 5,
+   "title": "GTA 6 Store Robbery: Bulletproof Glass, Then the Cops Show Up 🚨 Techno Gamerz #shorts",
+   "hook": "He's shooting through bulletproof glass... and the cops just arrived 🚨",
+   "thumb": "COPS ARRIVE"
+  },
+  {
+   "start": 2414,
+   "len": 55,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Robbery Spree: Robbing Every Shop in Hamlet 💰 Techno Gamerz #shorts",
+   "hook": "One shop wasn't enough... they robbed the whole town 💰",
+   "thumb": "ROB THE TOWN"
+  },
+  {
+   "start": 1660,
+   "len": 55,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Garage Car Theft: Hide Lucia, Someone's Inside 😳 Techno Gamerz #shorts",
+   "hook": "Shutter open, engine running... and someone is in the garage 😳",
+   "thumb": "HIDE LUCIA"
+  },
+  {
+   "start": 600,
+   "len": 50,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Railway Shortcut: Driving a Muscle Car on Train Tracks 🚂 Techno Gamerz #shorts",
+   "hook": "Full speed on the railway tracks... what if a train comes? 🚂",
+   "thumb": "TRAIN TRACKS"
+  }
+ ]
+}
