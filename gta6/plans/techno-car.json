@@ -1,0 +1,15 @@
+{
+ "id": "techno-car",
+ "url": "https://www.youtube.com/watch?v=XEwWmbgITco",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {"start": 1961, "len": 55, "score": 10, "pri": 5, "title": "GTA 6 Police Arrest Escape: Cop Walks Up to Lucia's Car 🚔 Techno Gamerz #shorts", "hook": "The cop walked straight up to arrest her... 🚔", "thumb": "ARREST ESCAPE"},
+  {"start": 1508, "len": 55, "score": 9, "pri": 5, "title": "GTA 6 Cops Get Suspicious: Tailing the Police Went Wrong 👮 Techno Gamerz #shorts", "hook": "He followed the cops too long... now they're onto him 👮", "thumb": "COPS ONTO HIM"},
+  {"start": 1357, "len": 55, "score": 9, "pri": 5, "title": "GTA 6 Hideout Robbery: Shotgun Raid Pays Off Big 💰 Techno Gamerz #shorts", "hook": "Door locked, shotgun ready... look at the haul 💰", "thumb": "BIG HAUL"},
+  {"start": 602, "len": 55, "score": 8, "pri": 4, "title": "GTA 6 Car Scanner App: Check Alarm and Tracker Before You Steal 📱 Techno Gamerz #shorts", "hook": "GTA 6 tells you if a car has an alarm BEFORE you steal it 📱", "thumb": "CAR SCANNER"}
+ ]
+}
