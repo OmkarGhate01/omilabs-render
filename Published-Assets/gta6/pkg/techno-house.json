@@ -1,0 +1,51 @@
+{
+ "id": "techno-house",
+ "url": "https://www.youtube.com/watch?v=OpZYAej0GEM",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-techno-house-c01.mp4",
+   "start": 451,
+   "len": 60,
+   "score": 9,
+   "title": "GTA 6 Train Robbery: Techno Gamerz Holds Up a Whole Train 🚆 #shorts",
+   "pri": 5,
+   "hook": "He robbed a moving train... and got seen 🚆",
+   "thumb": "TRAIN ROBBERY"
+  },
+  {
+   "file": "gta-techno-house-c02.mp4",
+   "start": 1206,
+   "len": 60,
+   "score": 9,
+   "title": "GTA 6 Gang Hideout Heist: Shootout With Lucia 🔫 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "Robbing a drug gang's hideout 🔫",
+   "thumb": "GANG HIDEOUT HEIST"
+  },
+  {
+   "file": "gta-techno-house-c03.mp4",
+   "start": 1650,
+   "len": 60,
+   "score": 9,
+   "title": "GTA 6 Heist Getaway: Escaping by Boat With 2 Bags of Cash 💰 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "Cops at the front... they left by the beach 💰",
+   "thumb": "BOAT GETAWAY"
+  },
+  {
+   "file": "gta-techno-house-c04.mp4",
+   "start": 2414,
+   "len": 60,
+   "score": 8,
+   "title": "GTA 6 Ambush at the Old Motel: Gang Comes for the Hard Drive 😳 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "They came back for the hard drive 😳",
+   "thumb": "AMBUSHED"
+  }
+ ]
+}
