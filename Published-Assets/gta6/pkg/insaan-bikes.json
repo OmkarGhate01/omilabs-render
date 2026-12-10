@@ -1,0 +1,51 @@
+{
+ "id": "insaan-bikes",
+ "url": "https://www.youtube.com/watch?v=RUglDhbZ7S4",
+ "streamer": "Live Insaan",
+ "channel": "https://www.youtube.com/@LiveInsaan",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-insaan-bikes-c01.mp4",
+   "start": 11007,
+   "len": 60,
+   "score": 10,
+   "title": "GTA 6 Scam Call: Jason Roasts a Robot Phone Scammer 📞 Live Insaan #shorts",
+   "pri": 5,
+   "hook": "A scammer called Jason... worst mistake of his life 📞",
+   "thumb": "SCAMMER ROASTED"
+  },
+  {
+   "file": "gta-insaan-bikes-c03.mp4",
+   "start": 9014,
+   "len": 55,
+   "score": 9,
+   "title": "GTA 6 Car Crash Chaos: She Flew Out, Then Started Shooting 💥 Live Insaan #shorts",
+   "pri": 5,
+   "hook": "She flew out of the car... and came back shooting 💥",
+   "thumb": "SHE'S SHOOTING"
+  },
+  {
+   "file": "gta-insaan-bikes-c04.mp4",
+   "start": 16429,
+   "len": 55,
+   "score": 8,
+   "title": "GTA 6 Car Thief Chase: Another Thief Steals Our Car 🚗 Live Insaan #shorts",
+   "pri": 4,
+   "hook": "We're car thieves... and someone stole OUR car 🚗",
+   "thumb": "THIEF VS THIEF"
+  },
+  {
+   "file": "gta-insaan-bikes-c05.mp4",
+   "start": 6444,
+   "len": 50,
+   "score": 8,
+   "title": "GTA 6 Superbike Getaway: Run Lucia, Run! 🏍️ Live Insaan #shorts",
+   "pri": 4,
+   "hook": "Run Lucia, RUN! 🏍️",
+   "thumb": "RUN LUCIA"
+  }
+ ]
+}
