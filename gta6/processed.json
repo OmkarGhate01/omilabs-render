@@ -1,1 +1,11 @@
-{"_note": "GTA 6 videos already handled by the 2-hourly clip job (id -> plan or skip reason)", "wCpJI9sE7Bk": "myth-burnt", "_IYT-hvYfZ0": "carry-betrayal", "brU27hajpRw": "pending: VOD ready (7h), loudpick running on PC 10 Dec -> clip next run (work/tr/brU27hajpRw.cands.json)", "K-yEv5R_oIM": "skip: Foltyn Roblox, not GTA 6", "ceuRuKnue6Q": "skip: Carry #shorts, not GTA 6", "2moaYBjGSKg": "skip: Carry's own #short (repost risk)", "OpZYAej0GEM": "techno-house", "S3i8870VkNs": "skip: Carry #short (repost risk)"}
+{
+ "_note": "GTA 6 videos already handled by the 2-hourly clip job (id -> plan or skip reason)",
+ "wCpJI9sE7Bk": "myth-burnt",
+ "_IYT-hvYfZ0": "carry-betrayal",
+ "brU27hajpRw": "insaan-plane",
+ "K-yEv5R_oIM": "skip: Foltyn Roblox, not GTA 6",
+ "ceuRuKnue6Q": "skip: Carry #shorts, not GTA 6",
+ "2moaYBjGSKg": "skip: Carry's own #short (repost risk)",
+ "OpZYAej0GEM": "techno-house",
+ "S3i8870VkNs": "skip: Carry #short (repost risk)"
+}
