@@ -1,0 +1,51 @@
+{
+ "id": "carry-billionaire",
+ "url": "https://www.youtube.com/watch?v=2IPRFlksDtE",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-billionaire-c01.mp4",
+   "start": 1440,
+   "len": 50,
+   "score": 9,
+   "title": "GTA 6 Spotted by a Drone: CarryMinati Gets Caught 🚁 #shorts",
+   "pri": 5,
+   "hook": "One tiny drone... and we're CAUGHT 🚁",
+   "thumb": "CAUGHT BY DRONE"
+  },
+  {
+   "file": "gta-carry-billionaire-c02.mp4",
+   "start": 4235,
+   "len": 55,
+   "score": 8,
+   "title": "GTA 6 Billionaire House Loot: Cash, Bags and a Garage 💰 CarryMinati #shorts",
+   "pri": 4,
+   "hook": "Looting a billionaire's house 💰",
+   "thumb": "HOUSE LOOTED"
+  },
+  {
+   "file": "gta-carry-billionaire-c03.mp4",
+   "start": 2931,
+   "len": 40,
+   "score": 8,
+   "title": "GTA 6 Underground Cage Fight: Lucia Throws Hands 🥊 CarryMinati #shorts",
+   "pri": 4,
+   "hook": "Lucia vs. the cage fighter 🥊",
+   "thumb": "CAGE FIGHT"
+  },
+  {
+   "file": "gta-carry-billionaire-c04.mp4",
+   "start": 6241,
+   "len": 45,
+   "score": 8,
+   "title": "GTA 6 Street Race: Paul Walker Mode... and He Lost 🏁 CarryMinati #shorts",
+   "pri": 4,
+   "hook": "Full Paul Walker mode... and he LOST 🏁",
+   "thumb": "RACE LOST"
+  }
+ ]
+}
