@@ -57,3 +57,11 @@
 - **Every new video is English only: Shorts AND long videos.** English narration (Edge TTS `en-US-AndrewNeural`, `lang: "en"`), English on-screen text, English titles, descriptions and thumbnails.
 - **No Hindi text anywhere:** no Devanagari script and no Hinglish/Roman-Hindi lines in narration, cards, chapters or captions.
 - Example: `specs_dt.py` (av18e long + dt001e–dt003e Shorts).
+
+## Topic mix from retention data (12 Dec 2026 audit) — applies to every new Short
+Studio, last 7 days: practical "do X with a tool" Shorts keep viewers, news/price Shorts lose them.
+- Kept ≥70% stayed-to-watch: "ElevenLabs SRT: Subtitles from Any Video" (80%), "Find Any ElevenLabs Voice from an Audio Clip" (89%), "Scribe v3: Better Speech to Text" (86%), "ElevenLabs Dubbing: Dub Any Video" (71%).
+- Lost viewers (4–25%): "AI Agent Touched the Wrong File? Add Guardrails" (4%), "Why Your AI Agent Talks But Never Acts" (13%), "Gemini Live Translate" (15%), "Gemini 4 Live 0.39s" (17%), "GPT-6.2 Astra vs Sol price" (25%), "Claude Managed Agents on AWS" (25%).
+- Rule: at least 3 of every 4 new Shorts are a practical how-to: one concrete task, a tool most viewers can open, the result shown in the first 2 s ("Turn any video into subtitles in 20 seconds"). Model/price news goes into the long video, not a Short, unless the Short shows the model doing something.
+- Show the result on screen (before/after audio, the generated file, the finished subtitles), not cards about it.
+- Long videos: open on the finished result, then the steps; chapters; 4–6 min.
