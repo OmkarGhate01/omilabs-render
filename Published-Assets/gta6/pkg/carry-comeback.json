@@ -1,0 +1,41 @@
+{
+ "id": "carry-comeback",
+ "url": "https://www.youtube.com/watch?v=8-IVqbjJiKY",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-carry-comeback-c01.mp4",
+   "start": 685,
+   "len": 45,
+   "score": 9,
+   "title": "GTA 6 Boss Threatens Giorgio: 'Clean Up Your Mess' 😱 CarryMinati #shorts",
+   "pri": 5,
+   "hook": "The boss is NOT happy with Giorgio 😱",
+   "thumb": "BOSS IS FURIOUS"
+  },
+  {
+   "file": "gta-carry-comeback-c02.mp4",
+   "start": 9240,
+   "len": 60,
+   "score": 9,
+   "title": "GTA 6 Giorgio Deal Was a Trap: Cops Storm In 🚨 CarryMinati #shorts",
+   "pri": 5,
+   "hook": "The deal was a TRAP 🚨",
+   "thumb": "IT WAS A TRAP"
+  },
+  {
+   "file": "gta-carry-comeback-c03.mp4",
+   "start": 1666,
+   "len": 45,
+   "score": 8,
+   "title": "GTA 6 5-Star Chase: CarryMinati Can't Find the Hospital 🚓 #shorts",
+   "pri": 4,
+   "hook": "5 stars on him... and he can't find the hospital 🚓",
+   "thumb": "WHERE'S THE HOSPITAL"
+  }
+ ]
+}
