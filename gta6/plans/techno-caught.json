@@ -1,0 +1,38 @@
+{
+ "id": "techno-caught",
+ "url": "https://www.youtube.com/watch?v=whXWL5cEWbI",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 1030,
+   "len": 55,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Cops Pull Guns on Jason & Lucia 🚨 Techno Gamerz #shorts",
+   "hook": "The cops pulled guns... big mistake 🚨",
+   "thumb": "COPS PULLED GUNS"
+  },
+  {
+   "start": 2350,
+   "len": 60,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Hospital Escape: Shot Jason in a Wheelchair 🏥 Techno Gamerz #shorts",
+   "hook": "Jason is shot... and the gang is inside the hospital 🏥",
+   "thumb": "HOSPITAL ESCAPE"
+  },
+  {
+   "start": 2425,
+   "len": 50,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Ambulance Escape From the Police 🚑 Techno Gamerz #shorts",
+   "hook": "They stole an AMBULANCE to escape 🚑",
+   "thumb": "AMBULANCE ESCAPE"
+  }
+ ]
+}
