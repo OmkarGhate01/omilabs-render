@@ -1,0 +1,47 @@
+{
+ "id": "carry-billionaire",
+ "url": "https://www.youtube.com/watch?v=2IPRFlksDtE",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 1440,
+   "len": 50,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Spotted by a Drone: CarryMinati Gets Caught 🚁 #shorts",
+   "hook": "One tiny drone... and we're CAUGHT 🚁",
+   "thumb": "CAUGHT BY DRONE"
+  },
+  {
+   "start": 4235,
+   "len": 55,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Billionaire House Loot: Cash, Bags and a Garage 💰 CarryMinati #shorts",
+   "hook": "Looting a billionaire's house 💰",
+   "thumb": "HOUSE LOOTED"
+  },
+  {
+   "start": 2931,
+   "len": 40,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 NPC Glitch: He Just Won't Get Caught 😂 CarryMinati #shorts",
+   "hook": "He would NOT get caught... then he glitched 😂",
+   "thumb": "NPC GLITCHED"
+  },
+  {
+   "start": 6241,
+   "len": 45,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Street Race: Paul Walker Mode... and He Lost 🏁 CarryMinati #shorts",
+   "hook": "Full Paul Walker mode... and he LOST 🏁",
+   "thumb": "RACE LOST"
+  }
+ ]
+}

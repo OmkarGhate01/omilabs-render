@@ -1,0 +1,47 @@
+{
+ "id": "carry-comeback",
+ "url": "https://www.youtube.com/watch?v=8-IVqbjJiKY",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 670,
+   "len": 55,
+   "score": 10,
+   "pri": 5,
+   "title": "GTA 6 Niko Bellic Cameo? CarryMinati Spots the GTA 4 Legend 😱 #shorts",
+   "hook": "Wait... is that NIKO from GTA 4? 😱",
+   "thumb": "NIKO IS BACK"
+  },
+  {
+   "start": 9240,
+   "len": 60,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Giorgio Deal Was a Trap: Cops Storm In 🚨 CarryMinati #shorts",
+   "hook": "The deal was a TRAP 🚨",
+   "thumb": "IT WAS A TRAP"
+  },
+  {
+   "start": 1666,
+   "len": 45,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 5-Star Chase: CarryMinati Can't Find the Hospital 🚓 #shorts",
+   "hook": "5 stars on him... and he can't find the hospital 🚓",
+   "thumb": "WHERE'S THE HOSPITAL"
+  },
+  {
+   "start": 13040,
+   "len": 40,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Final Heist Payoff: Jason & Lucia Pull It Off 🤑 CarryMinati #shorts",
+   "hook": "IT'S DONE... look at all that money 🤑",
+   "thumb": "HEIST DONE"
+  }
+ ]
+}
