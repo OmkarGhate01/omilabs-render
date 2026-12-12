@@ -1,0 +1,23 @@
+name: GTA 6 daily ranking Short
+# One "Ranking the ... GTA 6 ... (Part N)" Short a day from the clip library (12 Dec 2026 audit). No PC, no Claude.
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gta-rank
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+      - run: |
+          git config user.name omilabs-bot && git config user.email bot@omilabs.invalid
+          python3 gta6/rank/daily.py
+      - name: Save state
+        run: |
+          git add gta6/rank/used.json
+          git diff --cached --quiet || (git commit -qm "gta6 rank: used clips" && git pull -q --rebase && git push -q)
