@@ -1,0 +1,23 @@
+{
+ "id": "rank-funny1",
+ "url": "https://www.youtube.com/@CarryisLive",
+ "streamer": "Various",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "credits": "Clips from GTA 6 streams by CarryMinati (CarryisLive), Techno Gamerz, Live Insaan, Mythpat and RakaZone Gaming - full streams on their YouTube channels",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-rank-funny1-c01.mp4",
+   "start": 0,
+   "len": 40,
+   "score": 10,
+   "title": "Ranking the Funniest GTA 6 Moments (Part 1) 😂 #gta6 #shorts",
+   "pri": 6,
+   "hook": "",
+   "thumb": "FUNNIEST GTA 6",
+   "caps": false
+  }
+ ]
+}
