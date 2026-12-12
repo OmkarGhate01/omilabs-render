@@ -1,0 +1,38 @@
+{
+ "id": "carry-silent",
+ "url": "https://www.youtube.com/watch?v=IQmKWzEn3vg",
+ "streamer": "CarryisLive",
+ "channel": "https://www.youtube.com/@CarryisLive",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 2478,
+   "len": 45,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Gustavo Betrayal: CarryMinati Called It 😱 #shorts",
+   "hook": "Gustavo was working with them the whole time 😱",
+   "thumb": "HE CALLED IT"
+  },
+  {
+   "start": 2705,
+   "len": 67,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Rafa Escape: Car Explodes Seconds Later 💥 CarryMinati #shorts",
+   "hook": "They got out... seconds before it blew up 💥",
+   "thumb": "SECONDS TO SPARE"
+  },
+  {
+   "start": 7540,
+   "len": 60,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Stealing a Plane With 4 Stars ✈️ CarryMinati #shorts",
+   "hook": "4 stars, a helicopter... so he stole a PLANE ✈️",
+   "thumb": "HE STOLE A PLANE"
+  }
+ ]
+}
