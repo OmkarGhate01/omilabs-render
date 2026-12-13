@@ -19,11 +19,16 @@
   "gta-insaan-bikes-c01.mp4",
   "gta-speed-end-c01.mp4",
   "gta-speed-end-c03.mp4",
-  "gta-techno-car-c01.mp4"
+  "gta-techno-car-c01.mp4",
+  "gta-techno-house-c03.mp4",
+  "gta-techno-rob-c02.mp4",
+  "gta-carry-bank-c01.mp4",
+  "gta-insaan-bank-c02.mp4",
+  "gta-insaan-plane-c01.mp4"
  ],
  "part": {
   "funny": 2,
-  "heist": 1,
+  "heist": 2,
   "fails": 1
  }
 }
