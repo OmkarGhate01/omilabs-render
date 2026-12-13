@@ -1,0 +1,114 @@
+{
+ "id": "nb002e",
+ "series": "NANO BANANA 3",
+ "title": "Nano Banana 3: Edit Just One Object",
+ "search_kw": "Nano Banana 3",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI ruins the whole image?",
+    "brand": "Nano Banana 3",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "object only"
+   },
+   "say": "Asked AI to change one thing and it ruined the whole image? Fix that.",
+   "hl": [
+    "ruined",
+    "Fix"
+   ],
+   "chip": "ruined"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "1 object",
+    "label": "Gemini now finds each object in your image"
+   },
+   "say": "Gemini now identifies each object in your image separately.",
+   "hl": [
+    "object",
+    "separately"
+   ],
+   "chip": "object"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open your image",
+     "Tap or name one object",
+     "Say the change"
+    ]
+   },
+   "say": "Open your image, tap or name one object, then say the change.",
+   "hl": [
+    "tap",
+    "change"
+   ],
+   "chip": "tap"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Make the cup red: whole scene shifts",
+    "good": "Just the cup turns red"
+   },
+   "say": "Make the cup red, and only the cup changes. The rest stays.",
+   "hl": [
+    "only",
+    "stays"
+   ],
+   "chip": "only"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Split into layers",
+     "Background, objects, text",
+     "Edit each one"
+    ]
+   },
+   "say": "Nano Banana 3 can also split images into background, objects and text.",
+   "hl": [
+    "split",
+    "text"
+   ],
+   "chip": "split"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "Google",
+      "blog.google, 8 Dec 2026"
+     ]
+    ]
+   },
+   "say": "So next time, why redo the whole image for one thing?",
+   "hl": [
+    "whole",
+    "one"
+   ],
+   "chip": "whole"
+  }
+ ]
+}

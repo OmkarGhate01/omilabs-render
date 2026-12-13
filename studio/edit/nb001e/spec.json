@@ -1,0 +1,128 @@
+{
+ "id": "nb001e",
+ "series": "NANO BANANA 3",
+ "title": "Remove Any Background with Nano Banana 3",
+ "search_kw": "Nano Banana 3",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Need a transparent background?",
+    "brand": "Nano Banana 3",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "prompt"
+   },
+   "say": "Need a transparent background? One prompt in Gemini does it now.",
+   "hl": [
+    "transparent",
+    "prompt"
+   ],
+   "chip": "transparent"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: photo stuck on its background",
+    "good": "After: subject on a clear background"
+   },
+   "say": "Before: your object is stuck on its background. After: clean and see-through.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "gemini.google.com",
+    "button": "Upload image"
+   },
+   "say": "Open Gemini and upload your image.",
+   "hl": [
+    "Gemini",
+    "upload"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Type this",
+    "rows": [
+     [
+      "Prompt",
+      "make the background transparent"
+     ]
+    ]
+   },
+   "say": "Type: make the background transparent. Nano Banana 3 does the rest.",
+   "hl": [
+    "transparent",
+    "Nano"
+   ],
+   "chip": "transparent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Or make one fresh",
+    "rows": [
+     [
+      "Ask for",
+      "a logo with a transparent background"
+     ],
+     [
+      "Quality",
+      "1K or 2K, upscale to 8K"
+     ]
+    ]
+   },
+   "say": "Or generate a new image with a transparent background from the start.",
+   "hl": [
+    "generate",
+    "start"
+   ],
+   "chip": "generate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "All Gemini users 18+",
+      "yes"
+     ],
+     [
+      "Limits",
+      "depend on your plan"
+     ]
+    ]
+   },
+   "say": "All Gemini users eighteen plus get it. So, which background goes first?",
+   "hl": [
+    "eighteen",
+    "background"
+   ],
+   "chip": "eighteen"
+  }
+ ]
+}

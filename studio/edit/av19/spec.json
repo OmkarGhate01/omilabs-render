@@ -1,0 +1,784 @@
+{
+ "id": "av19",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "GPT-6.3 ASTRA",
+ "search_kw": "GPT-6.3 Astra",
+ "lang": "en",
+ "title": "GPT-6.3 Astra: ChatGPT Can Now Watch Videos",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can ChatGPT watch your video?",
+    "brand": "GPT-6.3 Astra",
+    "pill": "NEW MODEL",
+    "stat": "24h",
+    "sub": "persistent mode"
+   },
+   "say": "Can ChatGPT actually watch your video and hear it? With GPT six point three Astra, yes. Here is what changed.",
+   "hl": [
+    "watch",
+    "Astra"
+   ],
+   "chip": "watch"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: text and images only",
+    "good": "Now: video and audio, directly"
+   },
+   "say": "The short answer: for the first time, Astra perceives motion and sound directly. Drop in a video or audio file, and it understands it.",
+   "hl": [
+    "motion",
+    "sound"
+   ],
+   "chip": "motion"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What Astra is",
+     "Video and audio",
+     "How to use it",
+     "Persistent mode",
+     "Benchmarks",
+     "Price",
+     "Limits",
+     "Verdict"
+    ]
+   },
+   "say": "Today: what it is, video and audio, how to use it, persistent mode, benchmarks, price, limits, and my verdict.",
+   "hl": [
+    "Today",
+    "verdict"
+   ],
+   "chip": "Today"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What Astra is"
+   },
+   "say": "Chapter one. What is GPT six point three Astra?",
+   "hl": [
+    "Astra"
+   ],
+   "chip": "Astra"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "GPT-6.3 Astra",
+    "rows": [
+     [
+      "By",
+      "OpenAI"
+     ],
+     [
+      "Type",
+      "new flagship model"
+     ],
+     [
+      "API name",
+      "gpt-6.3-astra"
+     ]
+    ]
+   },
+   "say": "OpenAI calls it its new flagship model for your hardest work. In the API, the name is g p t six point three astra.",
+   "hl": [
+    "flagship",
+    "API"
+   ],
+   "chip": "flagship"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it in ChatGPT",
+    "rows": [
+     [
+      "Plus, Pro",
+      "yes"
+     ],
+     [
+      "Business, Edu, Enterprise",
+      "yes"
+     ],
+     [
+      "Free / Go",
+      "not mentioned"
+     ]
+    ]
+   },
+   "say": "It is rolling out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise. Free and Go are not mentioned.",
+   "hl": [
+    "Plus",
+    "Free"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "3x",
+    "label": "Usage vs GPT-6.2 Astra (Plus, Pro, Business)"
+   },
+   "say": "And Plus, Pro and Business users get three times the usage they had with GPT six point two Astra.",
+   "hl": [
+    "three",
+    "usage"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Video and audio"
+   },
+   "say": "Chapter two. The big change: video and audio.",
+   "hl": [
+    "video"
+   ],
+   "chip": "video"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Audio",
+    "rows": [
+     [
+      "Processed as",
+      "tokens, like text"
+     ],
+     [
+      "Means",
+      "it hears tone and sound, not just a transcript"
+     ]
+    ]
+   },
+   "say": "Audio is processed as tokens, much like text and images. So it works with the sound itself, not only a transcript.",
+   "hl": [
+    "tokens",
+    "sound"
+   ],
+   "chip": "tokens"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Video",
+    "rows": [
+     [
+      "Frames",
+      "encoded together"
+     ],
+     [
+      "Result",
+      "fewer tokens per video"
+     ]
+    ]
+   },
+   "say": "For video, frames are encoded together, which uses fewer tokens.",
+   "hl": [
+    "frames",
+    "fewer"
+   ],
+   "chip": "frames"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Skim the whole hour at one speed",
+    "good": "Zoom into the few seconds that matter"
+   },
+   "say": "And it can decide to revisit a few seconds of an hour-long video at a higher frame rate. It zooms in where it matters.",
+   "hl": [
+    "revisit",
+    "zooms"
+   ],
+   "chip": "revisit"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "OpenAI's demo",
+    "rows": [
+     [
+      "Input",
+      "single-camera tennis video"
+     ],
+     [
+      "Output",
+      "3D path of the ball"
+     ],
+     [
+      "Clue",
+      "sound of racket hits"
+     ]
+    ]
+   },
+   "say": "OpenAI's demo: from one camera angle, it rebuilt the three D path of a tennis ball, using the sound of the racket hits.",
+   "hl": [
+    "tennis",
+    "sound"
+   ],
+   "chip": "tennis"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "How to use it"
+   },
+   "say": "Chapter three. How you use it today.",
+   "hl": [
+    "use"
+   ],
+   "chip": "use"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "chatgpt.com",
+    "button": "Attach video"
+   },
+   "say": "In ChatGPT, open a chat and drop in your video or audio file. That is it.",
+   "hl": [
+    "drop",
+    "video"
+   ],
+   "chip": "drop"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What happens, and when?",
+     "List the steps shown",
+     "Where does the speaker change topic?",
+     "Turn this into notes"
+    ]
+   },
+   "say": "Then ask real questions: what happens and when, list the steps shown, where the topic changes, or turn it into notes.",
+   "hl": [
+    "notes",
+    "steps"
+   ],
+   "chip": "notes"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Your video",
+     "GPT-6.3 Astra",
+     "Answer with moments"
+    ]
+   },
+   "say": "Tip: ask it to point to the moment in the video, so you can check the answer yourself.",
+   "hl": [
+    "moment",
+    "check"
+   ],
+   "chip": "moment"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Developers",
+    "rows": [
+     [
+      "Responses API",
+      "video + audio input"
+     ],
+     [
+      "Agents API",
+      "video + audio input"
+     ]
+    ]
+   },
+   "say": "Developers get the same video and audio input through the Responses API and the Agents API.",
+   "hl": [
+    "Responses",
+    "Agents"
+   ],
+   "chip": "Responses"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Persistent mode"
+   },
+   "say": "Chapter four. Persistent mode.",
+   "hl": [
+    "Persistent"
+   ],
+   "chip": "Persistent"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Answers in seconds or minutes",
+    "good": "Works on one problem for hours"
+   },
+   "say": "Persistent mode lets Astra work independently for hours, and sometimes for more than a day, on one problem.",
+   "hl": [
+    "hours",
+    "day"
+   ],
+   "chip": "hours"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Persistent mode",
+    "rows": [
+     [
+      "Where",
+      "Codex + Responses API"
+     ],
+     [
+      "Turn on",
+      "Codex settings"
+     ],
+     [
+      "In OpenAI's tests",
+      "up to 24 h per problem"
+     ]
+    ]
+   },
+   "say": "It is in Codex and the Responses API. You turn it on in Codex settings. In OpenAI's tests, it got up to twenty four hours per problem.",
+   "hl": [
+    "Codex",
+    "twenty"
+   ],
+   "chip": "Codex"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "78.5%",
+    "label": "Open math research problems (67.3% at max effort)"
+   },
+   "say": "On open math research problems, it scored seventy eight point five percent, up from sixty seven point three at max effort.",
+   "hl": [
+    "seventy",
+    "max"
+   ],
+   "chip": "seventy"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Give it a vague goal and walk away",
+    "good": "Give a clear goal and a way to test it"
+   },
+   "say": "My advice: for long runs, give a clear goal and a way to check the result, like tests that must pass.",
+   "hl": [
+    "clear",
+    "tests"
+   ],
+   "chip": "clear"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Benchmarks"
+   },
+   "say": "Chapter five. Benchmarks. These are OpenAI's own numbers.",
+   "hl": [
+    "Benchmarks"
+   ],
+   "chip": "Benchmarks"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "OpenAI's table",
+    "cols": [
+     "Astra",
+     "Opus 5.5"
+    ],
+    "rows": [
+     {
+      "k": "Vals Index",
+      "v": [
+       "71.7%",
+       "68.6%"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Terminal-Bench 4.1",
+      "v": [
+       "67.3%",
+       "65.8%"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Code Migration",
+      "v": [
+       "89.6%",
+       "80.5%"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "On OpenAI's table, Astra leads Claude Opus five point five on professional work, agentic coding, and code migration.",
+   "hl": [
+    "leads",
+    "coding"
+   ],
+   "chip": "leads"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Not first everywhere",
+    "rows": [
+     [
+      "AA Intelligence Index",
+      "Claude Fable 5.2: 64.8 vs 64.0"
+     ],
+     [
+      "FrontierCode",
+      "Claude Fable 5.2: 48.8 vs 48.4"
+     ]
+    ]
+   },
+   "say": "But it is not first everywhere. Claude Fable five point two leads two of the tests, by a small margin.",
+   "hl": [
+    "Fable",
+    "small"
+   ],
+   "chip": "Fable"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "4 of 5",
+    "label": "Website comparisons where reviewers preferred Astra"
+   },
+   "say": "For websites, reviewers preferred its designs in nearly four of five comparisons against the previous Astra.",
+   "hl": [
+    "four",
+    "websites"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Company benchmark = final truth",
+    "good": "Test on your own task"
+   },
+   "say": "Remember, these are company numbers. Test it on your own task before you switch.",
+   "hl": [
+    "company",
+    "own"
+   ],
+   "chip": "company"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Price"
+   },
+   "say": "Chapter six. Price.",
+   "hl": [
+    "Price"
+   ],
+   "chip": "Price"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "API, per 1M tokens",
+    "cols": [
+     "USD",
+     "₹ approx"
+    ],
+    "rows": [
+     {
+      "k": "Input",
+      "v": [
+       "$8",
+       "~₹680"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Cached input",
+      "v": [
+       "$0.40",
+       "~₹34"
+      ],
+      "win": 0
+     },
+     {
+      "k": "Output",
+      "v": [
+       "$40",
+       "~₹3,400"
+      ],
+      "win": 0
+     }
+    ]
+   },
+   "say": "API price is unchanged from GPT six point two Astra: eight dollars input, forty cents cached, and forty dollars output, per million tokens.",
+   "hl": [
+    "unchanged",
+    "forty"
+   ],
+   "chip": "unchanged"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "ChatGPT users",
+    "rows": [
+     [
+      "Extra fee for Astra",
+      "none listed"
+     ],
+     [
+      "Comes with",
+      "Plus, Pro, Business, Edu, Enterprise"
+     ]
+    ]
+   },
+   "say": "In ChatGPT there is no separate fee listed. It comes with the paid plans.",
+   "hl": [
+    "fee",
+    "paid"
+   ],
+   "chip": "fee"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "+25%",
+    "label": "API serving speed, standard and fast modes"
+   },
+   "say": "And API serving speed goes up by twenty five percent. OpenAI calls it its fastest frontier model so far.",
+   "hl": [
+    "twenty",
+    "fastest"
+   ],
+   "chip": "twenty"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Limits"
+   },
+   "say": "Chapter seven. Limits you should know.",
+   "hl": [
+    "Limits"
+   ],
+   "chip": "Limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Safety",
+    "rows": [
+     [
+      "Cyber rating",
+      "Critical (same as 6.2 Astra)"
+     ],
+     [
+      "Side effect",
+      "may block some legit work"
+     ]
+    ]
+   },
+   "say": "It is rated critical for cybersecurity, so safeguards may sometimes block legitimate work.",
+   "hl": [
+    "critical",
+    "block"
+   ],
+   "chip": "critical"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "OpenAI also says",
+    "rows": [
+     [
+      "In some tests",
+      "went past warnings"
+     ],
+     [
+      "Or",
+      "did more than asked"
+     ]
+    ]
+   },
+   "say": "OpenAI also says that in some tests it was more likely to continue past warnings or do more than asked. Review its actions.",
+   "hl": [
+    "warnings",
+    "Review"
+   ],
+   "chip": "warnings"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Context window: not stated",
+     "Max output: not stated",
+     "Language list: not stated",
+     "Free / Go: not mentioned"
+    ]
+   },
+   "say": "Not stated on the page: context window, max output, and the language list. Test your language yourself.",
+   "hl": [
+    "stated",
+    "Test"
+   ],
+   "chip": "stated"
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "say": "Last chapter. Who should use it.",
+   "hl": [
+    "Verdict"
+   ],
+   "chip": "Verdict"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Drop in lecture videos, ask for notes"
+     },
+     {
+      "who": "Creator",
+      "when": "Check your edits and find key moments"
+     },
+     {
+      "who": "Business",
+      "when": "Persistent mode for long coding jobs"
+     }
+    ]
+   },
+   "say": "Students, drop in lecture videos and ask for notes. Creators, find key moments in your footage. Businesses, try persistent mode for long coding jobs.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Sees video, hears audio",
+     "Plus and up in ChatGPT",
+     "Persistent mode: hours of work",
+     "API: $8 in / $40 out"
+    ]
+   },
+   "say": "Recap: it sees video and hears audio, it is on Plus and up, persistent mode works for hours, and the API is eight in, forty out.",
+   "hl": [
+    "Recap",
+    "hours"
+   ],
+   "chip": "Recap"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "What video would you give it first? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "GPT-6.3 Astra",
+  "b": "",
+  "top": "OPENAI NEW",
+  "hook": "IT SEES YOUR VIDEO",
+  "accent": "#10A37F",
+  "colorA": "#111111"
+ }
+}

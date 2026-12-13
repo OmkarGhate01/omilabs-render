@@ -1,0 +1,128 @@
+{
+ "id": "as001e",
+ "series": "GPT-6.3 ASTRA",
+ "title": "GPT-6.3 Astra: Get Notes from Any Video",
+ "search_kw": "GPT-6.3 Astra",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "No time to watch it?",
+    "brand": "GPT-6.3 Astra",
+    "pill": "HOW TO",
+    "stat": "1 hr",
+    "sub": "video, answered"
+   },
+   "say": "No time to watch a one hour video? Let ChatGPT watch it for you.",
+   "hl": [
+    "watch",
+    "ChatGPT"
+   ],
+   "chip": "watch"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "chatgpt.com",
+    "button": "Attach video"
+   },
+   "say": "Open ChatGPT and drop in the video file.",
+   "hl": [
+    "drop",
+    "video"
+   ],
+   "chip": "drop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Ask this",
+    "rows": [
+     [
+      "Prompt",
+      "notes with the moment for each point"
+     ]
+    ]
+   },
+   "say": "Ask for notes, with the moment each point happens.",
+   "hl": [
+    "notes",
+    "moment"
+   ],
+   "chip": "notes"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Old way: reads a transcript only",
+    "good": "GPT-6.3 Astra: sees motion, hears sound"
+   },
+   "say": "GPT six point three Astra sees motion and hears sound directly.",
+   "hl": [
+    "sees",
+    "hears"
+   ],
+   "chip": "sees"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Smart zoom",
+    "rows": [
+     [
+      "Hour-long video",
+      "revisits key seconds"
+     ],
+     [
+      "At",
+      "a higher frame rate"
+     ]
+    ]
+   },
+   "say": "It can revisit the key seconds of an hour long video in more detail.",
+   "hl": [
+    "revisit",
+    "detail"
+   ],
+   "chip": "revisit"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Plans",
+    "rows": [
+     [
+      "Plus, Pro, Business",
+      "yes"
+     ],
+     [
+      "Edu, Enterprise",
+      "yes"
+     ]
+    ]
+   },
+   "say": "On Plus and up. So which long video are you skipping today?",
+   "hl": [
+    "Plus",
+    "skipping"
+   ],
+   "chip": "Plus"
+  }
+ ]
+}
