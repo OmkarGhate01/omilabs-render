@@ -65,3 +65,6 @@ Studio, last 7 days: practical "do X with a tool" Shorts keep viewers, news/pric
 - Rule: at least 3 of every 4 new Shorts are a practical how-to: one concrete task, a tool most viewers can open, the result shown in the first 2 s ("Turn any video into subtitles in 20 seconds"). Model/price news goes into the long video, not a Short, unless the Short shows the model doing something.
 - Show the result on screen (before/after audio, the generated file, the finished subtitles), not cards about it.
 - Long videos: open on the finished result, then the steps; chapters; 4–6 min.
+
+## Comparison / ranking thumbnails (Omkar 14 Dec 2026, reference: "The CRAZIEST GTA 6 Streamer Clips")
+- One big, sharp hero visual full-bleed (the tools' real output side by side, or the winning result), a 1–3 word SHOUT in huge white heavy font with thick black outline top-left ("4X CHEAPER?", "CLEAR WINNER!"), a red curved arrow from the text to the key detail, tool logos top-right, and a row of expressive faces / Omi poses along the bottom. Same generator idea as omilabs-render gta6/rank/cover.py.
