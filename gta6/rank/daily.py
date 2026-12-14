@@ -60,9 +60,18 @@ r = sh(sys.executable, "gta6/rank/rank2.py", os.path.join(d, "spec.json"), os.pa
 out = os.path.join(d, "out", fn)
 if not os.path.exists(out): sys.exit("render failed")
 streamers = sorted({x[3] for x in pick})
+# reference-style cover (Omkar 14 Dec): big shout + red arrow + GTA VI logo + streamer reaction faces
+sys.path.insert(0, os.path.join(R, "gta6/rank")); import cover as CV
+SHOUT = {"funny": "#1 IS CRAZY!", "heist": "BIGGEST HEIST!", "fails": "WORST FAIL!"}
+cov = os.path.join(d, pid + ".jpg"); faces, seen = [], set()
+for it, x in zip(reversed(items), reversed(pick)):
+    if x[3] in seen or len(faces) >= 3: continue
+    seen.add(x[3]); faces.append(CV.face_from_split(it["clip"], CV.loud_peaks(it["clip"])[0], os.path.join(d, "face%d.jpg" % len(faces))))
+hero = CV.sharpest_game(items[-1]["clip"], CV.loud_peaks(items[-1]["clip"])[0], os.path.join(d, "hero.jpg"))
+CV.make(hero, faces, SHOUT[mood], cov, (1080, 1920), (0.55, 0.5))
 plan = {"id": pid, "url": "https://www.youtube.com/@TheSixMoments", "streamer": "Various", "channel": "", "game": "GTA 6", "tpl": 2, "lang": "hi",
         "credits": "Clips from GTA 6 streams by %s - full streams on their YouTube channels" % ", ".join(streamers),
-        "clips": [{"file": fn, "start": 0, "len": 40, "score": 10, "title": title % part, "pri": 6, "hook": "", "thumb": thumb, "caps": False}]}
+        "clips": [{"file": fn, "start": 0, "len": 40, "score": 10, "title": title % part, "pri": 6, "hook": "", "thumb": thumb, "caps": False, "cover": "Published-Assets/gta6/covers/%s.jpg" % pid}]}
 def push_tree(files, branch):
     env = dict(os.environ, GIT_INDEX_FILE=os.path.join(d, "idx"))
     for path, rel in files:
@@ -76,7 +85,7 @@ sp = os.path.join(d, "split"); os.makedirs(sp)
 subprocess.run("split -b 45m -d -a 2 '%s' %s/%s.part" % (out, sp, fn), shell=True, check=True)
 if push_tree([(os.path.join(sp, f), f) for f in sorted(os.listdir(sp))], "media/" + fn):
     pj = os.path.join(d, pid + ".json"); json.dump(plan, open(pj, "w"), ensure_ascii=False, indent=1)
-    if push_tree([(pj, "Published-Assets/gta6/pkg/%s.json" % pid)], "pkg/gta-" + pid):
+    if push_tree([(pj, "Published-Assets/gta6/pkg/%s.json" % pid), (cov, "Published-Assets/gta6/covers/%s.jpg" % pid)], "pkg/gta-" + pid):
         st["used"] += [x[1] for x in pick]; st["part"][mood] = part
         json.dump(st, open(ST, "w"), indent=1)
         print("made", pid, [i["label"] for i in items])
