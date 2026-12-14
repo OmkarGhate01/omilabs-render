@@ -24,11 +24,16 @@
   "gta-techno-rob-c02.mp4",
   "gta-carry-bank-c01.mp4",
   "gta-insaan-bank-c02.mp4",
-  "gta-insaan-plane-c01.mp4"
+  "gta-insaan-plane-c01.mp4",
+  "gta-techno-caught-c02.mp4",
+  "gta-carry-bf-c01.mp4",
+  "gta-insaan-bikes-c02.mp4",
+  "gta-techno-rob-c03.mp4",
+  "gta-speed-end-c02.mp4"
  ],
  "part": {
   "funny": 2,
   "heist": 2,
-  "fails": 1
+  "fails": 2
  }
 }
