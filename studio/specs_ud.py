@@ -234,14 +234,14 @@ SHORTS["mb001f"] = ("MUSE EMBER", "#0866FF", "AI Agent Costs Too High? Try a 7-C
 ])
 
 LONG = {}
-LONG["av20"] = dict(
+LONG["av20b"] = dict(
     series="GEMINI AGENT", music="KLING 4.0", search_kw="Gemini Agent", lang="en",
     title="New Gemini Agent: Free AI That Runs Your Day",
     beats=[
     hook("AI that runs your day?", "Gemini Agent", "NEW", "$0", "to use", "What if your day was planned before you woke up? Google's new Gemini agent does that, for free.", "planned", "free"),
     lst(["Two meetings clash at 11", "A bill is due tomorrow", "One email needs a reply"], "This is the kind of morning brief you get: two meetings clash, a bill is due, and one email needs a reply.", "clash", "reply"),
     vs("Before: you check five apps", "Now: one chat tells you", "You didn't ask for any of it. It read your Gmail and Calendar and told you first.", "Gmail", "first"),
-    lst(["What it is", "Who gets it", "Set it up", "Five things to ask", "Gemini Live", "Stay in control", "Limits", "Verdict"], "In this video: what it is, who gets it, setup, five things to ask, Gemini Live, staying in control, limits, and my verdict.", "setup", "verdict"),
+    lst(["Who gets it", "Set it up", "Five things to ask", "Stay in control"], "In this video: what it is, who gets it, setup, five things to ask, Gemini Live, staying in control, limits, and my verdict.", "setup", "verdict"),
 
     CH(1, "What it is", "Chapter one. What is the Gemini agent?", ["agent"], "agent"),
     card("star", "Gemini agent", [["By", "Google"], ["Launched", "14 December 2026"], ["Idea", "one continuous conversation"]], "It launched on December fourteenth, twenty twenty six. Google describes it as one continuous conversation.", "fourteenth", "continuous"),
@@ -250,7 +250,7 @@ LONG["av20"] = dict(
     card("chat", "Your old chats", [["Normal chats", "still there"], ["Daily Brief", "replaced by the agent over time"]], "Your normal chats stay. The agent lives in its own chat, and over time it replaces Daily Brief.", "stay", "replaces"),
 
     CH(2, "Who gets it", "Chapter two. Who gets it, and what it costs.", ["costs"], "costs"),
-    card("globe", "Countries at launch", [["Now", "US, Canada, Australia, South Korea"], ["More countries", "early 2027"], ["India", "not on the launch list"]], "It starts in the US, Canada, Australia and South Korea. Google says more countries come early next year. India is not on the launch list.", "Korea", "India"),
+    card("globe", "Countries at launch", [["Now", "US, Canada, Australia, South Korea"], ["India", "not on the launch list"]], "It starts in the US, Canada, Australia and South Korea. Google says more countries come early next year. India is not on the launch list.", "Korea", "India"),
     card("wallet", "Price", [["Gemini agent", "no cost"], ["Paid Google AI plans", "higher limits"]], "The agent costs nothing. Paid Google AI plans give you higher limits.", "nothing", "higher"),
     card("users", "You need", [["Age", "18 or over"], ["Account", "personal Google account"], ["Work or school account", "not supported"]], "You must be eighteen or over, with a personal Google account. Work and school accounts don't work.", "eighteen", "personal"),
     card("mobile", "Devices", [["Phone", "Android, iOS"], ["Computer", "web, Mac, Windows"]], "It runs on Android, iPhone, the web, Mac and Windows, and the chat syncs between them.", "Android", "syncs"),
@@ -270,7 +270,7 @@ LONG["av20"] = dict(
     stat("15", "Tasks can run at the same time", "And you can have up to fifteen tasks running at the same time.", "fifteen", "same"),
 
     CH(5, "Gemini Live", "Chapter five. The part you may already be able to use: Gemini Live.", ["Live"], "Live"),
-    card("globe", "Gemini Live upgrade", [["Rolling out", "globally on Android and iOS"], ["Not in", "UK and EEA"], ["Languages", "70+"]], "The Gemini Live upgrade is rolling out globally on phones, except in the UK and the European Economic Area.", "globally", "except"),
+    card("globe", "Gemini Live upgrade", [["Android, iOS", "rolling out globally"], ["Not in", "UK and EEA"], ["Languages", "70+"]], "The Gemini Live upgrade is rolling out globally on phones, except in the UK and the European Economic Area.", "globally", "except"),
     flow(["Tap Live", "Point the camera", "Ask for a Google Sheet"], "Tap Live, point your camera at a shelf, and ask for a list in Google Sheets.", "camera", "Sheets"),
     vs("Voice assistant: one thing at a time", "Live: several tasks while you talk", "It works on several requests while you keep talking. You can interrupt it in the middle of a sentence.", "several", "interrupt"),
     lst(["Find a dinner spot", "Reply to an email", "Add a reminder"], "Google's example: find a dinner spot near my next appointment, reply to an email, and add a reminder. All in one go.", "dinner", "one"),

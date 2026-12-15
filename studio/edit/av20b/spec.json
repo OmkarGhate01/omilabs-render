@@ -1,5 +1,5 @@
 {
- "id": "av20",
+ "id": "av20b",
  "format": "long",
  "voice": "en-US-AndrewNeural",
  "rate": "+0%",
@@ -65,14 +65,10 @@
    "v": "list",
    "d": {
     "items": [
-     "What it is",
      "Who gets it",
      "Set it up",
      "Five things to ask",
-     "Gemini Live",
-     "Stay in control",
-     "Limits",
-     "Verdict"
+     "Stay in control"
     ]
    },
    "say": "In this video: what it is, who gets it, setup, five things to ask, Gemini Live, staying in control, limits, and my verdict.",
@@ -202,10 +198,6 @@
      [
       "Now",
       "US, Canada, Australia, South Korea"
-     ],
-     [
-      "More countries",
-      "early 2027"
      ],
      [
       "India",
@@ -544,8 +536,8 @@
     "title": "Gemini Live upgrade",
     "rows": [
      [
-      "Rolling out",
-      "globally on Android and iOS"
+      "Android, iOS",
+      "rolling out globally"
      ],
      [
       "Not in",
