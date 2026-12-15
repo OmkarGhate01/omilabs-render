@@ -1,0 +1,135 @@
+{
+ "id": "as002e",
+ "series": "GPT-6.3 ASTRA",
+ "title": "Turn a Voice Memo into a To-Do List",
+ "search_kw": "Voice Memo",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Voice memos never get done?",
+    "brand": "GPT-6.3 Astra",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "file"
+   },
+   "say": "Your voice memos pile up and never get done? Fix it with ChatGPT.",
+   "hl": [
+    "memos",
+    "ChatGPT"
+   ],
+   "chip": "memos"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: 10 rambling voice notes",
+    "good": "After: one clean to-do list"
+   },
+   "say": "Before: ten rambling voice notes. After: one clean list.",
+   "hl": [
+    "Before",
+    "list"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "chatgpt.com",
+    "button": "Attach audio"
+   },
+   "say": "Drop the audio file into ChatGPT.",
+   "hl": [
+    "Drop",
+    "audio"
+   ],
+   "chip": "Drop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Ask this",
+    "rows": [
+     [
+      "Prompt",
+      "make a to-do list with deadlines"
+     ]
+    ]
+   },
+   "say": "Ask: make a to-do list with deadlines.",
+   "hl": [
+    "to-do",
+    "deadlines"
+   ],
+   "chip": "to-do"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Tasks",
+     "Deadlines",
+     "Who to call"
+    ]
+   },
+   "say": "You get tasks, deadlines, and who you need to call.",
+   "hl": [
+    "tasks",
+    "deadlines"
+   ],
+   "chip": "tasks"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Copy-paste a transcript",
+    "good": "Just drop the audio file"
+   },
+   "say": "No transcript needed. Just drop the audio file itself.",
+   "hl": [
+    "transcript",
+    "audio"
+   ],
+   "chip": "transcript"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Why it works",
+    "rows": [
+     [
+      "GPT-6.3 Astra",
+      "hears the audio directly"
+     ],
+     [
+      "Plans",
+      "Plus and up"
+     ]
+    ]
+   },
+   "say": "GPT six point three Astra hears audio directly. So which memo goes first?",
+   "hl": [
+    "hears",
+    "memo"
+   ],
+   "chip": "hears"
+  }
+ ]
+}

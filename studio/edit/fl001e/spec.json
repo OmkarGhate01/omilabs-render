@@ -1,0 +1,145 @@
+{
+ "id": "fl001e",
+ "series": "ELEVENLABS FLOWS",
+ "title": "Describe a Video, ElevenLabs Flows Builds It",
+ "search_kw": "ElevenLabs Flows",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Editing takes hours?",
+    "brand": "ElevenLabs Flows",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "pass"
+   },
+   "say": "Video editing takes you hours? Just describe the video you want.",
+   "hl": [
+    "hours",
+    "describe"
+   ],
+   "chip": "hours"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/app/flows",
+    "button": "+ New Flow"
+   },
+   "say": "Open ElevenLabs Flows and click New Flow.",
+   "hl": [
+    "Flows",
+    "New"
+   ],
+   "chip": "Flows"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Tell the Flows Agent",
+    "rows": [
+     [
+      "Example",
+      "30 s product video, upbeat voiceover"
+     ]
+    ]
+   },
+   "say": "Tell the Flows Agent what you want in plain words.",
+   "hl": [
+    "Agent",
+    "plain"
+   ],
+   "chip": "Agent"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Your words",
+     "Flows Agent",
+     "Timeline built"
+    ]
+   },
+   "say": "It builds and edits the timeline in one pass.",
+   "hl": [
+    "builds",
+    "one"
+   ],
+   "chip": "builds"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Studio node",
+    "rows": [
+     [
+      "Timeline",
+      "multi-track, on the canvas"
+     ],
+     [
+      "Export",
+      "without leaving the Flow"
+     ]
+    ]
+   },
+   "say": "Trim on the multi-track timeline and export right there.",
+   "hl": [
+    "Trim",
+    "export"
+   ],
+   "chip": "Trim"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Drag every clip by hand",
+    "good": "Agent places clips, voice and text"
+   },
+   "say": "No dragging every clip by hand. The agent lays it all out.",
+   "hl": [
+    "dragging",
+    "agent"
+   ],
+   "chip": "dragging"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Plans",
+    "rows": [
+     [
+      "Flows Agent",
+      "all plans"
+     ],
+     [
+      "Each node",
+      "uses credits"
+     ]
+    ]
+   },
+   "say": "It's on all plans. So what video are you still editing by hand?",
+   "hl": [
+    "all",
+    "hand"
+   ],
+   "chip": "all"
+  }
+ ]
+}

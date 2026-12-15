@@ -1,0 +1,149 @@
+{
+ "id": "sx002e",
+ "series": "ELEVENLABS TOOLS",
+ "title": "Make a Seamless Loop Sound for Your Video",
+ "search_kw": "Loop Sound",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Background sound cuts off?",
+    "brand": "ElevenLabs",
+    "pill": "FIX",
+    "stat": "0",
+    "sub": "gaps"
+   },
+   "say": "Your background sound cuts off with a jump? Make it loop.",
+   "hl": [
+    "cuts",
+    "loop"
+   ],
+   "chip": "cuts"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Hard cut when it repeats",
+    "good": "Ending blends into the start"
+   },
+   "say": "With Looping on, the end blends into the start. No gap.",
+   "hl": [
+    "Looping",
+    "gap"
+   ],
+   "chip": "Looping"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/app/sound-effects",
+    "button": "Looping"
+   },
+   "say": "In ElevenLabs Sound Effects, describe the sound and switch on Looping.",
+   "hl": [
+    "describe",
+    "Looping"
+   ],
+   "chip": "describe"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Try",
+    "rows": [
+     [
+      "Prompt",
+      "gentle rain on a window"
+     ],
+     [
+      "Length",
+      "up to 30 s"
+     ]
+    ]
+   },
+   "say": "Try: gentle rain on a window.",
+   "hl": [
+    "rain",
+    "window"
+   ],
+   "chip": "rain"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Rain",
+     "Cafe chatter",
+     "Engine hum"
+    ]
+   },
+   "say": "Loops work best for rain, cafe chatter or an engine hum.",
+   "hl": [
+    "rain",
+    "hum"
+   ],
+   "chip": "rain"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Download",
+    "rows": [
+     [
+      "MP3",
+      "44.1 kHz"
+     ],
+     [
+      "WAV",
+      "48 kHz"
+     ]
+    ]
+   },
+   "say": "Pick from four results and download as MP3 or WAV.",
+   "hl": [
+    "four",
+    "WAV"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Prompt influence",
+    "rows": [
+     [
+      "Default",
+      "30%"
+     ],
+     [
+      "Higher",
+      "follows your words more"
+     ]
+    ]
+   },
+   "say": "Raise prompt influence to follow your words closer. So, still cutting off?",
+   "hl": [
+    "influence",
+    "cutting"
+   ],
+   "chip": "influence"
+  }
+ ]
+}

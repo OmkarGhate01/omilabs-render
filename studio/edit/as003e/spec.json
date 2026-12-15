@@ -1,0 +1,144 @@
+{
+ "id": "as003e",
+ "series": "GPT-6.3 ASTRA",
+ "title": "Find Any Moment in a Long Video with GPT-6.3",
+ "search_kw": "GPT-6.3",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Scrubbing through long videos?",
+    "brand": "GPT-6.3 Astra",
+    "pill": "HOW TO",
+    "stat": "1 hr",
+    "sub": "video"
+   },
+   "say": "Still scrubbing an hour long video to find one moment? Stop.",
+   "hl": [
+    "scrubbing",
+    "Stop"
+   ],
+   "chip": "scrubbing"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Drop video in ChatGPT",
+     "Ask: when does X happen?",
+     "Get the moment"
+    ]
+   },
+   "say": "Drop the video in ChatGPT and ask when something happens.",
+   "hl": [
+    "Drop",
+    "when"
+   ],
+   "chip": "Drop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Example question",
+    "rows": [
+     [
+      "Ask",
+      "when is the price shown on screen?"
+     ]
+    ]
+   },
+   "say": "For example: when is the price shown on screen?",
+   "hl": [
+    "price",
+    "screen"
+   ],
+   "chip": "price"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "How it finds it",
+    "rows": [
+     [
+      "Hour-long video",
+      "revisits key seconds"
+     ],
+     [
+      "At",
+      "a higher frame rate"
+     ]
+    ]
+   },
+   "say": "GPT six point three Astra revisits the key seconds in more detail.",
+   "hl": [
+    "revisits",
+    "detail"
+   ],
+   "chip": "revisits"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Lectures",
+     "Meetings",
+     "Tutorials"
+    ]
+   },
+   "say": "Works for lectures, meeting recordings and long tutorials.",
+   "hl": [
+    "lectures",
+    "tutorials"
+   ],
+   "chip": "lectures"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Plans",
+    "rows": [
+     [
+      "ChatGPT",
+      "Plus, Pro, Business, Edu, Enterprise"
+     ]
+    ]
+   },
+   "say": "You need Plus or a higher plan for GPT six point three Astra.",
+   "hl": [
+    "Plus",
+    "Astra"
+   ],
+   "chip": "Plus"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Trust the answer blindly",
+    "good": "Jump to the moment and check"
+   },
+   "say": "Jump to that moment and check it. So, still scrubbing?",
+   "hl": [
+    "check",
+    "scrubbing"
+   ],
+   "chip": "check"
+  }
+ ]
+}

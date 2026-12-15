@@ -1,0 +1,134 @@
+{
+ "id": "fl002e",
+ "series": "ELEVENLABS FLOWS",
+ "title": "Make a Voice from a Character Image",
+ "search_kw": "Character Image",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "What does your character sound like?",
+    "brand": "ElevenLabs Flows",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "image"
+   },
+   "say": "What would your character sound like? Make the voice from its picture.",
+   "hl": [
+    "character",
+    "picture"
+   ],
+   "chip": "character"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/app/flows",
+    "button": "+ New Flow"
+   },
+   "say": "Open ElevenLabs Flows and click New Flow.",
+   "hl": [
+    "Flows",
+    "New"
+   ],
+   "chip": "Flows"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Character image",
+     "Voice Design node",
+     "New voice"
+    ]
+   },
+   "say": "In ElevenLabs Flows, add a Voice Design node and give it the image.",
+   "hl": [
+    "Voice",
+    "image"
+   ],
+   "chip": "Voice"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "No image?",
+    "rows": [
+     [
+      "Use",
+      "a text prompt instead"
+     ]
+    ]
+   },
+   "say": "No image? Describe the voice in a text prompt.",
+   "hl": [
+    "text",
+    "prompt"
+   ],
+   "chip": "text"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Different voice in every scene",
+    "good": "Same voice across every script"
+   },
+   "say": "Use that voice across every script, so the character sounds the same.",
+   "hl": [
+    "same",
+    "every"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Cartoon mascot",
+     "Game hero",
+     "Story narrator"
+    ]
+   },
+   "say": "Great for a cartoon mascot, a game hero, or a story narrator.",
+   "hl": [
+    "mascot",
+    "narrator"
+   ],
+   "chip": "mascot"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Source",
+    "rows": [
+     [
+      "ElevenLabs",
+      "What's New in Flows, 7 Dec 2026"
+     ]
+    ]
+   },
+   "say": "So which character gets a voice first?",
+   "hl": [
+    "character",
+    "first"
+   ],
+   "chip": "character"
+  }
+ ]
+}

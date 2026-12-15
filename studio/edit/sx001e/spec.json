@@ -1,0 +1,152 @@
+{
+ "id": "sx001e",
+ "series": "ELEVENLABS TOOLS",
+ "title": "Make Any Sound Effect from Text",
+ "search_kw": "Sound Effect",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't find the right sound?",
+    "brand": "ElevenLabs",
+    "pill": "HOW TO",
+    "stat": "4",
+    "sub": "sounds per prompt"
+   },
+   "say": "Can't find the right sound effect? Type it and make it.",
+   "hl": [
+    "sound",
+    "Type"
+   ],
+   "chip": "sound"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/app/sound-effects",
+    "button": "Generate"
+   },
+   "say": "Open ElevenLabs Sound Effects in the Playground.",
+   "hl": [
+    "Sound",
+    "Playground"
+   ],
+   "chip": "Sound"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Describe it",
+    "rows": [
+     [
+      "Example",
+      "person walking on grass"
+     ]
+    ]
+   },
+   "say": "Describe it, like a person walking on grass.",
+   "hl": [
+    "Describe",
+    "grass"
+   ],
+   "chip": "Describe"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "4",
+    "label": "Sound effects per generation"
+   },
+   "say": "Hit generate and you get four versions every time.",
+   "hl": [
+    "four",
+    "versions"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Download",
+    "rows": [
+     [
+      "MP3",
+      "44.1 kHz"
+     ],
+     [
+      "WAV",
+      "48 kHz"
+     ]
+    ]
+   },
+   "say": "Download as MP3 or WAV from History.",
+   "hl": [
+    "MP3",
+    "WAV"
+   ],
+   "chip": "MP3"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Use it for",
+    "rows": [
+     [
+      "Videos",
+      "footsteps, doors, whooshes"
+     ],
+     [
+      "Games",
+      "UI clicks, hits"
+     ]
+    ]
+   },
+   "say": "Use them for video edits, games, or podcast intros.",
+   "hl": [
+    "video",
+    "games"
+   ],
+   "chip": "video"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Length",
+    "rows": [
+     [
+      "Max",
+      "30 seconds"
+     ],
+     [
+      "Or",
+      "auto"
+     ]
+    ]
+   },
+   "say": "Up to thirty seconds. So what sound are you still searching for?",
+   "hl": [
+    "thirty",
+    "searching"
+   ],
+   "chip": "thirty"
+  }
+ ]
+}

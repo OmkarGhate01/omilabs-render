@@ -1,0 +1,149 @@
+{
+ "id": "as004e",
+ "series": "GPT-6.3 ASTRA",
+ "title": "Turn On Persistent Mode in Codex",
+ "search_kw": "Persistent Mode",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI coding agent stops too early?",
+    "brand": "Codex",
+    "pill": "HOW TO",
+    "stat": "24h",
+    "sub": "per problem"
+   },
+   "say": "Your AI coding agent gives up too early? Turn on persistent mode.",
+   "hl": [
+    "early",
+    "persistent"
+   ],
+   "chip": "early"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Codex",
+     "Settings",
+     "Persistent mode: on"
+    ]
+   },
+   "say": "Open Codex settings and enable persistent mode.",
+   "hl": [
+    "settings",
+    "enable"
+   ],
+   "chip": "settings"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Stops after minutes",
+    "good": "Works for hours, even a day"
+   },
+   "say": "GPT six point three Astra then works for hours, sometimes over a day.",
+   "hl": [
+    "hours",
+    "day"
+   ],
+   "chip": "hours"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Give it",
+    "rows": [
+     [
+      "A clear goal",
+      "one problem"
+     ],
+     [
+      "A check",
+      "tests that must pass"
+     ]
+    ]
+   },
+   "say": "Give it one clear goal and tests that must pass.",
+   "hl": [
+    "goal",
+    "tests"
+   ],
+   "chip": "goal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "OpenAI's test",
+    "rows": [
+     [
+      "Open math problems",
+      "78.5% persistent"
+     ],
+     [
+      "Max effort",
+      "67.3%"
+     ]
+    ]
+   },
+   "say": "In OpenAI's test, persistent mode scored higher than max effort.",
+   "hl": [
+    "persistent",
+    "higher"
+   ],
+   "chip": "persistent"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Walk away with a vague task",
+    "good": "Review what it changed"
+   },
+   "say": "Then review what it changed before you ship it.",
+   "hl": [
+    "review",
+    "ship"
+   ],
+   "chip": "review"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Codex",
+      "Plus, Pro, Business, Edu, Enterprise"
+     ],
+     [
+      "API",
+      "Responses API"
+     ]
+    ]
+   },
+   "say": "It's in Codex and the API. So which hard bug gets the long run?",
+   "hl": [
+    "Codex",
+    "bug"
+   ],
+   "chip": "Codex"
+  }
+ ]
+}

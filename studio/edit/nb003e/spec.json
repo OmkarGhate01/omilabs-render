@@ -1,0 +1,128 @@
+{
+ "id": "nb003e",
+ "series": "NANO BANANA 3",
+ "title": "Split Any Image into Layers with Nano Banana 3",
+ "search_kw": "Nano Banana 3",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't edit a flat image?",
+    "brand": "Nano Banana 3",
+    "pill": "HOW TO",
+    "stat": "3",
+    "sub": "layers"
+   },
+   "say": "Can't move one thing in a flat image? Split it into layers.",
+   "hl": [
+    "flat",
+    "layers"
+   ],
+   "chip": "flat"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Background",
+     "Objects",
+     "Text"
+    ]
+   },
+   "say": "Nano Banana 3 splits any image into background, objects and text.",
+   "hl": [
+    "background",
+    "text"
+   ],
+   "chip": "background"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open Gemini",
+     "Upload image",
+     "Ask: split into layers"
+    ]
+   },
+   "say": "Open Gemini, upload your image, ask it to split into layers.",
+   "hl": [
+    "Gemini",
+    "split"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Flat poster: redo everything",
+    "good": "Layers: move or change one part"
+   },
+   "say": "Now move the text or swap the background without redoing it.",
+   "hl": [
+    "move",
+    "swap"
+   ],
+   "chip": "move"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Great for",
+    "rows": [
+     [
+      "Posters",
+      "change the headline"
+     ],
+     [
+      "Thumbnails",
+      "swap the background"
+     ]
+    ]
+   },
+   "say": "Perfect for posters and thumbnails: change the headline, swap the background.",
+   "hl": [
+    "posters",
+    "thumbnails"
+   ],
+   "chip": "posters"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Gemini users 18+",
+      "yes"
+     ],
+     [
+      "Limits",
+      "depend on your plan"
+     ]
+    ]
+   },
+   "say": "It's for Gemini users eighteen plus. Which flat image will you split?",
+   "hl": [
+    "eighteen",
+    "split"
+   ],
+   "chip": "eighteen"
+  }
+ ]
+}

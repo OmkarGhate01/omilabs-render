@@ -1,0 +1,143 @@
+{
+ "id": "vi001e",
+ "series": "ELEVENLABS TOOLS",
+ "title": "Remove Background Noise from Any Audio",
+ "search_kw": "Background Noise",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Noisy audio ruining it?",
+    "brand": "Voice Isolator",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "click"
+   },
+   "say": "Traffic and fan noise ruining your recording? Clean it in one click.",
+   "hl": [
+    "noise",
+    "click"
+   ],
+   "chip": "noise"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: voice buried in noise",
+    "good": "After: just the voice"
+   },
+   "say": "Before: your voice is buried. After: only the voice is left.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/app/voice-isolator",
+    "button": "Isolate voice"
+   },
+   "say": "Open ElevenLabs Voice Isolator, upload your file, hit Isolate voice.",
+   "hl": [
+    "upload",
+    "Isolate"
+   ],
+   "chip": "upload"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "1 hour",
+    "label": "Max length per file (up to 500MB)"
+   },
+   "say": "Files up to one hour or five hundred megabytes.",
+   "hl": [
+    "hour",
+    "megabytes"
+   ],
+   "chip": "hour"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Then",
+    "rows": [
+     [
+      "Play it",
+      "right in the app"
+     ],
+     [
+      "Download",
+      "the clean file"
+     ]
+    ]
+   },
+   "say": "Play it back or download the clean audio.",
+   "hl": [
+    "download",
+    "clean"
+   ],
+   "chip": "download"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Upload or record",
+     "Isolate voice",
+     "Download"
+    ]
+   },
+   "say": "No file yet? Record straight from your microphone in the app.",
+   "hl": [
+    "Record",
+    "microphone"
+   ],
+   "chip": "Record"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Works for",
+    "rows": [
+     [
+      "Podcasts",
+      "yes"
+     ],
+     [
+      "Interviews",
+      "yes"
+     ],
+     [
+      "Film audio",
+      "yes"
+     ]
+    ]
+   },
+   "say": "So why is your recording still full of noise?",
+   "hl": [
+    "noise",
+    "still"
+   ],
+   "chip": "noise"
+  }
+ ]
+}

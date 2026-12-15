@@ -1,0 +1,133 @@
+{
+ "id": "vc001e",
+ "series": "ELEVENLABS TOOLS",
+ "title": "Voice Changer: New Voice, Same Emotion",
+ "search_kw": "Voice Changer",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Want a different voice?",
+    "brand": "Voice Changer",
+    "pill": "HOW TO",
+    "stat": "5 min",
+    "sub": "max per clip"
+   },
+   "say": "Want your recording in a different voice, same emotion? Here's how.",
+   "hl": [
+    "different",
+    "emotion"
+   ],
+   "chip": "different"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Text to speech: flat delivery",
+    "good": "Voice changer: your timing and emotion"
+   },
+   "say": "Voice changer keeps your tone and delivery, just changes the voice.",
+   "hl": [
+    "tone",
+    "voice"
+   ],
+   "chip": "tone"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Voice changer",
+     "Upload or record",
+     "Pick a voice",
+     "Generate"
+    ]
+   },
+   "say": "Open Voice changer, upload or record, pick a voice, generate.",
+   "hl": [
+    "record",
+    "generate"
+   ],
+   "chip": "record"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Whispers",
+     "Sighs and laughs",
+     "Your accent"
+    ]
+   },
+   "say": "It keeps whispers, sighs, laughs and your accent.",
+   "hl": [
+    "whispers",
+    "accent"
+   ],
+   "chip": "whispers"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Best use",
+    "rows": [
+     [
+      "Fix",
+      "one wrong word"
+     ],
+     [
+      "Make",
+      "character voices"
+     ]
+    ]
+   },
+   "say": "Use it to fix one bad line or make character voices from your own acting.",
+   "hl": [
+    "fix",
+    "character"
+   ],
+   "chip": "fix"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Limits",
+    "rows": [
+     [
+      "Length",
+      "max 5 minutes"
+     ],
+     [
+      "File",
+      "under 50MB"
+     ],
+     [
+      "Cost",
+      "1,000 characters / min"
+     ]
+    ]
+   },
+   "say": "Max five minutes. So whose voice will you try first?",
+   "hl": [
+    "five",
+    "voice"
+   ],
+   "chip": "five"
+  }
+ ]
+}
