@@ -1,0 +1,135 @@
+{
+ "id": "gp001f",
+ "series": "GEMINI APPS",
+ "title": "Use Your Apps Inside Gemini with One @",
+ "search_kw": "Gemini",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Jumping between ten apps?",
+    "brand": "Gemini",
+    "pill": "HOW TO",
+    "stat": "70+",
+    "sub": "connected apps"
+   },
+   "say": "Jumping between ten apps? Use them inside Gemini with one symbol.",
+   "hl": [
+    "ten",
+    "symbol"
+   ],
+   "chip": "ten"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Type this",
+    "rows": [
+     [
+      "Example",
+      "@Any.do add milk to my list"
+     ]
+    ]
+   },
+   "say": "Type the at sign, the app name, then your request.",
+   "hl": [
+    "at",
+    "request"
+   ],
+   "chip": "at"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Gemini settings",
+     "Connected apps",
+     "Connect"
+    ]
+   },
+   "say": "First, open Gemini settings and connect your apps.",
+   "hl": [
+    "settings",
+    "connect"
+   ],
+   "chip": "settings"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Any.do: to-do lists",
+     "GoDaddy: domain names",
+     "Calm: wellness",
+     "ReadAI: meeting recaps"
+    ]
+   },
+   "say": "New this month: Any do, Go Daddy, Calm and Read A I.",
+   "hl": [
+    "New",
+    "Calm"
+   ],
+   "chip": "New"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Example",
+    "rows": [
+     [
+      "Ask",
+      "@GoDaddy is mybakery.com free?"
+     ]
+    ]
+   },
+   "say": "Ask Go Daddy if a domain is free, without leaving the chat.",
+   "hl": [
+    "domain",
+    "chat"
+   ],
+   "chip": "domain"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "70+",
+    "label": "Connected apps launched so far"
+   },
+   "say": "Google says it has launched more than seventy connected apps.",
+   "hl": [
+    "seventy",
+    "apps"
+   ],
+   "chip": "seventy"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Switch apps, lose focus",
+    "good": "One chat, many apps"
+   },
+   "say": "One chat instead of ten tabs. So which app do you connect first?",
+   "hl": [
+    "One",
+    "first"
+   ],
+   "chip": "One"
+  }
+ ]
+}

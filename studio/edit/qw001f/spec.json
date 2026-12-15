@@ -1,0 +1,154 @@
+{
+ "id": "qw001f",
+ "series": "QWEN 4",
+ "title": "Run Qwen 4 on Your Laptop, No API Bill",
+ "search_kw": "Qwen 4",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#615CED",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "API bill too high?",
+    "brand": "Qwen 4",
+    "pill": "HOW TO",
+    "stat": "2",
+    "sub": "commands"
+   },
+   "say": "AI bill too high? Run Qwen four on your own laptop.",
+   "hl": [
+    "bill",
+    "laptop"
+   ],
+   "chip": "bill"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Command 1",
+    "rows": [
+     [
+      "Install",
+      "uv tool install litert-lm-nightly"
+     ]
+    ]
+   },
+   "say": "First, install the LiteRT L M tool with one command.",
+   "hl": [
+    "install",
+    "one"
+   ],
+   "chip": "install"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Command 2",
+    "rows": [
+     [
+      "Run",
+      "litert-lm run --from-huggingface-repo=..."
+     ],
+     [
+      "Model",
+      "Qwen4-35B-A3B"
+     ]
+    ]
+   },
+   "say": "Second, run the Qwen four model from Hugging Face.",
+   "hl": [
+    "run",
+    "Hugging"
+   ],
+   "chip": "run"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Every request costs money",
+    "good": "Runs on your own machine"
+   },
+   "say": "Now it runs on your machine. It reads images and calls tools too.",
+   "hl": [
+    "machine",
+    "images"
+   ],
+   "chip": "machine"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "What you need",
+    "rows": [
+     [
+      "Mac",
+      "Apple Silicon, 36GB+"
+     ],
+     [
+      "PC",
+      "GPU 24GB+ and 32GB RAM"
+     ]
+    ]
+   },
+   "say": "You need a Mac with thirty six gigs, or a twenty four gig G P U.",
+   "hl": [
+    "thirty",
+    "twenty"
+   ],
+   "chip": "thirty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Low on memory?",
+    "rows": [
+     [
+      "Add",
+      "--max-num-tokens=32768"
+     ]
+    ]
+   },
+   "say": "Low on memory? Lower the max tokens setting.",
+   "hl": [
+    "memory",
+    "tokens"
+   ],
+   "chip": "memory"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "License",
+    "rows": [
+     [
+      "Full commands",
+      "Hugging Face, LiteRT community"
+     ]
+    ]
+   },
+   "say": "Full commands are on Hugging Face. So what will you stop paying for?",
+   "hl": [
+    "commands",
+    "paying"
+   ],
+   "chip": "commands"
+  }
+ ]
+}

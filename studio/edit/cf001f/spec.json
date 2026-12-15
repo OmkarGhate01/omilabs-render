@@ -1,0 +1,152 @@
+{
+ "id": "cf001f",
+ "series": "COPILOT FUSION",
+ "title": "Stop Picking AI Models in Copilot",
+ "search_kw": "Copilot",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8250DF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Which AI model to pick?",
+    "brand": "Copilot Fusion",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "setting"
+   },
+   "say": "Not sure which AI model to pick for code? Let Copilot choose.",
+   "hl": [
+    "pick",
+    "Copilot"
+   ],
+   "chip": "pick"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Update Copilot",
+     "Open the model picker",
+     "Select Copilot Fusion"
+    ]
+   },
+   "say": "Update Copilot, open the model picker, select Copilot Fusion.",
+   "hl": [
+    "picker",
+    "Fusion"
+   ],
+   "chip": "picker"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Standard",
+     "High",
+     "Max"
+    ]
+   },
+   "say": "Then choose an effort level: Standard, High or Max.",
+   "hl": [
+    "effort",
+    "Max"
+   ],
+   "chip": "effort"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Easy step",
+     "Cheaper model",
+     "Hard step",
+     "Stronger model"
+    ]
+   },
+   "say": "Every turn, it picks the model and how hard it should think.",
+   "hl": [
+    "picks",
+    "think"
+   ],
+   "chip": "picks"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "GitHub's numbers",
+    "rows": [
+     [
+      "Fusion Max",
+      "$4.13 per task"
+     ],
+     [
+      "Claude Code, Opus 5.5 max",
+      "$12.61 per task"
+     ]
+    ]
+   },
+   "say": "GitHub reports about four dollars a task, versus almost thirteen for Claude Code.",
+   "hl": [
+    "four",
+    "thirteen"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Billing",
+    "rows": [
+     [
+      "You pay",
+      "each model's normal rate"
+     ],
+     [
+      "Extra fee",
+      "none"
+     ]
+    ]
+   },
+   "say": "You pay each model's normal rate, with no extra Fusion fee.",
+   "hl": [
+    "normal",
+    "fee"
+   ],
+   "chip": "normal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "All Copilot plans",
+      "yes"
+     ]
+    ]
+   },
+   "say": "It's on all Copilot plans. So why are you still picking by hand?",
+   "hl": [
+    "all",
+    "hand"
+   ],
+   "chip": "all"
+  }
+ ]
+}

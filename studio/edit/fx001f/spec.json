@@ -1,0 +1,138 @@
+{
+ "id": "fx001f",
+ "series": "FLUX 3.1 VIDEO",
+ "title": "Same Character in Every AI Video Shot",
+ "search_kw": "AI Video",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#E11D74",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Character changes every shot?",
+    "brand": "FLUX 3.1 Video",
+    "pill": "FIX",
+    "stat": "1-3",
+    "sub": "references"
+   },
+   "say": "Does your AI video character change in every shot? Fix it.",
+   "hl": [
+    "change",
+    "Fix"
+   ],
+   "chip": "change"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Text prompt only: new face each time",
+    "good": "Reference images: guide the look"
+   },
+   "say": "Don't only describe the character. Show it with reference images.",
+   "hl": [
+    "Show",
+    "reference"
+   ],
+   "chip": "Show"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "1 to 3 references",
+     "One short shot",
+     "Video with sound"
+    ]
+   },
+   "say": "Give one to three references for each short shot.",
+   "hl": [
+    "three",
+    "short"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Images",
+     "Video clips",
+     "Audio"
+    ]
+   },
+   "say": "It can mix images, clips and audio in one request.",
+   "hl": [
+    "images",
+    "audio"
+   ],
+   "chip": "images"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "28 s",
+    "label": "For a 5 s 720p video (maker's number)"
+   },
+   "say": "The maker says a five second clip takes about twenty eight seconds.",
+   "hl": [
+    "five",
+    "twenty"
+   ],
+   "chip": "five"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Harder for it",
+    "rows": [
+     [
+      "Avoid",
+      "long videos, many references"
+     ],
+     [
+      "Also",
+      "heavy action"
+     ]
+    ]
+   },
+   "say": "Long videos and heavy action are still harder, so keep shots short.",
+   "hl": [
+    "harder",
+    "short"
+   ],
+   "chip": "harder"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Where",
+    "rows": [
+     [
+      "Available",
+      "Black Forest Labs API"
+     ]
+    ]
+   },
+   "say": "It's in the Black Forest Labs A P I. So who's your main character?",
+   "hl": [
+    "Labs",
+    "character"
+   ],
+   "chip": "Labs"
+  }
+ ]
+}

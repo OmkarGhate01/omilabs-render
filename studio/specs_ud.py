@@ -43,7 +43,7 @@ def stat(value, label, say, *hl): return b("stat", dict(value=value, label=label
 
 
 SHORTS = {}
-SHORTS["gv001e"] = ("GEMINI AGENT", GOO, "Turn a Messy Shelf into a Google Sheet", "Google Sheet", [
+SHORTS["gv001f"] = ("GEMINI AGENT", GOO, "Turn a Messy Shelf into a Google Sheet", "Google Sheet", [
   hook("Typing lists by hand?", "Gemini Live", "HOW TO", "0", "typing", "Still typing lists by hand? Point your camera and get a Google Sheet.", "camera", "Sheet"),
   vs("Before: a messy shelf of stuff", "After: a sorted Google Sheet", "Before: a messy shelf. After: every item in a sheet.", "Before", "After"),
   flow(["Open Gemini app", "Tap Live", "Turn on camera"], "Open the Gemini app, tap Live, and turn on the camera.", "Live", "camera"),
@@ -52,7 +52,7 @@ SHORTS["gv001e"] = ("GEMINI AGENT", GOO, "Turn a Messy Shelf into a Google Sheet
   card("globe", "Where it works", [["Android and iOS", "global, except UK and EEA"], ["Age", "18+"]], "Rolling out on Android and iOS, except the UK and the E E A.", "Android", "iOS"),
   vs("Trust it blindly", "Open the sheet and check", "Check the sheet once. So which shelf goes first?", "Check", "shelf"),
 ])
-SHORTS["db001e"] = ("ELEVENLABS DUBBING", EL, "Dub a Song and Keep the Singing", "Dub a Song", [
+SHORTS["db001f"] = ("ELEVENLABS DUBBING", EL, "Dub a Song and Keep the Singing", "Dub a Song", [
   hook("Dubbed songs sound spoken?", "Dubbing v2.5", "NEW", "90+", "languages", "Want your song in another language, still sung? AI can do it now.", "song", "sung"),
   vs("Before: one language", "After: same voice singing in another", "Same voice, same melody, new language.", "Same", "language"),
   web("elevenlabs.io", "Dubbing", "Open ElevenLabs, go to Dubbing, and upload the full song.", "Dubbing", "upload"),
@@ -61,7 +61,7 @@ SHORTS["db001e"] = ("ELEVENLABS DUBBING", EL, "Dub a Song and Keep the Singing",
   card("wave", "What stays the same", [["Instrumental", "untouched"], ["Output", "full mix, new vocals"]], "The instruments stay untouched. Only the vocals change.", "instruments", "vocals"),
   card("warning", "Before you post", [["Check", "you own the song rights"]], "Only dub songs you have rights to. So which song goes first?", "rights", "song"),
 ])
-SHORTS["fa001e"] = ("FISH AUDIO S3", "#2563EB", "Make an AI Voice Whisper on Command", "AI Voice", [
+SHORTS["fa001f"] = ("FISH AUDIO S3", "#2563EB", "Make an AI Voice Whisper on Command", "AI Voice", [
   hook("AI voice sounds flat?", "Fish Audio S3 Pro", "HOW TO", "1", "tag", "Your AI voice sounds flat? Add one tag and it whispers.", "flat", "whispers"),
   card("edit", "Type this", [["Tag", "<whisper>hello</whisper>"], ["Or", "directions in square brackets"]], "Wrap the words in a whisper tag, or write a direction in brackets.", "whisper", "brackets"),
   web("fish.audio", "Text to Speech", "Open Fish Audio, choose Text to Speech, and pick S three Pro.", "Text", "Pro"),
@@ -70,7 +70,7 @@ SHORTS["fa001e"] = ("FISH AUDIO S3", "#2563EB", "Make an AI Voice Whisper on Com
   card("wallet", "Price", [["s3-pro-free (API)", "free until 31 Dec 2026"], ["s3-pro", "$15 per 1M bytes"]], "For developers, the free A P I version runs until December thirty first.", "free", "December"),
   lst(["Story narration", "Game characters", "Podcast intros"], "Great for stories and game characters. So, still using a flat voice?", "stories", "flat"),
 ])
-SHORTS["ei001e"] = ("ELEVENAI", EL, "Stop Typing: Dictate in Any Mac App", "Dictate", [
+SHORTS["ei001f"] = ("ELEVENAI", EL, "Stop Typing: Dictate in Any Mac App", "Dictate", [
   hook("Still typing every email?", "ElevenAI", "HOW TO", "1", "key to hold", "Still typing every email? Hold one key and just talk.", "typing", "talk"),
   vs("You say: um, so, like, send it Friday", "It writes: Please send it Friday.", "You ramble. It pastes clean text right at your cursor.", "ramble", "clean"),
   flow(["Click a text field", "Hold the shortcut key", "Speak, then release"], "Click any text field, hold the shortcut key, speak, and release.", "hold", "release"),
@@ -79,7 +79,7 @@ SHORTS["ei001e"] = ("ELEVENAI", EL, "Stop Typing: Dictate in Any Mac App", "Dict
   card("warning", "If nothing appears", [["Turn on", "Accessibility permission"]], "Nothing appears? Turn on the Accessibility permission on your Mac.", "Nothing", "Accessibility"),
   card("key", "Get it", [["Needs", "Apple Silicon Mac"], ["Price", "free in early access"], ["Request", "elevenlabs.io/elevenai"]], "Request early access, it's free for now. So why are you still typing?", "free", "typing"),
 ])
-SHORTS["sk001e"] = ("CHATGPT SKYDIVE", OAI, "ChatGPT Can Now Use Your Mac for You", "ChatGPT", [
+SHORTS["sk001f"] = ("CHATGPT SKYDIVE", OAI, "ChatGPT Can Now Use Your Mac for You", "ChatGPT", [
   hook("Too many clicks?", "ChatGPT Skydive", "NEW", "17x", "faster response", "Tired of clicking through apps? ChatGPT now does it on your Mac.", "clicking", "Mac"),
   vs("You: open, click, copy, paste", "You say it, Skydive does it", "You say the task. It sees the screen, clicks and types.", "sees", "types"),
   flow(["ChatGPT Mac app", "Skydive icon, bottom left", "Speak or type"], "In the ChatGPT Mac app, click the new icon at the bottom left.", "icon", "left"),
@@ -88,7 +88,7 @@ SHORTS["sk001e"] = ("CHATGPT SKYDIVE", OAI, "ChatGPT Can Now Use Your Mac for Yo
   stat("2 min", "Per task in OpenAI's OSWorld test (before: 11 min)", "In OpenAI's test, tasks took two minutes instead of eleven.", "two", "eleven"),
   card("users", "Who gets it", [["Pro", "outside EEA, UK, Switzerland"], ["Business Premium", "global"]], "It's for Pro and Business Premium. So which task do you hand over?", "Pro", "task"),
 ])
-SHORTS["gc001e"] = ("GEMINI IN CHROME", GOO, "Teach Chrome a Task Once, Reuse It Forever", "Chrome", [
+SHORTS["gc001f"] = ("GEMINI IN CHROME", GOO, "Teach Chrome a Task Once, Reuse It Forever", "Chrome", [
   hook("Same task every day?", "Gemini in Chrome", "HOW TO", "1", "slash", "Doing the same browser task every day? Teach Chrome once.", "same", "once"),
   vs("Retype the same long prompt", "Type / and run your skill", "Stop retyping the prompt. Type slash and run a saved skill.", "slash", "skill"),
   card("chat", "Just explain it", [["Say", "help me create a skill that turns my tabs into a brief"]], "Open Gemini in Chrome and explain the skill you want.", "explain", "skill"),
@@ -97,7 +97,7 @@ SHORTS["gc001e"] = ("GEMINI IN CHROME", GOO, "Teach Chrome a Task Once, Reuse It
   flow(["Three-dot menu", "Extensions and skills", "Manage skills"], "Edit them under Extensions and skills, then Manage skills.", "Extensions", "Manage"),
   card("check", "Where", [["Chrome desktop", "rolling out"], ["Sensitive actions", "asks you first"]], "Rolling out on desktop. So which task are you still repeating?", "desktop", "repeating"),
 ])
-SHORTS["mj001e"] = ("MIDJOURNEY V9", "#E0592A", "Upscale Midjourney Images to 4K", "Midjourney", [
+SHORTS["mj001f"] = ("MIDJOURNEY V9", "#E0592A", "Upscale Midjourney Images to 4K", "Midjourney", [
   hook("Midjourney image too small?", "Midjourney V9", "HOW TO", "4K", "new upscaler", "Your Midjourney image is too small to print? Make it four K.", "small", "four"),
   vs("Before: small image, soft details", "After: up to 4096 pixels", "The new upscaler takes images up to four thousand ninety six pixels.", "upscaler", "pixels"),
   flow(["Open your image", "Pick the 4K upscaler", "Wait about 2.5 min"], "Open your image and pick the four K upscaler.", "Open", "upscaler"),
@@ -106,7 +106,7 @@ SHORTS["mj001e"] = ("MIDJOURNEY V9", "#E0592A", "Upscale Midjourney Images to 4K
   card("star", "Version", [["V9", "default since 9 Dec 2026"], ["Older version", "add --v and a number"]], "Version nine is already the default since December ninth.", "nine", "default"),
   lst(["Posters", "Wallpapers", "Prints"], "Perfect for posters and wallpapers. So which small image gets fixed?", "posters", "small"),
 ])
-SHORTS["ca001e"] = ("CANVA CORA", "#8B3DFF", "Give Canva One Line, Get a Whole Project", "Canva", [
+SHORTS["ca001f"] = ("CANVA CORA", "#8B3DFF", "Give Canva One Line, Get a Whole Project", "Canva", [
   hook("Starting from a blank page?", "Canva Cora", "NEW", "1", "line", "Staring at a blank design? Give Canva one line instead.", "blank", "one"),
   vs("Before: blank page", "After: full project you can edit", "Before: a blank page. After: a whole project you can edit.", "Before", "edit"),
   web("canva.com/canva-cora", "Cora", "Open Canva and find Cora, the new A I creative partner.", "Cora", "partner"),
@@ -115,7 +115,7 @@ SHORTS["ca001e"] = ("CANVA CORA", "#8B3DFF", "Give Canva One Line, Get a Whole P
   card("star", "Make it yours", [["Brand Kit", "from a website, PDF or design"]], "It can even build your brand kit from a website or P D F.", "brand", "website"),
   card("users", "Who gets it", [["Canva Free", "yes"], ["Canva Pro", "yes"], ["Status", "rolling out"]], "It's rolling out on Free and Pro. So what would you type first?", "Free", "type"),
 ])
-SHORTS["du001e"] = ("CLAUDE DUET", CLA, "Let Claude Sort Your Morning Emails", "Claude", [
+SHORTS["du001f"] = ("CLAUDE DUET", CLA, "Let Claude Sort Your Morning Emails", "Claude", [
   hook("Inbox eating your morning?", "Claude Duet", "NEW", "0", "waitlist", "Is your inbox eating your morning? Claude Duet can check it first.", "inbox", "first"),
   vs("You open 40 emails", "You read one morning brief", "Instead of every email, you read one short morning brief.", "one", "brief"),
   web("claude.ai/duet", "Connect apps", "Go to Claude dot A I slash duet and connect email and calendar.", "duet", "connect"),
@@ -124,7 +124,7 @@ SHORTS["du001e"] = ("CLAUDE DUET", CLA, "Let Claude Sort Your Morning Emails", "
   card("clock", "Out of preview", [["Since", "10 Dec 2026"], ["Waitlist", "gone"]], "The waitlist is gone since December tenth.", "waitlist", "gone"),
   card("users", "Who gets it", [["Pro, Max, Ultra", "now"], ["Team", "17 Dec"], ["EEA, UK, Switzerland", "not yet"]], "It needs Pro or higher. So who reads your inbox tomorrow?", "Pro", "inbox"),
 ])
-SHORTS["gp001e"] = ("GEMINI APPS", GOO, "Use Your Apps Inside Gemini with One @", "Gemini", [
+SHORTS["gp001f"] = ("GEMINI APPS", GOO, "Use Your Apps Inside Gemini with One @", "Gemini", [
   hook("Jumping between ten apps?", "Gemini", "HOW TO", "70+", "connected apps", "Jumping between ten apps? Use them inside Gemini with one symbol.", "ten", "symbol"),
   card("chat", "Type this", [["Example", "@Any.do add milk to my list"]], "Type the at sign, the app name, then your request.", "at", "request"),
   flow(["Gemini settings", "Connected apps", "Connect"], "First, open Gemini settings and connect your apps.", "settings", "connect"),
@@ -133,7 +133,7 @@ SHORTS["gp001e"] = ("GEMINI APPS", GOO, "Use Your Apps Inside Gemini with One @"
   stat("70+", "Connected apps launched so far", "Google says it has launched more than seventy connected apps.", "seventy", "apps"),
   vs("Switch apps, lose focus", "One chat, many apps", "One chat instead of ten tabs. So which app do you connect first?", "One", "first"),
 ])
-SHORTS["ga001e"] = ("GEMINI AGENT", GOO, "Gemini Agent: Wake Up to a Planned Day", "Gemini Agent", [
+SHORTS["ga001f"] = ("GEMINI AGENT", GOO, "Gemini Agent: Wake Up to a Planned Day", "Gemini Agent", [
   hook("Forgetting bills and meetings?", "Gemini Agent", "NEW", "$0", "to use", "Forgetting bills and meetings? The new Gemini agent tells you first.", "Forgetting", "first"),
   lst(["Two meetings clash", "A bill is due", "One email needs a reply"], "Each morning: clashing meetings, unpaid bills, and emails that need you.", "morning", "bills"),
   flow(["Open Gemini", "Tap Agent in the left menu", "Connect Gmail, Calendar"], "Open Gemini, tap Agent in the left menu, and connect Gmail.", "Agent", "Gmail"),
@@ -142,7 +142,7 @@ SHORTS["ga001e"] = ("GEMINI AGENT", GOO, "Gemini Agent: Wake Up to a Planned Day
   card("x", "Too many alerts?", [["Task settings", "Get proactive help: off"]], "Too many alerts? Turn off Get proactive help in Task settings.", "alerts", "off"),
   card("globe", "Where", [["Now", "US, Canada, Australia, South Korea"], ["More countries", "early 2027"]], "It's free in four countries, more early next year. Is yours next?", "free", "next"),
 ])
-SHORTS["dm001e"] = ("CHATGPT DOTS", OAI, "Give Your ChatGPT Dot Its Own Email", "ChatGPT Dot", [
+SHORTS["dm001f"] = ("CHATGPT DOTS", OAI, "Give Your ChatGPT Dot Its Own Email", "ChatGPT Dot", [
   hook("AI needs your inbox?", "Dotmail", "HOW TO", "1", "new address", "Don't want to give AI your inbox? Give your dot its own email.", "inbox", "own"),
   vs("Connect your whole Gmail", "Forward only what it needs", "No Gmail or Outlook connection. Just email it the task.", "Gmail", "task"),
   flow(["Open your dot's profile", "Select Email", "Choose a handle"], "Open your dot's profile on desktop and select Email.", "profile", "Email"),
@@ -151,7 +151,7 @@ SHORTS["dm001e"] = ("CHATGPT DOTS", OAI, "Give Your ChatGPT Dot Its Own Email", 
   card("users", "Copying people", [["To or Cc", "the dot may reply to everyone"]], "If you copy others, your dot may reply to everyone without asking.", "copy", "everyone"),
   card("check", "Don't see Email?", [["Look in", "Customize, then Contact info"]], "Don't see it? Check Customize. So what would you forward first?", "Customize", "forward"),
 ])
-SHORTS["gt001e"] = ("GEMINI TRANSCRIBE", GOO, "Transcribe an 8-Hour Recording with Gemini", "Gemini", [
+SHORTS["gt001f"] = ("GEMINI TRANSCRIBE", GOO, "Transcribe an 8-Hour Recording with Gemini", "Gemini", [
   hook("Recording too long to transcribe?", "Gemini Transcribe 1", "NEW", "8 hrs", "per recording", "Is your recording too long to transcribe? This handles eight hours.", "long", "eight"),
   vs("Before: hours of raw audio", "After: text with a time on every word", "Raw audio in. Text out, with a time for every word.", "Raw", "time"),
   web("aistudio.google.com", "Gemini Transcribe 1", "Developers can open Google A I Studio and pick Gemini Transcribe one.", "Studio", "Transcribe"),
@@ -160,7 +160,7 @@ SHORTS["gt001e"] = ("GEMINI TRANSCRIBE", GOO, "Transcribe an 8-Hour Recording wi
   stat("93", "Languages in Gemini Transcribe 1", "It covers ninety three languages.", "ninety", "languages"),
   card("mobile", "Not a developer?", [["Also in", "the Gemini app"], ["And", "YouTube captions"]], "It's in the Gemini app too. So which recording is still waiting?", "app", "recording"),
 ])
-SHORTS["xp001e"] = ("CLAUDE EXPLORE", CLA, "Copy a Ready-Made App in Claude", "Claude", [
+SHORTS["xp001f"] = ("CLAUDE EXPLORE", CLA, "Copy a Ready-Made App in Claude", "Claude", [
   hook("Building every tool from zero?", "Claude Explore", "NEW", "1", "click copy", "Why build every tool from zero? Copy a ready one in Claude.", "zero", "Copy"),
   web("claude.ai/explore", "Make your own", "Open Claude dot A I slash explore and pick something you like.", "explore", "pick"),
   card("check", "Click this", [["Button", "Make your own"], ["You get", "a private copy"]], "Click Make your own. You get a private copy.", "Make", "private"),
@@ -169,7 +169,7 @@ SHORTS["xp001e"] = ("CLAUDE EXPLORE", CLA, "Copy a Ready-Made App in Claude", "C
   card("warning", "Sharing yours?", [["Check", "files and saved data inside"], ["Switch", "Show on Explore"]], "Sharing yours? A copy can include your files, so check first.", "files", "check"),
   card("globe", "Status", [["Beta", "web and desktop"], ["Public page", "not in EU or UK"]], "The public page isn't in the E U or UK yet. So what will you copy first?", "public", "copy"),
 ])
-SHORTS["qw001e"] = ("QWEN 4", "#615CED", "Run Qwen 4 on Your Laptop, No API Bill", "Qwen 4", [
+SHORTS["qw001f"] = ("QWEN 4", "#615CED", "Run Qwen 4 on Your Laptop, No API Bill", "Qwen 4", [
   hook("API bill too high?", "Qwen 4", "HOW TO", "2", "commands", "AI bill too high? Run Qwen four on your own laptop.", "bill", "laptop"),
   card("code", "Command 1", [["Install", "uv tool install litert-lm-nightly"]], "First, install the LiteRT L M tool with one command.", "install", "one"),
   card("code", "Command 2", [["Run", "litert-lm run --from-huggingface-repo=..."], ["Model", "Qwen4-35B-A3B"]], "Second, run the Qwen four model from Hugging Face.", "run", "Hugging"),
@@ -178,7 +178,7 @@ SHORTS["qw001e"] = ("QWEN 4", "#615CED", "Run Qwen 4 on Your Laptop, No API Bill
   card("bolt", "Low on memory?", [["Add", "--max-num-tokens=32768"]], "Low on memory? Lower the max tokens setting.", "memory", "tokens"),
   card("book", "License", [["Full commands", "Hugging Face, LiteRT community"]], "Full commands are on Hugging Face. So what will you stop paying for?", "commands", "paying"),
 ])
-SHORTS["ds001e"] = ("DEEPSEEK FLASH", "#4D6BFE", "Let DeepSeek Click Around Your Computer", "DeepSeek", [
+SHORTS["ds001f"] = ("DEEPSEEK FLASH", "#4D6BFE", "Let DeepSeek Click Around Your Computer", "DeepSeek", [
   hook("Boring clicks all day?", "DeepSeek V4.1 Flash", "HOW TO", "1", "switch", "Bored of the same clicks all day? Let DeepSeek do them.", "clicks", "DeepSeek"),
   vs("Old chatbot: tells you the steps", "Computer use: does the steps", "It doesn't just tell you the steps. It does them.", "tell", "does"),
   flow(["DeepSeek Harness", "Plugins", "Built-in plugin settings", "Computer use: on"], "In DeepSeek Harness, open Plugins and turn on Computer use.", "Plugins", "Computer"),
@@ -187,7 +187,7 @@ SHORTS["ds001e"] = ("DEEPSEEK FLASH", "#4D6BFE", "Let DeepSeek Click Around Your
   card("code", "Developers", [["API name", "deepseek-flash (unchanged)"], ["Weights", "open, on Hugging Face"]], "The A P I name stays the same, and the weights are open.", "same", "open"),
   vs("Leave it alone with your files", "Watch it and approve actions", "Watch it and approve each action. So which clicks go first?", "approve", "clicks"),
 ])
-SHORTS["cf001e"] = ("COPILOT FUSION", "#8250DF", "Stop Picking AI Models in Copilot", "Copilot", [
+SHORTS["cf001f"] = ("COPILOT FUSION", "#8250DF", "Stop Picking AI Models in Copilot", "Copilot", [
   hook("Which AI model to pick?", "Copilot Fusion", "HOW TO", "1", "setting", "Not sure which AI model to pick for code? Let Copilot choose.", "pick", "Copilot"),
   flow(["Update Copilot", "Open the model picker", "Select Copilot Fusion"], "Update Copilot, open the model picker, select Copilot Fusion.", "picker", "Fusion"),
   lst(["Standard", "High", "Max"], "Then choose an effort level: Standard, High or Max.", "effort", "Max"),
@@ -196,7 +196,7 @@ SHORTS["cf001e"] = ("COPILOT FUSION", "#8250DF", "Stop Picking AI Models in Copi
   card("wallet", "Billing", [["You pay", "each model's normal rate"], ["Extra fee", "none"]], "You pay each model's normal rate, with no extra Fusion fee.", "normal", "fee"),
   card("users", "Who gets it", [["All Copilot plans", "yes"]], "It's on all Copilot plans. So why are you still picking by hand?", "all", "hand"),
 ])
-SHORTS["ei002e"] = ("ELEVENAI", EL, "Meeting Notes Without a Bot in the Call", "Meeting Notes", [
+SHORTS["ei002f"] = ("ELEVENAI", EL, "Meeting Notes Without a Bot in the Call", "Meeting Notes", [
   hook("Bot joined your meeting again?", "ElevenAI", "HOW TO", "0", "bots", "Tired of a bot joining your meeting? Get notes without one.", "bot", "without"),
   lst(["Summary", "Decisions made", "Action items", "Follow-up draft"], "When the call ends you get a summary, decisions and action items.", "summary", "action"),
   card("video", "Works with", [["Zoom, Meet, Teams", "yes"], ["In person", "uses the Mac mic"]], "It works with Zoom, Meet, Teams, even in person meetings.", "Zoom", "person"),
@@ -205,7 +205,7 @@ SHORTS["ei002e"] = ("ELEVENAI", EL, "Meeting Notes Without a Bot in the Call", "
   card("warning", "Be fair", [["Always", "tell people you're recording"]], "Always tell people before you record. That part is your job.", "Always", "record"),
   card("key", "Get it", [["Needs", "Apple Silicon Mac"], ["Price", "free in early access"]], "Request early access for Mac, it's free. So who still needs the bot?", "free", "bot"),
 ])
-SHORTS["co001e"] = ("COHERE TRANSCRIBE", "#FF7759", "Free AI That Types What You Say", "Free AI", [
+SHORTS["co001f"] = ("COHERE TRANSCRIBE", "#FF7759", "Free AI That Types What You Say", "Free AI", [
   hook("Paying to transcribe audio?", "Cohere Transcribe 2", "NEW", "$0", "open weights", "Still paying to transcribe audio? This model is free to download.", "paying", "free"),
   vs("Audio: um, so we ship on, uh, Monday", "Clean mode: We ship on Monday.", "Clean mode turns messy speech into neat text.", "Clean", "neat"),
   web("huggingface.co/CohereLabs", "Download", "Get Cohere Transcribe two from Hugging Face.", "Cohere", "Hugging"),
@@ -214,7 +214,7 @@ SHORTS["co001e"] = ("COHERE TRANSCRIBE", "#FF7759", "Free AI That Types What You
   card("book", "License", [["Apache 2.0", "commercial use allowed"], ["Languages", "14"]], "The Apache license allows business use. It covers fourteen languages.", "Apache", "fourteen"),
   card("key", "No setup?", [["Try", "free trial API key, rate limited"]], "No setup? Use the free trial key. So what are you still paying for?", "trial", "paying"),
 ])
-SHORTS["fx001e"] = ("FLUX 3.1 VIDEO", "#E11D74", "Same Character in Every AI Video Shot", "AI Video", [
+SHORTS["fx001f"] = ("FLUX 3.1 VIDEO", "#E11D74", "Same Character in Every AI Video Shot", "AI Video", [
   hook("Character changes every shot?", "FLUX 3.1 Video", "FIX", "1-3", "references", "Does your AI video character change in every shot? Fix it.", "change", "Fix"),
   vs("Text prompt only: new face each time", "Reference images: guide the look", "Don't only describe the character. Show it with reference images.", "Show", "reference"),
   flow(["1 to 3 references", "One short shot", "Video with sound"], "Give one to three references for each short shot.", "three", "short"),
@@ -223,7 +223,7 @@ SHORTS["fx001e"] = ("FLUX 3.1 VIDEO", "#E11D74", "Same Character in Every AI Vid
   card("warning", "Harder for it", [["Avoid", "long videos, many references"], ["Also", "heavy action"]], "Long videos and heavy action are still harder, so keep shots short.", "harder", "short"),
   card("code", "Where", [["Available", "Black Forest Labs API"]], "It's in the Black Forest Labs A P I. So who's your main character?", "Labs", "character"),
 ])
-SHORTS["mb001e"] = ("MUSE EMBER", "#0866FF", "AI Agent Costs Too High? Try a 7-Cent Model", "AI Agent", [
+SHORTS["mb001f"] = ("MUSE EMBER", "#0866FF", "AI Agent Costs Too High? Try a 7-Cent Model", "AI Agent", [
   hook("AI agent costs too much?", "Muse Ember 1.1", "HOW TO", "$0.07", "per 1M input tokens", "Does your AI agent cost too much? Try a seven cent model.", "cost", "seven"),
   stat("$0.07", "Input per 1M tokens ($0.35 output)", "Meta's Muse Ember one point one: seven cents in, thirty five out.", "seven", "thirty"),
   card("code", "Switch in 2 edits", [["1", "change base_url"], ["2", "model: muse-ember-1.1"]], "With the OpenAI S D K, change the base U R L and model name.", "base", "model"),

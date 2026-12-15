@@ -1,0 +1,142 @@
+{
+ "id": "gt001f",
+ "series": "GEMINI TRANSCRIBE",
+ "title": "Transcribe an 8-Hour Recording with Gemini",
+ "search_kw": "Gemini",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Recording too long to transcribe?",
+    "brand": "Gemini Transcribe 1",
+    "pill": "NEW",
+    "stat": "8 hrs",
+    "sub": "per recording"
+   },
+   "say": "Is your recording too long to transcribe? This handles eight hours.",
+   "hl": [
+    "long",
+    "eight"
+   ],
+   "chip": "long"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: hours of raw audio",
+    "good": "After: text with a time on every word"
+   },
+   "say": "Raw audio in. Text out, with a time for every word.",
+   "hl": [
+    "Raw",
+    "time"
+   ],
+   "chip": "Raw"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "aistudio.google.com",
+    "button": "Gemini Transcribe 1"
+   },
+   "say": "Developers can open Google A I Studio and pick Gemini Transcribe one.",
+   "hl": [
+    "Studio",
+    "Transcribe"
+   ],
+   "chip": "Studio"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Odd names?",
+    "rows": [
+     [
+      "Add",
+      "up to 1,000 custom words"
+     ]
+    ]
+   },
+   "say": "Give it up to a thousand names and terms to spell right.",
+   "hl": [
+    "thousand",
+    "spell"
+   ],
+   "chip": "thousand"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who said what",
+    "rows": [
+     [
+      "Up to",
+      "8 speakers"
+     ],
+     [
+      "For",
+      "recordings under 15 min"
+     ]
+    ]
+   },
+   "say": "Under fifteen minutes, it labels up to eight speakers.",
+   "hl": [
+    "fifteen",
+    "speakers"
+   ],
+   "chip": "fifteen"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "93",
+    "label": "Languages in Gemini Transcribe 1"
+   },
+   "say": "It covers ninety three languages.",
+   "hl": [
+    "ninety",
+    "languages"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Not a developer?",
+    "rows": [
+     [
+      "Also in",
+      "the Gemini app"
+     ],
+     [
+      "And",
+      "YouTube captions"
+     ]
+    ]
+   },
+   "say": "It's in the Gemini app too. So which recording is still waiting?",
+   "hl": [
+    "app",
+    "recording"
+   ],
+   "chip": "app"
+  }
+ ]
+}

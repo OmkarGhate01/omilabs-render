@@ -1,0 +1,145 @@
+{
+ "id": "mb001f",
+ "series": "MUSE EMBER",
+ "title": "AI Agent Costs Too High? Try a 7-Cent Model",
+ "search_kw": "AI Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#0866FF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI agent costs too much?",
+    "brand": "Muse Ember 1.1",
+    "pill": "HOW TO",
+    "stat": "$0.07",
+    "sub": "per 1M input tokens"
+   },
+   "say": "Does your AI agent cost too much? Try a seven cent model.",
+   "hl": [
+    "cost",
+    "seven"
+   ],
+   "chip": "cost"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "$0.07",
+    "label": "Input per 1M tokens ($0.35 output)"
+   },
+   "say": "Meta's Muse Ember one point one: seven cents in, thirty five out.",
+   "hl": [
+    "seven",
+    "thirty"
+   ],
+   "chip": "seven"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Switch in 2 edits",
+    "rows": [
+     [
+      "1",
+      "change base_url"
+     ],
+     [
+      "2",
+      "model: muse-ember-1.1"
+     ]
+    ]
+   },
+   "say": "With the OpenAI S D K, change the base U R L and model name.",
+   "hl": [
+    "base",
+    "model"
+   ],
+   "chip": "base"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Install Muse Code",
+     "Open your project",
+     "Give it a task"
+    ]
+   },
+   "say": "Or install Muse Code and work from your terminal.",
+   "hl": [
+    "Muse",
+    "terminal"
+   ],
+   "chip": "Muse"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Big model for every small step",
+    "good": "Small model for simple steps"
+   },
+   "say": "Use it for simple steps, and save big models for hard ones.",
+   "hl": [
+    "simple",
+    "hard"
+   ],
+   "chip": "simple"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Meta's chart",
+    "rows": [
+     [
+      "Intelligence Index",
+      "41 vs Haiku 5.5: 37"
+     ],
+     [
+      "FrontierCode",
+      "Haiku 5.5 wins"
+     ]
+    ]
+   },
+   "say": "Meta's chart puts it ahead of Haiku on most tests, not all.",
+   "hl": [
+    "ahead",
+    "all"
+   ],
+   "chip": "ahead"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Before you switch",
+    "rows": [
+     [
+      "Test",
+      "on your own task"
+     ]
+    ]
+   },
+   "say": "Test it on your own task first. So what is your agent costing you?",
+   "hl": [
+    "Test",
+    "costing"
+   ],
+   "chip": "Test"
+  }
+ ]
+}
