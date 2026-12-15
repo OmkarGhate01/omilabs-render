@@ -97,7 +97,7 @@ SHORTS["gc001e"] = ("GEMINI IN CHROME", GOO, "Teach Chrome a Task Once, Reuse It
   flow(["Three-dot menu", "Extensions and skills", "Manage skills"], "Edit them under Extensions and skills, then Manage skills.", "Extensions", "Manage"),
   card("check", "Where", [["Chrome desktop", "rolling out"], ["Sensitive actions", "asks you first"]], "Rolling out on desktop. So which task are you still repeating?", "desktop", "repeating"),
 ])
-SHORTS["mj001e"] = ("MIDJOURNEY V9", "#111827", "Upscale Midjourney Images to 4K", "Midjourney", [
+SHORTS["mj001e"] = ("MIDJOURNEY V9", "#E0592A", "Upscale Midjourney Images to 4K", "Midjourney", [
   hook("Midjourney image too small?", "Midjourney V9", "HOW TO", "4K", "new upscaler", "Your Midjourney image is too small to print? Make it four K.", "small", "four"),
   vs("Before: small image, soft details", "After: up to 4096 pixels", "The new upscaler takes images up to four thousand ninety six pixels.", "upscaler", "pixels"),
   flow(["Open your image", "Pick the 4K upscaler", "Wait about 2.5 min"], "Open your image and pick the four K upscaler.", "Open", "upscaler"),
@@ -187,7 +187,7 @@ SHORTS["ds001e"] = ("DEEPSEEK FLASH", "#4D6BFE", "Let DeepSeek Click Around Your
   card("code", "Developers", [["API name", "deepseek-flash (unchanged)"], ["Weights", "open, on Hugging Face"]], "The A P I name stays the same, and the weights are open.", "same", "open"),
   vs("Leave it alone with your files", "Watch it and approve actions", "Watch it and approve each action. So which clicks go first?", "approve", "clicks"),
 ])
-SHORTS["cf001e"] = ("COPILOT FUSION", "#24292F", "Stop Picking AI Models in Copilot", "Copilot", [
+SHORTS["cf001e"] = ("COPILOT FUSION", "#8250DF", "Stop Picking AI Models in Copilot", "Copilot", [
   hook("Which AI model to pick?", "Copilot Fusion", "HOW TO", "1", "setting", "Not sure which AI model to pick for code? Let Copilot choose.", "pick", "Copilot"),
   flow(["Update Copilot", "Open the model picker", "Select Copilot Fusion"], "Update Copilot, open the model picker, select Copilot Fusion.", "picker", "Fusion"),
   lst(["Standard", "High", "Max"], "Then choose an effort level: Standard, High or Max.", "effort", "Max"),
@@ -205,7 +205,7 @@ SHORTS["ei002e"] = ("ELEVENAI", EL, "Meeting Notes Without a Bot in the Call", "
   card("warning", "Be fair", [["Always", "tell people you're recording"]], "Always tell people before you record. That part is your job.", "Always", "record"),
   card("key", "Get it", [["Needs", "Apple Silicon Mac"], ["Price", "free in early access"]], "Request early access for Mac, it's free. So who still needs the bot?", "free", "bot"),
 ])
-SHORTS["co001e"] = ("COHERE TRANSCRIBE", "#39594D", "Free AI That Types What You Say", "Free AI", [
+SHORTS["co001e"] = ("COHERE TRANSCRIBE", "#FF7759", "Free AI That Types What You Say", "Free AI", [
   hook("Paying to transcribe audio?", "Cohere Transcribe 2", "NEW", "$0", "open weights", "Still paying to transcribe audio? This model is free to download.", "paying", "free"),
   vs("Audio: um, so we ship on, uh, Monday", "Clean mode: We ship on Monday.", "Clean mode turns messy speech into neat text.", "Clean", "neat"),
   web("huggingface.co/CohereLabs", "Download", "Get Cohere Transcribe two from Hugging Face.", "Cohere", "Hugging"),
@@ -214,7 +214,7 @@ SHORTS["co001e"] = ("COHERE TRANSCRIBE", "#39594D", "Free AI That Types What You
   card("book", "License", [["Apache 2.0", "commercial use allowed"], ["Languages", "14"]], "The Apache license allows business use. It covers fourteen languages.", "Apache", "fourteen"),
   card("key", "No setup?", [["Try", "free trial API key, rate limited"]], "No setup? Use the free trial key. So what are you still paying for?", "trial", "paying"),
 ])
-SHORTS["fx001e"] = ("FLUX 3.1 VIDEO", "#0F172A", "Same Character in Every AI Video Shot", "AI Video", [
+SHORTS["fx001e"] = ("FLUX 3.1 VIDEO", "#E11D74", "Same Character in Every AI Video Shot", "AI Video", [
   hook("Character changes every shot?", "FLUX 3.1 Video", "FIX", "1-3", "references", "Does your AI video character change in every shot? Fix it.", "change", "Fix"),
   vs("Text prompt only: new face each time", "Reference images: guide the look", "Don't only describe the character. Show it with reference images.", "Show", "reference"),
   flow(["1 to 3 references", "One short shot", "Video with sound"], "Give one to three references for each short shot.", "three", "short"),

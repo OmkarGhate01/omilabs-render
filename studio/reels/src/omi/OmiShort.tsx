@@ -93,7 +93,7 @@ export const Hook: React.FC<{ d: any; accent: string; first?: boolean }> = ({ d,
         </div>
       ) : null}
       <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-        <div style={{ width: 64, height: 64, borderRadius: 18, background: accent, display: "grid", placeItems: "center", fontWeight: 800, fontSize: 34 }}>M</div>
+        <div style={{ width: 64, height: 64, borderRadius: 18, background: accent, display: "grid", placeItems: "center", fontWeight: 800, fontSize: 34 }}>{String(d.brand || "O").trim()[0].toUpperCase()}</div>
         <div style={{ fontSize: 54, fontWeight: 700 }}>{d.brand}</div>
       </div>
       <div style={{ marginTop: 22, display: "inline-block", padding: "8px 18px", borderRadius: 999, border: `2px solid ${accent}`, color: accent, fontSize: 24, fontWeight: 700, letterSpacing: 3 }}>{d.pill}</div>
@@ -140,8 +140,8 @@ export const Card: React.FC<{ d: any; accent: string }> = ({ d, accent }) => {
         const p = interpolate(f, [14 + i * 9, 26 + i * 9], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
         return (
           <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "24px 6px", borderTop: "1px solid #eee", opacity: p, transform: `translateX(${(1 - p) * 40}px)` }}>
-            <span style={{ fontSize: 34, color: MUTED, fontWeight: 500 }}>{r[0]}</span>
-            <span style={{ fontSize: 38, fontWeight: 700, color: i === (d.hl ?? -1) ? accent : INK }}>{r[1]}</span>
+            <span style={{ fontSize: 34, color: MUTED, fontWeight: 500, marginRight: 28, flexShrink: r[0].length > 12 ? 1 : 0 }}>{r[0]}</span>
+            <span style={{ fontSize: 38, fontWeight: 700, textAlign: "right", color: i === (d.hl ?? -1) ? accent : INK }}>{r[1]}</span>
           </div>
         );
       })}
@@ -197,7 +197,7 @@ export const Stat: React.FC<{ d: any; accent: string }> = ({ d, accent }) => {
           <circle cx={220} cy={220} r={R} stroke="#eee" strokeWidth={22} fill="none" />
           <circle cx={220} cy={220} r={R} stroke={accent} strokeWidth={22} fill="none" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - 0.82 * ring)} />
         </svg>
-        <div style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", fontSize: String(d.value).length > 5 ? 84 : 120, fontWeight: 800, transform: `scale(${0.7 + 0.3 * pop})` }}>{d.value}</div>
+        <div style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", fontSize: String(d.value).length > 4 ? 84 : 120, fontWeight: 800, transform: `scale(${0.7 + 0.3 * pop})` }}>{d.value}</div>
       </div>
       <div style={{ marginTop: 24, fontSize: 36, fontWeight: 600, color: "#444", textAlign: "center" }}>{d.label}</div>
     </Float>
