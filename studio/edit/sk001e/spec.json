@@ -1,0 +1,149 @@
+{
+ "id": "sk001e",
+ "series": "CHATGPT SKYDIVE",
+ "title": "ChatGPT Can Now Use Your Mac for You",
+ "search_kw": "ChatGPT",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Too many clicks?",
+    "brand": "ChatGPT Skydive",
+    "pill": "NEW",
+    "stat": "17x",
+    "sub": "faster response"
+   },
+   "say": "Tired of clicking through apps? ChatGPT now does it on your Mac.",
+   "hl": [
+    "clicking",
+    "Mac"
+   ],
+   "chip": "clicking"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "You: open, click, copy, paste",
+    "good": "You say it, Skydive does it"
+   },
+   "say": "You say the task. It sees the screen, clicks and types.",
+   "hl": [
+    "sees",
+    "types"
+   ],
+   "chip": "sees"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "ChatGPT Mac app",
+     "Skydive icon, bottom left",
+     "Speak or type"
+    ]
+   },
+   "say": "In the ChatGPT Mac app, click the new icon at the bottom left.",
+   "hl": [
+    "icon",
+    "left"
+   ],
+   "chip": "icon"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "x",
+    "title": "Stop it anytime",
+    "rows": [
+     [
+      "Press",
+      "Escape twice"
+     ],
+     [
+      "Or",
+      "click the stop button"
+     ]
+    ]
+   },
+   "say": "Want to stop? Press Escape twice.",
+   "hl": [
+    "stop",
+    "Escape"
+   ],
+   "chip": "stop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "It asks first",
+    "rows": [
+     [
+      "Before",
+      "sending a message"
+     ],
+     [
+      "Before",
+      "deleting files for good"
+     ]
+    ]
+   },
+   "say": "It asks for review before sending messages or deleting files for good.",
+   "hl": [
+    "asks",
+    "deleting"
+   ],
+   "chip": "asks"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "2 min",
+    "label": "Per task in OpenAI's OSWorld test (before: 11 min)"
+   },
+   "say": "In OpenAI's test, tasks took two minutes instead of eleven.",
+   "hl": [
+    "two",
+    "eleven"
+   ],
+   "chip": "two"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Pro",
+      "outside EEA, UK, Switzerland"
+     ],
+     [
+      "Business Premium",
+      "global"
+     ]
+    ]
+   },
+   "say": "It's for Pro and Business Premium. So which task do you hand over?",
+   "hl": [
+    "Pro",
+    "task"
+   ],
+   "chip": "Pro"
+  }
+ ]
+}

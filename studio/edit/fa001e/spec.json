@@ -1,0 +1,139 @@
+{
+ "id": "fa001e",
+ "series": "FISH AUDIO S3",
+ "title": "Make an AI Voice Whisper on Command",
+ "search_kw": "AI Voice",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#2563EB",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI voice sounds flat?",
+    "brand": "Fish Audio S3 Pro",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "tag"
+   },
+   "say": "Your AI voice sounds flat? Add one tag and it whispers.",
+   "hl": [
+    "flat",
+    "whispers"
+   ],
+   "chip": "flat"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Type this",
+    "rows": [
+     [
+      "Tag",
+      "<whisper>hello</whisper>"
+     ],
+     [
+      "Or",
+      "directions in square brackets"
+     ]
+    ]
+   },
+   "say": "Wrap the words in a whisper tag, or write a direction in brackets.",
+   "hl": [
+    "whisper",
+    "brackets"
+   ],
+   "chip": "whisper"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "fish.audio",
+    "button": "Text to Speech"
+   },
+   "say": "Open Fish Audio, choose Text to Speech, and pick S three Pro.",
+   "hl": [
+    "Text",
+    "Pro"
+   ],
+   "chip": "Text"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "One flat tone",
+    "good": "Whisper, emotion, two speakers"
+   },
+   "say": "It also does emotions and conversations between two speakers.",
+   "hl": [
+    "emotions",
+    "speakers"
+   ],
+   "chip": "emotions"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "68",
+    "label": "Languages supported by S3 Pro"
+   },
+   "say": "It supports sixty eight languages.",
+   "hl": [
+    "sixty",
+    "languages"
+   ],
+   "chip": "sixty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "s3-pro-free (API)",
+      "free until 31 Dec 2026"
+     ],
+     [
+      "s3-pro",
+      "$15 per 1M bytes"
+     ]
+    ]
+   },
+   "say": "For developers, the free A P I version runs until December thirty first.",
+   "hl": [
+    "free",
+    "December"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Story narration",
+     "Game characters",
+     "Podcast intros"
+    ]
+   },
+   "say": "Great for stories and game characters. So, still using a flat voice?",
+   "hl": [
+    "stories",
+    "flat"
+   ],
+   "chip": "stories"
+  }
+ ]
+}

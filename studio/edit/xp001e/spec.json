@@ -1,0 +1,152 @@
+{
+ "id": "xp001e",
+ "series": "CLAUDE EXPLORE",
+ "title": "Copy a Ready-Made App in Claude",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Building every tool from zero?",
+    "brand": "Claude Explore",
+    "pill": "NEW",
+    "stat": "1",
+    "sub": "click copy"
+   },
+   "say": "Why build every tool from zero? Copy a ready one in Claude.",
+   "hl": [
+    "zero",
+    "Copy"
+   ],
+   "chip": "zero"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "claude.ai/explore",
+    "button": "Make your own"
+   },
+   "say": "Open Claude dot A I slash explore and pick something you like.",
+   "hl": [
+    "explore",
+    "pick"
+   ],
+   "chip": "explore"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Click this",
+    "rows": [
+     [
+      "Button",
+      "Make your own"
+     ],
+     [
+      "You get",
+      "a private copy"
+     ]
+    ]
+   },
+   "say": "Click Make your own. You get a private copy.",
+   "hl": [
+    "Make",
+    "private"
+   ],
+   "chip": "Make"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Then say",
+    "rows": [
+     [
+      "Example",
+      "change it to track my gym workouts"
+     ]
+    ]
+   },
+   "say": "Then describe the change, like: make it track my workouts.",
+   "hl": [
+    "describe",
+    "workouts"
+   ],
+   "chip": "describe"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Start from a blank chat",
+    "good": "Start from something that works"
+   },
+   "say": "You start from something that already works.",
+   "hl": [
+    "start",
+    "works"
+   ],
+   "chip": "start"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Sharing yours?",
+    "rows": [
+     [
+      "Check",
+      "files and saved data inside"
+     ],
+     [
+      "Switch",
+      "Show on Explore"
+     ]
+    ]
+   },
+   "say": "Sharing yours? A copy can include your files, so check first.",
+   "hl": [
+    "files",
+    "check"
+   ],
+   "chip": "files"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Status",
+    "rows": [
+     [
+      "Beta",
+      "web and desktop"
+     ],
+     [
+      "Public page",
+      "not in EU or UK"
+     ]
+    ]
+   },
+   "say": "The public page isn't in the E U or UK yet. So what will you copy first?",
+   "hl": [
+    "public",
+    "copy"
+   ],
+   "chip": "public"
+  }
+ ]
+}

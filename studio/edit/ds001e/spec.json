@@ -1,0 +1,150 @@
+{
+ "id": "ds001e",
+ "series": "DEEPSEEK FLASH",
+ "title": "Let DeepSeek Click Around Your Computer",
+ "search_kw": "DeepSeek",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4D6BFE",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Boring clicks all day?",
+    "brand": "DeepSeek V4.1 Flash",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "switch"
+   },
+   "say": "Bored of the same clicks all day? Let DeepSeek do them.",
+   "hl": [
+    "clicks",
+    "DeepSeek"
+   ],
+   "chip": "clicks"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Old chatbot: tells you the steps",
+    "good": "Computer use: does the steps"
+   },
+   "say": "It doesn't just tell you the steps. It does them.",
+   "hl": [
+    "tell",
+    "does"
+   ],
+   "chip": "tell"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "DeepSeek Harness",
+     "Plugins",
+     "Built-in plugin settings",
+     "Computer use: on"
+    ]
+   },
+   "say": "In DeepSeek Harness, open Plugins and turn on Computer use.",
+   "hl": [
+    "Plugins",
+    "Computer"
+   ],
+   "chip": "Plugins"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Use the new version",
+    "rows": [
+     [
+      "Model",
+      "V4.1-Flash-1214"
+     ],
+     [
+      "Older ones",
+      "not recommended"
+     ]
+    ]
+   },
+   "say": "Use the December fourteenth model. Older ones aren't recommended.",
+   "hl": [
+    "December",
+    "Older"
+   ],
+   "chip": "December"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Works on",
+    "rows": [
+     [
+      "Mac",
+      "macOS 14 or later"
+     ],
+     [
+      "Windows",
+      "11, x64"
+     ]
+    ]
+   },
+   "say": "It works on mac O S fourteen and Windows eleven.",
+   "hl": [
+    "mac",
+    "Windows"
+   ],
+   "chip": "mac"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Developers",
+    "rows": [
+     [
+      "API name",
+      "deepseek-flash (unchanged)"
+     ],
+     [
+      "Weights",
+      "open, on Hugging Face"
+     ]
+    ]
+   },
+   "say": "The A P I name stays the same, and the weights are open.",
+   "hl": [
+    "same",
+    "open"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Leave it alone with your files",
+    "good": "Watch it and approve actions"
+   },
+   "say": "Watch it and approve each action. So which clicks go first?",
+   "hl": [
+    "approve",
+    "clicks"
+   ],
+   "chip": "approve"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "ei001e",
+ "series": "ELEVENAI",
+ "title": "Stop Typing: Dictate in Any Mac App",
+ "search_kw": "Dictate",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Still typing every email?",
+    "brand": "ElevenAI",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "key to hold"
+   },
+   "say": "Still typing every email? Hold one key and just talk.",
+   "hl": [
+    "typing",
+    "talk"
+   ],
+   "chip": "typing"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "You say: um, so, like, send it Friday",
+    "good": "It writes: Please send it Friday."
+   },
+   "say": "You ramble. It pastes clean text right at your cursor.",
+   "hl": [
+    "ramble",
+    "clean"
+   ],
+   "chip": "ramble"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Click a text field",
+     "Hold the shortcut key",
+     "Speak, then release"
+    ]
+   },
+   "say": "Click any text field, hold the shortcut key, speak, and release.",
+   "hl": [
+    "hold",
+    "release"
+   ],
+   "chip": "hold"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Names spelled wrong?",
+    "rows": [
+     [
+      "Fix",
+      "add them to the Dictionary"
+     ]
+    ]
+   },
+   "say": "Add names and product terms to the dictionary so it spells them right.",
+   "hl": [
+    "names",
+    "dictionary"
+   ],
+   "chip": "names"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "90+",
+    "label": "Languages, detected automatically"
+   },
+   "say": "It detects more than ninety languages automatically.",
+   "hl": [
+    "ninety",
+    "automatically"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "If nothing appears",
+    "rows": [
+     [
+      "Turn on",
+      "Accessibility permission"
+     ]
+    ]
+   },
+   "say": "Nothing appears? Turn on the Accessibility permission on your Mac.",
+   "hl": [
+    "Nothing",
+    "Accessibility"
+   ],
+   "chip": "Nothing"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Get it",
+    "rows": [
+     [
+      "Needs",
+      "Apple Silicon Mac"
+     ],
+     [
+      "Price",
+      "free in early access"
+     ],
+     [
+      "Request",
+      "elevenlabs.io/elevenai"
+     ]
+    ]
+   },
+   "say": "Request early access, it's free for now. So why are you still typing?",
+   "hl": [
+    "free",
+    "typing"
+   ],
+   "chip": "free"
+  }
+ ]
+}

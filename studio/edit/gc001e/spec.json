@@ -1,0 +1,148 @@
+{
+ "id": "gc001e",
+ "series": "GEMINI IN CHROME",
+ "title": "Teach Chrome a Task Once, Reuse It Forever",
+ "search_kw": "Chrome",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Same task every day?",
+    "brand": "Gemini in Chrome",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "slash"
+   },
+   "say": "Doing the same browser task every day? Teach Chrome once.",
+   "hl": [
+    "same",
+    "once"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Retype the same long prompt",
+    "good": "Type / and run your skill"
+   },
+   "say": "Stop retyping the prompt. Type slash and run a saved skill.",
+   "hl": [
+    "slash",
+    "skill"
+   ],
+   "chip": "slash"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Just explain it",
+    "rows": [
+     [
+      "Say",
+      "help me create a skill that turns my tabs into a brief"
+     ]
+    ]
+   },
+   "say": "Open Gemini in Chrome and explain the skill you want.",
+   "hl": [
+    "explain",
+    "skill"
+   ],
+   "chip": "explain"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "You explain",
+     "Gemini asks questions",
+     "Skill is saved"
+    ]
+   },
+   "say": "It asks a few questions, then builds the skill for you.",
+   "hl": [
+    "questions",
+    "builds"
+   ],
+   "chip": "questions"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "New: add files",
+    "rows": [
+     [
+      "Example",
+      "your style guide"
+     ],
+     [
+      "Then",
+      "it checks drafts against it"
+     ]
+    ]
+   },
+   "say": "You can now attach files, like a style guide to check drafts.",
+   "hl": [
+    "attach",
+    "style"
+   ],
+   "chip": "attach"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Three-dot menu",
+     "Extensions and skills",
+     "Manage skills"
+    ]
+   },
+   "say": "Edit them under Extensions and skills, then Manage skills.",
+   "hl": [
+    "Extensions",
+    "Manage"
+   ],
+   "chip": "Extensions"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Where",
+    "rows": [
+     [
+      "Chrome desktop",
+      "rolling out"
+     ],
+     [
+      "Sensitive actions",
+      "asks you first"
+     ]
+    ]
+   },
+   "say": "Rolling out on desktop. So which task are you still repeating?",
+   "hl": [
+    "desktop",
+    "repeating"
+   ],
+   "chip": "desktop"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "ca001e",
+ "series": "CANVA CORA",
+ "title": "Give Canva One Line, Get a Whole Project",
+ "search_kw": "Canva",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8B3DFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Starting from a blank page?",
+    "brand": "Canva Cora",
+    "pill": "NEW",
+    "stat": "1",
+    "sub": "line"
+   },
+   "say": "Staring at a blank design? Give Canva one line instead.",
+   "hl": [
+    "blank",
+    "one"
+   ],
+   "chip": "blank"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: blank page",
+    "good": "After: full project you can edit"
+   },
+   "say": "Before: a blank page. After: a whole project you can edit.",
+   "hl": [
+    "Before",
+    "edit"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "canva.com/canva-cora",
+    "button": "Cora"
+   },
+   "say": "Open Canva and find Cora, the new A I creative partner.",
+   "hl": [
+    "Cora",
+    "partner"
+   ],
+   "chip": "Cora"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Try",
+    "rows": [
+     [
+      "Ask",
+      "a launch kit for my bakery: poster, post, deck"
+     ]
+    ]
+   },
+   "say": "Try: a launch kit for my bakery. Poster, post and deck.",
+   "hl": [
+    "launch",
+    "bakery"
+   ],
+   "chip": "launch"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "A flat AI picture",
+    "good": "Real Canva layers, text and images"
+   },
+   "say": "It isn't a flat picture. Every piece stays editable.",
+   "hl": [
+    "flat",
+    "editable"
+   ],
+   "chip": "flat"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Make it yours",
+    "rows": [
+     [
+      "Brand Kit",
+      "from a website, PDF or design"
+     ]
+    ]
+   },
+   "say": "It can even build your brand kit from a website or P D F.",
+   "hl": [
+    "brand",
+    "website"
+   ],
+   "chip": "brand"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Canva Free",
+      "yes"
+     ],
+     [
+      "Canva Pro",
+      "yes"
+     ],
+     [
+      "Status",
+      "rolling out"
+     ]
+    ]
+   },
+   "say": "It's rolling out on Free and Pro. So what would you type first?",
+   "hl": [
+    "Free",
+    "type"
+   ],
+   "chip": "Free"
+  }
+ ]
+}

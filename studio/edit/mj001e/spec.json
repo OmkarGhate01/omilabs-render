@@ -1,0 +1,142 @@
+{
+ "id": "mj001e",
+ "series": "MIDJOURNEY V9",
+ "title": "Upscale Midjourney Images to 4K",
+ "search_kw": "Midjourney",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#111827",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Midjourney image too small?",
+    "brand": "Midjourney V9",
+    "pill": "HOW TO",
+    "stat": "4K",
+    "sub": "new upscaler"
+   },
+   "say": "Your Midjourney image is too small to print? Make it four K.",
+   "hl": [
+    "small",
+    "four"
+   ],
+   "chip": "small"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: small image, soft details",
+    "good": "After: up to 4096 pixels"
+   },
+   "say": "The new upscaler takes images up to four thousand ninety six pixels.",
+   "hl": [
+    "upscaler",
+    "pixels"
+   ],
+   "chip": "upscaler"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open your image",
+     "Pick the 4K upscaler",
+     "Wait about 2.5 min"
+    ]
+   },
+   "say": "Open your image and pick the four K upscaler.",
+   "hl": [
+    "Open",
+    "upscaler"
+   ],
+   "chip": "Open"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Better results too",
+    "rows": [
+     [
+      "Add",
+      "--thinking"
+     ],
+     [
+      "Or",
+      "turn on Thinking in the Image menu"
+     ]
+    ]
+   },
+   "say": "For harder prompts, turn on Thinking in the image menu.",
+   "hl": [
+    "harder",
+    "Thinking"
+   ],
+   "chip": "harder"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "4x",
+    "label": "Longer prompts than V8.2"
+   },
+   "say": "Prompts can also be up to four times longer now.",
+   "hl": [
+    "four",
+    "longer"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Version",
+    "rows": [
+     [
+      "V9",
+      "default since 9 Dec 2026"
+     ],
+     [
+      "Older version",
+      "add --v and a number"
+     ]
+    ]
+   },
+   "say": "Version nine is already the default since December ninth.",
+   "hl": [
+    "nine",
+    "default"
+   ],
+   "chip": "nine"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Posters",
+     "Wallpapers",
+     "Prints"
+    ]
+   },
+   "say": "Perfect for posters and wallpapers. So which small image gets fixed?",
+   "hl": [
+    "posters",
+    "small"
+   ],
+   "chip": "posters"
+  }
+ ]
+}

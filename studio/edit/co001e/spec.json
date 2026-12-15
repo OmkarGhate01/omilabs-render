@@ -1,0 +1,145 @@
+{
+ "id": "co001e",
+ "series": "COHERE TRANSCRIBE",
+ "title": "Free AI That Types What You Say",
+ "search_kw": "Free AI",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#39594D",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Paying to transcribe audio?",
+    "brand": "Cohere Transcribe 2",
+    "pill": "NEW",
+    "stat": "$0",
+    "sub": "open weights"
+   },
+   "say": "Still paying to transcribe audio? This model is free to download.",
+   "hl": [
+    "paying",
+    "free"
+   ],
+   "chip": "paying"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Audio: um, so we ship on, uh, Monday",
+    "good": "Clean mode: We ship on Monday."
+   },
+   "say": "Clean mode turns messy speech into neat text.",
+   "hl": [
+    "Clean",
+    "neat"
+   ],
+   "chip": "Clean"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "huggingface.co/CohereLabs",
+    "button": "Download"
+   },
+   "say": "Get Cohere Transcribe two from Hugging Face.",
+   "hl": [
+    "Cohere",
+    "Hugging"
+   ],
+   "chip": "Cohere"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Verbatim or clean text",
+     "Time for every word",
+     "Detects the language"
+    ]
+   },
+   "say": "It adds a time for every word and detects the language itself.",
+   "hl": [
+    "time",
+    "detects"
+   ],
+   "chip": "time"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "Two sizes",
+    "rows": [
+     [
+      "Transcribe 2",
+      "2B"
+     ],
+     [
+      "Nano",
+      "450M, for small devices"
+     ]
+    ]
+   },
+   "say": "There's a tiny Nano version too, at four hundred fifty million parameters.",
+   "hl": [
+    "Nano",
+    "million"
+   ],
+   "chip": "Nano"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "License",
+    "rows": [
+     [
+      "Apache 2.0",
+      "commercial use allowed"
+     ],
+     [
+      "Languages",
+      "14"
+     ]
+    ]
+   },
+   "say": "The Apache license allows business use. It covers fourteen languages.",
+   "hl": [
+    "Apache",
+    "fourteen"
+   ],
+   "chip": "Apache"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "No setup?",
+    "rows": [
+     [
+      "Try",
+      "free trial API key, rate limited"
+     ]
+    ]
+   },
+   "say": "No setup? Use the free trial key. So what are you still paying for?",
+   "hl": [
+    "trial",
+    "paying"
+   ],
+   "chip": "trial"
+  }
+ ]
+}

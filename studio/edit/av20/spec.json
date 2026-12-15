@@ -1,0 +1,922 @@
+{
+ "id": "av20",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "GEMINI AGENT",
+ "search_kw": "Gemini Agent",
+ "lang": "en",
+ "title": "New Gemini Agent: Free AI That Runs Your Day",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI that runs your day?",
+    "brand": "Gemini Agent",
+    "pill": "NEW",
+    "stat": "$0",
+    "sub": "to use"
+   },
+   "say": "What if your day was planned before you woke up? Google's new Gemini agent does that, for free.",
+   "hl": [
+    "planned",
+    "free"
+   ],
+   "chip": "planned"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Two meetings clash at 11",
+     "A bill is due tomorrow",
+     "One email needs a reply"
+    ]
+   },
+   "say": "This is the kind of morning brief you get: two meetings clash, a bill is due, and one email needs a reply.",
+   "hl": [
+    "clash",
+    "reply"
+   ],
+   "chip": "clash"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: you check five apps",
+    "good": "Now: one chat tells you"
+   },
+   "say": "You didn't ask for any of it. It read your Gmail and Calendar and told you first.",
+   "hl": [
+    "Gmail",
+    "first"
+   ],
+   "chip": "Gmail"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it is",
+     "Who gets it",
+     "Set it up",
+     "Five things to ask",
+     "Gemini Live",
+     "Stay in control",
+     "Limits",
+     "Verdict"
+    ]
+   },
+   "say": "In this video: what it is, who gets it, setup, five things to ask, Gemini Live, staying in control, limits, and my verdict.",
+   "hl": [
+    "setup",
+    "verdict"
+   ],
+   "chip": "setup"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What it is"
+   },
+   "say": "Chapter one. What is the Gemini agent?",
+   "hl": [
+    "agent"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Gemini agent",
+    "rows": [
+     [
+      "By",
+      "Google"
+     ],
+     [
+      "Launched",
+      "14 December 2026"
+     ],
+     [
+      "Idea",
+      "one continuous conversation"
+     ]
+    ]
+   },
+   "say": "It launched on December fourteenth, twenty twenty six. Google describes it as one continuous conversation.",
+   "hl": [
+    "fourteenth",
+    "continuous"
+   ],
+   "chip": "fourteenth"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Normal chat: you ask, it answers",
+    "good": "Agent: it also acts and alerts you"
+   },
+   "say": "A normal chatbot waits for a question. The agent also runs errands in the background and speaks up when something matters.",
+   "hl": [
+    "waits",
+    "errands"
+   ],
+   "chip": "waits"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Late bills",
+     "Double bookings",
+     "Delayed flights",
+     "Urgent emails"
+    ]
+   },
+   "say": "It can warn you about a late bill, a double booking, a delayed flight, or an urgent email.",
+   "hl": [
+    "warn",
+    "urgent"
+   ],
+   "chip": "warn"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Your old chats",
+    "rows": [
+     [
+      "Normal chats",
+      "still there"
+     ],
+     [
+      "Daily Brief",
+      "replaced by the agent over time"
+     ]
+    ]
+   },
+   "say": "Your normal chats stay. The agent lives in its own chat, and over time it replaces Daily Brief.",
+   "hl": [
+    "stay",
+    "replaces"
+   ],
+   "chip": "stay"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Who gets it"
+   },
+   "say": "Chapter two. Who gets it, and what it costs.",
+   "hl": [
+    "costs"
+   ],
+   "chip": "costs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Countries at launch",
+    "rows": [
+     [
+      "Now",
+      "US, Canada, Australia, South Korea"
+     ],
+     [
+      "More countries",
+      "early 2027"
+     ],
+     [
+      "India",
+      "not on the launch list"
+     ]
+    ]
+   },
+   "say": "It starts in the US, Canada, Australia and South Korea. Google says more countries come early next year. India is not on the launch list.",
+   "hl": [
+    "Korea",
+    "India"
+   ],
+   "chip": "Korea"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Gemini agent",
+      "no cost"
+     ],
+     [
+      "Paid Google AI plans",
+      "higher limits"
+     ]
+    ]
+   },
+   "say": "The agent costs nothing. Paid Google AI plans give you higher limits.",
+   "hl": [
+    "nothing",
+    "higher"
+   ],
+   "chip": "nothing"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "You need",
+    "rows": [
+     [
+      "Age",
+      "18 or over"
+     ],
+     [
+      "Account",
+      "personal Google account"
+     ],
+     [
+      "Work or school account",
+      "not supported"
+     ]
+    ]
+   },
+   "say": "You must be eighteen or over, with a personal Google account. Work and school accounts don't work.",
+   "hl": [
+    "eighteen",
+    "personal"
+   ],
+   "chip": "eighteen"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Devices",
+    "rows": [
+     [
+      "Phone",
+      "Android, iOS"
+     ],
+     [
+      "Computer",
+      "web, Mac, Windows"
+     ]
+    ]
+   },
+   "say": "It runs on Android, iPhone, the web, Mac and Windows, and the chat syncs between them.",
+   "hl": [
+    "Android",
+    "syncs"
+   ],
+   "chip": "Android"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Set it up"
+   },
+   "say": "Chapter three. Set it up in three steps.",
+   "hl": [
+    "three"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "gemini.google.com",
+    "button": "Agent"
+   },
+   "say": "Step one. Open Gemini and click Agent in the left menu.",
+   "hl": [
+    "Open",
+    "Agent"
+   ],
+   "chip": "Open"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Step 2: connect",
+    "rows": [
+     [
+      "Gmail",
+      "reads what needs you"
+     ],
+     [
+      "Calendar",
+      "finds clashes"
+     ],
+     [
+      "Drive",
+      "works with your files"
+     ]
+    ]
+   },
+   "say": "Step two. Follow the screen to turn on tasks and connect Gmail, Calendar and Drive.",
+   "hl": [
+    "connect",
+    "Calendar"
+   ],
+   "chip": "connect"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "If you skip this",
+    "rows": [
+     [
+      "Conversation",
+      "stays read-only"
+     ],
+     [
+      "Also needed",
+      "History turned on"
+     ]
+    ]
+   },
+   "say": "If you skip that, the chat stays read only. You also need History turned on.",
+   "hl": [
+    "skip",
+    "History"
+   ],
+   "chip": "skip"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Step 3: say what matters",
+    "rows": [
+     [
+      "Example",
+      "don't send me package updates"
+     ]
+    ]
+   },
+   "say": "Step three. Tell it in plain words which updates you want, and which ones you don't.",
+   "hl": [
+    "plain",
+    "updates"
+   ],
+   "chip": "plain"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Five things to ask"
+   },
+   "say": "Chapter four. Five things to ask it.",
+   "hl": [
+    "Five"
+   ],
+   "chip": "Five"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "1. A weekly summary",
+    "rows": [
+     [
+      "Say",
+      "every Monday at 8 AM, summarize unread school emails"
+     ]
+    ]
+   },
+   "say": "One. Every Monday at eight, summarize unread emails from my child's school. The result lands in your agent chat.",
+   "hl": [
+    "Monday",
+    "summarize"
+   ],
+   "chip": "Monday"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Emails with deadlines",
+     "Gemini agent",
+     "Events in Calendar"
+    ]
+   },
+   "say": "Two. Pull the deadlines out of my emails and put them in my calendar.",
+   "hl": [
+    "deadlines",
+    "calendar"
+   ],
+   "chip": "deadlines"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mail",
+    "title": "3. Reply drafts",
+    "rows": [
+     [
+      "Say",
+      "draft replies to emails that need me"
+     ]
+    ]
+   },
+   "say": "Three. Draft replies to the emails that need me. You read them before anything is sent.",
+   "hl": [
+    "Draft",
+    "read"
+   ],
+   "chip": "Draft"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "4. Research into a doc",
+    "rows": [
+     [
+      "Say",
+      "compare three laptops and put it in a sheet"
+     ]
+    ]
+   },
+   "say": "Four. Compare three laptops and put the prices in a spreadsheet.",
+   "hl": [
+    "Compare",
+    "spreadsheet"
+   ],
+   "chip": "Compare"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "5. Call a business",
+    "rows": [
+     [
+      "Say",
+      "ask the shop if it is in stock"
+     ],
+     [
+      "Where",
+      "US, Canada, Australia"
+     ]
+    ]
+   },
+   "say": "Five. Call a shop and ask if something is in stock. It calls, then gives you a summary. That works in a few countries only.",
+   "hl": [
+    "Call",
+    "summary"
+   ],
+   "chip": "Call"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "15",
+    "label": "Tasks can run at the same time"
+   },
+   "say": "And you can have up to fifteen tasks running at the same time.",
+   "hl": [
+    "fifteen",
+    "same"
+   ],
+   "chip": "fifteen"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Gemini Live"
+   },
+   "say": "Chapter five. The part you may already be able to use: Gemini Live.",
+   "hl": [
+    "Live"
+   ],
+   "chip": "Live"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Gemini Live upgrade",
+    "rows": [
+     [
+      "Rolling out",
+      "globally on Android and iOS"
+     ],
+     [
+      "Not in",
+      "UK and EEA"
+     ],
+     [
+      "Languages",
+      "70+"
+     ]
+    ]
+   },
+   "say": "The Gemini Live upgrade is rolling out globally on phones, except in the UK and the European Economic Area.",
+   "hl": [
+    "globally",
+    "except"
+   ],
+   "chip": "globally"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Tap Live",
+     "Point the camera",
+     "Ask for a Google Sheet"
+    ]
+   },
+   "say": "Tap Live, point your camera at a shelf, and ask for a list in Google Sheets.",
+   "hl": [
+    "camera",
+    "Sheets"
+   ],
+   "chip": "camera"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Voice assistant: one thing at a time",
+    "good": "Live: several tasks while you talk"
+   },
+   "say": "It works on several requests while you keep talking. You can interrupt it in the middle of a sentence.",
+   "hl": [
+    "several",
+    "interrupt"
+   ],
+   "chip": "several"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Find a dinner spot",
+     "Reply to an email",
+     "Add a reminder"
+    ]
+   },
+   "say": "Google's example: find a dinner spot near my next appointment, reply to an email, and add a reminder. All in one go.",
+   "hl": [
+    "dinner",
+    "one"
+   ],
+   "chip": "dinner"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "You can hang up",
+    "rows": [
+     [
+      "It",
+      "keeps working"
+     ],
+     [
+      "You",
+      "get a notification when it's ready"
+     ]
+    ]
+   },
+   "say": "You can even hang up. It keeps working and sends a notification when your document is ready.",
+   "hl": [
+    "hang",
+    "notification"
+   ],
+   "chip": "hang"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Stay in control"
+   },
+   "say": "Chapter six. How to stay in control.",
+   "hl": [
+    "control"
+   ],
+   "chip": "control"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "It asks first",
+    "rows": [
+     [
+      "Sending",
+      "asks"
+     ],
+     [
+      "Editing your calendar",
+      "asks"
+     ],
+     [
+      "Booking or paying",
+      "asks"
+     ]
+    ]
+   },
+   "say": "Google says it always asks before sending messages, editing your calendar, booking, or paying.",
+   "hl": [
+    "always",
+    "paying"
+   ],
+   "chip": "always"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Three choices",
+    "rows": [
+     [
+      "Don't allow",
+      "stop"
+     ],
+     [
+      "Allow once",
+      "safest yes"
+     ],
+     [
+      "Always allow",
+      "you can undo it in settings"
+     ]
+    ]
+   },
+   "say": "You choose: don't allow, allow once, or always allow. I would start with allow once.",
+   "hl": [
+    "choose",
+    "once"
+   ],
+   "chip": "choose"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open Activity",
+     "See live steps",
+     "Click Stop"
+    ]
+   },
+   "say": "To watch it work, open Activity at the top. You see each step, and you can click Stop.",
+   "hl": [
+    "Activity",
+    "Stop"
+   ],
+   "chip": "Activity"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "x",
+    "title": "Too many alerts?",
+    "rows": [
+     [
+      "Settings",
+      "Task settings"
+     ],
+     [
+      "Turn off",
+      "Get proactive help"
+     ]
+    ]
+   },
+   "say": "Too many alerts? In Settings, open Task settings, and turn off Get proactive help.",
+   "hl": [
+    "alerts",
+    "off"
+   ],
+   "chip": "alerts"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bookmark",
+    "title": "Delete the history",
+    "rows": [
+     [
+      "Task settings",
+      "Delete your agent chat history"
+     ],
+     [
+      "Files it made",
+      "stay in Drive"
+     ]
+    ]
+   },
+   "say": "You can delete the whole agent history there too. Files it made stay in your Drive.",
+   "hl": [
+    "delete",
+    "Drive"
+   ],
+   "chip": "delete"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Limits"
+   },
+   "say": "Chapter seven. The limits.",
+   "hl": [
+    "limits"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Pay with Google Pay: US only",
+     "Tracks 5 commitments at a time",
+     "No choice of model",
+     "No public share link"
+    ]
+   },
+   "say": "Paying with Google Pay is US only. It tracks five commitments at a time, you can't choose the model, and you can't share the chat with a link.",
+   "hl": [
+    "US",
+    "five"
+   ],
+   "chip": "US"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Still an AI",
+    "rows": [
+     [
+      "Google says",
+      "supervise closely"
+     ],
+     [
+      "So",
+      "check names, dates, prices"
+     ]
+    ]
+   },
+   "say": "Google itself says: supervise closely. So check names, dates and prices before you approve.",
+   "hl": [
+    "supervise",
+    "check"
+   ],
+   "chip": "supervise"
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "say": "Last chapter. Who should use it?",
+   "hl": [
+    "who"
+   ],
+   "chip": "who"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Deadlines from email to calendar"
+     },
+     {
+      "who": "Creator",
+      "when": "Research turned into docs and sheets"
+     },
+     {
+      "who": "Busy parent",
+      "when": "School emails in one weekly summary"
+     }
+    ]
+   },
+   "say": "Students: deadlines from email into your calendar. Creators: research into documents. Busy parents: school emails in one weekly summary.",
+   "hl": [
+    "Students",
+    "parents"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Not in your country: wait for it",
+    "good": "Meanwhile: try Gemini Live on your phone"
+   },
+   "say": "If the agent isn't in your country yet, try the new Gemini Live on your phone. It can build sheets and drafts already.",
+   "hl": [
+    "country",
+    "phone"
+   ],
+   "chip": "country"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free, 18+, personal account",
+     "Four countries now",
+     "Asks before it acts",
+     "Live upgrade: almost everywhere"
+    ]
+   },
+   "say": "Recap: free for personal accounts, four countries now, it asks before it acts, and the Live upgrade is almost everywhere.",
+   "hl": [
+    "free",
+    "four"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "What is the first errand you would hand over? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Gemini Agent",
+  "b": "",
+  "top": "GOOGLE NEW",
+  "hook": "IT DOES YOUR ERRANDS",
+  "accent": "#4285F4",
+  "colorA": "#111111"
+ }
+}

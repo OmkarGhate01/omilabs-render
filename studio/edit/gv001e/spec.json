@@ -1,0 +1,138 @@
+{
+ "id": "gv001e",
+ "series": "GEMINI AGENT",
+ "title": "Turn a Messy Shelf into a Google Sheet",
+ "search_kw": "Google Sheet",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Typing lists by hand?",
+    "brand": "Gemini Live",
+    "pill": "HOW TO",
+    "stat": "0",
+    "sub": "typing"
+   },
+   "say": "Still typing lists by hand? Point your camera and get a Google Sheet.",
+   "hl": [
+    "camera",
+    "Sheet"
+   ],
+   "chip": "camera"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: a messy shelf of stuff",
+    "good": "After: a sorted Google Sheet"
+   },
+   "say": "Before: a messy shelf. After: every item in a sheet.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open Gemini app",
+     "Tap Live",
+     "Turn on camera"
+    ]
+   },
+   "say": "Open the Gemini app, tap Live, and turn on the camera.",
+   "hl": [
+    "Live",
+    "camera"
+   ],
+   "chip": "Live"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Say this",
+    "rows": [
+     [
+      "Ask",
+      "list these items in a Google Sheet"
+     ]
+    ]
+   },
+   "say": "Say: list everything here in a Google Sheet.",
+   "hl": [
+    "list",
+    "everything"
+   ],
+   "chip": "list"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Keeps talking with you",
+     "Works in the background",
+     "Notifies you when ready"
+    ]
+   },
+   "say": "You can hang up. It keeps working and notifies you when it's ready.",
+   "hl": [
+    "hang",
+    "notifies"
+   ],
+   "chip": "hang"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Where it works",
+    "rows": [
+     [
+      "Android and iOS",
+      "global, except UK and EEA"
+     ],
+     [
+      "Age",
+      "18+"
+     ]
+    ]
+   },
+   "say": "Rolling out on Android and iOS, except the UK and the E E A.",
+   "hl": [
+    "Android",
+    "iOS"
+   ],
+   "chip": "Android"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Trust it blindly",
+    "good": "Open the sheet and check"
+   },
+   "say": "Check the sheet once. So which shelf goes first?",
+   "hl": [
+    "Check",
+    "shelf"
+   ],
+   "chip": "Check"
+  }
+ ]
+}

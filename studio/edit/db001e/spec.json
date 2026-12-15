@@ -1,0 +1,132 @@
+{
+ "id": "db001e",
+ "series": "ELEVENLABS DUBBING",
+ "title": "Dub a Song and Keep the Singing",
+ "search_kw": "Dub a Song",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Dubbed songs sound spoken?",
+    "brand": "Dubbing v2.5",
+    "pill": "NEW",
+    "stat": "90+",
+    "sub": "languages"
+   },
+   "say": "Want your song in another language, still sung? AI can do it now.",
+   "hl": [
+    "song",
+    "sung"
+   ],
+   "chip": "song"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: one language",
+    "good": "After: same voice singing in another"
+   },
+   "say": "Same voice, same melody, new language.",
+   "hl": [
+    "Same",
+    "language"
+   ],
+   "chip": "Same"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io",
+    "button": "Dubbing"
+   },
+   "say": "Open ElevenLabs, go to Dubbing, and upload the full song.",
+   "hl": [
+    "Dubbing",
+    "upload"
+   ],
+   "chip": "Dubbing"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Split vocals from music first",
+    "good": "Upload the full mix as it is"
+   },
+   "say": "No need to split vocals from music. It takes the full mix.",
+   "hl": [
+    "split",
+    "full"
+   ],
+   "chip": "split"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "90+",
+    "label": "Languages in Eleven Dubbing v2.5"
+   },
+   "say": "Dubbing two point five covers more than ninety languages.",
+   "hl": [
+    "ninety",
+    "languages"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "What stays the same",
+    "rows": [
+     [
+      "Instrumental",
+      "untouched"
+     ],
+     [
+      "Output",
+      "full mix, new vocals"
+     ]
+    ]
+   },
+   "say": "The instruments stay untouched. Only the vocals change.",
+   "hl": [
+    "instruments",
+    "vocals"
+   ],
+   "chip": "instruments"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Before you post",
+    "rows": [
+     [
+      "Check",
+      "you own the song rights"
+     ]
+    ]
+   },
+   "say": "Only dub songs you have rights to. So which song goes first?",
+   "hl": [
+    "rights",
+    "song"
+   ],
+   "chip": "rights"
+  }
+ ]
+}
