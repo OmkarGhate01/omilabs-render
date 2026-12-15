@@ -1,0 +1,51 @@
+{
+ "id": "techno-lambo",
+ "url": "https://www.youtube.com/watch?v=v4u6ag51rnE",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-techno-lambo-c01.mp4",
+   "start": 1307,
+   "len": 42,
+   "score": 9,
+   "title": "GTA 6 Capri Cops Attack Him for Standing There 🚨 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "The cops hit him for no reason 🚨",
+   "thumb": "COPS ATTACKED"
+  },
+  {
+   "file": "gta-techno-lambo-c02.mp4",
+   "start": 2700,
+   "len": 46,
+   "score": 9,
+   "title": "GTA 6 Gang Lab Robbery: $2,400 Stolen in Silence 🤫 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "He robbed a gang without a sound 🤫",
+   "thumb": "ROBBED A GANG"
+  },
+  {
+   "file": "gta-techno-lambo-c03.mp4",
+   "start": 2279,
+   "len": 50,
+   "score": 8,
+   "title": "GTA 6 Random Event: Cops Attack a Street Drummer 🥁 Techno Gamerz #shorts",
+   "pri": 4,
+   "hook": "They attacked him for playing drums 🥁",
+   "thumb": "DRUMMER vs COPS"
+  },
+  {
+   "file": "gta-techno-lambo-c04.mp4",
+   "start": 907,
+   "len": 46,
+   "score": 8,
+   "title": "GTA 6 Antique Statue: \"It's Fake or Stolen\" 😂 Techno Gamerz #shorts",
+   "pri": 4,
+   "hook": "He tried to sell a stolen statue 😂",
+   "thumb": "STOLEN STATUE"
+  }
+ ]
+}
