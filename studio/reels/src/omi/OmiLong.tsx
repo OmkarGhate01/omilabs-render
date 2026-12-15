@@ -77,7 +77,7 @@ const Chapter: React.FC<{ d: any; accent: string }> = ({ d, accent }) => {
 
 const LongVisual: React.FC<{ b: Beat; accent: string }> = ({ b, accent }) => {
   switch (b.v) {
-    case "hook": return <Hook d={b.d} accent={accent} first={b.start < 0.05} />;
+    case "hook": return <div style={{ transform: "scale(0.78)" }}><Hook d={b.d} accent={accent} first={b.start < 0.05} /></div>;  // 16:9: keep clear of the caption line
     case "list": return <List d={b.d} accent={accent} />;
     case "stat": return <Stat d={b.d} accent={accent} />;
     case "flow": return <Flow d={b.d} accent={accent} />;

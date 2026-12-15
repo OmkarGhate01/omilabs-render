@@ -234,7 +234,7 @@ SHORTS["mb001f"] = ("MUSE EMBER", "#0866FF", "AI Agent Costs Too High? Try a 7-C
 ])
 
 LONG = {}
-LONG["av20b"] = dict(
+LONG["av20c"] = dict(
     series="GEMINI AGENT", music="KLING 4.0", search_kw="Gemini Agent", lang="en",
     title="New Gemini Agent: Free AI That Runs Your Day",
     beats=[
@@ -252,7 +252,7 @@ LONG["av20b"] = dict(
     CH(2, "Who gets it", "Chapter two. Who gets it, and what it costs.", ["costs"], "costs"),
     card("globe", "Countries at launch", [["Now", "US, Canada, Australia, South Korea"], ["India", "not on the launch list"]], "It starts in the US, Canada, Australia and South Korea. Google says more countries come early next year. India is not on the launch list.", "Korea", "India"),
     card("wallet", "Price", [["Gemini agent", "no cost"], ["Paid Google AI plans", "higher limits"]], "The agent costs nothing. Paid Google AI plans give you higher limits.", "nothing", "higher"),
-    card("users", "You need", [["Age", "18 or over"], ["Account", "personal Google account"], ["Work or school account", "not supported"]], "You must be eighteen or over, with a personal Google account. Work and school accounts don't work.", "eighteen", "personal"),
+    card("users", "You need", [["Age", "18 or over"], ["Account", "personal Google account"], ["Work, school", "not supported"]], "You must be eighteen or over, with a personal Google account. Work and school accounts don't work.", "eighteen", "personal"),
     card("mobile", "Devices", [["Phone", "Android, iOS"], ["Computer", "web, Mac, Windows"]], "It runs on Android, iPhone, the web, Mac and Windows, and the chat syncs between them.", "Android", "syncs"),
 
     CH(3, "Set it up", "Chapter three. Set it up in three steps.", ["three"], "three"),
