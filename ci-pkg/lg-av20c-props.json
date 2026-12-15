@@ -1,0 +1,5962 @@
+{
+ "id": "av20c",
+ "series": "GEMINI AGENT",
+ "title": "New Gemini Agent: Free AI That Runs Your Day",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "audio": "av20c/voice.wav",
+ "duration": 242.245,
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI that runs your day?",
+    "brand": "Gemini Agent",
+    "pill": "NEW",
+    "stat": "$0",
+    "sub": "to use"
+   },
+   "start": 0.0,
+   "end": 5.037,
+   "words": [
+    {
+     "t": "What",
+     "s": 0.0,
+     "e": 0.079,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "if",
+     "s": 0.092,
+     "e": 0.167,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 0.179,
+     "e": 0.292,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "day",
+     "s": 0.304,
+     "e": 0.454,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "was",
+     "s": 0.467,
+     "e": 0.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "planned",
+     "s": 0.617,
+     "e": 0.954,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "before",
+     "s": 0.967,
+     "e": 1.267,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 1.279,
+     "e": 1.379,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "woke",
+     "s": 1.392,
+     "e": 1.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 1.617,
+     "e": 1.817,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google's",
+     "s": 2.179,
+     "e": 2.642,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "new",
+     "s": 2.654,
+     "e": 2.817,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 2.829,
+     "e": 3.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 3.317,
+     "e": 3.679,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "does",
+     "s": 3.692,
+     "e": 3.917,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 3.929,
+     "e": 4.129,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 4.167,
+     "e": 4.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 4.317,
+     "e": 4.742,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Two meetings clash at 11",
+     "A bill is due tomorrow",
+     "One email needs a reply"
+    ]
+   },
+   "start": 5.037,
+   "end": 11.144,
+   "words": [
+    {
+     "t": "This",
+     "s": 5.037,
+     "e": 5.166,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 5.179,
+     "e": 5.266,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 5.279,
+     "e": 5.366,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "kind",
+     "s": 5.379,
+     "e": 5.654,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 5.666,
+     "e": 5.741,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "morning",
+     "s": 5.754,
+     "e": 6.016,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "brief",
+     "s": 6.029,
+     "e": 6.279,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 6.291,
+     "e": 6.366,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "get",
+     "s": 6.379,
+     "e": 6.616,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 6.954,
+     "e": 7.129,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "meetings",
+     "s": 7.141,
+     "e": 7.554,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "clash",
+     "s": 7.566,
+     "e": 8.041,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "a",
+     "s": 8.291,
+     "e": 8.329,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bill",
+     "s": 8.341,
+     "e": 8.579,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 8.591,
+     "e": 8.691,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "due",
+     "s": 8.704,
+     "e": 8.979,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 9.304,
+     "e": 9.466,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 9.479,
+     "e": 9.654,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "email",
+     "s": 9.679,
+     "e": 10.029,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "needs",
+     "s": 10.041,
+     "e": 10.254,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 10.266,
+     "e": 10.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reply",
+     "s": 10.316,
+     "e": 10.829,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: you check five apps",
+    "good": "Now: one chat tells you"
+   },
+   "start": 11.144,
+   "end": 15.654,
+   "words": [
+    {
+     "t": "You",
+     "s": 11.144,
+     "e": 11.213,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "didn't",
+     "s": 11.226,
+     "e": 11.488,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 11.501,
+     "e": 11.776,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 11.788,
+     "e": 11.901,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "any",
+     "s": 11.913,
+     "e": 12.101,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 12.113,
+     "e": 12.213,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 12.226,
+     "e": 12.363,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 12.726,
+     "e": 12.951,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "read",
+     "s": 12.963,
+     "e": 13.151,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 13.163,
+     "e": 13.251,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gmail",
+     "s": 13.263,
+     "e": 13.738,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 13.751,
+     "e": 13.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Calendar",
+     "s": 13.876,
+     "e": 14.426,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 14.438,
+     "e": 14.513,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "told",
+     "s": 14.526,
+     "e": 14.788,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 14.801,
+     "e": 14.876,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 14.888,
+     "e": 15.388,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Who gets it",
+     "Set it up",
+     "Five things to ask",
+     "Stay in control"
+    ]
+   },
+   "start": 15.654,
+   "end": 24.493,
+   "words": [
+    {
+     "t": "In",
+     "s": 15.654,
+     "e": 15.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "this",
+     "s": 15.743,
+     "e": 15.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 15.943,
+     "e": 16.343,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "what",
+     "s": 16.706,
+     "e": 16.818,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 16.831,
+     "e": 16.906,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 16.918,
+     "e": 17.231,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "who",
+     "s": 17.431,
+     "e": 17.531,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "gets",
+     "s": 17.543,
+     "e": 17.793,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 17.806,
+     "e": 17.918,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "setup",
+     "s": 18.318,
+     "e": 18.706,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "five",
+     "s": 19.068,
+     "e": 19.318,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "things",
+     "s": 19.331,
+     "e": 19.606,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 19.618,
+     "e": 19.693,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 19.706,
+     "e": 20.118,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 20.418,
+     "e": 20.818,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 20.831,
+     "e": 21.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "staying",
+     "s": 21.481,
+     "e": 21.806,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 21.818,
+     "e": 21.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "control",
+     "s": 21.943,
+     "e": 22.506,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 22.806,
+     "e": 23.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 23.456,
+     "e": 23.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "my",
+     "s": 23.593,
+     "e": 23.718,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "verdict",
+     "s": 23.731,
+     "e": 24.218,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What it is"
+   },
+   "start": 24.493,
+   "end": 26.935,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 24.493,
+     "e": 24.845,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 24.857,
+     "e": 25.07,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 25.432,
+     "e": 25.632,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 25.645,
+     "e": 25.72,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 25.732,
+     "e": 25.807,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 25.82,
+     "e": 26.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 26.27,
+     "e": 26.67,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Gemini agent",
+    "rows": [
+     [
+      "By",
+      "Google"
+     ],
+     [
+      "Launched",
+      "14 December 2026"
+     ],
+     [
+      "Idea",
+      "one continuous conversation"
+     ]
+    ]
+   },
+   "start": 26.935,
+   "end": 32.985,
+   "words": [
+    {
+     "t": "It",
+     "s": 26.935,
+     "e": 27.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "launched",
+     "s": 27.037,
+     "e": 27.3,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 27.312,
+     "e": 27.387,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 27.4,
+     "e": 27.812,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fourteenth",
+     "s": 27.825,
+     "e": 28.425,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "twenty",
+     "s": 28.5,
+     "e": 28.775,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 28.787,
+     "e": 29.05,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 29.062,
+     "e": 29.575,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 29.937,
+     "e": 30.35,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "describes",
+     "s": 30.362,
+     "e": 30.837,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 30.85,
+     "e": 30.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "as",
+     "s": 30.962,
+     "e": 31.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 31.075,
+     "e": 31.287,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "continuous",
+     "s": 31.3,
+     "e": 31.9,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "conversation",
+     "s": 31.912,
+     "e": 32.7,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Normal chat: you ask, it answers",
+    "good": "Agent: it also acts and alerts you"
+   },
+   "start": 32.985,
+   "end": 39.526,
+   "words": [
+    {
+     "t": "A",
+     "s": 32.985,
+     "e": 33.023,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "normal",
+     "s": 33.036,
+     "e": 33.323,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chatbot",
+     "s": 33.336,
+     "e": 33.798,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "waits",
+     "s": 33.811,
+     "e": 34.036,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "for",
+     "s": 34.048,
+     "e": 34.186,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 34.198,
+     "e": 34.236,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "question",
+     "s": 34.248,
+     "e": 34.736,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 35.098,
+     "e": 35.311,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 35.323,
+     "e": 35.736,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "also",
+     "s": 35.748,
+     "e": 36.098,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "runs",
+     "s": 36.111,
+     "e": 36.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "errands",
+     "s": 36.448,
+     "e": 36.773,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 36.786,
+     "e": 36.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 36.861,
+     "e": 36.961,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "background",
+     "s": 36.973,
+     "e": 37.586,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 37.611,
+     "e": 37.723,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speaks",
+     "s": 37.736,
+     "e": 38.123,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 38.136,
+     "e": 38.298,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "when",
+     "s": 38.311,
+     "e": 38.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "something",
+     "s": 38.448,
+     "e": 38.748,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "matters",
+     "s": 38.761,
+     "e": 39.248,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Late bills",
+     "Double bookings",
+     "Delayed flights",
+     "Urgent emails"
+    ]
+   },
+   "start": 39.526,
+   "end": 44.856,
+   "words": [
+    {
+     "t": "It",
+     "s": 39.526,
+     "e": 39.596,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 39.609,
+     "e": 39.734,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "warn",
+     "s": 39.746,
+     "e": 39.984,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "you",
+     "s": 39.996,
+     "e": 40.084,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "about",
+     "s": 40.096,
+     "e": 40.309,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 40.321,
+     "e": 40.371,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "late",
+     "s": 40.384,
+     "e": 40.709,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bill",
+     "s": 40.721,
+     "e": 40.984,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 41.334,
+     "e": 41.371,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "double",
+     "s": 41.384,
+     "e": 41.634,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "booking",
+     "s": 41.646,
+     "e": 42.096,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 42.421,
+     "e": 42.446,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "delayed",
+     "s": 42.459,
+     "e": 42.796,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "flight",
+     "s": 42.809,
+     "e": 43.259,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 43.696,
+     "e": 43.771,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "an",
+     "s": 43.784,
+     "e": 43.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "urgent",
+     "s": 43.884,
+     "e": 44.171,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "email",
+     "s": 44.184,
+     "e": 44.571,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Your old chats",
+    "rows": [
+     [
+      "Normal chats",
+      "still there"
+     ],
+     [
+      "Daily Brief",
+      "replaced by the agent over time"
+     ]
+    ]
+   },
+   "start": 44.856,
+   "end": 50.548,
+   "words": [
+    {
+     "t": "Your",
+     "s": 44.856,
+     "e": 44.958,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "normal",
+     "s": 44.97,
+     "e": 45.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chats",
+     "s": 45.245,
+     "e": 45.52,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "stay",
+     "s": 45.533,
+     "e": 45.845,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "The",
+     "s": 46.208,
+     "e": 46.42,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 46.445,
+     "e": 46.795,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "lives",
+     "s": 46.808,
+     "e": 47.008,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 47.02,
+     "e": 47.083,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "its",
+     "s": 47.095,
+     "e": 47.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 47.258,
+     "e": 47.458,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chat",
+     "s": 47.47,
+     "e": 47.858,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 48.208,
+     "e": 48.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "over",
+     "s": 48.32,
+     "e": 48.52,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 48.533,
+     "e": 48.82,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 48.833,
+     "e": 48.908,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "replaces",
+     "s": 48.92,
+     "e": 49.47,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Daily",
+     "s": 49.483,
+     "e": 49.808,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Brief",
+     "s": 49.82,
+     "e": 50.27,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Who gets it"
+   },
+   "start": 50.548,
+   "end": 53.589,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 50.548,
+     "e": 50.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 50.9,
+     "e": 51.2,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Who",
+     "s": 51.562,
+     "e": 51.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "gets",
+     "s": 51.75,
+     "e": 51.962,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 51.975,
+     "e": 52.087,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 52.425,
+     "e": 52.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "what",
+     "s": 52.512,
+     "e": 52.65,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 52.662,
+     "e": 52.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 52.75,
+     "e": 53.325,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Countries at launch",
+    "rows": [
+     [
+      "Now",
+      "US, Canada, Australia, South Korea"
+     ],
+     [
+      "India",
+      "not on the launch list"
+     ]
+    ]
+   },
+   "start": 53.589,
+   "end": 62.21,
+   "words": [
+    {
+     "t": "It",
+     "s": 53.589,
+     "e": 53.668,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "starts",
+     "s": 53.68,
+     "e": 53.993,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 54.005,
+     "e": 54.055,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 54.068,
+     "e": 54.13,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "US",
+     "s": 54.143,
+     "e": 54.718,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Canada",
+     "s": 54.943,
+     "e": 55.393,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Australia",
+     "s": 55.693,
+     "e": 56.33,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 56.418,
+     "e": 56.505,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "South",
+     "s": 56.518,
+     "e": 56.818,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Korea",
+     "s": 56.83,
+     "e": 57.218,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Google",
+     "s": 57.58,
+     "e": 57.943,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 57.955,
+     "e": 58.18,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "more",
+     "s": 58.193,
+     "e": 58.393,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "countries",
+     "s": 58.405,
+     "e": 58.855,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "come",
+     "s": 58.868,
+     "e": 59.018,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "early",
+     "s": 59.043,
+     "e": 59.305,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "next",
+     "s": 59.318,
+     "e": 59.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "year",
+     "s": 59.605,
+     "e": 59.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "India",
+     "s": 60.193,
+     "e": 60.668,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 60.68,
+     "e": 60.78,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "not",
+     "s": 60.793,
+     "e": 61.08,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 61.093,
+     "e": 61.155,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 61.168,
+     "e": 61.243,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "launch",
+     "s": 61.255,
+     "e": 61.58,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 61.593,
+     "e": 61.943,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Gemini agent",
+      "no cost"
+     ],
+     [
+      "Paid Google AI plans",
+      "higher limits"
+     ]
+    ]
+   },
+   "start": 62.21,
+   "end": 66.477,
+   "words": [
+    {
+     "t": "The",
+     "s": 62.21,
+     "e": 62.313,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 62.325,
+     "e": 62.7,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 62.713,
+     "e": 63.088,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "nothing",
+     "s": 63.1,
+     "e": 63.475,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Paid",
+     "s": 63.838,
+     "e": 64.113,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 64.125,
+     "e": 64.463,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 64.475,
+     "e": 64.788,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plans",
+     "s": 64.8,
+     "e": 65.188,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "give",
+     "s": 65.2,
+     "e": 65.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 65.338,
+     "e": 65.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "higher",
+     "s": 65.438,
+     "e": 65.75,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 65.763,
+     "e": 66.213,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "You need",
+    "rows": [
+     [
+      "Age",
+      "18 or over"
+     ],
+     [
+      "Account",
+      "personal Google account"
+     ],
+     [
+      "Work, school",
+      "not supported"
+     ]
+    ]
+   },
+   "start": 66.477,
+   "end": 72.26,
+   "words": [
+    {
+     "t": "You",
+     "s": 66.477,
+     "e": 66.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "must",
+     "s": 66.558,
+     "e": 66.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "be",
+     "s": 66.77,
+     "e": 66.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eighteen",
+     "s": 66.933,
+     "e": 67.57,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "or",
+     "s": 67.645,
+     "e": 67.833,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "over",
+     "s": 67.845,
+     "e": 68.17,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 68.395,
+     "e": 68.508,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 68.52,
+     "e": 68.57,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "personal",
+     "s": 68.583,
+     "e": 69.058,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 69.07,
+     "e": 69.395,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "account",
+     "s": 69.408,
+     "e": 69.795,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Work",
+     "s": 70.158,
+     "e": 70.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 70.558,
+     "e": 70.633,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "school",
+     "s": 70.645,
+     "e": 70.995,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "accounts",
+     "s": 71.008,
+     "e": 71.383,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "don't",
+     "s": 71.395,
+     "e": 71.62,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 71.633,
+     "e": 71.983,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Devices",
+    "rows": [
+     [
+      "Phone",
+      "Android, iOS"
+     ],
+     [
+      "Computer",
+      "web, Mac, Windows"
+     ]
+    ]
+   },
+   "start": 72.26,
+   "end": 77.945,
+   "words": [
+    {
+     "t": "It",
+     "s": 72.26,
+     "e": 72.338,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "runs",
+     "s": 72.35,
+     "e": 72.575,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 72.588,
+     "e": 72.713,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Android",
+     "s": 72.738,
+     "e": 73.263,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "iPhone",
+     "s": 73.625,
+     "e": 74.063,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 74.338,
+     "e": 74.438,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "web",
+     "s": 74.45,
+     "e": 74.775,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Mac",
+     "s": 75.1,
+     "e": 75.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 75.45,
+     "e": 75.575,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Windows",
+     "s": 75.588,
+     "e": 76.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 76.313,
+     "e": 76.413,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 76.425,
+     "e": 76.488,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chat",
+     "s": 76.5,
+     "e": 76.775,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "syncs",
+     "s": 76.788,
+     "e": 77.025,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "between",
+     "s": 77.038,
+     "e": 77.45,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "them",
+     "s": 77.463,
+     "e": 77.65,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Set it up"
+   },
+   "start": 77.945,
+   "end": 80.665,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 77.945,
+     "e": 78.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 78.284,
+     "e": 78.659,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Set",
+     "s": 79.022,
+     "e": 79.284,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 79.297,
+     "e": 79.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 79.409,
+     "e": 79.547,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 79.559,
+     "e": 79.647,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 79.659,
+     "e": 79.909,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "steps",
+     "s": 79.922,
+     "e": 80.397,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "gemini.google.com",
+    "button": "Agent"
+   },
+   "start": 80.665,
+   "end": 84.383,
+   "words": [
+    {
+     "t": "Step",
+     "s": 80.665,
+     "e": 80.902,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 80.915,
+     "e": 81.152,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Open",
+     "s": 81.515,
+     "e": 81.865,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Gemini",
+     "s": 81.877,
+     "e": 82.352,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 82.377,
+     "e": 82.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "click",
+     "s": 82.54,
+     "e": 82.852,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Agent",
+     "s": 82.865,
+     "e": 83.215,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 83.227,
+     "e": 83.29,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 83.302,
+     "e": 83.39,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "left",
+     "s": 83.402,
+     "e": 83.677,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "menu",
+     "s": 83.69,
+     "e": 84.09,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Step 2: connect",
+    "rows": [
+     [
+      "Gmail",
+      "reads what needs you"
+     ],
+     [
+      "Calendar",
+      "finds clashes"
+     ],
+     [
+      "Drive",
+      "works with your files"
+     ]
+    ]
+   },
+   "start": 84.383,
+   "end": 89.751,
+   "words": [
+    {
+     "t": "Step",
+     "s": 84.383,
+     "e": 84.645,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 84.658,
+     "e": 84.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Follow",
+     "s": 85.283,
+     "e": 85.645,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 85.658,
+     "e": 85.733,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "screen",
+     "s": 85.745,
+     "e": 86.07,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 86.083,
+     "e": 86.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "turn",
+     "s": 86.17,
+     "e": 86.458,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 86.47,
+     "e": 86.595,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tasks",
+     "s": 86.608,
+     "e": 87.133,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 87.145,
+     "e": 87.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "connect",
+     "s": 87.245,
+     "e": 87.633,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Gmail",
+     "s": 87.645,
+     "e": 88.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Calendar",
+     "s": 88.408,
+     "e": 88.895,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 88.92,
+     "e": 89.008,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Drive",
+     "s": 89.02,
+     "e": 89.47,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "If you skip this",
+    "rows": [
+     [
+      "Conversation",
+      "stays read-only"
+     ],
+     [
+      "Also needed",
+      "History turned on"
+     ]
+    ]
+   },
+   "start": 89.751,
+   "end": 94.509,
+   "words": [
+    {
+     "t": "If",
+     "s": 89.751,
+     "e": 89.831,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 89.844,
+     "e": 89.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "skip",
+     "s": 89.944,
+     "e": 90.281,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "that",
+     "s": 90.294,
+     "e": 90.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 90.881,
+     "e": 90.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chat",
+     "s": 90.969,
+     "e": 91.231,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "stays",
+     "s": 91.244,
+     "e": 91.569,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "read",
+     "s": 91.581,
+     "e": 91.794,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "only",
+     "s": 91.806,
+     "e": 92.119,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "You",
+     "s": 92.481,
+     "e": 92.669,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "also",
+     "s": 92.681,
+     "e": 92.919,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "need",
+     "s": 92.931,
+     "e": 93.156,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "History",
+     "s": 93.169,
+     "e": 93.594,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "turned",
+     "s": 93.606,
+     "e": 93.919,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 93.931,
+     "e": 94.219,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Step 3: say what matters",
+    "rows": [
+     [
+      "Example",
+      "don't send me package updates"
+     ]
+    ]
+   },
+   "start": 94.509,
+   "end": 98.929,
+   "words": [
+    {
+     "t": "Step",
+     "s": 94.509,
+     "e": 94.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 94.773,
+     "e": 95.098,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Tell",
+     "s": 95.46,
+     "e": 95.698,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 95.71,
+     "e": 95.785,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 95.798,
+     "e": 95.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plain",
+     "s": 95.898,
+     "e": 96.21,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "words",
+     "s": 96.223,
+     "e": 96.51,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "which",
+     "s": 96.523,
+     "e": 96.673,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "updates",
+     "s": 96.685,
+     "e": 97.073,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 97.085,
+     "e": 97.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "want",
+     "s": 97.21,
+     "e": 97.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 97.81,
+     "e": 97.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "which",
+     "s": 97.898,
+     "e": 98.085,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ones",
+     "s": 98.098,
+     "e": 98.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 98.285,
+     "e": 98.348,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "don't",
+     "s": 98.36,
+     "e": 98.66,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Five things to ask"
+   },
+   "start": 98.929,
+   "end": 101.373,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 98.929,
+     "e": 99.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 99.293,
+     "e": 99.643,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Five",
+     "s": 100.006,
+     "e": 100.318,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "things",
+     "s": 100.331,
+     "e": 100.568,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 100.581,
+     "e": 100.656,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 100.668,
+     "e": 100.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 100.968,
+     "e": 101.106,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "1. A weekly summary",
+    "rows": [
+     [
+      "Say",
+      "every Monday at 8 AM, summarize unread school emails"
+     ]
+    ]
+   },
+   "start": 101.373,
+   "end": 108.023,
+   "words": [
+    {
+     "t": "One",
+     "s": 101.373,
+     "e": 101.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Every",
+     "s": 101.998,
+     "e": 102.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Monday",
+     "s": 102.285,
+     "e": 102.61,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "at",
+     "s": 102.623,
+     "e": 102.748,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eight",
+     "s": 102.76,
+     "e": 102.973,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summarize",
+     "s": 103.21,
+     "e": 103.723,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "unread",
+     "s": 103.735,
+     "e": 104.123,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "emails",
+     "s": 104.148,
+     "e": 104.548,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "from",
+     "s": 104.56,
+     "e": 104.698,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "my",
+     "s": 104.71,
+     "e": 104.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "child's",
+     "s": 104.823,
+     "e": 105.235,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "school",
+     "s": 105.248,
+     "e": 105.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 105.973,
+     "e": 106.148,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "result",
+     "s": 106.16,
+     "e": 106.498,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "lands",
+     "s": 106.51,
+     "e": 106.798,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 106.81,
+     "e": 106.873,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 106.885,
+     "e": 107.023,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 107.035,
+     "e": 107.36,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chat",
+     "s": 107.373,
+     "e": 107.76,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Emails with deadlines",
+     "Gemini agent",
+     "Events in Calendar"
+    ]
+   },
+   "start": 108.023,
+   "end": 111.897,
+   "words": [
+    {
+     "t": "Two",
+     "s": 108.023,
+     "e": 108.303,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pull",
+     "s": 108.666,
+     "e": 108.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 108.928,
+     "e": 109.016,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "deadlines",
+     "s": 109.028,
+     "e": 109.553,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "out",
+     "s": 109.566,
+     "e": 109.678,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 109.691,
+     "e": 109.753,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "my",
+     "s": 109.766,
+     "e": 109.941,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "emails",
+     "s": 109.953,
+     "e": 110.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 110.441,
+     "e": 110.541,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "put",
+     "s": 110.553,
+     "e": 110.728,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "them",
+     "s": 110.741,
+     "e": 110.866,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 110.878,
+     "e": 110.953,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "my",
+     "s": 110.966,
+     "e": 111.091,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "calendar",
+     "s": 111.103,
+     "e": 111.628,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mail",
+    "title": "3. Reply drafts",
+    "rows": [
+     [
+      "Say",
+      "draft replies to emails that need me"
+     ]
+    ]
+   },
+   "start": 111.897,
+   "end": 116.99,
+   "words": [
+    {
+     "t": "Three",
+     "s": 111.897,
+     "e": 112.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Draft",
+     "s": 112.599,
+     "e": 113.037,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "replies",
+     "s": 113.049,
+     "e": 113.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 113.562,
+     "e": 113.649,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 113.662,
+     "e": 113.724,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "emails",
+     "s": 113.737,
+     "e": 114.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 114.187,
+     "e": 114.299,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "need",
+     "s": 114.312,
+     "e": 114.537,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "me",
+     "s": 114.549,
+     "e": 114.749,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "You",
+     "s": 115.112,
+     "e": 115.299,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "read",
+     "s": 115.312,
+     "e": 115.499,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "them",
+     "s": 115.512,
+     "e": 115.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "before",
+     "s": 115.612,
+     "e": 115.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "anything",
+     "s": 115.899,
+     "e": 116.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 116.262,
+     "e": 116.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sent",
+     "s": 116.362,
+     "e": 116.724,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "4. Research into a doc",
+    "rows": [
+     [
+      "Say",
+      "compare three laptops and put it in a sheet"
+     ]
+    ]
+   },
+   "start": 116.99,
+   "end": 120.985,
+   "words": [
+    {
+     "t": "Four",
+     "s": 116.99,
+     "e": 117.317,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Compare",
+     "s": 117.679,
+     "e": 118.104,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "three",
+     "s": 118.117,
+     "e": 118.342,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "laptops",
+     "s": 118.354,
+     "e": 119.042,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 119.054,
+     "e": 119.192,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "put",
+     "s": 119.204,
+     "e": 119.354,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 119.367,
+     "e": 119.454,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prices",
+     "s": 119.467,
+     "e": 119.954,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 119.967,
+     "e": 120.042,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 120.054,
+     "e": 120.092,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "spreadsheet",
+     "s": 120.104,
+     "e": 120.717,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "5. Call a business",
+    "rows": [
+     [
+      "Say",
+      "ask the shop if it is in stock"
+     ],
+     [
+      "Where",
+      "US, Canada, Australia"
+     ]
+    ]
+   },
+   "start": 120.985,
+   "end": 128.538,
+   "words": [
+    {
+     "t": "Five",
+     "s": 120.985,
+     "e": 121.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Call",
+     "s": 121.735,
+     "e": 121.997,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "a",
+     "s": 122.01,
+     "e": 122.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "shop",
+     "s": 122.06,
+     "e": 122.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 122.485,
+     "e": 122.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 122.61,
+     "e": 122.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "if",
+     "s": 122.897,
+     "e": 122.972,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "something",
+     "s": 122.985,
+     "e": 123.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 123.335,
+     "e": 123.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 123.46,
+     "e": 123.547,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "stock",
+     "s": 123.56,
+     "e": 123.997,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 124.36,
+     "e": 124.547,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "calls",
+     "s": 124.56,
+     "e": 124.972,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "then",
+     "s": 125.235,
+     "e": 125.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "gives",
+     "s": 125.385,
+     "e": 125.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 125.622,
+     "e": 125.697,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 125.71,
+     "e": 125.772,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summary",
+     "s": 125.785,
+     "e": 126.272,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "That",
+     "s": 126.635,
+     "e": 126.835,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "works",
+     "s": 126.847,
+     "e": 127.11,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 127.122,
+     "e": 127.185,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 127.197,
+     "e": 127.247,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "few",
+     "s": 127.26,
+     "e": 127.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "countries",
+     "s": 127.497,
+     "e": 127.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "only",
+     "s": 127.897,
+     "e": 128.247,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "15",
+    "label": "Tasks can run at the same time"
+   },
+   "start": 128.538,
+   "end": 131.58,
+   "words": [
+    {
+     "t": "And",
+     "s": 128.538,
+     "e": 128.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 128.627,
+     "e": 128.702,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 128.714,
+     "e": 128.814,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "have",
+     "s": 128.827,
+     "e": 128.989,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 129.002,
+     "e": 129.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 129.089,
+     "e": 129.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifteen",
+     "s": 129.189,
+     "e": 129.689,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tasks",
+     "s": 129.702,
+     "e": 130.139,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "running",
+     "s": 130.152,
+     "e": 130.452,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 130.464,
+     "e": 130.539,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 130.552,
+     "e": 130.627,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "same",
+     "s": 130.639,
+     "e": 130.927,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 130.939,
+     "e": 131.289,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Gemini Live"
+   },
+   "start": 131.58,
+   "end": 136.138,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 131.58,
+     "e": 131.942,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 131.954,
+     "e": 132.392,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 132.754,
+     "e": 132.942,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "part",
+     "s": 132.954,
+     "e": 133.242,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 133.254,
+     "e": 133.329,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "may",
+     "s": 133.342,
+     "e": 133.542,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "already",
+     "s": 133.554,
+     "e": 133.879,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "be",
+     "s": 133.892,
+     "e": 134.029,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "able",
+     "s": 134.042,
+     "e": 134.267,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 134.279,
+     "e": 134.367,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 134.379,
+     "e": 134.742,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 135.042,
+     "e": 135.442,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 135.454,
+     "e": 135.854,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Gemini Live upgrade",
+    "rows": [
+     [
+      "Android, iOS",
+      "rolling out globally"
+     ],
+     [
+      "Not in",
+      "UK and EEA"
+     ],
+     [
+      "Languages",
+      "70+"
+     ]
+    ]
+   },
+   "start": 136.138,
+   "end": 143.139,
+   "words": [
+    {
+     "t": "The",
+     "s": 136.138,
+     "e": 136.204,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 136.216,
+     "e": 136.641,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 136.654,
+     "e": 137.029,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "upgrade",
+     "s": 137.041,
+     "e": 137.479,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 137.504,
+     "e": 137.666,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rolling",
+     "s": 137.679,
+     "e": 138.079,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 138.091,
+     "e": 138.254,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "globally",
+     "s": 138.266,
+     "e": 138.816,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "on",
+     "s": 138.829,
+     "e": 138.954,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "phones",
+     "s": 138.966,
+     "e": 139.479,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "except",
+     "s": 139.729,
+     "e": 140.066,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 140.079,
+     "e": 140.141,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 140.154,
+     "e": 140.204,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "UK",
+     "s": 140.216,
+     "e": 140.804,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 141.041,
+     "e": 141.154,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 141.166,
+     "e": 141.216,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "European",
+     "s": 141.229,
+     "e": 141.879,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Economic",
+     "s": 141.891,
+     "e": 142.429,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Area",
+     "s": 142.441,
+     "e": 142.829,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Tap Live",
+     "Point the camera",
+     "Ask for a Google Sheet"
+    ]
+   },
+   "start": 143.139,
+   "end": 147.787,
+   "words": [
+    {
+     "t": "Tap",
+     "s": 143.139,
+     "e": 143.344,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 143.357,
+     "e": 143.694,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 143.969,
+     "e": 144.269,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 144.282,
+     "e": 144.394,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "camera",
+     "s": 144.407,
+     "e": 144.807,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "at",
+     "s": 144.819,
+     "e": 144.907,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 144.919,
+     "e": 144.957,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "shelf",
+     "s": 144.969,
+     "e": 145.394,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 145.719,
+     "e": 145.819,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 145.832,
+     "e": 146.057,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 146.069,
+     "e": 146.194,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 146.207,
+     "e": 146.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 146.269,
+     "e": 146.582,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 146.594,
+     "e": 146.669,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 146.682,
+     "e": 146.994,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Sheets",
+     "s": 147.007,
+     "e": 147.519,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Voice assistant: one thing at a time",
+    "good": "Live: several tasks while you talk"
+   },
+   "start": 147.787,
+   "end": 152.792,
+   "words": [
+    {
+     "t": "It",
+     "s": 147.787,
+     "e": 147.852,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "works",
+     "s": 147.865,
+     "e": 148.127,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 148.14,
+     "e": 148.265,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "several",
+     "s": 148.277,
+     "e": 148.665,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "requests",
+     "s": 148.677,
+     "e": 149.152,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "while",
+     "s": 149.165,
+     "e": 149.315,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 149.327,
+     "e": 149.44,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "keep",
+     "s": 149.452,
+     "e": 149.665,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "talking",
+     "s": 149.677,
+     "e": 150.102,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "You",
+     "s": 150.465,
+     "e": 150.64,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 150.652,
+     "e": 150.765,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "interrupt",
+     "s": 150.777,
+     "e": 151.202,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 151.215,
+     "e": 151.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 151.315,
+     "e": 151.39,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 151.402,
+     "e": 151.465,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "middle",
+     "s": 151.477,
+     "e": 151.815,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 151.827,
+     "e": 151.877,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 151.89,
+     "e": 151.94,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sentence",
+     "s": 151.952,
+     "e": 152.527,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Find a dinner spot",
+     "Reply to an email",
+     "Add a reminder"
+    ]
+   },
+   "start": 152.792,
+   "end": 160.012,
+   "words": [
+    {
+     "t": "Google's",
+     "s": 152.792,
+     "e": 153.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "example",
+     "s": 153.137,
+     "e": 153.6,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "find",
+     "s": 154.012,
+     "e": 154.25,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 154.262,
+     "e": 154.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dinner",
+     "s": 154.337,
+     "e": 154.575,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "spot",
+     "s": 154.587,
+     "e": 154.85,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "near",
+     "s": 154.862,
+     "e": 155.05,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "my",
+     "s": 155.062,
+     "e": 155.175,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "next",
+     "s": 155.187,
+     "e": 155.525,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "appointment",
+     "s": 155.537,
+     "e": 156.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reply",
+     "s": 156.35,
+     "e": 156.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 156.687,
+     "e": 156.837,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "an",
+     "s": 156.85,
+     "e": 156.962,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "email",
+     "s": 156.975,
+     "e": 157.387,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 157.7,
+     "e": 157.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "add",
+     "s": 157.812,
+     "e": 157.937,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 157.95,
+     "e": 157.975,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reminder",
+     "s": 157.987,
+     "e": 158.525,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "All",
+     "s": 158.887,
+     "e": 159.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 159.137,
+     "e": 159.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 159.25,
+     "e": 159.437,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "go",
+     "s": 159.45,
+     "e": 159.712,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "You can hang up",
+    "rows": [
+     [
+      "It",
+      "keeps working"
+     ],
+     [
+      "You",
+      "get a notification when it's ready"
+     ]
+    ]
+   },
+   "start": 160.012,
+   "end": 164.998,
+   "words": [
+    {
+     "t": "You",
+     "s": 160.012,
+     "e": 160.092,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 160.105,
+     "e": 160.217,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "even",
+     "s": 160.23,
+     "e": 160.442,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hang",
+     "s": 160.455,
+     "e": 160.667,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "up",
+     "s": 160.68,
+     "e": 160.88,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 161.242,
+     "e": 161.43,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "keeps",
+     "s": 161.442,
+     "e": 161.692,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "working",
+     "s": 161.705,
+     "e": 162.242,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 162.255,
+     "e": 162.342,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sends",
+     "s": 162.355,
+     "e": 162.642,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 162.655,
+     "e": 162.68,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "notification",
+     "s": 162.692,
+     "e": 163.517,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "when",
+     "s": 163.53,
+     "e": 163.667,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 163.68,
+     "e": 163.78,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "document",
+     "s": 163.792,
+     "e": 164.255,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 164.267,
+     "e": 164.38,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ready",
+     "s": 164.392,
+     "e": 164.717,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Stay in control"
+   },
+   "start": 164.998,
+   "end": 167.704,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 164.998,
+     "e": 165.362,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 165.375,
+     "e": 165.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "How",
+     "s": 166.262,
+     "e": 166.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 166.437,
+     "e": 166.512,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "stay",
+     "s": 166.525,
+     "e": 166.8,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 166.812,
+     "e": 166.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "control",
+     "s": 166.912,
+     "e": 167.425,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "It asks first",
+    "rows": [
+     [
+      "Sending",
+      "asks"
+     ],
+     [
+      "Editing your calendar",
+      "asks"
+     ],
+     [
+      "Booking or paying",
+      "asks"
+     ]
+    ]
+   },
+   "start": 167.704,
+   "end": 173.378,
+   "words": [
+    {
+     "t": "Google",
+     "s": 167.704,
+     "e": 168.009,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 168.022,
+     "e": 168.209,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 168.222,
+     "e": 168.334,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "always",
+     "s": 168.347,
+     "e": 168.747,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "asks",
+     "s": 168.759,
+     "e": 169.109,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "before",
+     "s": 169.122,
+     "e": 169.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sending",
+     "s": 169.484,
+     "e": 169.809,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "messages",
+     "s": 169.822,
+     "e": 170.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "editing",
+     "s": 170.772,
+     "e": 171.022,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 171.034,
+     "e": 171.147,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "calendar",
+     "s": 171.159,
+     "e": 171.659,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "booking",
+     "s": 171.959,
+     "e": 172.384,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 172.634,
+     "e": 172.697,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "paying",
+     "s": 172.709,
+     "e": 173.084,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Three choices",
+    "rows": [
+     [
+      "Don't allow",
+      "stop"
+     ],
+     [
+      "Allow once",
+      "safest yes"
+     ],
+     [
+      "Always allow",
+      "you can undo it in settings"
+     ]
+    ]
+   },
+   "start": 173.378,
+   "end": 178.753,
+   "words": [
+    {
+     "t": "You",
+     "s": 173.378,
+     "e": 173.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "choose",
+     "s": 173.472,
+     "e": 173.922,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "don't",
+     "s": 174.259,
+     "e": 174.434,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "allow",
+     "s": 174.447,
+     "e": 174.772,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "allow",
+     "s": 175.122,
+     "e": 175.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "once",
+     "s": 175.409,
+     "e": 175.747,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 175.997,
+     "e": 176.097,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "always",
+     "s": 176.109,
+     "e": 176.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "allow",
+     "s": 176.472,
+     "e": 176.834,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "I",
+     "s": 177.197,
+     "e": 177.347,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "would",
+     "s": 177.359,
+     "e": 177.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "start",
+     "s": 177.472,
+     "e": 177.722,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 177.734,
+     "e": 177.834,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "allow",
+     "s": 177.847,
+     "e": 178.084,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "once",
+     "s": 178.097,
+     "e": 178.484,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open Activity",
+     "See live steps",
+     "Click Stop"
+    ]
+   },
+   "start": 178.753,
+   "end": 183.977,
+   "words": [
+    {
+     "t": "To",
+     "s": 178.753,
+     "e": 178.825,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "watch",
+     "s": 178.837,
+     "e": 179.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 179.075,
+     "e": 179.162,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 179.175,
+     "e": 179.45,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 179.8,
+     "e": 180.0,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Activity",
+     "s": 180.012,
+     "e": 180.562,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "at",
+     "s": 180.575,
+     "e": 180.65,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 180.662,
+     "e": 180.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "top",
+     "s": 180.75,
+     "e": 181.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "You",
+     "s": 181.487,
+     "e": 181.687,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "see",
+     "s": 181.7,
+     "e": 181.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "each",
+     "s": 181.9,
+     "e": 182.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "step",
+     "s": 182.075,
+     "e": 182.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 182.762,
+     "e": 182.837,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 182.85,
+     "e": 182.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 182.962,
+     "e": 183.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "click",
+     "s": 183.087,
+     "e": 183.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Stop",
+     "s": 183.337,
+     "e": 183.7,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "x",
+    "title": "Too many alerts?",
+    "rows": [
+     [
+      "Settings",
+      "Task settings"
+     ],
+     [
+      "Turn off",
+      "Get proactive help"
+     ]
+    ]
+   },
+   "start": 183.977,
+   "end": 189.351,
+   "words": [
+    {
+     "t": "Too",
+     "s": 183.977,
+     "e": 184.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "many",
+     "s": 184.095,
+     "e": 184.307,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "alerts",
+     "s": 184.32,
+     "e": 184.87,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "In",
+     "s": 185.232,
+     "e": 185.42,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Settings",
+     "s": 185.432,
+     "e": 185.995,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 186.32,
+     "e": 186.52,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Task",
+     "s": 186.532,
+     "e": 186.857,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "settings",
+     "s": 186.87,
+     "e": 187.382,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 187.57,
+     "e": 187.682,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "turn",
+     "s": 187.695,
+     "e": 187.945,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "off",
+     "s": 187.957,
+     "e": 188.095,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Get",
+     "s": 188.107,
+     "e": 188.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "proactive",
+     "s": 188.257,
+     "e": 188.77,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "help",
+     "s": 188.782,
+     "e": 189.07,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bookmark",
+    "title": "Delete the history",
+    "rows": [
+     [
+      "Task settings",
+      "Delete your agent chat history"
+     ],
+     [
+      "Files it made",
+      "stay in Drive"
+     ]
+    ]
+   },
+   "start": 189.351,
+   "end": 193.751,
+   "words": [
+    {
+     "t": "You",
+     "s": 189.351,
+     "e": 189.43,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 189.443,
+     "e": 189.568,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "delete",
+     "s": 189.58,
+     "e": 189.88,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "the",
+     "s": 189.893,
+     "e": 189.955,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "whole",
+     "s": 189.968,
+     "e": 190.28,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 190.293,
+     "e": 190.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "history",
+     "s": 190.605,
+     "e": 190.993,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "there",
+     "s": 191.005,
+     "e": 191.168,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "too",
+     "s": 191.18,
+     "e": 191.493,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Files",
+     "s": 191.855,
+     "e": 192.268,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 192.28,
+     "e": 192.343,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 192.355,
+     "e": 192.543,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "stay",
+     "s": 192.555,
+     "e": 192.843,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 192.855,
+     "e": 192.943,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 192.955,
+     "e": 193.043,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Drive",
+     "s": 193.055,
+     "e": 193.468,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Limits"
+   },
+   "start": 193.751,
+   "end": 195.797,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 193.751,
+     "e": 194.103,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "seven",
+     "s": 194.115,
+     "e": 194.503,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 194.865,
+     "e": 195.04,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 195.053,
+     "e": 195.528,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Pay with Google Pay: US only",
+     "Tracks 5 commitments at a time",
+     "No choice of model",
+     "No public share link"
+    ]
+   },
+   "start": 195.797,
+   "end": 203.37,
+   "words": [
+    {
+     "t": "Paying",
+     "s": 195.797,
+     "e": 195.985,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 195.997,
+     "e": 196.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 196.135,
+     "e": 196.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pay",
+     "s": 196.46,
+     "e": 196.785,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 196.797,
+     "e": 196.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "US",
+     "s": 196.96,
+     "e": 197.297,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "only",
+     "s": 197.31,
+     "e": 197.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 197.997,
+     "e": 198.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tracks",
+     "s": 198.185,
+     "e": 198.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 198.535,
+     "e": 198.785,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "commitments",
+     "s": 198.797,
+     "e": 199.247,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 199.26,
+     "e": 199.36,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 199.372,
+     "e": 199.422,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 199.435,
+     "e": 199.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 200.135,
+     "e": 200.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can't",
+     "s": 200.21,
+     "e": 200.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "choose",
+     "s": 200.485,
+     "e": 200.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 200.772,
+     "e": 200.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 200.86,
+     "e": 201.235,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 201.497,
+     "e": 201.572,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 201.585,
+     "e": 201.685,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can't",
+     "s": 201.697,
+     "e": 201.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "share",
+     "s": 201.96,
+     "e": 202.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 202.21,
+     "e": 202.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chat",
+     "s": 202.285,
+     "e": 202.56,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 202.572,
+     "e": 202.672,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 202.685,
+     "e": 202.735,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "link",
+     "s": 202.747,
+     "e": 203.097,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Still an AI",
+    "rows": [
+     [
+      "Google says",
+      "supervise closely"
+     ],
+     [
+      "So",
+      "check names, dates, prices"
+     ]
+    ]
+   },
+   "start": 203.37,
+   "end": 209.344,
+   "words": [
+    {
+     "t": "Google",
+     "s": 203.37,
+     "e": 203.639,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "itself",
+     "s": 203.651,
+     "e": 204.014,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 204.026,
+     "e": 204.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "supervise",
+     "s": 204.726,
+     "e": 205.314,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "closely",
+     "s": 205.326,
+     "e": 205.826,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "So",
+     "s": 206.189,
+     "e": 206.426,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "check",
+     "s": 206.439,
+     "e": 206.714,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "names",
+     "s": 206.726,
+     "e": 207.139,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dates",
+     "s": 207.301,
+     "e": 207.551,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 207.564,
+     "e": 207.651,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prices",
+     "s": 207.664,
+     "e": 208.126,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "before",
+     "s": 208.139,
+     "e": 208.489,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 208.501,
+     "e": 208.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "approve",
+     "s": 208.626,
+     "e": 209.064,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH8",
+   "v": "chapter",
+   "d": {
+    "num": 8,
+    "title": "Verdict"
+   },
+   "start": 209.344,
+   "end": 211.429,
+   "words": [
+    {
+     "t": "Last",
+     "s": 209.344,
+     "e": 209.639,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chapter",
+     "s": 209.651,
+     "e": 210.114,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Who",
+     "s": 210.476,
+     "e": 210.626,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "should",
+     "s": 210.639,
+     "e": 210.801,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 210.814,
+     "e": 211.001,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 211.014,
+     "e": 211.164,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Deadlines from email to calendar"
+     },
+     {
+      "who": "Creator",
+      "when": "Research turned into docs and sheets"
+     },
+     {
+      "who": "Busy parent",
+      "when": "School emails in one weekly summary"
+     }
+    ]
+   },
+   "start": 211.429,
+   "end": 220.484,
+   "words": [
+    {
+     "t": "Students",
+     "s": 211.429,
+     "e": 212.003,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "deadlines",
+     "s": 212.341,
+     "e": 212.778,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "from",
+     "s": 212.791,
+     "e": 212.941,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "email",
+     "s": 212.978,
+     "e": 213.366,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "into",
+     "s": 213.378,
+     "e": 213.541,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 213.553,
+     "e": 213.666,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "calendar",
+     "s": 213.678,
+     "e": 214.191,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Creators",
+     "s": 214.553,
+     "e": 215.253,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "research",
+     "s": 215.528,
+     "e": 215.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "into",
+     "s": 215.928,
+     "e": 216.078,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "documents",
+     "s": 216.091,
+     "e": 216.778,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Busy",
+     "s": 217.141,
+     "e": 217.503,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "parents",
+     "s": 217.516,
+     "e": 218.041,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "school",
+     "s": 218.328,
+     "e": 218.678,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "emails",
+     "s": 218.691,
+     "e": 219.066,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 219.078,
+     "e": 219.153,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 219.166,
+     "e": 219.366,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weekly",
+     "s": 219.378,
+     "e": 219.691,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summary",
+     "s": 219.703,
+     "e": 220.191,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Not in your country: wait for it",
+    "good": "Meanwhile: try Gemini Live on your phone"
+   },
+   "start": 220.484,
+   "end": 227.028,
+   "words": [
+    {
+     "t": "If",
+     "s": 220.484,
+     "e": 220.563,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 220.575,
+     "e": 220.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 220.675,
+     "e": 221.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "isn't",
+     "s": 221.1,
+     "e": 221.3,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 221.313,
+     "e": 221.375,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 221.388,
+     "e": 221.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "country",
+     "s": 221.513,
+     "e": 221.875,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "yet",
+     "s": 221.888,
+     "e": 222.138,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 222.438,
+     "e": 222.638,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 222.65,
+     "e": 222.738,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "new",
+     "s": 222.75,
+     "e": 222.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 222.975,
+     "e": 223.388,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 223.4,
+     "e": 223.775,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 223.788,
+     "e": 223.888,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 223.9,
+     "e": 223.988,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "phone",
+     "s": 224.0,
+     "e": 224.375,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 224.738,
+     "e": 224.913,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 224.925,
+     "e": 225.063,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "build",
+     "s": 225.075,
+     "e": 225.3,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sheets",
+     "s": 225.313,
+     "e": 225.688,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 225.7,
+     "e": 225.8,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "drafts",
+     "s": 225.813,
+     "e": 226.288,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "already",
+     "s": 226.3,
+     "e": 226.738,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free, 18+, personal account",
+     "Four countries now",
+     "Asks before it acts",
+     "Live upgrade: almost everywhere"
+    ]
+   },
+   "start": 227.028,
+   "end": 234.377,
+   "words": [
+    {
+     "t": "Recap",
+     "s": 227.028,
+     "e": 227.481,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 227.919,
+     "e": 228.169,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "for",
+     "s": 228.181,
+     "e": 228.319,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "personal",
+     "s": 228.331,
+     "e": 228.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "accounts",
+     "s": 228.781,
+     "e": 229.306,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 229.431,
+     "e": 229.581,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "countries",
+     "s": 229.594,
+     "e": 230.019,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "now",
+     "s": 230.031,
+     "e": 230.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 230.556,
+     "e": 230.631,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "asks",
+     "s": 230.644,
+     "e": 230.969,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "before",
+     "s": 230.981,
+     "e": 231.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 231.306,
+     "e": 231.381,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "acts",
+     "s": 231.394,
+     "e": 231.781,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 232.081,
+     "e": 232.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 232.194,
+     "e": 232.269,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Live",
+     "s": 232.281,
+     "e": 232.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "upgrade",
+     "s": 232.606,
+     "e": 233.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 233.069,
+     "e": 233.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "almost",
+     "s": 233.181,
+     "e": 233.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "everywhere",
+     "s": 233.581,
+     "e": 234.106,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "start": 234.377,
+   "end": 242.245,
+   "words": [
+    {
+     "t": "What",
+     "s": 234.377,
+     "e": 234.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 234.496,
+     "e": 234.571,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 234.583,
+     "e": 234.671,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 234.683,
+     "e": 235.133,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "errand",
+     "s": 235.158,
+     "e": 235.421,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 235.433,
+     "e": 235.496,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "would",
+     "s": 235.508,
+     "e": 235.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hand",
+     "s": 235.596,
+     "e": 235.896,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "over",
+     "s": 235.908,
+     "e": 236.246,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Tell",
+     "s": 236.608,
+     "e": 236.846,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "me",
+     "s": 236.858,
+     "e": 236.933,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 236.946,
+     "e": 237.008,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 237.021,
+     "e": 237.096,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "comments",
+     "s": 237.108,
+     "e": 237.658,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 237.896,
+     "e": 238.008,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribe",
+     "s": 238.021,
+     "e": 238.508,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 238.521,
+     "e": 238.596,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Omilabs",
+     "s": 238.608,
+     "e": 239.183,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 239.196,
+     "e": 239.371,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 239.396,
+     "e": 239.708,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 239.721,
+     "e": 240.096,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "explained",
+     "s": 240.108,
+     "e": 240.546,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simply",
+     "s": 240.558,
+     "e": 240.946,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  }
+ ]
+}
