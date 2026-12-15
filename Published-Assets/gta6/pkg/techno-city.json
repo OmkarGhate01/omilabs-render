@@ -1,0 +1,41 @@
+{
+ "id": "techno-city",
+ "url": "https://www.youtube.com/watch?v=wxGSCo4AJhg",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-techno-city-c01.mp4",
+   "start": 3694,
+   "len": 58,
+   "score": 9,
+   "title": "GTA 6 Police Trunk Robbery Goes Wrong: 3-Star Chase 🚨 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "He robbed a police car's trunk 🚨",
+   "thumb": "ROBBED THE COPS"
+  },
+  {
+   "file": "gta-techno-city-c02.mp4",
+   "start": 3978,
+   "len": 46,
+   "score": 9,
+   "title": "GTA 6 Random Event: Robbers Crash and He Takes Their Bag 💰 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "They crashed... he stole the loot 💰",
+   "thumb": "STOLE THEIR LOOT"
+  },
+  {
+   "file": "gta-techno-city-c03.mp4",
+   "start": 88,
+   "len": 32,
+   "score": 8,
+   "title": "GTA 6 Ocean Drive Fight: He Runs to the Cops for Help 😂 Techno Gamerz #shorts",
+   "pri": 4,
+   "hook": "He started a fight... then ran to the cops 😂",
+   "thumb": "BEACH FIGHT"
+  }
+ ]
+}
