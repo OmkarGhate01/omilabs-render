@@ -68,3 +68,7 @@ Studio, last 7 days: practical "do X with a tool" Shorts keep viewers, news/pric
 
 ## Comparison / ranking thumbnails (Omkar 14 Dec 2026, reference: "The CRAZIEST GTA 6 Streamer Clips")
 - One big, sharp hero visual full-bleed (the tools' real output side by side, or the winning result), a 1–3 word SHOUT in huge white heavy font with thick black outline top-left ("4X CHEAPER?", "CLEAR WINNER!"), a red curved arrow from the text to the key detail, tool logos top-right, and a row of expressive faces / Omi poses along the bottom. Same generator idea as omilabs-render gta6/rank/cover.py.
+
+## Research → video rule (Omkar, 15 Dec 2026)
+- Every new AI update the every-2-days "Omilabs – New AI model" task finds in research becomes at least one Short (how-to or "the model does X" framing, official facts only), made, rendered and scheduled in the same run. Research is never only reported.
+- Update Shorts take the earliest free Short slots (front of `_order` in the publisher's hinglish_v2.py); evergreen how-to Shorts fill the rest so at least 6 days of Shorts stay queued (2 a day). The biggest update of the run also gets the long video.
