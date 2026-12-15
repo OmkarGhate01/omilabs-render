@@ -1,0 +1,37 @@
+name: IG reels with cover
+on:
+  push:
+    branches: [ig-build]
+permissions:
+  contents: write
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      items: ${{ steps.l.outputs.items }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "items=$(jq -c . items.json)" >> "$GITHUB_OUTPUT"
+  make:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        item: ${{ fromJson(needs.list.outputs.items) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null && pip install -q --only-binary av faster-whisper numpy
+      - env:
+          N: ${{ matrix.item }}
+        run: |
+          git fetch -q --depth 1 origin "refs/heads/media/gta-$N.mp4"
+          for f in $(git ls-tree -r --name-only FETCH_HEAD | sort); do git cat-file blob "FETCH_HEAD:$f" >> in.mp4; done
+          python3 reel.py "$N"
+          mkdir out && mv "ig-$N.mp4" out/ && cd out && git init -q && git config user.name omilabs-bot && git config user.email bot@omilabs.invalid
+          git add . && git commit -qm "ig reel $N"
+          AUTH=$(git -C .. config --get http.https://github.com/.extraheader)
+          git -c http.https://github.com/.extraheader="$AUTH" push -qf "https://github.com/${{ github.repository }}" "HEAD:refs/heads/ig/$N"
