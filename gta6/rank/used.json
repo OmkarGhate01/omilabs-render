@@ -29,10 +29,15 @@
   "gta-carry-bf-c01.mp4",
   "gta-insaan-bikes-c02.mp4",
   "gta-techno-rob-c03.mp4",
-  "gta-speed-end-c02.mp4"
+  "gta-speed-end-c02.mp4",
+  "gta-myth-hospital-c02.mp4",
+  "gta-raka-2-c03.mp4",
+  "gta-techno-car-c02.mp4",
+  "gta-techno-caught-c01.mp4",
+  "gta-techno-lambo-c01.mp4"
  ],
  "part": {
-  "funny": 2,
+  "funny": 3,
   "heist": 2,
   "fails": 2
  }
