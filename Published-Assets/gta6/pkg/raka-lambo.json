@@ -1,0 +1,41 @@
+{
+ "id": "raka-lambo",
+ "url": "https://www.youtube.com/watch?v=5azQy0J10oY",
+ "streamer": "RakaZone Gaming",
+ "channel": "https://www.youtube.com/@RakaZoneGaming",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-raka-lambo-c01.mp4",
+   "start": 660,
+   "len": 49,
+   "score": 9,
+   "title": "GTA 6 Bank Robbery Escape Ends in a Bike Crash 🏍️ RakaZone #shorts",
+   "pri": 5,
+   "hook": "The bank escape went so wrong 🏍️",
+   "thumb": "BANK ESCAPE FAIL"
+  },
+  {
+   "file": "gta-raka-lambo-c02.mp4",
+   "start": 856.6,
+   "len": 36,
+   "score": 9,
+   "title": "GTA 6 Police Chase: He Drove Into the River to Escape 🌊 RakaZone #shorts",
+   "pri": 5,
+   "hook": "He drove into a river to lose the cops 🌊",
+   "thumb": "INTO THE RIVER"
+  },
+  {
+   "file": "gta-raka-lambo-c03.mp4",
+   "start": 372,
+   "len": 39,
+   "score": 8,
+   "title": "GTA 6 Thrax Supercar Theft: Cops at the Ferry 🚨 RakaZone #shorts",
+   "pri": 4,
+   "hook": "The cops were waiting at the ferry 🚨",
+   "thumb": "STOLE THE THRAX"
+  }
+ ]
+}
