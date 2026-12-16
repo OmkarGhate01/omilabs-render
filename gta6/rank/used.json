@@ -34,11 +34,16 @@
   "gta-raka-2-c03.mp4",
   "gta-techno-car-c02.mp4",
   "gta-techno-caught-c01.mp4",
-  "gta-techno-lambo-c01.mp4"
+  "gta-techno-lambo-c01.mp4",
+  "gta-techno-car-c03.mp4",
+  "gta-techno-city-c01.mp4",
+  "gta-techno-city-c02.mp4",
+  "gta-techno-house-c02.mp4",
+  "gta-techno-lambo-c02.mp4"
  ],
  "part": {
   "funny": 3,
-  "heist": 2,
+  "heist": 3,
   "fails": 2
  }
 }
