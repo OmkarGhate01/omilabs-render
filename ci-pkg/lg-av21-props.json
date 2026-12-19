@@ -1,0 +1,6174 @@
+{
+ "id": "av21",
+ "series": "GEMINI HELIUM",
+ "title": "Gemini Helium: Google's New Fast AI, Explained",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "audio": "av21/voice.wav",
+ "duration": 265.522,
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Better AI, fewer tokens?",
+    "brand": "Gemini Helium",
+    "pill": "NEW",
+    "stat": "$0",
+    "sub": "in the Gemini app"
+   },
+   "start": 0.0,
+   "end": 5.579,
+   "words": [
+    {
+     "t": "Can",
+     "s": 0.0,
+     "e": 0.088,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 0.101,
+     "e": 0.126,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "new",
+     "s": 0.138,
+     "e": 0.376,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 0.388,
+     "e": 0.688,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "score",
+     "s": 0.701,
+     "e": 0.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "higher",
+     "s": 0.976,
+     "e": 1.413,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 1.438,
+     "e": 1.526,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 1.538,
+     "e": 1.726,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fewer",
+     "s": 1.738,
+     "e": 1.963,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 1.976,
+     "e": 2.476,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 2.838,
+     "e": 3.263,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Helium",
+     "s": 3.276,
+     "e": 3.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "does",
+     "s": 3.676,
+     "e": 4.026,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 4.201,
+     "e": 4.301,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 4.313,
+     "e": 4.588,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "users",
+     "s": 4.601,
+     "e": 4.988,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "get",
+     "s": 5.001,
+     "e": 5.163,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 5.176,
+     "e": 5.313,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Scores",
+    "cols": [
+     "Hydrogen",
+     "Helium"
+    ],
+    "rows": [
+     {
+      "k": "Intelligence Index",
+      "v": [
+       "50",
+       "55"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Long-context test",
+      "v": [
+       "58.5%",
+       "86.8%"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Agents' Last Exam",
+      "v": [
+       "67.3%",
+       "74.3%"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "start": 5.579,
+   "end": 15.102,
+   "words": [
+    {
+     "t": "Here",
+     "s": 5.579,
+     "e": 5.668,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 5.68,
+     "e": 5.755,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 5.768,
+     "e": 5.843,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "result",
+     "s": 5.855,
+     "e": 6.218,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 6.23,
+     "e": 6.705,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Against",
+     "s": 7.068,
+     "e": 7.518,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 7.53,
+     "e": 7.905,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hydrogen",
+     "s": 7.918,
+     "e": 8.455,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 8.48,
+     "e": 8.58,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "scores",
+     "s": 8.593,
+     "e": 8.993,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "higher",
+     "s": 9.005,
+     "e": 9.418,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "on",
+     "s": 9.43,
+     "e": 9.518,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 9.53,
+     "e": 9.605,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Intelligence",
+     "s": 9.618,
+     "e": 10.255,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Index",
+     "s": 10.268,
+     "e": 10.78,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 11.043,
+     "e": 11.155,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "very",
+     "s": 11.168,
+     "e": 11.48,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 11.493,
+     "e": 11.793,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "documents",
+     "s": 11.805,
+     "e": 12.443,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 12.718,
+     "e": 12.855,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 12.868,
+     "e": 12.955,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "an",
+     "s": 12.968,
+     "e": 13.043,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "exam",
+     "s": 13.055,
+     "e": 13.405,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 13.418,
+     "e": 13.643,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 13.655,
+     "e": 13.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 13.855,
+     "e": 14.205,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 14.218,
+     "e": 14.83,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free: leave Gemini on Auto",
+     "Choose it: Google AI Studio",
+     "Build with it: the API"
+    ]
+   },
+   "start": 15.102,
+   "end": 21.995,
+   "words": [
+    {
+     "t": "Want",
+     "s": 15.102,
+     "e": 15.223,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 15.235,
+     "e": 15.323,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "right",
+     "s": 15.335,
+     "e": 15.51,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "now",
+     "s": 15.523,
+     "e": 15.785,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "In",
+     "s": 16.148,
+     "e": 16.31,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 16.323,
+     "e": 16.385,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 16.398,
+     "e": 16.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 16.86,
+     "e": 17.123,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "leave",
+     "s": 17.423,
+     "e": 17.585,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 17.598,
+     "e": 17.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 17.673,
+     "e": 18.01,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 18.023,
+     "e": 18.135,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Auto",
+     "s": 18.148,
+     "e": 18.523,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "To",
+     "s": 18.885,
+     "e": 19.048,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "choose",
+     "s": 19.06,
+     "e": 19.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 19.348,
+     "e": 19.41,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "yourself",
+     "s": 19.423,
+     "e": 19.91,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 20.248,
+     "e": 20.498,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 20.51,
+     "e": 20.86,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 20.873,
+     "e": 21.123,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 21.135,
+     "e": 21.698,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it is",
+     "How to use it free",
+     "Five real jobs",
+     "Price and limits",
+     "Verdict"
+    ]
+   },
+   "start": 21.995,
+   "end": 29.112,
+   "words": [
+    {
+     "t": "In",
+     "s": 21.995,
+     "e": 22.075,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "this",
+     "s": 22.088,
+     "e": 22.275,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 22.288,
+     "e": 22.713,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "what",
+     "s": 23.075,
+     "e": 23.188,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 23.2,
+     "e": 23.275,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 23.288,
+     "e": 23.625,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "how",
+     "s": 23.85,
+     "e": 23.938,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 23.95,
+     "e": 24.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 24.038,
+     "e": 24.263,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 24.275,
+     "e": 24.35,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 24.363,
+     "e": 24.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 24.513,
+     "e": 24.925,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "what",
+     "s": 25.288,
+     "e": 25.4,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it's",
+     "s": 25.413,
+     "e": 25.538,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "good",
+     "s": 25.55,
+     "e": 25.75,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 25.763,
+     "e": 25.925,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 26.263,
+     "e": 26.35,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 26.363,
+     "e": 26.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 27.15,
+     "e": 27.238,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "catches",
+     "s": 27.25,
+     "e": 27.888,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 28.05,
+     "e": 28.175,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "my",
+     "s": 28.188,
+     "e": 28.325,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "verdict",
+     "s": 28.338,
+     "e": 28.838,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What Helium is"
+   },
+   "start": 29.112,
+   "end": 31.422,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 29.112,
+     "e": 29.464,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 29.476,
+     "e": 29.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 30.051,
+     "e": 30.251,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 30.264,
+     "e": 30.339,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 30.351,
+     "e": 30.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Helium",
+     "s": 30.701,
+     "e": 31.139,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Gemini Helium",
+    "rows": [
+     [
+      "By",
+      "Google DeepMind"
+     ],
+     [
+      "Launched",
+      "18 December 2026"
+     ],
+     [
+      "Memory",
+      "1M tokens"
+     ]
+    ]
+   },
+   "start": 31.422,
+   "end": 37.104,
+   "words": [
+    {
+     "t": "Google",
+     "s": 31.422,
+     "e": 31.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "launched",
+     "s": 31.744,
+     "e": 32.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 32.019,
+     "e": 32.094,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 32.106,
+     "e": 32.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 32.219,
+     "e": 32.669,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eighteenth",
+     "s": 32.681,
+     "e": 33.269,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "twenty",
+     "s": 33.319,
+     "e": 33.594,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 33.606,
+     "e": 33.894,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 33.906,
+     "e": 34.394,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 34.756,
+     "e": 34.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 34.944,
+     "e": 35.056,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hold",
+     "s": 35.069,
+     "e": 35.344,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 35.356,
+     "e": 35.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 35.594,
+     "e": 35.906,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 35.919,
+     "e": 36.319,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 36.331,
+     "e": 36.419,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "once",
+     "s": 36.431,
+     "e": 36.819,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Built to win one giant question",
+    "good": "Built for lots of everyday work"
+   },
+   "start": 37.104,
+   "end": 44.852,
+   "words": [
+    {
+     "t": "It",
+     "s": 37.104,
+     "e": 37.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "isn't",
+     "s": 37.189,
+     "e": 37.389,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 37.402,
+     "e": 37.589,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 37.602,
+     "e": 37.752,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 37.764,
+     "e": 37.927,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "giant",
+     "s": 37.939,
+     "e": 38.227,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "question",
+     "s": 38.239,
+     "e": 38.714,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It's",
+     "s": 39.077,
+     "e": 39.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 39.314,
+     "e": 39.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 39.527,
+     "e": 39.664,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 39.677,
+     "e": 39.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "volume",
+     "s": 39.952,
+     "e": 40.389,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "work",
+     "s": 40.402,
+     "e": 40.714,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "groups",
+     "s": 41.064,
+     "e": 41.364,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 41.377,
+     "e": 41.452,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "helper",
+     "s": 41.464,
+     "e": 41.789,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 41.802,
+     "e": 42.277,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 42.552,
+     "e": 42.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "everyday",
+     "s": 42.702,
+     "e": 43.052,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "tasks",
+     "s": 43.064,
+     "e": 43.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 43.527,
+     "e": 43.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "are",
+     "s": 43.627,
+     "e": 43.702,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "still",
+     "s": 43.714,
+     "e": 43.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "complex",
+     "s": 43.977,
+     "e": 44.577,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Less talking, same score",
+    "rows": [
+     [
+      "Output tokens",
+      "over 40% fewer"
+     ],
+     [
+      "Compared with",
+      "Hydrogen's top score"
+     ]
+    ]
+   },
+   "start": 44.852,
+   "end": 52.519,
+   "words": [
+    {
+     "t": "Google",
+     "s": 44.852,
+     "e": 45.149,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 45.162,
+     "e": 45.362,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 45.374,
+     "e": 45.437,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "matches",
+     "s": 45.449,
+     "e": 45.849,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hydrogen's",
+     "s": 45.862,
+     "e": 46.462,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "top",
+     "s": 46.474,
+     "e": 46.712,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "score",
+     "s": 46.724,
+     "e": 47.049,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 47.062,
+     "e": 47.224,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "over",
+     "s": 47.237,
+     "e": 47.449,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "forty",
+     "s": 47.462,
+     "e": 47.824,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "percent",
+     "s": 47.837,
+     "e": 48.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fewer",
+     "s": 48.249,
+     "e": 48.574,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 48.587,
+     "e": 48.924,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 48.937,
+     "e": 49.462,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Fewer",
+     "s": 49.824,
+     "e": 50.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 50.187,
+     "e": 50.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "means",
+     "s": 50.612,
+     "e": 50.874,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "faster",
+     "s": 50.887,
+     "e": 51.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 51.674,
+     "e": 51.762,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cheaper",
+     "s": 51.774,
+     "e": 52.249,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Use it for free"
+   },
+   "start": 52.519,
+   "end": 54.937,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 52.519,
+     "e": 52.858,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 52.871,
+     "e": 53.171,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "How",
+     "s": 53.533,
+     "e": 53.696,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 53.708,
+     "e": 53.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 53.771,
+     "e": 53.983,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 53.996,
+     "e": 54.083,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 54.096,
+     "e": 54.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 54.246,
+     "e": 54.646,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "gemini.google.com",
+    "button": "Auto"
+   },
+   "start": 54.937,
+   "end": 59.527,
+   "words": [
+    {
+     "t": "On",
+     "s": 54.937,
+     "e": 55.03,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 55.042,
+     "e": 55.117,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 55.13,
+     "e": 55.355,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "plan",
+     "s": 55.367,
+     "e": 55.805,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 56.092,
+     "e": 56.142,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "don't",
+     "s": 56.155,
+     "e": 56.367,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pick",
+     "s": 56.38,
+     "e": 56.592,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Helium",
+     "s": 56.605,
+     "e": 56.967,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "from",
+     "s": 56.98,
+     "e": 57.105,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 57.117,
+     "e": 57.167,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 57.18,
+     "e": 57.617,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Leave",
+     "s": 57.98,
+     "e": 58.255,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 58.267,
+     "e": 58.33,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 58.342,
+     "e": 58.705,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 58.717,
+     "e": 58.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Auto",
+     "s": 58.842,
+     "e": 59.23,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "You ask",
+     "Auto reads the prompt",
+     "Helium answers when it fits"
+    ]
+   },
+   "start": 59.527,
+   "end": 63.857,
+   "words": [
+    {
+     "t": "Gemini",
+     "s": 59.527,
+     "e": 59.882,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "looks",
+     "s": 59.895,
+     "e": 60.12,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 60.132,
+     "e": 60.22,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 60.232,
+     "e": 60.32,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 60.332,
+     "e": 60.745,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 61.032,
+     "e": 61.12,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "uses",
+     "s": 61.132,
+     "e": 61.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Helium",
+     "s": 61.482,
+     "e": 61.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "when",
+     "s": 61.945,
+     "e": 62.057,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it's",
+     "s": 62.07,
+     "e": 62.207,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 62.22,
+     "e": 62.307,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "right",
+     "s": 62.32,
+     "e": 62.57,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 62.582,
+     "e": 62.92,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 62.932,
+     "e": 63.045,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 63.057,
+     "e": 63.12,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "job",
+     "s": 63.132,
+     "e": 63.557,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "aistudio.google.com",
+    "button": "Gemini Helium"
+   },
+   "start": 63.857,
+   "end": 71.686,
+   "words": [
+    {
+     "t": "To",
+     "s": 63.857,
+     "e": 63.912,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "choose",
+     "s": 63.925,
+     "e": 64.2,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "it",
+     "s": 64.212,
+     "e": 64.287,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 64.3,
+     "e": 64.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "purpose",
+     "s": 64.437,
+     "e": 64.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 65.15,
+     "e": 65.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 65.425,
+     "e": 65.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 65.8,
+     "e": 66.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 66.075,
+     "e": 66.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 66.812,
+     "e": 66.937,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "select",
+     "s": 66.95,
+     "e": 67.275,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 67.287,
+     "e": 67.612,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Helium",
+     "s": 67.625,
+     "e": 68.05,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It's",
+     "s": 68.412,
+     "e": 68.637,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 68.65,
+     "e": 68.875,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 68.887,
+     "e": 68.987,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "developers",
+     "s": 69.0,
+     "e": 69.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "but",
+     "s": 69.9,
+     "e": 70.037,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 70.05,
+     "e": 70.15,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 70.162,
+     "e": 70.3,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simply",
+     "s": 70.312,
+     "e": 70.65,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "type",
+     "s": 70.662,
+     "e": 70.912,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 70.925,
+     "e": 70.975,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 70.987,
+     "e": 71.412,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Other places",
+    "rows": [
+     [
+      "Gemini agent",
+      "now the default model"
+     ],
+     [
+      "AI Mode in Search",
+      "AI Pro and Ultra only"
+     ]
+    ]
+   },
+   "start": 71.686,
+   "end": 78.903,
+   "words": [
+    {
+     "t": "It's",
+     "s": 71.686,
+     "e": 71.799,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "also",
+     "s": 71.811,
+     "e": 72.111,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 72.124,
+     "e": 72.224,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "default",
+     "s": 72.236,
+     "e": 72.624,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "brain",
+     "s": 72.636,
+     "e": 72.899,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 72.911,
+     "e": 72.974,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 72.986,
+     "e": 73.049,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "new",
+     "s": 73.061,
+     "e": 73.286,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 73.299,
+     "e": 73.774,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 73.786,
+     "e": 74.199,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "In",
+     "s": 74.561,
+     "e": 74.774,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 74.786,
+     "e": 75.136,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Search",
+     "s": 75.149,
+     "e": 75.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 75.836,
+     "e": 76.086,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Mode",
+     "s": 76.099,
+     "e": 76.424,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "gets",
+     "s": 76.436,
+     "e": 76.661,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 76.674,
+     "e": 76.749,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 76.761,
+     "e": 76.899,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pro",
+     "s": 76.911,
+     "e": 77.336,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 77.399,
+     "e": 77.511,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ultra",
+     "s": 77.524,
+     "e": 77.824,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "subscribers",
+     "s": 77.836,
+     "e": 78.624,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "What it's good at"
+   },
+   "start": 78.903,
+   "end": 81.032,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 78.903,
+     "e": 79.23,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 79.242,
+     "e": 79.617,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 79.98,
+     "e": 80.18,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 80.192,
+     "e": 80.28,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 80.292,
+     "e": 80.355,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "good",
+     "s": 80.367,
+     "e": 80.542,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "at",
+     "s": 80.555,
+     "e": 80.767,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "1. Very long files",
+    "rows": [
+     [
+      "Long-context test",
+      "86.8%"
+     ],
+     [
+      "Hydrogen",
+      "58.5%"
+     ]
+    ]
+   },
+   "start": 81.032,
+   "end": 89.674,
+   "words": [
+    {
+     "t": "One",
+     "s": 81.032,
+     "e": 81.244,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "very",
+     "s": 81.619,
+     "e": 81.857,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 81.869,
+     "e": 82.144,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "files",
+     "s": 82.157,
+     "e": 82.694,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "On",
+     "s": 83.057,
+     "e": 83.282,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google's",
+     "s": 83.294,
+     "e": 83.757,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 83.769,
+     "e": 84.069,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 84.082,
+     "e": 84.207,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 84.219,
+     "e": 84.332,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 84.344,
+     "e": 84.457,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 84.469,
+     "e": 84.557,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 84.569,
+     "e": 84.944,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 84.957,
+     "e": 85.469,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 85.619,
+     "e": 85.694,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "scored",
+     "s": 85.707,
+     "e": 86.119,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "almost",
+     "s": 86.132,
+     "e": 86.532,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eighty",
+     "s": 86.594,
+     "e": 86.807,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "seven",
+     "s": 86.819,
+     "e": 87.107,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "percent",
+     "s": 87.119,
+     "e": 87.619,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hydrogen",
+     "s": 87.982,
+     "e": 88.532,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "got",
+     "s": 88.544,
+     "e": 88.744,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 88.757,
+     "e": 89.132,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "eight",
+     "s": 89.144,
+     "e": 89.407,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this",
+    "rows": [
+     [
+      "Upload",
+      "a long contract or report"
+     ],
+     [
+      "Ask",
+      "list every deadline with its page"
+     ]
+    ]
+   },
+   "start": 89.674,
+   "end": 94.589,
+   "words": [
+    {
+     "t": "So",
+     "s": 89.674,
+     "e": 89.874,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "upload",
+     "s": 89.886,
+     "e": 90.199,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 90.211,
+     "e": 90.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 90.261,
+     "e": 90.586,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "contract",
+     "s": 90.599,
+     "e": 91.211,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 91.224,
+     "e": 91.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 91.374,
+     "e": 91.786,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "list",
+     "s": 92.161,
+     "e": 92.374,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "every",
+     "s": 92.424,
+     "e": 92.636,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "deadline",
+     "s": 92.649,
+     "e": 93.199,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 93.411,
+     "e": 93.536,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 93.549,
+     "e": 93.636,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 93.649,
+     "e": 93.936,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "number",
+     "s": 93.949,
+     "e": 94.324,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "2. Coding",
+    "rows": [
+     [
+      "Repeat file reads",
+      "54% fewer"
+     ],
+     [
+      "Cost, medium thinking",
+      "20 to 30% lower"
+     ]
+    ]
+   },
+   "start": 94.589,
+   "end": 102.305,
+   "words": [
+    {
+     "t": "Two",
+     "s": 94.589,
+     "e": 94.889,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 95.276,
+     "e": 95.664,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "In",
+     "s": 96.026,
+     "e": 96.226,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google's",
+     "s": 96.239,
+     "e": 96.651,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "internal",
+     "s": 96.664,
+     "e": 97.114,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tests",
+     "s": 97.126,
+     "e": 97.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 97.426,
+     "e": 97.601,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "re-read",
+     "s": 97.614,
+     "e": 97.976,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "files",
+     "s": 97.989,
+     "e": 98.401,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 98.414,
+     "e": 98.739,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 98.751,
+     "e": 99.001,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "percent",
+     "s": 99.014,
+     "e": 99.439,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "less",
+     "s": 99.451,
+     "e": 99.839,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 100.101,
+     "e": 100.214,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 100.226,
+     "e": 100.576,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 100.589,
+     "e": 100.864,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 100.876,
+     "e": 100.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thirty",
+     "s": 100.951,
+     "e": 101.239,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "percent",
+     "s": 101.251,
+     "e": 101.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "less",
+     "s": 101.626,
+     "e": 102.039,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "One main agent",
+     "Many Helium helpers",
+     "One combined answer"
+    ]
+   },
+   "start": 102.305,
+   "end": 111.648,
+   "words": [
+    {
+     "t": "Three",
+     "s": 102.305,
+     "e": 102.636,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "teams",
+     "s": 102.961,
+     "e": 103.211,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "of",
+     "s": 103.223,
+     "e": 103.311,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 103.323,
+     "e": 103.873,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "One",
+     "s": 104.236,
+     "e": 104.523,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bigger",
+     "s": 104.536,
+     "e": 104.836,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 104.848,
+     "e": 105.098,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plans",
+     "s": 105.111,
+     "e": 105.561,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 105.698,
+     "e": 105.823,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "many",
+     "s": 105.836,
+     "e": 106.148,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Helium",
+     "s": 106.161,
+     "e": 106.611,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "helpers",
+     "s": 106.623,
+     "e": 107.023,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 107.036,
+     "e": 107.286,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 107.298,
+     "e": 107.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 107.373,
+     "e": 107.448,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "same",
+     "s": 107.461,
+     "e": 107.748,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "time",
+     "s": 107.761,
+     "e": 108.086,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 108.448,
+     "e": 108.836,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "showed",
+     "s": 108.848,
+     "e": 109.198,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 109.211,
+     "e": 109.511,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 109.523,
+     "e": 109.873,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "testers",
+     "s": 109.886,
+     "e": 110.398,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "running",
+     "s": 110.411,
+     "e": 110.723,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 110.736,
+     "e": 110.836,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "parallel",
+     "s": 110.848,
+     "e": 111.373,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "4. Sorting at scale",
+    "rows": [
+     [
+      "Google's demo",
+      "10,000 archive images"
+     ],
+     [
+      "Job",
+      "sort and label them"
+     ]
+    ]
+   },
+   "start": 111.648,
+   "end": 116.756,
+   "words": [
+    {
+     "t": "Four",
+     "s": 111.648,
+     "e": 111.916,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sorting",
+     "s": 112.379,
+     "e": 112.754,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Google",
+     "s": 113.116,
+     "e": 113.504,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "used",
+     "s": 113.516,
+     "e": 113.754,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 113.766,
+     "e": 113.829,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 113.841,
+     "e": 113.904,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "classify",
+     "s": 113.916,
+     "e": 114.529,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "an",
+     "s": 114.541,
+     "e": 114.654,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "archive",
+     "s": 114.666,
+     "e": 115.191,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 115.204,
+     "e": 115.329,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ten",
+     "s": 115.341,
+     "e": 115.579,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thousand",
+     "s": 115.591,
+     "e": 115.966,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "images",
+     "s": 115.979,
+     "e": 116.479,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "5. Slides and designs",
+    "rows": [
+     [
+      "Google's demo",
+      "34-slide short film"
+     ],
+     [
+      "Made in",
+      "Google Slides"
+     ]
+    ]
+   },
+   "start": 116.756,
+   "end": 122.753,
+   "words": [
+    {
+     "t": "Five",
+     "s": 116.756,
+     "e": 117.155,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "building",
+     "s": 117.543,
+     "e": 117.868,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "things",
+     "s": 117.88,
+     "e": 118.318,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Another",
+     "s": 118.68,
+     "e": 119.055,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "demo",
+     "s": 119.068,
+     "e": 119.455,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 119.468,
+     "e": 119.605,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 119.618,
+     "e": 119.655,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "short",
+     "s": 119.668,
+     "e": 120.043,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "film",
+     "s": 120.055,
+     "e": 120.443,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 120.455,
+     "e": 120.718,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "from",
+     "s": 120.73,
+     "e": 120.905,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thirty",
+     "s": 120.918,
+     "e": 121.23,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 121.243,
+     "e": 121.555,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 121.568,
+     "e": 121.88,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Slides",
+     "s": 121.893,
+     "e": 122.468,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Who is already using it",
+    "rows": [
+     [
+      "Box",
+      "finishes work 33% faster"
+     ],
+     [
+      "Artificial Agency",
+      "100% valid tool calls"
+     ]
+    ]
+   },
+   "start": 122.753,
+   "end": 132.912,
+   "words": [
+    {
+     "t": "Two",
+     "s": 122.753,
+     "e": 122.908,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "companies",
+     "s": 122.921,
+     "e": 123.333,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 123.346,
+     "e": 123.446,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tested",
+     "s": 123.458,
+     "e": 123.821,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 123.833,
+     "e": 123.921,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "early",
+     "s": 123.946,
+     "e": 124.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Box",
+     "s": 124.533,
+     "e": 124.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 124.896,
+     "e": 125.058,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 125.071,
+     "e": 125.146,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "finishes",
+     "s": 125.158,
+     "e": 125.621,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 125.633,
+     "e": 125.933,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thirty",
+     "s": 125.946,
+     "e": 126.246,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 126.258,
+     "e": 126.546,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "percent",
+     "s": 126.558,
+     "e": 126.958,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "faster",
+     "s": 126.971,
+     "e": 127.446,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "than",
+     "s": 127.458,
+     "e": 127.571,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hydrogen",
+     "s": 127.583,
+     "e": 128.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Artificial",
+     "s": 128.521,
+     "e": 129.171,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Agency",
+     "s": 129.183,
+     "e": 129.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reports",
+     "s": 129.621,
+     "e": 130.071,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 130.083,
+     "e": 130.258,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "every",
+     "s": 130.371,
+     "e": 130.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tool",
+     "s": 130.621,
+     "e": 130.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "call",
+     "s": 130.883,
+     "e": 131.133,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "came",
+     "s": 131.146,
+     "e": 131.408,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 131.421,
+     "e": 131.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 131.621,
+     "e": 131.696,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 131.708,
+     "e": 131.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "valid",
+     "s": 131.771,
+     "e": 132.096,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "format",
+     "s": 132.108,
+     "e": 132.646,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Explain this contract simply",
+     "Find the three biggest risks",
+     "Draft a polite reply about them"
+    ]
+   },
+   "start": 132.912,
+   "end": 142.712,
+   "words": [
+    {
+     "t": "Here",
+     "s": 132.912,
+     "e": 132.982,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 132.995,
+     "e": 133.095,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 133.107,
+     "e": 133.157,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 133.17,
+     "e": 133.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chain",
+     "s": 133.507,
+     "e": 133.77,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 133.782,
+     "e": 133.857,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 133.87,
+     "e": 133.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "copy",
+     "s": 133.982,
+     "e": 134.445,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "First",
+     "s": 134.807,
+     "e": 135.32,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "explain",
+     "s": 135.67,
+     "e": 136.082,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "this",
+     "s": 136.095,
+     "e": 136.232,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "contract",
+     "s": 136.245,
+     "e": 136.782,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simply",
+     "s": 136.795,
+     "e": 137.17,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Then",
+     "s": 137.532,
+     "e": 137.895,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "find",
+     "s": 138.282,
+     "e": 138.532,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 138.545,
+     "e": 138.607,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 138.62,
+     "e": 138.907,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "biggest",
+     "s": 138.932,
+     "e": 139.307,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "risks",
+     "s": 139.32,
+     "e": 139.832,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Then",
+     "s": 140.195,
+     "e": 140.595,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "draft",
+     "s": 140.932,
+     "e": 141.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 141.27,
+     "e": 141.307,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "polite",
+     "s": 141.32,
+     "e": 141.632,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reply",
+     "s": 141.645,
+     "e": 141.995,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "about",
+     "s": 142.007,
+     "e": 142.257,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "them",
+     "s": 142.27,
+     "e": 142.432,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Thinking levels"
+   },
+   "start": 142.712,
+   "end": 145.604,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 142.712,
+     "e": 143.064,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 143.076,
+     "e": 143.426,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 143.789,
+     "e": 143.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "setting",
+     "s": 143.976,
+     "e": 144.301,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 144.314,
+     "e": 144.451,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "changes",
+     "s": 144.464,
+     "e": 144.914,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 144.926,
+     "e": 145.026,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bill",
+     "s": 145.039,
+     "e": 145.326,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Maximum thinking for everything",
+    "good": "Low for easy, high for hard"
+   },
+   "start": 145.604,
+   "end": 153.385,
+   "words": [
+    {
+     "t": "You",
+     "s": 145.604,
+     "e": 145.684,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 145.697,
+     "e": 145.809,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "choose",
+     "s": 145.822,
+     "e": 146.059,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "how",
+     "s": 146.072,
+     "e": 146.172,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hard",
+     "s": 146.184,
+     "e": 146.434,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "it",
+     "s": 146.447,
+     "e": 146.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thinks",
+     "s": 146.534,
+     "e": 147.009,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "More",
+     "s": 147.372,
+     "e": 147.647,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thinking",
+     "s": 147.659,
+     "e": 148.009,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "means",
+     "s": 148.022,
+     "e": 148.247,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "better",
+     "s": 148.259,
+     "e": 148.509,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "answers",
+     "s": 148.522,
+     "e": 149.072,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "but",
+     "s": 149.197,
+     "e": 149.334,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "more",
+     "s": 149.347,
+     "e": 149.509,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 149.522,
+     "e": 150.109,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "So",
+     "s": 150.472,
+     "e": 150.709,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 150.722,
+     "e": 150.934,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "low",
+     "s": 150.947,
+     "e": 151.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 151.134,
+     "e": 151.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "easy",
+     "s": 151.334,
+     "e": 151.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "jobs",
+     "s": 151.609,
+     "e": 152.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 152.047,
+     "e": 152.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 152.134,
+     "e": 152.322,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 152.334,
+     "e": 152.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hard",
+     "s": 152.472,
+     "e": 152.709,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "ones",
+     "s": 152.722,
+     "e": 153.109,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Minimal: sort, tag, route",
+     "Medium: summaries, code fixes",
+     "Highest: hard problems"
+    ]
+   },
+   "start": 153.385,
+   "end": 161.225,
+   "words": [
+    {
+     "t": "My",
+     "s": 153.385,
+     "e": 153.49,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "suggestion",
+     "s": 153.503,
+     "e": 154.14,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "minimal",
+     "s": 154.528,
+     "e": 154.853,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "for",
+     "s": 154.865,
+     "e": 154.99,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tagging",
+     "s": 155.003,
+     "e": 155.453,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 155.465,
+     "e": 155.628,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "routing",
+     "s": 155.64,
+     "e": 156.09,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "medium",
+     "s": 156.403,
+     "e": 156.815,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 156.828,
+     "e": 156.953,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summaries",
+     "s": 156.965,
+     "e": 157.54,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 157.553,
+     "e": 157.653,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "small",
+     "s": 157.665,
+     "e": 158.003,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fixes",
+     "s": 158.015,
+     "e": 158.603,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 158.828,
+     "e": 158.928,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 158.94,
+     "e": 159.003,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "highest",
+     "s": 159.015,
+     "e": 159.44,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "level",
+     "s": 159.453,
+     "e": 159.703,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "only",
+     "s": 159.715,
+     "e": 159.953,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 159.965,
+     "e": 160.09,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hard",
+     "s": 160.103,
+     "e": 160.378,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "problems",
+     "s": 160.39,
+     "e": 160.94,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Minimal is back",
+    "rows": [
+     [
+      "Where",
+      "in the API"
+     ],
+     [
+      "Good for",
+      "routing, high volume"
+     ]
+    ]
+   },
+   "start": 161.225,
+   "end": 168.229,
+   "words": [
+    {
+     "t": "Minimal",
+     "s": 161.225,
+     "e": 161.537,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "thinking",
+     "s": 161.549,
+     "e": 161.899,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 161.912,
+     "e": 162.024,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "back",
+     "s": 162.037,
+     "e": 162.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 162.362,
+     "e": 162.424,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 162.437,
+     "e": 162.537,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 162.549,
+     "e": 163.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 163.537,
+     "e": 163.924,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "brought",
+     "s": 163.937,
+     "e": 164.187,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 164.199,
+     "e": 164.274,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "back",
+     "s": 164.287,
+     "e": 164.499,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 164.512,
+     "e": 164.674,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "routing",
+     "s": 164.687,
+     "e": 165.062,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 165.362,
+     "e": 165.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 165.424,
+     "e": 165.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "apps",
+     "s": 165.612,
+     "e": 165.849,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 165.862,
+     "e": 165.987,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "send",
+     "s": 165.999,
+     "e": 166.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 166.249,
+     "e": 166.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "huge",
+     "s": 166.274,
+     "e": 166.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "number",
+     "s": 166.899,
+     "e": 167.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 167.224,
+     "e": 167.299,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "requests",
+     "s": 167.312,
+     "e": 167.962,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Speed in coding",
+    "rows": [
+     [
+      "Highest level",
+      "turns up to 2x faster"
+     ],
+     [
+      "Tested by",
+      "Google, internally"
+     ]
+    ]
+   },
+   "start": 168.229,
+   "end": 173.365,
+   "words": [
+    {
+     "t": "And",
+     "s": 168.229,
+     "e": 168.318,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 168.33,
+     "e": 168.405,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 168.418,
+     "e": 168.493,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "highest",
+     "s": 168.505,
+     "e": 168.88,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "level",
+     "s": 168.893,
+     "e": 169.218,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 169.343,
+     "e": 169.668,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 169.68,
+     "e": 169.93,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 169.943,
+     "e": 170.305,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "turns",
+     "s": 170.318,
+     "e": 170.668,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "are",
+     "s": 170.693,
+     "e": 170.83,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 170.843,
+     "e": 170.943,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 170.955,
+     "e": 171.03,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 171.043,
+     "e": 171.343,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "times",
+     "s": 171.355,
+     "e": 171.73,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "faster",
+     "s": 171.743,
+     "e": 172.23,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "than",
+     "s": 172.243,
+     "e": 172.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 172.38,
+     "e": 172.493,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Hydrogen",
+     "s": 172.505,
+     "e": 173.08,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Price"
+   },
+   "start": 173.365,
+   "end": 175.636,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 173.365,
+     "e": 173.727,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 173.739,
+     "e": 174.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 174.539,
+     "e": 174.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "does",
+     "s": 174.702,
+     "e": 174.814,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 174.827,
+     "e": 174.902,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 174.914,
+     "e": 175.364,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$1.50 (about ₹128)"
+     ],
+     [
+      "Output",
+      "$7.50 (about ₹638)"
+     ]
+    ]
+   },
+   "start": 175.636,
+   "end": 182.981,
+   "words": [
+    {
+     "t": "In",
+     "s": 175.636,
+     "e": 175.691,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 175.703,
+     "e": 175.816,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 175.828,
+     "e": 176.466,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 176.753,
+     "e": 176.941,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 176.953,
+     "e": 177.328,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 177.366,
+     "e": 177.703,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tokens",
+     "s": 177.716,
+     "e": 178.116,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 178.128,
+     "e": 178.491,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 178.503,
+     "e": 178.641,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 178.653,
+     "e": 178.941,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 178.953,
+     "e": 179.378,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "One",
+     "s": 179.741,
+     "e": 180.028,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 180.041,
+     "e": 180.391,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 180.403,
+     "e": 180.766,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 180.778,
+     "e": 181.191,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 181.203,
+     "e": 181.591,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "seven",
+     "s": 181.603,
+     "e": 181.866,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollars",
+     "s": 181.878,
+     "e": 182.253,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 182.266,
+     "e": 182.691,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "1,000 summaries",
+    "rows": [
+     [
+      "Input",
+      "2,000 tokens each: $3.00"
+     ],
+     [
+      "Output",
+      "200 tokens each: $1.50"
+     ],
+     [
+      "Total",
+      "$4.50 (about ₹383)"
+     ]
+    ]
+   },
+   "start": 182.981,
+   "end": 190.357,
+   "words": [
+    {
+     "t": "An",
+     "s": 182.981,
+     "e": 183.045,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "example",
+     "s": 183.058,
+     "e": 183.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "One",
+     "s": 183.908,
+     "e": 184.17,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thousand",
+     "s": 184.183,
+     "e": 184.57,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "summaries",
+     "s": 184.583,
+     "e": 185.233,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 185.308,
+     "e": 185.445,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 185.458,
+     "e": 185.683,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thousand",
+     "s": 185.695,
+     "e": 186.083,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tokens",
+     "s": 186.095,
+     "e": 186.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 186.508,
+     "e": 186.608,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 186.62,
+     "e": 186.733,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 186.745,
+     "e": 186.958,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hundred",
+     "s": 186.97,
+     "e": 187.308,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 187.32,
+     "e": 187.533,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 187.82,
+     "e": 188.17,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "about",
+     "s": 188.183,
+     "e": 188.42,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 188.433,
+     "e": 188.745,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollars",
+     "s": 188.758,
+     "e": 189.145,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 189.158,
+     "e": 189.52,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 189.533,
+     "e": 189.645,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "total",
+     "s": 189.658,
+     "e": 190.083,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Guess the bill",
+    "good": "Tokens in x $1.50, tokens out x $7.50"
+   },
+   "start": 190.357,
+   "end": 201.314,
+   "words": [
+    {
+     "t": "The",
+     "s": 190.357,
+     "e": 190.427,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "formula",
+     "s": 190.439,
+     "e": 190.927,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "is",
+     "s": 190.939,
+     "e": 191.039,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simple",
+     "s": 191.052,
+     "e": 191.464,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Millions",
+     "s": 191.827,
+     "e": 192.289,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 192.302,
+     "e": 192.377,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 192.389,
+     "e": 192.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 192.789,
+     "e": 192.952,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "times",
+     "s": 193.227,
+     "e": 193.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 193.527,
+     "e": 193.702,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 193.714,
+     "e": 194.102,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Plus",
+     "s": 194.464,
+     "e": 194.764,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "millions",
+     "s": 194.777,
+     "e": 195.214,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 195.227,
+     "e": 195.314,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 195.327,
+     "e": 195.752,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 195.764,
+     "e": 195.952,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "times",
+     "s": 196.302,
+     "e": 196.614,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "seven",
+     "s": 196.627,
+     "e": 196.902,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 196.914,
+     "e": 197.327,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Output",
+     "s": 197.689,
+     "e": 198.127,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 198.139,
+     "e": 198.502,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 198.514,
+     "e": 198.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "times",
+     "s": 198.789,
+     "e": 199.102,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "more",
+     "s": 199.114,
+     "e": 199.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "so",
+     "s": 199.739,
+     "e": 199.902,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 199.914,
+     "e": 200.152,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 200.164,
+     "e": 200.264,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "short",
+     "s": 200.277,
+     "e": 200.514,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "answers",
+     "s": 200.527,
+     "e": 201.027,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "In the Gemini app",
+    "rows": [
+     [
+      "You pay",
+      "nothing on the free plan"
+     ],
+     [
+      "Catch",
+      "Auto decides"
+     ]
+    ]
+   },
+   "start": 201.314,
+   "end": 206.285,
+   "words": [
+    {
+     "t": "In",
+     "s": 201.314,
+     "e": 201.368,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 201.381,
+     "e": 201.443,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Gemini",
+     "s": 201.456,
+     "e": 201.893,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 201.906,
+     "e": 202.093,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 202.106,
+     "e": 202.218,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pay",
+     "s": 202.231,
+     "e": 202.418,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "nothing",
+     "s": 202.431,
+     "e": 202.768,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "on",
+     "s": 202.781,
+     "e": 202.856,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 202.868,
+     "e": 202.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 202.943,
+     "e": 203.156,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plan",
+     "s": 203.168,
+     "e": 203.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 203.943,
+     "e": 204.118,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "catch",
+     "s": 204.131,
+     "e": 204.531,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Auto",
+     "s": 204.818,
+     "e": 205.018,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "decides",
+     "s": 205.031,
+     "e": 205.468,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "when",
+     "s": 205.481,
+     "e": 205.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 205.606,
+     "e": 205.681,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "get",
+     "s": 205.693,
+     "e": 205.868,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 205.881,
+     "e": 206.018,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Safety and catches"
+   },
+   "start": 206.285,
+   "end": 209.398,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 206.285,
+     "e": 206.649,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 206.662,
+     "e": 207.187,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Safety",
+     "s": 207.549,
+     "e": 208.099,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 208.349,
+     "e": 208.449,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 208.462,
+     "e": 208.537,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "catches",
+     "s": 208.549,
+     "e": 209.124,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Hidden-text attacks",
+    "rows": [
+     [
+      "Worked on Helium",
+      "1.3%"
+     ],
+     [
+      "Worked on Hydrogen",
+      "3.7%"
+     ]
+    ]
+   },
+   "start": 209.398,
+   "end": 216.686,
+   "words": [
+    {
+     "t": "Agents",
+     "s": 209.398,
+     "e": 209.721,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 209.734,
+     "e": 209.871,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "be",
+     "s": 209.884,
+     "e": 209.971,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tricked",
+     "s": 209.984,
+     "e": 210.309,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "by",
+     "s": 210.321,
+     "e": 210.446,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hidden",
+     "s": 210.459,
+     "e": 210.771,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "text",
+     "s": 210.784,
+     "e": 211.109,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 211.121,
+     "e": 211.196,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 211.209,
+     "e": 211.271,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "web",
+     "s": 211.284,
+     "e": 211.484,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "page",
+     "s": 211.496,
+     "e": 211.921,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "In",
+     "s": 212.284,
+     "e": 212.446,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 212.459,
+     "e": 212.534,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 212.546,
+     "e": 212.809,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google",
+     "s": 212.821,
+     "e": 213.109,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "shows",
+     "s": 213.121,
+     "e": 213.621,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "only",
+     "s": 213.909,
+     "e": 214.159,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 214.171,
+     "e": 214.421,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 214.434,
+     "e": 214.759,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 214.771,
+     "e": 215.021,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "percent",
+     "s": 215.034,
+     "e": 215.384,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 215.396,
+     "e": 215.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "those",
+     "s": 215.471,
+     "e": 215.659,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "attacks",
+     "s": 215.671,
+     "e": 216.034,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "worked",
+     "s": 216.046,
+     "e": 216.409,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Does it stay on task?",
+    "rows": [
+     [
+      "Actions you didn't ask for",
+      "cut by more than half"
+     ],
+     [
+      "Made-up claims",
+      "nearly halved"
+     ]
+    ]
+   },
+   "start": 216.686,
+   "end": 225.932,
+   "words": [
+    {
+     "t": "Google",
+     "s": 216.686,
+     "e": 217.01,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "also",
+     "s": 217.022,
+     "e": 217.347,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reports",
+     "s": 217.36,
+     "e": 217.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "that",
+     "s": 217.772,
+     "e": 217.947,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "actions",
+     "s": 217.972,
+     "e": 218.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 218.41,
+     "e": 218.472,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "didn't",
+     "s": 218.485,
+     "e": 218.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 218.772,
+     "e": 219.06,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 219.072,
+     "e": 219.185,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dropped",
+     "s": 219.197,
+     "e": 219.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "by",
+     "s": 219.61,
+     "e": 219.735,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "more",
+     "s": 219.747,
+     "e": 220.022,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "than",
+     "s": 220.035,
+     "e": 220.16,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "half",
+     "s": 220.172,
+     "e": 220.572,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 220.972,
+     "e": 221.035,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "made",
+     "s": 221.047,
+     "e": 221.247,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 221.26,
+     "e": 221.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "claims",
+     "s": 221.385,
+     "e": 221.797,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "were",
+     "s": 221.81,
+     "e": 221.935,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "nearly",
+     "s": 221.947,
+     "e": 222.26,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "halved",
+     "s": 222.272,
+     "e": 222.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Nearly",
+     "s": 223.022,
+     "e": 223.397,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "halved",
+     "s": 223.41,
+     "e": 223.71,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 223.722,
+     "e": 223.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "not",
+     "s": 223.822,
+     "e": 224.035,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "zero",
+     "s": 224.047,
+     "e": 224.485,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "so",
+     "s": 224.835,
+     "e": 224.972,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "keep",
+     "s": 224.985,
+     "e": 225.21,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "checking",
+     "s": 225.222,
+     "e": 225.635,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "The catches",
+    "rows": [
+     [
+      "Many scores",
+      "Google's own tests"
+     ],
+     [
+      "Best scores",
+      "need the highest thinking"
+     ]
+    ]
+   },
+   "start": 225.932,
+   "end": 233.268,
+   "words": [
+    {
+     "t": "Now",
+     "s": 225.932,
+     "e": 226.035,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 226.047,
+     "e": 226.135,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "catches",
+     "s": 226.147,
+     "e": 226.722,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Many",
+     "s": 227.085,
+     "e": 227.422,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 227.435,
+     "e": 227.51,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "these",
+     "s": 227.522,
+     "e": 227.672,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "numbers",
+     "s": 227.685,
+     "e": 228.06,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "are",
+     "s": 228.072,
+     "e": 228.197,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Google's",
+     "s": 228.21,
+     "e": 228.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 228.66,
+     "e": 228.86,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tests",
+     "s": 228.872,
+     "e": 229.347,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 229.647,
+     "e": 229.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 229.772,
+     "e": 229.847,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "best",
+     "s": 229.872,
+     "e": 230.147,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "scores",
+     "s": 230.16,
+     "e": 230.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 230.535,
+     "e": 230.697,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 230.71,
+     "e": 230.785,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "highest",
+     "s": 230.797,
+     "e": 231.235,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thinking",
+     "s": 231.247,
+     "e": 231.585,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "level",
+     "s": 231.597,
+     "e": 231.872,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "which",
+     "s": 232.147,
+     "e": 232.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 232.285,
+     "e": 232.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "more",
+     "s": 232.647,
+     "e": 232.997,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Trust the chart",
+    "good": "Run your own 5 prompts"
+   },
+   "start": 233.268,
+   "end": 239.444,
+   "words": [
+    {
+     "t": "So",
+     "s": 233.268,
+     "e": 233.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "don't",
+     "s": 233.385,
+     "e": 233.597,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "trust",
+     "s": 233.61,
+     "e": 233.885,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 233.897,
+     "e": 233.922,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chart",
+     "s": 233.935,
+     "e": 234.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Take",
+     "s": 234.697,
+     "e": 234.96,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 234.972,
+     "e": 235.247,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "prompts",
+     "s": 235.26,
+     "e": 235.61,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 235.622,
+     "e": 235.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "really",
+     "s": 235.76,
+     "e": 236.022,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 236.035,
+     "e": 236.385,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "run",
+     "s": 236.66,
+     "e": 236.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "them",
+     "s": 236.835,
+     "e": 237.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 237.372,
+     "e": 237.435,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "compare",
+     "s": 237.447,
+     "e": 237.822,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 237.835,
+     "e": 237.91,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "answers",
+     "s": 237.922,
+     "e": 238.447,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 238.485,
+     "e": 238.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 238.647,
+     "e": 238.722,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 238.735,
+     "e": 239.172,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Verdict"
+   },
+   "start": 239.444,
+   "end": 241.529,
+   "words": [
+    {
+     "t": "Last",
+     "s": 239.444,
+     "e": 239.739,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chapter",
+     "s": 239.751,
+     "e": 240.214,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Who",
+     "s": 240.576,
+     "e": 240.726,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "should",
+     "s": 240.739,
+     "e": 240.901,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 240.914,
+     "e": 241.101,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 241.114,
+     "e": 241.264,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Long PDFs and notes, on Auto"
+     },
+     {
+      "who": "Developer",
+      "when": "Coding agents and helpers"
+     },
+     {
+      "who": "Business",
+      "when": "Sorting and summaries in bulk"
+     }
+    ]
+   },
+   "start": 241.529,
+   "end": 250.21,
+   "words": [
+    {
+     "t": "Students",
+     "s": 241.529,
+     "e": 242.068,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "long",
+     "s": 242.368,
+     "e": 242.643,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "PDFs",
+     "s": 242.656,
+     "e": 243.318,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 243.331,
+     "e": 243.406,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "notes",
+     "s": 243.418,
+     "e": 243.806,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 243.931,
+     "e": 244.056,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Auto",
+     "s": 244.068,
+     "e": 244.393,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Developers",
+     "s": 244.756,
+     "e": 245.543,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 245.743,
+     "e": 246.118,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 246.131,
+     "e": 246.518,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 246.531,
+     "e": 246.618,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "helpers",
+     "s": 246.631,
+     "e": 247.168,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Businesses",
+     "s": 247.531,
+     "e": 248.181,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sorting",
+     "s": 248.493,
+     "e": 248.881,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 248.893,
+     "e": 248.956,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summaries",
+     "s": 248.968,
+     "e": 249.481,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 249.493,
+     "e": 249.593,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bulk",
+     "s": 249.606,
+     "e": 249.931,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free on Auto in Gemini",
+     "Choose it in AI Studio",
+     "$1.50 in, $7.50 out",
+     "Test your own prompts"
+    ]
+   },
+   "start": 250.21,
+   "end": 258.135,
+   "words": [
+    {
+     "t": "Recap",
+     "s": 250.21,
+     "e": 250.673,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "free",
+     "s": 251.11,
+     "e": 251.373,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "on",
+     "s": 251.385,
+     "e": 251.498,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Auto",
+     "s": 251.51,
+     "e": 251.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "choose",
+     "s": 252.135,
+     "e": 252.435,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 252.448,
+     "e": 252.523,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 252.535,
+     "e": 252.648,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 252.66,
+     "e": 252.96,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Studio",
+     "s": 252.973,
+     "e": 253.523,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 253.885,
+     "e": 254.035,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 254.048,
+     "e": 254.448,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 254.46,
+     "e": 254.748,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 254.823,
+     "e": 254.898,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "seven",
+     "s": 254.91,
+     "e": 255.235,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fifty",
+     "s": 255.248,
+     "e": 255.598,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 255.61,
+     "e": 255.848,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 256.248,
+     "e": 256.348,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "always",
+     "s": 256.36,
+     "e": 256.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 256.773,
+     "e": 257.035,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 257.048,
+     "e": 257.173,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 257.185,
+     "e": 257.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompts",
+     "s": 257.348,
+     "e": 257.86,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "start": 258.135,
+   "end": 265.522,
+   "words": [
+    {
+     "t": "Which",
+     "s": 258.135,
+     "e": 258.284,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "job",
+     "s": 258.297,
+     "e": 258.572,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "would",
+     "s": 258.584,
+     "e": 258.684,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 258.697,
+     "e": 258.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "give",
+     "s": 258.759,
+     "e": 258.922,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 258.934,
+     "e": 258.997,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 259.009,
+     "e": 259.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Tell",
+     "s": 259.884,
+     "e": 260.122,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "me",
+     "s": 260.134,
+     "e": 260.209,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 260.222,
+     "e": 260.284,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 260.297,
+     "e": 260.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "comments",
+     "s": 260.384,
+     "e": 260.934,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 261.172,
+     "e": 261.284,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribe",
+     "s": 261.297,
+     "e": 261.784,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 261.797,
+     "e": 261.872,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Omilabs",
+     "s": 261.884,
+     "e": 262.459,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 262.472,
+     "e": 262.647,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 262.672,
+     "e": 262.984,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 262.997,
+     "e": 263.372,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "explained",
+     "s": 263.384,
+     "e": 263.822,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simply",
+     "s": 263.834,
+     "e": 264.222,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  }
+ ]
+}
