@@ -1,0 +1,51 @@
+{
+ "id": "techno-collection",
+ "url": "https://www.youtube.com/watch?v=q5_8eTTeXys",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-techno-collection-c01.mp4",
+   "start": 2936.8,
+   "len": 46,
+   "score": 10,
+   "title": "GTA 6 Burning Car Event: He Went Back In to Win a Lawsuit 🔥 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "He burned himself to win a lawsuit 🔥",
+   "thumb": "BACK IN THE FIRE"
+  },
+  {
+   "file": "gta-techno-collection-c02.mp4",
+   "start": 2021.4,
+   "len": 37,
+   "score": 9,
+   "title": "GTA 6 Police Impound Theft: He Stole Lucia's Car Back 🚨 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "Stealing a car from the POLICE impound 🚨",
+   "thumb": "POLICE IMPOUND"
+  },
+  {
+   "file": "gta-techno-collection-c03.mp4",
+   "start": 4612,
+   "len": 66,
+   "score": 9,
+   "title": "GTA 6 Gang Garage Raid: Sticky Bombs for One Pink Car 💥 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "He bombed a gang garage for ONE pink car 💥",
+   "thumb": "STOLE THE PINK CAR"
+  },
+  {
+   "file": "gta-techno-collection-c04.mp4",
+   "start": 4790,
+   "len": 39,
+   "score": 8,
+   "title": "GTA 6 Police Chase Ends in WASTED: So Close to Escaping 💀 Techno Gamerz #shorts",
+   "pri": 4,
+   "hook": "Stolen car, cops everywhere, almost home... 💀",
+   "thumb": "WASTED"
+  }
+ ]
+}
