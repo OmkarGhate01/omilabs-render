@@ -1,0 +1,151 @@
+{
+ "id": "xc001h",
+ "series": "COPILOT IN XCODE",
+ "title": "Add GitHub Copilot to Xcode in 2 Steps",
+ "search_kw": "Copilot",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8250DF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Coding iPhone apps without help?",
+    "brand": "Copilot in Xcode",
+    "pill": "HOW TO",
+    "stat": "2",
+    "sub": "steps"
+   },
+   "say": "Coding iPhone apps without help? Add Copilot to Xcode in two steps.",
+   "hl": [
+    "without",
+    "two"
+   ],
+   "chip": "without"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Update to Xcode 27.3",
+     "Settings, then Intelligence",
+     "Set up GitHub Copilot"
+    ]
+   },
+   "say": "Update Xcode, open Settings, then Intelligence, and set up GitHub Copilot.",
+   "hl": [
+    "Settings",
+    "Intelligence"
+   ],
+   "chip": "Settings"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Beta Xcode needed",
+    "good": "Works in the normal version"
+   },
+   "say": "You don't need the beta Xcode anymore. The normal version works.",
+   "hl": [
+    "beta",
+    "normal"
+   ],
+   "chip": "beta"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Which plan?",
+    "rows": [
+     [
+      "Copilot plans",
+      "all supported"
+     ]
+    ]
+   },
+   "say": "Every Copilot plan is supported.",
+   "hl": [
+    "Every",
+    "plan"
+   ],
+   "chip": "Every"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "First thing to ask",
+    "rows": [
+     [
+      "Try",
+      "explain this SwiftUI view"
+     ],
+     [
+      "Then",
+      "write a test for it"
+     ]
+    ]
+   },
+   "say": "First, ask it to explain a file. Then ask for a test.",
+   "hl": [
+    "explain",
+    "test"
+   ],
+   "chip": "explain"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Already have the extension?",
+    "rows": [
+     [
+      "Copilot for Xcode",
+      "still available"
+     ],
+     [
+      "Use",
+      "either one"
+     ]
+    ]
+   },
+   "say": "The older Copilot extension still works, if you prefer it.",
+   "hl": [
+    "older",
+    "works"
+   ],
+   "chip": "older"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Before you ship",
+    "rows": [
+     [
+      "Always",
+      "build, run and read it"
+     ]
+    ]
+   },
+   "say": "Always build and read what it wrote. So what will you build first?",
+   "hl": [
+    "read",
+    "build"
+   ],
+   "chip": "read"
+  }
+ ]
+}

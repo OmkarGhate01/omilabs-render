@@ -1,0 +1,148 @@
+{
+ "id": "cd001h",
+ "series": "CLAUDE DESIGN",
+ "title": "Start a Design Inside Any Claude Chat",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Claude Design page gone?",
+    "brand": "Claude Design",
+    "pill": "FIX",
+    "stat": "14 Dec",
+    "sub": "moved into Claude"
+   },
+   "say": "Did the Claude Design page disappear? It moved inside your chat.",
+   "hl": [
+    "disappear",
+    "chat"
+   ],
+   "chip": "disappear"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Open a separate design site",
+    "good": "Ask in any chat"
+   },
+   "say": "No separate site now. Just ask for a design in any chat.",
+   "hl": [
+    "separate",
+    "any"
+   ],
+   "chip": "separate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this",
+    "rows": [
+     [
+      "Ask",
+      "design a poster for my bakery's Sunday sale"
+     ]
+    ]
+   },
+   "say": "Try: design a poster for my bakery's Sunday sale.",
+   "hl": [
+    "poster",
+    "Sunday"
+   ],
+   "chip": "poster"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Ask in a chat",
+     "Design opens on a full canvas",
+     "Keep editing"
+    ]
+   },
+   "say": "The design opens on a full canvas, and you keep editing.",
+   "hl": [
+    "canvas",
+    "editing"
+   ],
+   "chip": "canvas"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Any chat",
+     "Claude Code",
+     "The Artifacts page"
+    ]
+   },
+   "say": "Start from a chat, from Claude Code, or from the Artifacts page.",
+   "hl": [
+    "Code",
+    "Artifacts"
+   ],
+   "chip": "Code"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Old projects",
+    "rows": [
+     [
+      "Chats, comments",
+      "do not move over"
+     ],
+     [
+      "Projects",
+      "move or download them"
+     ]
+    ]
+   },
+   "say": "Old chats don't move. Move or download your old projects soon.",
+   "hl": [
+    "Old",
+    "download"
+   ],
+   "chip": "Old"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "Plans",
+    "rows": [
+     [
+      "Free",
+      "yes"
+     ],
+     [
+      "Pro, Max, Ultra, Team",
+      "yes"
+     ]
+    ]
+   },
+   "say": "It works on the free plan too. So what will you design first?",
+   "hl": [
+    "free",
+    "design"
+   ],
+   "chip": "free"
+  }
+ ]
+}

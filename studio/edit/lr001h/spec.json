@@ -1,0 +1,154 @@
+{
+ "id": "lr001h",
+ "series": "LIGHTROOM",
+ "title": "Turn Off Generative AI in Lightroom",
+ "search_kw": "Generative AI",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#31A8FF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "No AI in your photos?",
+    "brand": "Adobe Lightroom",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "checkbox"
+   },
+   "say": "Don't want generative AI in your photos? There's now one switch.",
+   "hl": [
+    "photos",
+    "one"
+   ],
+   "chip": "photos"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Lightroom, then Preferences",
+     "General",
+     "Untick Generative AI",
+     "Restart the app"
+    ]
+   },
+   "say": "Open Preferences, then General, and untick generative AI features.",
+   "hl": [
+    "Preferences",
+    "untick"
+   ],
+   "chip": "Preferences"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Generative Remove",
+     "Generative Expand",
+     "Open Eyes",
+     "Generate Video"
+    ]
+   },
+   "say": "That turns off Generative Remove, Expand, Open Eyes and more.",
+   "hl": [
+    "off",
+    "Remove"
+   ],
+   "chip": "off"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Your old AI edits disappear",
+    "good": "Old edits stay and still export"
+   },
+   "say": "Your old AI edits stay, and they still export.",
+   "hl": [
+    "old",
+    "export"
+   ],
+   "chip": "old"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Not covered",
+    "rows": [
+     [
+      "Lightroom mobile, web, iPad",
+      "not changed"
+     ],
+     [
+      "Plugins",
+      "not changed"
+     ]
+    ]
+   },
+   "say": "It doesn't change the mobile app, the web, or plugins.",
+   "hl": [
+    "mobile",
+    "plugins"
+   ],
+   "chip": "mobile"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Changed your mind?",
+    "rows": [
+     [
+      "Tick the box",
+      "AI comes back"
+     ],
+     [
+      "Then",
+      "restart the app"
+     ]
+    ]
+   },
+   "say": "Want it back? Tick the box and restart.",
+   "hl": [
+    "back",
+    "restart"
+   ],
+   "chip": "back"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Useful for",
+    "rows": [
+     [
+      "Contests",
+      "that ban AI edits"
+     ],
+     [
+      "Client work",
+      "with no-AI rules"
+     ]
+    ]
+   },
+   "say": "Handy for contests that ban AI. So, is yours on or off?",
+   "hl": [
+    "contests",
+    "off"
+   ],
+   "chip": "contests"
+  }
+ ]
+}

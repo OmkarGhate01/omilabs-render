@@ -1,0 +1,152 @@
+{
+ "id": "qt001h",
+ "series": "CLAUDE QUICK WRITE",
+ "title": "Talk Instead of Typing in Any App",
+ "search_kw": "Typing",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Typing the same replies daily?",
+    "brand": "Claude quick write",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "key to hold"
+   },
+   "say": "Why are you still typing? Hold one key and talk in any app.",
+   "hl": [
+    "typing",
+    "talk"
+   ],
+   "chip": "typing"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Settings, then Desktop app",
+     "Quick write",
+     "Turn on Dictate anywhere"
+    ]
+   },
+   "say": "In Claude Desktop, open settings and turn on Dictate anywhere.",
+   "hl": [
+    "settings",
+    "Dictate"
+   ],
+   "chip": "settings"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Hold and talk",
+    "rows": [
+     [
+      "Mac",
+      "Right Command"
+     ],
+     [
+      "Windows, Linux",
+      "Right Ctrl"
+     ]
+    ]
+   },
+   "say": "Hold right Command on Mac, or right Control on Windows.",
+   "hl": [
+    "Command",
+    "Control"
+   ],
+   "chip": "Command"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "You dictate every word",
+    "good": "You say: decline politely"
+   },
+   "say": "Or don't dictate at all. Just say: decline politely. Claude writes it.",
+   "hl": [
+    "decline",
+    "writes"
+   ],
+   "chip": "decline"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Write-for-me keys",
+    "rows": [
+     [
+      "Mac",
+      "Right Command + Right Option"
+     ],
+     [
+      "Windows",
+      "Right Ctrl + Right Shift"
+     ]
+    ]
+   },
+   "say": "Add right Option on Mac, or right Shift on Windows, for that.",
+   "hl": [
+    "Option",
+    "Shift"
+   ],
+   "chip": "Option"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free plan included",
+     "Esc cancels",
+     "Never types in password managers"
+    ]
+   },
+   "say": "It's in beta, even on the free plan. Escape cancels.",
+   "hl": [
+    "free",
+    "Escape"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Privacy",
+    "rows": [
+     [
+      "Screenshots",
+      "none taken"
+     ],
+     [
+      "Audio",
+      "not stored"
+     ]
+    ]
+   },
+   "say": "It takes no screenshots and stores no audio. So why are you still typing?",
+   "hl": [
+    "no",
+    "typing"
+   ],
+   "chip": "no"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "ig001h",
+ "series": "MUSE ON INSTAGRAM",
+ "title": "Turn One Photo into a Video for Your Story",
+ "search_kw": "Photo",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#E1306C",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Only have one photo?",
+    "brand": "Instagram + Muse",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "photo needed"
+   },
+   "say": "Only have one photo for your story? Turn it into a video.",
+   "hl": [
+    "one",
+    "video"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: a still photo",
+    "good": "After: a short styled video"
+   },
+   "say": "Before: a still photo. After: a short, styled video.",
+   "hl": [
+    "still",
+    "styled"
+   ],
+   "chip": "still"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "New Instagram story",
+     "Choose your photo",
+     "Restyle it as video"
+    ]
+   },
+   "say": "Start a story on Instagram, choose your photo, and restyle it.",
+   "hl": [
+    "story",
+    "restyle"
+   ],
+   "chip": "story"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "No story? Use chat",
+    "rows": [
+     [
+      "Open",
+      "Meta AI in WhatsApp or Messenger"
+     ],
+     [
+      "Ask",
+      "for an image edit"
+     ]
+    ]
+   },
+   "say": "In WhatsApp or Messenger, ask Meta AI to edit an image.",
+   "hl": [
+    "WhatsApp",
+    "edit"
+   ],
+   "chip": "WhatsApp"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Keep the same character",
+     "Use a photo as reference",
+     "Start from a preset idea"
+    ]
+   },
+   "say": "In the Muse app, use a photo as reference to keep the same character.",
+   "hl": [
+    "reference",
+    "same"
+   ],
+   "chip": "reference"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Hidden AI mark",
+    "rows": [
+     [
+      "Added to",
+      "every image and video"
+     ],
+     [
+      "Shown as",
+      "AI on Meta apps"
+     ]
+    ]
+   },
+   "say": "Meta adds a hidden mark, so apps can label it as AI.",
+   "hl": [
+    "hidden",
+    "label"
+   ],
+   "chip": "hidden"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Be kind",
+    "rows": [
+     [
+      "Other people's photos",
+      "ask first"
+     ]
+    ]
+   },
+   "say": "Ask before using someone else's photo. So which photo will move first?",
+   "hl": [
+    "Ask",
+    "move"
+   ],
+   "chip": "Ask"
+  }
+ ]
+}

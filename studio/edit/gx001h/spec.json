@@ -1,0 +1,144 @@
+{
+ "id": "gx001h",
+ "series": "GEMINI FILES",
+ "title": "Get a Real Excel File from Gemini",
+ "search_kw": "Excel",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Copying AI tables into Excel?",
+    "brand": "Gemini for Mac",
+    "pill": "HOW TO",
+    "stat": "6",
+    "sub": "file types"
+   },
+   "say": "Still copying AI tables into Excel? Ask for the file itself.",
+   "hl": [
+    "copying",
+    "file"
+   ],
+   "chip": "copying"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Copy the table, fix the columns",
+    "good": "Download a ready .xlsx"
+   },
+   "say": "No more broken columns. You get a ready Excel file.",
+   "hl": [
+    "broken",
+    "ready"
+   ],
+   "chip": "broken"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Say this",
+    "rows": [
+     [
+      "Ask",
+      "make an Excel budget for a 3-day Goa trip"
+     ]
+    ]
+   },
+   "say": "Say: make an Excel budget for a three day Goa trip.",
+   "hl": [
+    "Excel",
+    "Goa"
+   ],
+   "chip": "Excel"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Word and PowerPoint",
+     "Excel and CSV",
+     "PDF and Markdown"
+    ]
+   },
+   "say": "It also makes Word, PowerPoint, CSV, Markdown and PDF files.",
+   "hl": [
+    "Word",
+    "PowerPoint"
+   ],
+   "chip": "Word"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Gemini app for Mac",
+     "Chat on one side",
+     "Live Doc or Sheet on the other"
+    ]
+   },
+   "say": "Edit Google Docs and Sheets live, right next to the chat.",
+   "hl": [
+    "Docs",
+    "next"
+   ],
+   "chip": "Docs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Where",
+    "rows": [
+     [
+      "Chat files on Mac",
+      "rolling out globally"
+     ],
+     [
+      "Saved to",
+      "your Drive"
+     ]
+    ]
+   },
+   "say": "It's rolling out globally in the Mac app.",
+   "hl": [
+    "globally",
+    "Mac"
+   ],
+   "chip": "globally"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Check the numbers",
+    "rows": [
+     [
+      "Always",
+      "test the formulas once"
+     ]
+    ]
+   },
+   "say": "Check the formulas once. So which table are you still copying?",
+   "hl": [
+    "formulas",
+    "copying"
+   ],
+   "chip": "formulas"
+  }
+ ]
+}

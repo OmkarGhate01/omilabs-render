@@ -1,0 +1,152 @@
+{
+ "id": "na001h",
+ "series": "GEMINI NOTEBOOK",
+ "title": "Turn Class Notes into an Audio Show",
+ "search_kw": "Class Notes",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Too bored to read notes?",
+    "brand": "Gemini Notebook",
+    "pill": "NEW",
+    "stat": "Beta",
+    "sub": "immersive audio"
+   },
+   "say": "Too bored to read your notes? Turn them into an audio show.",
+   "hl": [
+    "bored",
+    "audio"
+   ],
+   "chip": "bored"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: 20 pages of class notes",
+    "good": "After: a documentary with music"
+   },
+   "say": "Before: pages of notes. After: a documentary with music and voices.",
+   "hl": [
+    "Before",
+    "documentary"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open Gemini Notebook",
+     "Add your notes",
+     "Pick an audio format"
+    ]
+   },
+   "say": "Open Gemini Notebook, add your notes, and pick an audio format.",
+   "hl": [
+    "Open",
+    "format"
+   ],
+   "chip": "Open"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Word list: language lesson",
+     "Long report: short explainer",
+     "Class notes: documentary"
+    ]
+   },
+   "say": "A word list becomes a lesson. A long report becomes a short explainer.",
+   "hl": [
+    "lesson",
+    "explainer"
+   ],
+   "chip": "lesson"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "You can choose",
+    "rows": [
+     [
+      "Sound",
+      "music and effects"
+     ],
+     [
+      "People",
+      "several speakers, accents"
+     ]
+    ]
+   },
+   "say": "You choose the music, sound effects, speakers and accents.",
+   "hl": [
+    "music",
+    "accents"
+   ],
+   "chip": "music"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Age",
+      "18+"
+     ],
+     [
+      "Where",
+      "web and mobile"
+     ],
+     [
+      "When",
+      "coming weeks"
+     ]
+    ]
+   },
+   "say": "It's rolling out over the coming weeks, on web and mobile.",
+   "hl": [
+    "weeks",
+    "mobile"
+   ],
+   "chip": "weeks"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Before the exam",
+    "rows": [
+     [
+      "Check",
+      "facts against your notes"
+     ]
+    ]
+   },
+   "say": "Check facts against your notes. So which chapter would you listen to?",
+   "hl": [
+    "Check",
+    "chapter"
+   ],
+   "chip": "Check"
+  }
+ ]
+}

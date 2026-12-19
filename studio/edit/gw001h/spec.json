@@ -1,0 +1,145 @@
+{
+ "id": "gw001h",
+ "series": "GEMINI ON WINDOWS",
+ "title": "Alt+G: Ask Gemini Without Leaving Your App",
+ "search_kw": "Gemini",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Switching tabs to ask AI?",
+    "brand": "Gemini for Windows",
+    "pill": "SHORTCUT",
+    "stat": "Alt+G",
+    "sub": "opens mini chat"
+   },
+   "say": "Switching tabs just to ask AI something? Press two keys instead.",
+   "hl": [
+    "tabs",
+    "two"
+   ],
+   "chip": "tabs"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Copy, switch tab, paste, ask",
+    "good": "Press Alt + G, ask right there"
+   },
+   "say": "Press Alt and G. A small chat opens right over your work.",
+   "hl": [
+    "Alt",
+    "small"
+   ],
+   "chip": "Alt"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Get the Gemini Windows app",
+     "Press Alt + G",
+     "Share the window"
+    ]
+   },
+   "say": "Share the window you're in, and Gemini can see it.",
+   "hl": [
+    "Share",
+    "see"
+   ],
+   "chip": "Share"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Then ask",
+    "rows": [
+     [
+      "In Excel",
+      "why is this formula wrong?"
+     ],
+     [
+      "On a page",
+      "explain this chart simply"
+     ]
+    ]
+   },
+   "say": "Ask: why is this formula wrong? No copying, no screenshots.",
+   "hl": [
+    "formula",
+    "No"
+   ],
+   "chip": "formula"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "gemini.google/desktop",
+    "button": "Download"
+   },
+   "say": "Get the app from Gemini dot Google slash desktop.",
+   "hl": [
+    "app",
+    "desktop"
+   ],
+   "chip": "app"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Mini chat",
+      "all users, rolling out globally"
+     ],
+     [
+      "Work accounts",
+      "included"
+     ]
+    ]
+   },
+   "say": "Mini chat is rolling out to everyone, work accounts included.",
+   "hl": [
+    "everyone",
+    "work"
+   ],
+   "chip": "everyone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Careful",
+    "rows": [
+     [
+      "Before sharing",
+      "hide private windows"
+     ]
+    ]
+   },
+   "say": "Hide anything private first. So why are you still switching tabs?",
+   "hl": [
+    "private",
+    "switching"
+   ],
+   "chip": "private"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "gh001h",
+ "series": "GEMINI HELIUM",
+ "title": "Use Google's New Gemini Helium for Free",
+ "search_kw": "Gemini Helium",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Where is the new model?",
+    "brand": "Gemini Helium",
+    "pill": "HOW TO",
+    "stat": "$0",
+    "sub": "in the Gemini app"
+   },
+   "say": "Can't find Google's new Gemini Helium? Free users already have it.",
+   "hl": [
+    "find",
+    "Free"
+   ],
+   "chip": "find"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Search for it in a menu",
+    "good": "Leave the model on Auto"
+   },
+   "say": "Free users don't pick it. Leave the model on Auto.",
+   "hl": [
+    "pick",
+    "Auto"
+   ],
+   "chip": "pick"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "You ask something",
+     "Auto checks the prompt",
+     "Helium answers if it fits"
+    ]
+   },
+   "say": "Gemini reads your prompt, and uses Helium when it fits.",
+   "hl": [
+    "reads",
+    "Helium"
+   ],
+   "chip": "reads"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "40%",
+    "label": "Fewer output tokens than Hydrogen (Google's test)"
+   },
+   "say": "Google says it uses forty percent fewer tokens for the same top score.",
+   "hl": [
+    "forty",
+    "same"
+   ],
+   "chip": "forty"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "aistudio.google.com",
+    "button": "Gemini Helium"
+   },
+   "say": "Want to choose it yourself? Open Google AI Studio.",
+   "hl": [
+    "choose",
+    "Studio"
+   ],
+   "chip": "choose"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "API price",
+    "rows": [
+     [
+      "Input",
+      "$1.50 per 1M tokens"
+     ],
+     [
+      "Output",
+      "$7.50 per 1M tokens"
+     ]
+    ]
+   },
+   "say": "For apps, it's a dollar fifty in, and seven fifty out.",
+   "hl": [
+    "dollar",
+    "seven"
+   ],
+   "chip": "dollar"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Good for",
+    "rows": [
+     [
+      "Many small jobs",
+      "yes"
+     ],
+     [
+      "Coding agents",
+      "yes"
+     ],
+     [
+      "Memory",
+      "1M tokens"
+     ]
+    ]
+   },
+   "say": "It's built for lots of everyday tasks. So which one will you try first?",
+   "hl": [
+    "everyday",
+    "first"
+   ],
+   "chip": "everyday"
+  }
+ ]
+}

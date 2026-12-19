@@ -1,0 +1,147 @@
+{
+ "id": "kd001h",
+ "series": "KLING 4.5",
+ "title": "Test AI Videos in Draft Mode First",
+ "search_kw": "AI Videos",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#16A34A",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Wasting credits on bad clips?",
+    "brand": "Kling 4.5 Preview",
+    "pill": "HOW TO",
+    "stat": "480p",
+    "sub": "draft first"
+   },
+   "say": "Wasting credits on bad AI clips? Make a cheap draft first.",
+   "hl": [
+    "Wasting",
+    "draft"
+   ],
+   "chip": "Wasting"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Render in 1080p and hope",
+    "good": "Draft in 480p, then render the winner"
+   },
+   "say": "Don't render and hope. Draft it small, then render the winner.",
+   "hl": [
+    "Draft",
+    "winner"
+   ],
+   "chip": "Draft"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Write your scene",
+     "Draft Mode, 480p",
+     "Pick the best one",
+     "Render in 1080p"
+    ]
+   },
+   "say": "Write the scene, try it in Draft Mode, and pick the best one.",
+   "hl": [
+    "Draft",
+    "best"
+   ],
+   "chip": "Draft"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "45 s",
+    "label": "In a single generation"
+   },
+   "say": "One generation can now be forty five seconds long.",
+   "hl": [
+    "One",
+    "forty"
+   ],
+   "chip": "One"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Dialogue",
+     "Music",
+     "Sound effects"
+    ]
+   },
+   "say": "Dialogue, music and sound effects come with the video.",
+   "hl": [
+    "Dialogue",
+    "sound"
+   ],
+   "chip": "Dialogue"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Shapes",
+    "rows": [
+     [
+      "Shorts and Reels",
+      "9:16"
+     ],
+     [
+      "YouTube",
+      "16:9"
+     ],
+     [
+      "Also",
+      "1:1, 21:9, 4:3, 3:4"
+     ]
+    ]
+   },
+   "say": "It does vertical for Shorts and wide for YouTube.",
+   "hl": [
+    "vertical",
+    "wide"
+   ],
+   "chip": "vertical"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Now",
+      "Kling subscribers worldwide"
+     ],
+     [
+      "Starts from",
+      "text or an image"
+     ]
+    ]
+   },
+   "say": "It's open to Kling subscribers. So why pay full price for a test?",
+   "hl": [
+    "subscribers",
+    "test"
+   ],
+   "chip": "subscribers"
+  }
+ ]
+}

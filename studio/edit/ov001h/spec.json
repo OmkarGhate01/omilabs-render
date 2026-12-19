@@ -1,0 +1,151 @@
+{
+ "id": "ov001h",
+ "series": "GPT-LIVE 1.2",
+ "title": "Show ChatGPT the Problem, Don't Type It",
+ "search_kw": "ChatGPT",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't explain the problem?",
+    "brand": "GPT-Live-1.2",
+    "pill": "NEW",
+    "stat": "Live",
+    "sub": "video + voice"
+   },
+   "say": "Can't explain what's broken? Just show ChatGPT on live video.",
+   "hl": [
+    "broken",
+    "show"
+   ],
+   "chip": "broken"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Old way: type, wait, type again",
+    "good": "Now: it sees, listens and talks together"
+   },
+   "say": "It now sees, listens and talks, all at the same time.",
+   "hl": [
+    "sees",
+    "same"
+   ],
+   "chip": "sees"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Start a voice chat",
+     "Tap the video icon, top right",
+     "Point your camera"
+    ]
+   },
+   "say": "Start a voice chat, tap the video icon at the top right.",
+   "hl": [
+    "voice",
+    "video"
+   ],
+   "chip": "voice"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Stuck in an app?",
+    "rows": [
+     [
+      "Open",
+      "the + menu in voice"
+     ],
+     [
+      "Tap",
+      "Share screen"
+     ]
+    ]
+   },
+   "say": "Stuck inside an app? Tap plus, then Share screen.",
+   "hl": [
+    "plus",
+    "Share"
+   ],
+   "chip": "plus"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets live video",
+    "rows": [
+     [
+      "Plans",
+      "Plus, Pro, Business, Enterprise"
+     ],
+     [
+      "Phones",
+      "iOS and Android"
+     ]
+    ]
+   },
+   "say": "Live video is for paid plans, on iPhone and Android.",
+   "hl": [
+    "paid",
+    "Android"
+   ],
+   "chip": "paid"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "On the free plan",
+    "rows": [
+     [
+      "You get",
+      "GPT-Live-1.2 Quip for voice"
+     ]
+    ]
+   },
+   "say": "Free users get a smaller version for voice.",
+   "hl": [
+    "Free",
+    "voice"
+   ],
+   "chip": "Free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "It can miss things",
+    "rows": [
+     [
+      "Weak at",
+      "quick moves, tiny text"
+     ]
+    ]
+   },
+   "say": "It can miss quick moves and tiny text. So what's broken at your place?",
+   "hl": [
+    "miss",
+    "broken"
+   ],
+   "chip": "miss"
+  }
+ ]
+}

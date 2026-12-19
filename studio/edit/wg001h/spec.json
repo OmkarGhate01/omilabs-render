@@ -1,0 +1,152 @@
+{
+ "id": "wg001h",
+ "series": "CLAUDE WIDGETS",
+ "title": "Make Your Own Phone Widget with One Line",
+ "search_kw": "Phone Widget",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "No widget does what you need?",
+    "brand": "Claude widgets",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "sentence"
+   },
+   "say": "No widget does what you need? Build your own with one sentence.",
+   "hl": [
+    "No",
+    "one"
+   ],
+   "chip": "No"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Say this",
+    "rows": [
+     [
+      "Ask",
+      "make me a home screen widget that tracks my water"
+     ]
+    ]
+   },
+   "say": "Tell Claude: make me a home screen widget that tracks my water.",
+   "hl": [
+    "Claude",
+    "water"
+   ],
+   "chip": "Claude"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: hunt the app store",
+    "good": "After: your own widget, on your screen"
+   },
+   "say": "A minute ago it was an idea. Now it's on your screen.",
+   "hl": [
+    "idea",
+    "screen"
+   ],
+   "chip": "idea"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Android: tap Add to home screen",
+     "iPhone: Edit, then Add Widget",
+     "Pick Claude"
+    ]
+   },
+   "say": "On Android, tap Add to home screen. On iPhone, tap Edit, then Add Widget.",
+   "hl": [
+    "Android",
+    "iPhone"
+   ],
+   "chip": "Android"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Next meeting + join button",
+     "Launch countdown",
+     "Game scoreboard"
+    ]
+   },
+   "say": "Try a next meeting card, a countdown, or a scoreboard.",
+   "hl": [
+    "meeting",
+    "countdown"
+   ],
+   "chip": "meeting"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "You need",
+    "rows": [
+     [
+      "iPhone",
+      "iOS 26.4 or later"
+     ],
+     [
+      "Android",
+      "12 or later"
+     ],
+     [
+      "Plan",
+      "Pro, Max or Ultra"
+     ]
+    ]
+   },
+   "say": "You need Pro or higher, and a recent phone system.",
+   "hl": [
+    "Pro",
+    "recent"
+   ],
+   "chip": "Pro"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Limits",
+    "rows": [
+     [
+      "Refresh",
+      "every 15 to 60 min"
+     ],
+     [
+      "Alerts",
+      "timers don't notify"
+     ]
+    ]
+   },
+   "say": "It refreshes every fifteen to sixty minutes. So what will yours do?",
+   "hl": [
+    "fifteen",
+    "yours"
+   ],
+   "chip": "fifteen"
+  }
+ ]
+}

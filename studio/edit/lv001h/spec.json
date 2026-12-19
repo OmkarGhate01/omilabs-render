@@ -1,0 +1,146 @@
+{
+ "id": "lv001h",
+ "series": "GEMINI LIVE DUPLEX",
+ "title": "This AI Listens While It Talks",
+ "search_kw": "AI",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI talks over you?",
+    "brand": "Live Duplex 1",
+    "pill": "TRY IT",
+    "stat": "2",
+    "sub": "way at once"
+   },
+   "say": "Does voice AI feel like a walkie talkie? This one listens while talking.",
+   "hl": [
+    "walkie",
+    "listens"
+   ],
+   "chip": "walkie"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "You talk. Wait. It talks. Wait.",
+    "good": "Both at once, like a real call"
+   },
+   "say": "No waiting for turns. It says mm hmm, and can even cut in.",
+   "hl": [
+    "waiting",
+    "cut"
+   ],
+   "chip": "waiting"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "ai.studio/live-duplex",
+    "button": "Start"
+   },
+   "say": "Try it in Google AI Studio, at live duplex.",
+   "hl": [
+    "Try",
+    "Studio"
+   ],
+   "chip": "Try"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Fun test",
+    "rows": [
+     [
+      "You",
+      "draw on camera"
+     ],
+     [
+      "It",
+      "guesses while you draw"
+     ]
+    ]
+   },
+   "say": "Fun test: draw on camera. It guesses while you draw.",
+   "hl": [
+    "draw",
+    "guesses"
+   ],
+   "chip": "draw"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "In the Gemini app",
+    "rows": [
+     [
+      "You get",
+      "Gemini Live 1"
+     ],
+     [
+      "Languages",
+      "70+"
+     ]
+    ]
+   },
+   "say": "The phone app gets its sister, Live 1, in seventy plus languages.",
+   "hl": [
+    "phone",
+    "seventy"
+   ],
+   "chip": "phone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Building an agent?",
+    "rows": [
+     [
+      "Model ID",
+      "gemini-live-duplex-1"
+     ],
+     [
+      "Best in",
+      "English for now"
+     ]
+    ]
+   },
+   "say": "Building a voice agent? Duplex works best in English for now.",
+   "hl": [
+    "agent",
+    "English"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Robot phone menus",
+    "good": "Agents that let you interrupt"
+   },
+   "say": "So next time you call an AI, will it let you interrupt?",
+   "hl": [
+    "call",
+    "interrupt"
+   ],
+   "chip": "call"
+  }
+ ]
+}

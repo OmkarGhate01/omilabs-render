@@ -1,0 +1,145 @@
+{
+ "id": "ls001h",
+ "series": "ELEVEN LIPSYNC",
+ "title": "Dubbed Video? Make the Lips Match",
+ "search_kw": "Dubbed Video",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Lips don't match the voice?",
+    "brand": "Eleven Lipsync",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "switch"
+   },
+   "say": "Dubbed your video, but the lips don't match? Here's the fix.",
+   "hl": [
+    "lips",
+    "fix"
+   ],
+   "chip": "lips"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: new language, old lips",
+    "good": "After: lips follow the new words"
+   },
+   "say": "Before: new words, old lips. After: the mouth follows every word.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "ElevenLabs Dubbing",
+     "New video project",
+     "Turn on Lipsync"
+    ]
+   },
+   "say": "In ElevenLabs Dubbing, create a video project and turn on Lipsync.",
+   "hl": [
+    "Dubbing",
+    "Lipsync"
+   ],
+   "chip": "Dubbing"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Everyone's face changes",
+    "good": "Only the person speaking changes"
+   },
+   "say": "Only the speaker changes. People listening stay as you filmed them.",
+   "hl": [
+    "Only",
+    "listening"
+   ],
+   "chip": "Only"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Limits",
+    "rows": [
+     [
+      "Up to 1080p",
+      "60 minutes"
+     ],
+     [
+      "Up to 4K",
+      "15 minutes"
+     ]
+    ]
+   },
+   "say": "Videos can be sixty minutes in 1080p, or fifteen in 4K.",
+   "hl": [
+    "sixty",
+    "fifteen"
+   ],
+   "chip": "sixty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Be patient",
+    "rows": [
+     [
+      "Processing",
+      "several times the video length"
+     ],
+     [
+      "Failed jobs",
+      "not charged"
+     ]
+    ]
+   },
+   "say": "It takes several times the video's length. Failed jobs aren't charged.",
+   "hl": [
+    "several",
+    "Failed"
+   ],
+   "chip": "several"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Be fair",
+    "rows": [
+     [
+      "Only use",
+      "videos you have rights to"
+     ]
+    ]
+   },
+   "say": "Use it only on videos you have rights to. So, do your lips match?",
+   "hl": [
+    "rights",
+    "match"
+   ],
+   "chip": "rights"
+  }
+ ]
+}

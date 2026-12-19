@@ -1,0 +1,135 @@
+{
+ "id": "ly001h",
+ "series": "LYRIA 4",
+ "title": "Change One Part of an AI Song, Keep the Rest",
+ "search_kw": "AI Song",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Love the song, hate the chorus?",
+    "brand": "Lyria 4",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "section at a time"
+   },
+   "say": "Love your AI song, but hate the chorus? Change only that part.",
+   "hl": [
+    "chorus",
+    "only"
+   ],
+   "chip": "chorus"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Generate a whole new song",
+    "good": "Rework one section, keep the rest"
+   },
+   "say": "Don't start over. Rework one section and keep the rest.",
+   "hl": [
+    "one",
+    "keep"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "flowmusic.google",
+    "button": "Create"
+   },
+   "say": "Open Google Flow Music and describe your song in plain words.",
+   "hl": [
+    "Flow",
+    "describe"
+   ],
+   "chip": "Flow"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Swap an instrument",
+     "Rewrite lyrics, same melody",
+     "Change the genre"
+    ]
+   },
+   "say": "Swap an instrument, or rewrite the lyrics on the same melody.",
+   "hl": [
+    "Swap",
+    "lyrics"
+   ],
+   "chip": "Swap"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Start from your own idea",
+    "rows": [
+     [
+      "Upload",
+      "a hum, a riff or a drum loop"
+     ]
+    ]
+   },
+   "say": "Or hum a tune, upload it, and build the song from that.",
+   "hl": [
+    "hum",
+    "upload"
+   ],
+   "chip": "hum"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "5 min",
+    "label": "Longest track, about"
+   },
+   "say": "Tracks can run up to about five minutes.",
+   "hl": [
+    "Tracks",
+    "five"
+   ],
+   "chip": "Tracks"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Good to know",
+    "rows": [
+     [
+      "Vocal uploads",
+      "vary by region"
+     ],
+     [
+      "Every track",
+      "hidden SynthID mark"
+     ]
+    ]
+   },
+   "say": "Every track carries a hidden AI mark. So which part would you change?",
+   "hl": [
+    "hidden",
+    "change"
+   ],
+   "chip": "hidden"
+  }
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": "av21",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "GEMINI HELIUM",
+ "search_kw": "Gemini Helium",
+ "lang": "en",
+ "title": "Gemini Helium: Google's New Fast AI, Explained",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Better AI, fewer tokens?",
+    "brand": "Gemini Helium",
+    "pill": "NEW",
+    "stat": "$0",
+    "sub": "in the Gemini app"
+   },
+   "say": "Can a new AI score higher and use fewer tokens? Gemini Helium does, and free users get it.",
+   "hl": [
+    "higher",
+    "free"
+   ],
+   "chip": "higher"
+  },
+  {
+   "tag": "TABLE",
+   "v": "table",
+   "d": {
+    "title": "Scores",
+    "cols": [
+     "Hydrogen",
+     "Helium"
+    ],
+    "rows": [
+     {
+      "k": "Intelligence Index",
+      "v": [
+       "50",
+       "55"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Long-context test",
+      "v": [
+       "58.5%",
+       "86.8%"
+      ],
+      "win": 1
+     },
+     {
+      "k": "Agents' Last Exam",
+      "v": [
+       "67.3%",
+       "74.3%"
+      ],
+      "win": 1
+     }
+    ]
+   },
+   "say": "Here is the result first. Against Gemini Hydrogen it scores higher on the Intelligence Index, on very long documents, and on an exam made for AI agents.",
+   "hl": [
+    "higher",
+    "agents"
+   ],
+   "chip": "higher"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free: leave Gemini on Auto",
+     "Choose it: Google AI Studio",
+     "Build with it: the API"
+    ]
+   },
+   "say": "Want it right now? In the Gemini app, leave the model on Auto. To choose it yourself, open Google AI Studio.",
+   "hl": [
+    "Auto",
+    "Studio"
+   ],
+   "chip": "Auto"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it is",
+     "How to use it free",
+     "Five real jobs",
+     "Price and limits",
+     "Verdict"
+    ]
+   },
+   "say": "In this video: what it is, how to use it for free, what it's good at, the price, the catches, and my verdict.",
+   "hl": [
+    "free",
+    "catches"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What Helium is"
+   },
+   "say": "Chapter one. What is Gemini Helium?",
+   "hl": [
+    "Helium"
+   ],
+   "chip": "Helium"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Gemini Helium",
+    "rows": [
+     [
+      "By",
+      "Google DeepMind"
+     ],
+     [
+      "Launched",
+      "18 December 2026"
+     ],
+     [
+      "Memory",
+      "1M tokens"
+     ]
+    ]
+   },
+   "say": "Google launched it on December eighteenth, twenty twenty six. It can hold one million tokens at once.",
+   "hl": [
+    "eighteenth",
+    "million"
+   ],
+   "chip": "eighteenth"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Built to win one giant question",
+    "good": "Built for lots of everyday work"
+   },
+   "say": "It isn't made for one giant question. It's made for high volume work, groups of helper agents, and everyday tasks that are still complex.",
+   "hl": [
+    "volume",
+    "everyday"
+   ],
+   "chip": "volume"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Less talking, same score",
+    "rows": [
+     [
+      "Output tokens",
+      "over 40% fewer"
+     ],
+     [
+      "Compared with",
+      "Hydrogen's top score"
+     ]
+    ]
+   },
+   "say": "Google says it matches Hydrogen's top score with over forty percent fewer output tokens. Fewer tokens means faster and cheaper.",
+   "hl": [
+    "forty",
+    "cheaper"
+   ],
+   "chip": "forty"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Use it for free"
+   },
+   "say": "Chapter two. How to use it for free.",
+   "hl": [
+    "free"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "gemini.google.com",
+    "button": "Auto"
+   },
+   "say": "On the free plan, you don't pick Helium from a list. Leave the model on Auto.",
+   "hl": [
+    "free",
+    "Auto"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "You ask",
+     "Auto reads the prompt",
+     "Helium answers when it fits"
+    ]
+   },
+   "say": "Gemini looks at your prompt, and uses Helium when it's the right model for the job.",
+   "hl": [
+    "prompt",
+    "right"
+   ],
+   "chip": "prompt"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "aistudio.google.com",
+    "button": "Gemini Helium"
+   },
+   "say": "To choose it on purpose, open Google AI Studio and select Gemini Helium. It's made for developers, but you can simply type a prompt.",
+   "hl": [
+    "choose",
+    "type"
+   ],
+   "chip": "choose"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Other places",
+    "rows": [
+     [
+      "Gemini agent",
+      "now the default model"
+     ],
+     [
+      "AI Mode in Search",
+      "AI Pro and Ultra only"
+     ]
+    ]
+   },
+   "say": "It's also the default brain of the new Gemini agent. In Google Search, AI Mode gets it for Pro and Ultra subscribers.",
+   "hl": [
+    "agent",
+    "Ultra"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "What it's good at"
+   },
+   "say": "Chapter three. What is it good at?",
+   "hl": [
+    "good"
+   ],
+   "chip": "good"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "1. Very long files",
+    "rows": [
+     [
+      "Long-context test",
+      "86.8%"
+     ],
+     [
+      "Hydrogen",
+      "58.5%"
+     ]
+    ]
+   },
+   "say": "One: very long files. On Google's test with up to a million tokens, it scored almost eighty seven percent. Hydrogen got fifty eight.",
+   "hl": [
+    "long",
+    "eighty"
+   ],
+   "chip": "long"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this",
+    "rows": [
+     [
+      "Upload",
+      "a long contract or report"
+     ],
+     [
+      "Ask",
+      "list every deadline with its page"
+     ]
+    ]
+   },
+   "say": "So upload a long contract and ask: list every deadline, with the page number.",
+   "hl": [
+    "contract",
+    "deadline"
+   ],
+   "chip": "contract"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "2. Coding",
+    "rows": [
+     [
+      "Repeat file reads",
+      "54% fewer"
+     ],
+     [
+      "Cost, medium thinking",
+      "20 to 30% lower"
+     ]
+    ]
+   },
+   "say": "Two: coding. In Google's internal tests it re-read files fifty four percent less, and cost twenty to thirty percent less.",
+   "hl": [
+    "coding",
+    "less"
+   ],
+   "chip": "coding"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "One main agent",
+     "Many Helium helpers",
+     "One combined answer"
+    ]
+   },
+   "say": "Three: teams of agents. One bigger model plans, and many Helium helpers work at the same time. Google showed twenty five testers running in parallel.",
+   "hl": [
+    "teams",
+    "parallel"
+   ],
+   "chip": "teams"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "4. Sorting at scale",
+    "rows": [
+     [
+      "Google's demo",
+      "10,000 archive images"
+     ],
+     [
+      "Job",
+      "sort and label them"
+     ]
+    ]
+   },
+   "say": "Four: sorting. Google used it to classify an archive of ten thousand images.",
+   "hl": [
+    "sorting",
+    "thousand"
+   ],
+   "chip": "sorting"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "5. Slides and designs",
+    "rows": [
+     [
+      "Google's demo",
+      "34-slide short film"
+     ],
+     [
+      "Made in",
+      "Google Slides"
+     ]
+    ]
+   },
+   "say": "Five: building things. Another demo is a short film made from thirty four Google Slides.",
+   "hl": [
+    "building",
+    "film"
+   ],
+   "chip": "building"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Who is already using it",
+    "rows": [
+     [
+      "Box",
+      "finishes work 33% faster"
+     ],
+     [
+      "Artificial Agency",
+      "100% valid tool calls"
+     ]
+    ]
+   },
+   "say": "Two companies that tested it early: Box says it finishes work thirty three percent faster than Hydrogen. Artificial Agency reports that every tool call came out in a valid format.",
+   "hl": [
+    "faster",
+    "valid"
+   ],
+   "chip": "faster"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Explain this contract simply",
+     "Find the three biggest risks",
+     "Draft a polite reply about them"
+    ]
+   },
+   "say": "Here is a prompt chain you can copy. First: explain this contract simply. Then: find the three biggest risks. Then: draft a polite reply about them.",
+   "hl": [
+    "copy",
+    "risks"
+   ],
+   "chip": "copy"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Thinking levels"
+   },
+   "say": "Chapter four. The setting that changes your bill.",
+   "hl": [
+    "bill"
+   ],
+   "chip": "bill"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Maximum thinking for everything",
+    "good": "Low for easy, high for hard"
+   },
+   "say": "You can choose how hard it thinks. More thinking means better answers, but more tokens. So use low for easy jobs and high for hard ones.",
+   "hl": [
+    "hard",
+    "tokens"
+   ],
+   "chip": "hard"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Minimal: sort, tag, route",
+     "Medium: summaries, code fixes",
+     "Highest: hard problems"
+    ]
+   },
+   "say": "My suggestion: minimal for tagging and routing, medium for summaries and small fixes, and the highest level only for hard problems.",
+   "hl": [
+    "minimal",
+    "highest"
+   ],
+   "chip": "minimal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Minimal is back",
+    "rows": [
+     [
+      "Where",
+      "in the API"
+     ],
+     [
+      "Good for",
+      "routing, high volume"
+     ]
+    ]
+   },
+   "say": "Minimal thinking is back in the API. Google brought it back for routing, and for apps that send a huge number of requests.",
+   "hl": [
+    "Minimal",
+    "routing"
+   ],
+   "chip": "Minimal"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Speed in coding",
+    "rows": [
+     [
+      "Highest level",
+      "turns up to 2x faster"
+     ],
+     [
+      "Tested by",
+      "Google, internally"
+     ]
+    ]
+   },
+   "say": "And at the highest level, Google says coding turns are up to two times faster than with Hydrogen.",
+   "hl": [
+    "highest",
+    "two"
+   ],
+   "chip": "highest"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Price"
+   },
+   "say": "Chapter five. What does it cost?",
+   "hl": [
+    "cost"
+   ],
+   "chip": "cost"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$1.50 (about ₹128)"
+     ],
+     [
+      "Output",
+      "$7.50 (about ₹638)"
+     ]
+    ]
+   },
+   "say": "In the API, one million input tokens cost one dollar fifty. One million output tokens cost seven dollars fifty.",
+   "hl": [
+    "input",
+    "output"
+   ],
+   "chip": "input"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "1,000 summaries",
+    "rows": [
+     [
+      "Input",
+      "2,000 tokens each: $3.00"
+     ],
+     [
+      "Output",
+      "200 tokens each: $1.50"
+     ],
+     [
+      "Total",
+      "$4.50 (about ₹383)"
+     ]
+    ]
+   },
+   "say": "An example. One thousand summaries, with two thousand tokens in and two hundred out, cost about four dollars fifty in total.",
+   "hl": [
+    "thousand",
+    "total"
+   ],
+   "chip": "thousand"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Guess the bill",
+    "good": "Tokens in x $1.50, tokens out x $7.50"
+   },
+   "say": "The formula is simple. Millions of tokens in, times one fifty. Plus millions of tokens out, times seven fifty. Output costs five times more, so ask for short answers.",
+   "hl": [
+    "formula",
+    "short"
+   ],
+   "chip": "formula"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "In the Gemini app",
+    "rows": [
+     [
+      "You pay",
+      "nothing on the free plan"
+     ],
+     [
+      "Catch",
+      "Auto decides"
+     ]
+    ]
+   },
+   "say": "In the Gemini app you pay nothing on the free plan. The catch: Auto decides when you get it.",
+   "hl": [
+    "nothing",
+    "Auto"
+   ],
+   "chip": "nothing"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Safety and catches"
+   },
+   "say": "Chapter six. Safety, and the catches.",
+   "hl": [
+    "catches"
+   ],
+   "chip": "catches"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Hidden-text attacks",
+    "rows": [
+     [
+      "Worked on Helium",
+      "1.3%"
+     ],
+     [
+      "Worked on Hydrogen",
+      "3.7%"
+     ]
+    ]
+   },
+   "say": "Agents can be tricked by hidden text on a web page. In the test Google shows, only one point three percent of those attacks worked.",
+   "hl": [
+    "tricked",
+    "percent"
+   ],
+   "chip": "tricked"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Does it stay on task?",
+    "rows": [
+     [
+      "Actions you didn't ask for",
+      "cut by more than half"
+     ],
+     [
+      "Made-up claims",
+      "nearly halved"
+     ]
+    ]
+   },
+   "say": "Google also reports that actions you didn't ask for dropped by more than half, and made up claims were nearly halved. Nearly halved is not zero, so keep checking.",
+   "hl": [
+    "half",
+    "checking"
+   ],
+   "chip": "half"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "The catches",
+    "rows": [
+     [
+      "Many scores",
+      "Google's own tests"
+     ],
+     [
+      "Best scores",
+      "need the highest thinking"
+     ]
+    ]
+   },
+   "say": "Now the catches. Many of these numbers are Google's own tests, and the best scores use the highest thinking level, which costs more.",
+   "hl": [
+    "own",
+    "more"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Trust the chart",
+    "good": "Run your own 5 prompts"
+   },
+   "say": "So don't trust a chart. Take five prompts you really use, run them, and compare the answers and the cost.",
+   "hl": [
+    "five",
+    "compare"
+   ],
+   "chip": "five"
+  },
+  {
+   "tag": "CH7",
+   "v": "chapter",
+   "d": {
+    "num": 7,
+    "title": "Verdict"
+   },
+   "say": "Last chapter. Who should use it?",
+   "hl": [
+    "who"
+   ],
+   "chip": "who"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Long PDFs and notes, on Auto"
+     },
+     {
+      "who": "Developer",
+      "when": "Coding agents and helpers"
+     },
+     {
+      "who": "Business",
+      "when": "Sorting and summaries in bulk"
+     }
+    ]
+   },
+   "say": "Students: long PDFs and notes, on Auto. Developers: coding agents and helpers. Businesses: sorting and summaries in bulk.",
+   "hl": [
+    "Students",
+    "bulk"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free on Auto in Gemini",
+     "Choose it in AI Studio",
+     "$1.50 in, $7.50 out",
+     "Test your own prompts"
+    ]
+   },
+   "say": "Recap: free on Auto, choose it in AI Studio, one fifty in and seven fifty out, and always test your own prompts.",
+   "hl": [
+    "free",
+    "test"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "Which job would you give it first? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Gemini Helium",
+  "b": "",
+  "top": "GOOGLE NEW",
+  "hook": "FREE USERS GET IT",
+  "accent": "#4285F4",
+  "colorA": "#111111"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "pe001h",
+ "series": "PERPLEXITY CODE",
+ "title": "One AI Writes Your Code, Another Checks It",
+ "search_kw": "Code",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#20B8CD",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Trusting one AI with code?",
+    "brand": "Perplexity",
+    "pill": "NEW",
+    "stat": "2",
+    "sub": "models, one task"
+   },
+   "say": "Trusting one AI with all your code? Make a second one check it.",
+   "hl": [
+    "one",
+    "check"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "One model writes and checks itself",
+    "good": "Model A writes, model B reviews"
+   },
+   "say": "One model writes. A different one reviews.",
+   "hl": [
+    "writes",
+    "reviews"
+   ],
+   "chip": "writes"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Perplexity Mac app or CLI",
+     "Connect your computer",
+     "Give it a task"
+    ]
+   },
+   "say": "Get the Mac app or command line tool, and connect your computer.",
+   "hl": [
+    "Mac",
+    "connect"
+   ],
+   "chip": "Mac"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "New model, start from zero",
+    "good": "Switch model, keep the history"
+   },
+   "say": "Switch models in the middle. The history stays.",
+   "hl": [
+    "Switch",
+    "history"
+   ],
+   "chip": "Switch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Close the laptop",
+    "rows": [
+     [
+      "Teammates",
+      "keep working in the cloud"
+     ],
+     [
+      "Check on them",
+      "web, Slack, phone"
+     ]
+    ]
+   },
+   "say": "Cloud teammates keep working after you close the laptop.",
+   "hl": [
+    "teammates",
+    "close"
+   ],
+   "chip": "teammates"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "Pro and Max"
+     ],
+     [
+      "App",
+      "Mac"
+     ],
+     [
+      "CLI",
+      "macOS and Linux"
+     ]
+    ]
+   },
+   "say": "It's for Pro and Max plans, on Mac and Linux.",
+   "hl": [
+    "Pro",
+    "Linux"
+   ],
+   "chip": "Pro"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Still your code",
+    "rows": [
+     [
+      "Before you merge",
+      "read the changes"
+     ]
+    ]
+   },
+   "say": "Read the changes before you merge. So who's checking your code today?",
+   "hl": [
+    "Read",
+    "checking"
+   ],
+   "chip": "Read"
+  }
+ ]
+}

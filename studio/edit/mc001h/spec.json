@@ -1,0 +1,149 @@
+{
+ "id": "mc001h",
+ "series": "GEMINI ON MAC",
+ "title": "Let Gemini Do Boring Mac Work for Free",
+ "search_kw": "Gemini",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Filling forms by hand?",
+    "brand": "Gemini for Mac",
+    "pill": "FREE NOW",
+    "stat": "$0",
+    "sub": "India included"
+   },
+   "say": "Still filling forms by hand? Gemini can do it on your Mac, free.",
+   "hl": [
+    "forms",
+    "free"
+   ],
+   "chip": "forms"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "You copy from the PDF, field by field",
+    "good": "Gemini reads the PDF and fills the form"
+   },
+   "say": "It reads the PDF and fills in the web form for you.",
+   "hl": [
+    "reads",
+    "fills"
+   ],
+   "chip": "reads"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Gemini, then Settings",
+     "Computer use",
+     "Allow Gemini to work with your Mac"
+    ]
+   },
+   "say": "Open settings, choose Computer use, and allow Gemini to work with your Mac.",
+   "hl": [
+    "settings",
+    "allow"
+   ],
+   "chip": "settings"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Then ask",
+    "rows": [
+     [
+      "Click",
+      "Task, below the chat box"
+     ],
+     [
+      "Type",
+      "@Computer use + your job"
+     ]
+    ]
+   },
+   "say": "Click Task, type at Computer use, and describe the job.",
+   "hl": [
+    "Task",
+    "describe"
+   ],
+   "chip": "Task"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "It takes over your screen",
+    "good": "It works on its own virtual display"
+   },
+   "say": "It works on a separate virtual display, so you keep your cursor.",
+   "hl": [
+    "separate",
+    "cursor"
+   ],
+   "chip": "separate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Who gets it free",
+    "rows": [
+     [
+      "Countries",
+      "India, US, Japan, Korea"
+     ],
+     [
+      "Account",
+      "personal, 18+, English"
+     ]
+    ]
+   },
+   "say": "It's free in India, the US, Japan and Korea.",
+   "hl": [
+    "India",
+    "Korea"
+   ],
+   "chip": "India"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Stay in control",
+    "rows": [
+     [
+      "Choose",
+      "which apps it can use"
+     ],
+     [
+      "Stop",
+      "one click"
+     ]
+    ]
+   },
+   "say": "You choose the apps, and can stop it anytime. So which form goes first?",
+   "hl": [
+    "choose",
+    "form"
+   ],
+   "chip": "choose"
+  }
+ ]
+}

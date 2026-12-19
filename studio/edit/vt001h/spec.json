@@ -1,0 +1,138 @@
+{
+ "id": "vt001h",
+ "series": "MUSE VIDEO 2",
+ "title": "Fix One Moment in an AI Video",
+ "search_kw": "AI Video",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#0866FF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "One bad second in your video?",
+    "brand": "Muse Video 2",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "frame to pick"
+   },
+   "say": "One bad second in your AI video? Don't make it all again.",
+   "hl": [
+    "bad",
+    "again"
+   ],
+   "chip": "bad"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Generate the whole clip again",
+    "good": "Pick the frame, say the change"
+   },
+   "say": "Pick the exact frame and say what to change.",
+   "hl": [
+    "frame",
+    "change"
+   ],
+   "chip": "frame"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Meta's own example",
+    "rows": [
+     [
+      "Say",
+      "make the lighting warmer here, then switch to a wide shot"
+     ]
+    ]
+   },
+   "say": "Like: make the lighting warmer here, then switch to a wide shot.",
+   "hl": [
+    "warmer",
+    "wide"
+   ],
+   "chip": "warmer"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open the Muse app",
+     "Describe your video",
+     "Review, pick, change"
+    ]
+   },
+   "say": "Open the Muse app, describe your video, then review and change it.",
+   "hl": [
+    "Muse",
+    "review"
+   ],
+   "chip": "Muse"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "30 s",
+    "label": "Longest clip, with matching sound"
+   },
+   "say": "Clips can be thirty seconds, with sound that matches.",
+   "hl": [
+    "thirty",
+    "sound"
+   ],
+   "chip": "thirty"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Extend a clip",
+     "Keep the same character",
+     "Build several scenes"
+    ]
+   },
+   "say": "You can extend a clip and keep the same character across scenes.",
+   "hl": [
+    "extend",
+    "character"
+   ],
+   "chip": "extend"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Good to know",
+    "rows": [
+     [
+      "Quality",
+      "720p"
+     ],
+     [
+      "Hidden mark",
+      "labels it as AI"
+     ]
+    ]
+   },
+   "say": "Output is 720p, with a hidden AI mark. So which second is bad?",
+   "hl": [
+    "hidden",
+    "second"
+   ],
+   "chip": "hidden"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "vr001h",
+ "series": "VOICE DESIGN V4",
+ "title": "Describe a Voice and ElevenLabs Makes It",
+ "search_kw": "ElevenLabs",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't find the right voice?",
+    "brand": "Voice Design v4",
+    "pill": "HOW TO",
+    "stat": "3",
+    "sub": "voices per click"
+   },
+   "say": "Can't find the right voice? Describe it, and get three in one click.",
+   "hl": [
+    "right",
+    "three"
+   ],
+   "chip": "right"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Voices, then My Voices",
+     "Add a new voice",
+     "Voice Design"
+    ]
+   },
+   "say": "Open Voices, then My Voices, add a new voice, and pick Voice Design.",
+   "hl": [
+    "Voices",
+    "Design"
+   ],
+   "chip": "Voices"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Write it like this",
+    "rows": [
+     [
+      "Line 1",
+      "Native English. Female, 30s."
+     ],
+     [
+      "Line 2",
+      "Persona: calm teacher"
+     ],
+     [
+      "Line 3",
+      "Emotion: warm, patient"
+     ]
+    ]
+   },
+   "say": "Write the language, gender and age. Then the persona, then the emotion.",
+   "hl": [
+    "persona",
+    "emotion"
+   ],
+   "chip": "persona"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Add echo, sounds like a phone",
+    "good": "Describe the person, not effects"
+   },
+   "say": "Skip words like reverb or phone. Describe the person.",
+   "hl": [
+    "Skip",
+    "person"
+   ],
+   "chip": "Skip"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Almost right?",
+    "rows": [
+     [
+      "Use",
+      "Remix"
+     ],
+     [
+      "Change",
+      "accent or age"
+     ],
+     [
+      "Limit",
+      "remix as often as you like"
+     ]
+    ]
+   },
+   "say": "Almost right? Remix it, and change only the accent or the age.",
+   "hl": [
+    "Remix",
+    "accent"
+   ],
+   "chip": "Remix"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cost",
+    "rows": [
+     [
+      "Charged",
+      "per click, on preview text length"
+     ],
+     [
+      "Not",
+      "per voice option"
+     ]
+    ]
+   },
+   "say": "You pay once per click, not for each of the three voices.",
+   "hl": [
+    "once",
+    "three"
+   ],
+   "chip": "once"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Copy a real person's voice",
+    "good": "Invent a new one"
+   },
+   "say": "So stop searching. What would your perfect voice sound like?",
+   "hl": [
+    "stop",
+    "perfect"
+   ],
+   "chip": "stop"
+  }
+ ]
+}

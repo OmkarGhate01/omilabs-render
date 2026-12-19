@@ -1,0 +1,149 @@
+{
+ "id": "lt001h",
+ "series": "CLAUDE TRANSLATE",
+ "title": "Claude Translates Your Conversation Out Loud",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Don't speak their language?",
+    "brand": "Claude voice mode",
+    "pill": "HOW TO",
+    "stat": "50",
+    "sub": "languages"
+   },
+   "say": "Don't speak their language? Put one phone between you.",
+   "hl": [
+    "language",
+    "one"
+   ],
+   "chip": "language"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Type, translate, show the screen",
+    "good": "Speak. Claude says it in their language"
+   },
+   "say": "You speak. Claude says it out loud in their language, and back.",
+   "hl": [
+    "speak",
+    "back"
+   ],
+   "chip": "speak"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Update the Claude app",
+     "Start a chat",
+     "Say who you're talking to"
+    ]
+   },
+   "say": "Update the Claude app and start a chat.",
+   "hl": [
+    "Update",
+    "chat"
+   ],
+   "chip": "Update"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Say exactly this",
+    "rows": [
+     [
+      "Say",
+      "help me talk with someone who speaks French"
+     ]
+    ]
+   },
+   "say": "Say: help me talk with someone who speaks French.",
+   "hl": [
+    "talk",
+    "French"
+   ],
+   "chip": "talk"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "50",
+    "label": "Voice mode languages (was 15)"
+   },
+   "say": "Voice mode now covers fifty languages, up from fifteen.",
+   "hl": [
+    "fifty",
+    "fifteen"
+   ],
+   "chip": "fifty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "Pro, Max, Ultra"
+     ],
+     [
+      "Phones",
+      "iPhone, Android"
+     ],
+     [
+      "Status",
+      "beta"
+     ]
+    ]
+   },
+   "say": "It's in beta for Pro, Max and Ultra, on iPhone and Android.",
+   "hl": [
+    "beta",
+    "Pro"
+   ],
+   "chip": "beta"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Be careful",
+    "rows": [
+     [
+      "Tell them",
+      "Claude is translating"
+     ],
+     [
+      "Double-check",
+      "anything important"
+     ]
+    ]
+   },
+   "say": "Tell them it's an AI, and check anything important. So who will you talk to?",
+   "hl": [
+    "Tell",
+    "talk"
+   ],
+   "chip": "Tell"
+  }
+ ]
+}

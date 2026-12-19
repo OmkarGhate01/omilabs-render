@@ -1,0 +1,155 @@
+{
+ "id": "ml001h",
+ "series": "MISTRAL 5",
+ "title": "Run Your Own AI Model on One GPU",
+ "search_kw": "AI Model",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#FA520F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Sending private data to AI?",
+    "brand": "Mistral 5 Nano",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "GPU"
+   },
+   "say": "Worried about sending private data to AI? Run the model yourself.",
+   "hl": [
+    "private",
+    "yourself"
+   ],
+   "chip": "private"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Hugging Face",
+     "Mistral 5 preview weights",
+     "Your own server"
+    ]
+   },
+   "say": "Download the open weights from Hugging Face to your own server.",
+   "hl": [
+    "Download",
+    "own"
+   ],
+   "chip": "Download"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "95 billion parameters every time",
+    "good": "Only 7 billion active per step"
+   },
+   "say": "It's a ninety five billion model, but only seven billion work at a time.",
+   "hl": [
+    "ninety",
+    "seven"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "cpu",
+    "title": "What you need",
+    "rows": [
+     [
+      "Nano",
+      "one NVIDIA Hopper GPU"
+     ],
+     [
+      "Flash",
+      "bigger, 422B"
+     ]
+    ]
+   },
+   "say": "Nano runs on a single Nvidia Hopper GPU. That's a server card, not a laptop.",
+   "hl": [
+    "single",
+    "server"
+   ],
+   "chip": "single"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "No server? API price",
+    "rows": [
+     [
+      "Nano input",
+      "$0.105 per 1M"
+     ],
+     [
+      "Nano output",
+      "$0.30 per 1M"
+     ]
+    ]
+   },
+   "say": "No server? The API is about ten cents in, thirty cents out.",
+   "hl": [
+    "ten",
+    "thirty"
+   ],
+   "chip": "ten"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Check the license",
+    "rows": [
+     [
+      "Type",
+      "modified MIT"
+     ],
+     [
+      "Big companies",
+      "extra terms"
+     ]
+    ]
+   },
+   "say": "Check the license. Big companies have extra terms.",
+   "hl": [
+    "license",
+    "extra"
+   ],
+   "chip": "license"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "It's a preview",
+    "rows": [
+     [
+      "Test",
+      "on your own task first"
+     ]
+    ]
+   },
+   "say": "It's still a preview, so test it. What data would you keep at home?",
+   "hl": [
+    "preview",
+    "home"
+   ],
+   "chip": "preview"
+  }
+ ]
+}
