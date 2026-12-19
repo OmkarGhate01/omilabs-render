@@ -1,0 +1,39 @@
+{
+ "id": "raka-cop",
+ "url": "https://www.youtube.com/watch?v=0yS6ivez3cs",
+ "streamer": "RakaZone Gaming",
+ "channel": "https://www.youtube.com/@RakaZoneGaming",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "start": 7978,
+   "len": 52.2,
+   "score": 10,
+   "pri": 5,
+   "title": "GTA 6 Police Car Theft: Arrested, Then He Flipped It 🚔 RakaZone #shorts",
+   "hook": "He stole the cop's own car... then this 🚔",
+   "thumb": "STOLE A COP CAR"
+  },
+  {
+   "start": 8692,
+   "len": 59.5,
+   "score": 9,
+   "pri": 5,
+   "title": "GTA 6 Jewelry Store Robbery: He Cracked the Safe Solo 💎 RakaZone #shorts",
+   "hook": "Guards down, safe code found, store empty 💎",
+   "thumb": "CRACKED THE SAFE"
+  },
+  {
+   "start": 6575,
+   "len": 26,
+   "score": 8,
+   "pri": 4,
+   "title": "GTA 6 Street Race Lost at the Line: \"It's a Scam!\" 🏁 RakaZone #shorts",
+   "hook": "He celebrated... then saw the result 🏁",
+   "thumb": "IT'S A SCAM"
+  }
+ ],
+ "note": "spliced on the PC with work/splice.py from raw spans 7978+130, 8692+138, 6575+45 (payoff first)"
+}
