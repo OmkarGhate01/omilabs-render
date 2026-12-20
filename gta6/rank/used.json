@@ -54,11 +54,16 @@
   "gta-myth-onepad-c02.mp4",
   "gta-myth-onepad-c03.mp4",
   "gta-myth-onepad-c04.mp4",
-  "gta-raka-lambo-c01.mp4"
+  "gta-raka-lambo-c01.mp4",
+  "gta-speed-s1-c11.mp4",
+  "gta-speed-s1-c14.mp4",
+  "gta-techno-collection-c04.mp4",
+  "gta-myth-onepad-c05.mp4",
+  "gta-techno-collection-c03.mp4"
  ],
  "part": {
   "funny": 4,
   "heist": 4,
-  "fails": 3
+  "fails": 4
  }
 }
