@@ -1,4 +1,4 @@
-# Update batch (21 Dec 2026, every-2-days Omilabs routine): one Short per usable AI update of 14-20 Dec 2026 not covered yet + long av22 (ElevenCreative Apps).
+# Update batch (21 Dec 2026, every-2-days Omilabs routine): one Short per usable AI update of 14-20 Dec 2026 not covered yet + long av22b (ElevenCreative Apps).
 # Rules v3/v4 + viral audit (4 Dec) + English only (9 Dec) + topic mix (12 Dec) + research->video rule (15 Dec).
 # Facts ONLY from these official pages (read 21 Dec 2026):
 #   ElevenCreative Apps (17 Dec): elevenlabs.io/blog/elevencreative-apps + elevenlabs.io/creative/apps + elevenlabs.io/pricing.
@@ -232,7 +232,7 @@ SHORTS["pi001j"] = ("PERPLEXITY APPS", PPX, "Turn an AI-Made Tool into a Desktop
 ])
 
 LONG = {}
-LONG["av22"] = dict(
+LONG["av22b"] = dict(
     series="ELEVENLABS APPS", music="KLING 4.0", search_kw="ElevenLabs Apps", lang="en",
     title="ElevenLabs Apps: Build Your Own AI Tool",
     beats=[
@@ -252,6 +252,7 @@ LONG["av22"] = dict(
     lst(["Explore apps", "Open one", "Read what it needs"], "Step two. Explore the library and open an app. It shows you which inputs it needs, like a photo or a script.", "two", "inputs"),
     card("edit", "ElevenLabs' example", [["Photo", "bag.jpg"], ["Mood", "warm minimalist studio, soft light"]], "Step three. Fill them in. In the ElevenLabs example, that's a bag photo, plus a mood: warm minimalist studio, soft natural light.", "three", "mood"),
     flow(["Press run", "Check the result", "Change one input", "Run again"], "Step four. Press run, and look at the result. Not right? Change one input, and run it again.", "four", "one"),
+    card("image", "Better inputs, better output", [["Photo", "sharp, one product, plain background"], ["Mood", "place + light + colors"]], "A quick tip. Use a sharp photo with only one product in it. And for the mood, always name three things: the place, the light, and the colors.", "sharp", "three"),
 
     CH(3, "Eight apps to try", "Chapter three. Eight apps worth trying.", ["eight"], "eight"),
     card("image", "For photos", [["Relight", "eight lighting looks"], ["Outfit swap", "new clothes, same person"]], "For photos: Relight gives you eight lighting looks from one picture. Outfit swap changes the clothes.", "Relight", "Outfit"),
@@ -267,11 +268,14 @@ LONG["av22"] = dict(
     card("edit", "Example 1: online shop", [["Say", "a photoshoot tool for my bag line"], ["Inputs", "photo and mood"]], "Example one. An online shop. A photoshoot tool for my bag line. Inputs: one photo, and a mood.", "shop", "mood"),
     card("edit", "Example 2: ad maker", [["Say", "cut one ad into five formats"], ["Inputs", "one video"]], "Example two. An ad maker. A tool that cuts one ad into five formats. Input: one video.", "ad", "five"),
     card("edit", "Example 3: YouTuber", [["Say", "dub my video for a new market"], ["Inputs", "video and language"]], "Example three. A YouTuber. A tool that localizes my video for a new market. Inputs: the video, and the language.", "YouTuber", "language"),
+    lst(["Build an app for product photos", "Inputs: one photo, one mood", "Output: a styled studio photo"], "Here is a full request you can copy. Build an app for product photos. Inputs: one photo, and one mood. Output: a styled studio photo that uses my brand colors.", "copy", "brand"),
+    flow(["Run it with an easy example", "Run it with a hard one", "Tell Producer what to fix"], "Then test it twice. Once with an easy example, and once with a difficult one. If something looks wrong, tell Producer exactly what to fix.", "twice", "fix"),
     card("check", "Keep it on brand", [["Producer uses", "your brand kit"], ["So", "every output matches"]], "Producer can use your brand kit. So the results keep your look, even when someone else on the team runs the app.", "brand", "team"),
     vs("One giant app for everything", "Small apps, one job each", "Don't ask for one giant app that does everything. Make small apps, with one job each. They're easier to check, and easier to fix.", "small", "check"),
 
     CH(5, "Cost and catches", "Chapter five. What does it cost?", ["cost"], "cost"),
     card("wallet", "Price per month", [["Free", "$0, 10k credits"], ["Starter", "$6, 30k credits"], ["Creator", "$22, 121k credits"]], "ElevenLabs plans start at zero dollars with ten thousand credits. Starter is six dollars, and Creator is twenty two.", "zero", "Creator"),
+    card("wallet", "In rupees, roughly", [["Starter", "about ₹510"], ["Creator", "about ₹1,870"]], "In rupees, that's roughly five hundred ten for Starter, and one thousand eight hundred seventy for Creator, before tax.", "rupees", "tax"),
     card("warning", "What we don't know", [["Credits per app run", "not on the launch page"], ["So", "test with one run"]], "The catch: the launch page doesn't say how many credits one run costs. So run it once, check your credits, and then decide.", "catch", "once"),
     card("gift", "Free to try", [["Some image apps", "no account needed"], ["Example", "Photo to Sketch"]], "Some simple image apps are free to try without an account. Photo to Sketch is one of them.", "free", "Sketch"),
     card("warning", "Check the output", [["Look at", "hands, text, logos"], ["Listen to", "names, numbers"]], "And always check the output yourself. Look at hands, text and logos. Listen for names and numbers.", "check", "logos"),

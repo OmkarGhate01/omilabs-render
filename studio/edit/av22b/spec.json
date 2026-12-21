@@ -1,5 +1,5 @@
 {
- "id": "av22",
+ "id": "av22b",
  "format": "long",
  "voice": "en-US-AndrewNeural",
  "rate": "+0%",
@@ -283,6 +283,30 @@
    "chip": "four"
   },
   {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Better inputs, better output",
+    "rows": [
+     [
+      "Photo",
+      "sharp, one product, plain background"
+     ],
+     [
+      "Mood",
+      "place + light + colors"
+     ]
+    ]
+   },
+   "say": "A quick tip. Use a sharp photo with only one product in it. And for the mood, always name three things: the place, the light, and the colors.",
+   "hl": [
+    "sharp",
+    "three"
+   ],
+   "chip": "sharp"
+  },
+  {
    "tag": "CH3",
    "v": "chapter",
    "d": {
@@ -556,6 +580,40 @@
    "chip": "YouTuber"
   },
   {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Build an app for product photos",
+     "Inputs: one photo, one mood",
+     "Output: a styled studio photo"
+    ]
+   },
+   "say": "Here is a full request you can copy. Build an app for product photos. Inputs: one photo, and one mood. Output: a styled studio photo that uses my brand colors.",
+   "hl": [
+    "copy",
+    "brand"
+   ],
+   "chip": "copy"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Run it with an easy example",
+     "Run it with a hard one",
+     "Tell Producer what to fix"
+    ]
+   },
+   "say": "Then test it twice. Once with an easy example, and once with a difficult one. If something looks wrong, tell Producer exactly what to fix.",
+   "hl": [
+    "twice",
+    "fix"
+   ],
+   "chip": "twice"
+  },
+  {
    "tag": "CARD",
    "v": "card",
    "d": {
@@ -633,6 +691,30 @@
     "Creator"
    ],
    "chip": "zero"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "In rupees, roughly",
+    "rows": [
+     [
+      "Starter",
+      "about ₹510"
+     ],
+     [
+      "Creator",
+      "about ₹1,870"
+     ]
+    ]
+   },
+   "say": "In rupees, that's roughly five hundred ten for Starter, and one thousand eight hundred seventy for Creator, before tax.",
+   "hl": [
+    "rupees",
+    "tax"
+   ],
+   "chip": "rupees"
   },
   {
    "tag": "CARD",
