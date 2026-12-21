@@ -1,0 +1,146 @@
+{
+ "id": "mv001j",
+ "series": "MUSE REALTIME VOICE",
+ "title": "Give Your AI Agent a Voice for 2 Cents",
+ "search_kw": "AI Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#0866FF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Your agent can only type?",
+    "brand": "Muse Realtime Voice",
+    "pill": "NEW",
+    "stat": "$0.02",
+    "sub": "per minute"
+   },
+   "say": "Your AI agent can only type? Give it a voice for two cents a minute.",
+   "hl": [
+    "type",
+    "voice"
+   ],
+   "chip": "type"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "$1.20",
+    "label": "For 60 minutes of talking"
+   },
+   "say": "That's two cents a minute, so one hour is a dollar twenty.",
+   "hl": [
+    "minute",
+    "hour"
+   ],
+   "chip": "minute"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Rebuild the whole agent",
+    "good": "Keep it, add a voice on top"
+   },
+   "say": "You don't rebuild anything. Your agent thinks, this model talks.",
+   "hl": [
+    "thinks",
+    "talks"
+   ],
+   "chip": "thinks"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Languages",
+    "rows": [
+     [
+      "Total",
+      "11"
+     ],
+     [
+      "Includes",
+      "English, Hindi, Spanish"
+     ]
+    ]
+   },
+   "say": "It speaks eleven languages, including Hindi and Spanish.",
+   "hl": [
+    "eleven",
+    "Hindi"
+   ],
+   "chip": "eleven"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "200+",
+    "label": "Voices to choose from"
+   },
+   "say": "And there are over two hundred voices.",
+   "hl": [
+    "two",
+    "voices"
+   ],
+   "chip": "two"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Do this first",
+    "rows": [
+     [
+      "API key",
+      "on your server"
+     ],
+     [
+      "Never",
+      "inside the app"
+     ]
+    ]
+   },
+   "say": "Keep your API key on the server, never inside the app.",
+   "hl": [
+    "server",
+    "never"
+   ],
+   "chip": "server"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Watch the bill",
+    "rows": [
+     [
+      "Session",
+      "60 minutes max"
+     ],
+     [
+      "Extra",
+      "reasoning tokens"
+     ]
+    ]
+   },
+   "say": "Reasoning tokens cost extra. So what should your agent say first?",
+   "hl": [
+    "extra",
+    "say"
+   ],
+   "chip": "extra"
+  }
+ ]
+}

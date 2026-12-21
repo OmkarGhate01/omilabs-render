@@ -1,0 +1,172 @@
+{
+ "id": "mg001j",
+ "series": "MUSE GLIMMER 1.5",
+ "title": "Run Meta's AI on Your Laptop, Offline",
+ "search_kw": "Laptop",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#0866FF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI without internet?",
+    "brand": "Muse Glimmer 1.5",
+    "pill": "HOW TO",
+    "stat": "$0",
+    "sub": "open weights"
+   },
+   "say": "Want a private AI that works without internet? Run it on your laptop.",
+   "hl": [
+    "private",
+    "laptop"
+   ],
+   "chip": "private"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "What it can read",
+    "rows": [
+     [
+      "Text",
+      "yes"
+     ],
+     [
+      "Images",
+      "yes"
+     ],
+     [
+      "Video",
+      "yes"
+     ]
+    ]
+   },
+   "say": "It understands text, images and video, right on your computer.",
+   "hl": [
+    "images",
+    "video"
+   ],
+   "chip": "images"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "What you need",
+    "rows": [
+     [
+      "Mac",
+      "32 GB memory"
+     ],
+     [
+      "PC",
+      "24 GB graphics card"
+     ]
+    ]
+   },
+   "say": "You need a Mac with thirty two gigs, or a twenty four gig graphics card.",
+   "hl": [
+    "Mac",
+    "card"
+   ],
+   "chip": "Mac"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Install",
+    "rows": [
+     [
+      "1",
+      "uv pip install muse-inference"
+     ]
+    ]
+   },
+   "say": "First, install the free tool, called muse inference.",
+   "hl": [
+    "install",
+    "free"
+   ],
+   "chip": "install"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Then two commands",
+    "rows": [
+     [
+      "Download",
+      "muse-inference pull glimmer_1_5"
+     ],
+     [
+      "Start",
+      "muse-inference serve"
+     ]
+    ]
+   },
+   "say": "Then pull the model, and start it with serve.",
+   "hl": [
+    "pull",
+    "serve"
+   ],
+   "chip": "pull"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Test it",
+    "rows": [
+     [
+      "Try",
+      "turn Wi-Fi off"
+     ],
+     [
+      "Meta's demo",
+      "did exactly that"
+     ]
+    ]
+   },
+   "say": "Now turn the Wi-Fi off. It still answers.",
+   "hl": [
+    "off",
+    "answers"
+   ],
+   "chip": "off"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "License",
+    "rows": [
+     [
+      "Apache 2.0",
+      "commercial use is fine"
+     ]
+    ]
+   },
+   "say": "It's Apache licensed, so you can use it at work. Ready to go offline?",
+   "hl": [
+    "Apache",
+    "offline"
+   ],
+   "chip": "Apache"
+  }
+ ]
+}

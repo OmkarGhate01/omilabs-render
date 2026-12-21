@@ -1,0 +1,162 @@
+{
+ "id": "su001j",
+ "series": "SUNO SPIN",
+ "title": "Make an AI Song Without Writing a Prompt",
+ "search_kw": "AI Song",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#F97316",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't describe the song?",
+    "brand": "Suno Spin",
+    "pill": "NEW",
+    "stat": "0",
+    "sub": "prompts"
+   },
+   "say": "Can't describe the song in your head? You don't need a prompt anymore.",
+   "hl": [
+    "describe",
+    "prompt"
+   ],
+   "chip": "describe"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Tap a preset",
+     "Listen",
+     "Change it as it plays"
+    ]
+   },
+   "say": "Tap a preset, listen, and change it as you go.",
+   "hl": [
+    "preset",
+    "change"
+   ],
+   "chip": "preset"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "What you can change",
+    "rows": [
+     [
+      "Genre",
+      "mix several"
+     ],
+     [
+      "Vocals",
+      "male, female, duet, choir"
+     ],
+     [
+      "Vibe",
+      "calm to hype"
+     ]
+    ]
+   },
+   "say": "Mix genres, switch the singer, or move from calm to hype.",
+   "hl": [
+    "genres",
+    "hype"
+   ],
+   "chip": "genres"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Suno app",
+     "Library",
+     "New Spin"
+    ]
+   },
+   "say": "In the Suno app, open Library and tap New Spin.",
+   "hl": [
+    "Library",
+    "Spin"
+   ],
+   "chip": "Library"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Don't lose it",
+    "rows": [
+     [
+      "Love a song?",
+      "tap Like"
+     ],
+     [
+      "Not saved",
+      "gone when the Spin ends"
+     ]
+    ]
+   },
+   "say": "Love one? Tap Like. Unsaved songs disappear when the Spin ends.",
+   "hl": [
+    "Like",
+    "disappear"
+   ],
+   "chip": "Like"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "On every plan",
+    "rows": [
+     [
+      "You get",
+      "a monthly Spin allowance"
+     ],
+     [
+      "Song credits",
+      "separate"
+     ]
+    ]
+   },
+   "say": "Every plan has a monthly allowance, separate from your credits.",
+   "hl": [
+    "Every",
+    "separate"
+   ],
+   "chip": "Every"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Where",
+    "rows": [
+     [
+      "iPhone and Android",
+      "version 1.101 or newer"
+     ]
+    ]
+   },
+   "say": "It's in the phone app. So which song is stuck in your head?",
+   "hl": [
+    "phone",
+    "head"
+   ],
+   "chip": "phone"
+  }
+ ]
+}

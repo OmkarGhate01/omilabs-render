@@ -1,0 +1,170 @@
+{
+ "id": "cl001j",
+ "series": "CLAUDE VOICE",
+ "title": "Make Claude Understand Your Language",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Claude mishears you?",
+    "brand": "Voice settings",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "setting"
+   },
+   "say": "Does Claude mishear you when you speak? It may be set to the wrong language.",
+   "hl": [
+    "mishear",
+    "wrong"
+   ],
+   "chip": "mishear"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "On your phone",
+    "rows": [
+     [
+      "Open",
+      "Settings"
+     ],
+     [
+      "Tap",
+      "Voice and dictation"
+     ],
+     [
+      "Pick",
+      "Language"
+     ]
+    ]
+   },
+   "say": "On your phone: Settings, Voice and dictation, then Language.",
+   "hl": [
+    "phone",
+    "Language"
+   ],
+   "chip": "phone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "On a computer",
+    "rows": [
+     [
+      "Open",
+      "Settings, Capabilities"
+     ],
+     [
+      "Then",
+      "Voice, Spoken language"
+     ]
+    ]
+   },
+   "say": "On a computer: Settings, Capabilities, Voice, then Spoken language.",
+   "hl": [
+    "computer",
+    "Spoken"
+   ],
+   "chip": "computer"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Voice mode set, dictation forgotten",
+    "good": "Set both, they're separate"
+   },
+   "say": "On the phone, voice mode and dictation are separate. Set both.",
+   "hl": [
+    "separate",
+    "both"
+   ],
+   "chip": "separate"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "What's new",
+    "rows": [
+     [
+      "More languages",
+      "since 17 Dec 2026"
+     ],
+     [
+      "Status",
+      "beta"
+     ]
+    ]
+   },
+   "say": "Claude added more languages this December, so check the list again.",
+   "hl": [
+    "more",
+    "again"
+   ],
+   "chip": "more"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "all, including Free"
+     ],
+     [
+      "Dictation",
+      "phones only"
+     ]
+    ]
+   },
+   "say": "It's on every plan, even Free. Dictation is for phones only.",
+   "hl": [
+    "Free",
+    "phones"
+   ],
+   "chip": "Free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Test it",
+    "rows": [
+     [
+      "Say",
+      "one hard sentence"
+     ],
+     [
+      "Check",
+      "the text"
+     ]
+    ]
+   },
+   "say": "Now say one hard sentence. Did Claude get it this time?",
+   "hl": [
+    "hard",
+    "time"
+   ],
+   "chip": "hard"
+  }
+ ]
+}

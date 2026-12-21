@@ -1,0 +1,147 @@
+{
+ "id": "mk001j",
+ "series": "CHATGPT MARKETING",
+ "title": "Ask ChatGPT Why Customers Don't Buy",
+ "search_kw": "ChatGPT",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Visitors, but no sales?",
+    "brand": "Marketing plugin",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "question"
+   },
+   "say": "Lots of visitors but no sales? Ask ChatGPT this one question.",
+   "hl": [
+    "sales",
+    "question"
+   ],
+   "chip": "sales"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Copy this prompt",
+    "rows": [
+     [
+      "Ask",
+      "What's stopping [audience] from trying [product]?"
+     ]
+    ]
+   },
+   "say": "What's stopping my audience from trying my product?",
+   "hl": [
+    "stopping",
+    "product"
+   ],
+   "chip": "stopping"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Add this line",
+    "rows": [
+     [
+      "Then",
+      "compare our interviews with recent public reviews"
+     ]
+    ]
+   },
+   "say": "Then: compare our customer interviews with recent public reviews.",
+   "hl": [
+    "interviews",
+    "reviews"
+   ],
+   "chip": "interviews"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Make it prove it",
+    "rows": [
+     [
+      "End with",
+      "link each finding to its source"
+     ]
+    ]
+   },
+   "say": "And finish with: link each finding to its source.",
+   "hl": [
+    "link",
+    "source"
+   ],
+   "chip": "link"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Install Marketing plugin",
+     "Connect your tools",
+     "Add your brand"
+    ]
+   },
+   "say": "It works best with the new Marketing plugin, connected to your tools.",
+   "hl": [
+    "Marketing",
+    "tools"
+   ],
+   "chip": "Marketing"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Canva",
+     "Figma",
+     "Notion",
+     "HubSpot"
+    ]
+   },
+   "say": "It connects to Canva, Figma, Notion and HubSpot.",
+   "hl": [
+    "Canva",
+    "HubSpot"
+   ],
+   "chip": "Canva"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Availability",
+    "rows": [
+     [
+      "Depends on",
+      "plan, region, workspace"
+     ]
+    ]
+   },
+   "say": "Availability depends on your plan and region. So what is stopping them?",
+   "hl": [
+    "plan",
+    "stopping"
+   ],
+   "chip": "plan"
+  }
+ ]
+}

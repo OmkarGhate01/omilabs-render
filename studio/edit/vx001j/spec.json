@@ -1,0 +1,162 @@
+{
+ "id": "vx001j",
+ "series": "VOICE CHANGER V2",
+ "title": "Change Your Accent, Keep Your Acting",
+ "search_kw": "Accent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Love your acting, not your accent?",
+    "brand": "Voice Changer v2",
+    "pill": "HOW TO",
+    "stat": "8",
+    "sub": "accents"
+   },
+   "say": "Like how you said it, but want another accent? Change only that.",
+   "hl": [
+    "accent",
+    "only"
+   ],
+   "chip": "accent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Before and after",
+    "rows": [
+     [
+      "You record",
+      "in your own voice"
+     ],
+     [
+      "You get",
+      "same delivery, new accent"
+     ]
+    ]
+   },
+   "say": "You act the line. The AI keeps the delivery and moves the accent.",
+   "hl": [
+    "act",
+    "accent"
+   ],
+   "chip": "act"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Voice Changer tab",
+     "Upload or record",
+     "Pick a voice"
+    ]
+   },
+   "say": "In ElevenCreative, open Voice Changer, record a line, and pick a voice.",
+   "hl": [
+    "record",
+    "voice"
+   ],
+   "chip": "record"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "American, British, Australian",
+     "Canadian, Indian, Nigerian",
+     "Scottish, South African"
+    ]
+   },
+   "say": "Choose from eight accents, including British, Indian and Scottish.",
+   "hl": [
+    "eight",
+    "Indian"
+   ],
+   "chip": "eight"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Accent strength",
+    "rows": [
+     [
+      "0%",
+      "barely there"
+     ],
+     [
+      "100%",
+      "strongest"
+     ]
+    ]
+   },
+   "say": "Then set the accent strength, from zero to one hundred percent.",
+   "hl": [
+    "strength",
+    "hundred"
+   ],
+   "chip": "strength"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cost",
+    "rows": [
+     [
+      "Recording",
+      "free"
+     ],
+     [
+      "You pay",
+      "only on Generate"
+     ]
+    ]
+   },
+   "say": "Recording is free. You're charged only when you press Generate.",
+   "hl": [
+    "free",
+    "Generate"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Limits",
+    "rows": [
+     [
+      "Length",
+      "up to 5 minutes"
+     ],
+     [
+      "File",
+      "under 50 MB"
+     ]
+    ]
+   },
+   "say": "Clips can be five minutes long. So which accent would you try?",
+   "hl": [
+    "five",
+    "accent"
+   ],
+   "chip": "five"
+  }
+ ]
+}

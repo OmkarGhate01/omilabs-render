@@ -1,0 +1,167 @@
+{
+ "id": "pv001j",
+ "series": "GOOGLE VIDS",
+ "title": "Turn a PDF into a Video in Google Vids",
+ "search_kw": "PDF",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Nobody reads your PDF?",
+    "brand": "Google Vids",
+    "pill": "HOW TO",
+    "stat": "30 s",
+    "sub": "to 3 min video"
+   },
+   "say": "Nobody reads your PDF? Turn it into a short video.",
+   "hl": [
+    "Nobody",
+    "video"
+   ],
+   "chip": "Nobody"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open the PDF in Vids",
+     "Transform, top right",
+     "Turn into video"
+    ]
+   },
+   "say": "Open it in Google Vids, click Transform, then Turn into video.",
+   "hl": [
+    "Transform",
+    "Turn"
+   ],
+   "chip": "Transform"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "Pick the type",
+    "rows": [
+     [
+      "1",
+      "Summary"
+     ],
+     [
+      "2",
+      "Pitch"
+     ],
+     [
+      "3",
+      "Step by step guide"
+     ]
+    ]
+   },
+   "say": "Pick a type: a summary, a pitch, or a step by step guide.",
+   "hl": [
+    "summary",
+    "pitch"
+   ],
+   "chip": "summary"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Pick the length",
+    "rows": [
+     [
+      "Short",
+      "30 seconds"
+     ],
+     [
+      "Medium",
+      "1 minute"
+     ],
+     [
+      "Long",
+      "2 to 3 minutes"
+     ]
+    ]
+   },
+   "say": "Pick a length, from thirty seconds to three minutes.",
+   "hl": [
+    "thirty",
+    "three"
+   ],
+   "chip": "thirty"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Random stock pictures",
+    "good": "Images from your own PDF"
+   },
+   "say": "It uses the images from your own file automatically.",
+   "hl": [
+    "images",
+    "own"
+   ],
+   "chip": "images"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Before you click Create",
+    "rows": [
+     [
+      "Check",
+      "script and voice"
+     ],
+     [
+      "Delete",
+      "scenes you don't need"
+     ]
+    ]
+   },
+   "say": "Check the script, choose the voice, and click Create.",
+   "hl": [
+    "script",
+    "Create"
+   ],
+   "chip": "script"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Google AI",
+      "Plus, Pro, Ultra"
+     ],
+     [
+      "Workspace",
+      "most business plans"
+     ]
+    ]
+   },
+   "say": "You need a Google AI or Workspace plan. So which PDF goes first?",
+   "hl": [
+    "plan",
+    "PDF"
+   ],
+   "chip": "plan"
+  }
+ ]
+}

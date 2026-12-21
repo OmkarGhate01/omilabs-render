@@ -1,0 +1,803 @@
+{
+ "id": "av22",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "ELEVENLABS APPS",
+ "search_kw": "ElevenLabs Apps",
+ "lang": "en",
+ "title": "ElevenLabs Apps: Build Your Own AI Tool",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Redoing the same AI work?",
+    "brand": "ElevenLabs Apps",
+    "pill": "NEW",
+    "stat": "1",
+    "sub": "sentence to build one"
+   },
+   "say": "Do you rebuild the same prompts every week? ElevenLabs now turns that work into your own app.",
+   "hl": [
+    "same",
+    "app"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "The finished result",
+    "rows": [
+     [
+      "In",
+      "one photo of a bag"
+     ],
+     [
+      "Out",
+      "a styled photoshoot"
+     ]
+    ]
+   },
+   "say": "Here is the finished result. One photo of a bag goes in. A styled studio photoshoot comes out. No prompt writing in between.",
+   "hl": [
+    "photo",
+    "photoshoot"
+   ],
+   "chip": "photo"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Pick a ready-made app",
+     "Or describe your own",
+     "Add inputs, press run"
+    ]
+   },
+   "say": "There are two ways to do it. Pick an app somebody already made, or describe your own in one sentence. Then add your inputs and press run.",
+   "hl": [
+    "two",
+    "run"
+   ],
+   "chip": "two"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What an app is",
+     "Run one in four steps",
+     "Eight apps worth trying",
+     "Build your own",
+     "Cost and catches"
+    ]
+   },
+   "say": "In this video: what an app is, how to run one, eight worth trying, how to build your own, and what it costs.",
+   "hl": [
+    "eight",
+    "costs"
+   ],
+   "chip": "eight"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What an App is"
+   },
+   "say": "Chapter one. What is an app here?",
+   "hl": [
+    "app"
+   ],
+   "chip": "app"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "ElevenCreative Apps",
+    "rows": [
+     [
+      "By",
+      "ElevenLabs"
+     ],
+     [
+      "Launched",
+      "17 December 2026"
+     ],
+     [
+      "Library",
+      "hundreds of apps"
+     ]
+    ]
+   },
+   "say": "ElevenLabs launched this on December seventeenth. The library already has hundreds of ready made apps.",
+   "hl": [
+    "seventeenth",
+    "hundreds"
+   ],
+   "chip": "seventeenth"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Model, prompt, settings again",
+    "good": "One small tool, only the inputs"
+   },
+   "say": "Normally you choose a model, write a prompt, and change the settings, every single time. An app hides all of that. You only see the inputs.",
+   "hl": [
+    "every",
+    "inputs"
+   ],
+   "chip": "every"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Same steps, every run",
+    "rows": [
+     [
+      "Each app",
+      "does one job"
+     ],
+     [
+      "New product",
+      "just new inputs"
+     ]
+    ]
+   },
+   "say": "Each app does one job, and runs the same steps every time. So a new product only means a new photo, not a new setup.",
+   "hl": [
+    "one",
+    "new"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Sound is built in",
+    "rows": [
+     [
+      "Voices",
+      "yes"
+     ],
+     [
+      "Music",
+      "yes"
+     ],
+     [
+      "Sound effects",
+      "yes"
+     ]
+    ]
+   },
+   "say": "And because this is ElevenLabs, voices, music and sound effects can be part of the app too.",
+   "hl": [
+    "voices",
+    "music"
+   ],
+   "chip": "voices"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Run your first app"
+   },
+   "say": "Chapter two. Run your first app.",
+   "hl": [
+    "first"
+   ],
+   "chip": "first"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/creative",
+    "button": "Apps"
+   },
+   "say": "Step one. Open ElevenCreative on the ElevenLabs website, and click Apps.",
+   "hl": [
+    "one",
+    "Apps"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Explore apps",
+     "Open one",
+     "Read what it needs"
+    ]
+   },
+   "say": "Step two. Explore the library and open an app. It shows you which inputs it needs, like a photo or a script.",
+   "hl": [
+    "two",
+    "inputs"
+   ],
+   "chip": "two"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "ElevenLabs' example",
+    "rows": [
+     [
+      "Photo",
+      "bag.jpg"
+     ],
+     [
+      "Mood",
+      "warm minimalist studio, soft light"
+     ]
+    ]
+   },
+   "say": "Step three. Fill them in. In the ElevenLabs example, that's a bag photo, plus a mood: warm minimalist studio, soft natural light.",
+   "hl": [
+    "three",
+    "mood"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Press run",
+     "Check the result",
+     "Change one input",
+     "Run again"
+    ]
+   },
+   "say": "Step four. Press run, and look at the result. Not right? Change one input, and run it again.",
+   "hl": [
+    "four",
+    "one"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Eight apps to try"
+   },
+   "say": "Chapter three. Eight apps worth trying.",
+   "hl": [
+    "eight"
+   ],
+   "chip": "eight"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "For photos",
+    "rows": [
+     [
+      "Relight",
+      "eight lighting looks"
+     ],
+     [
+      "Outfit swap",
+      "new clothes, same person"
+     ]
+    ]
+   },
+   "say": "For photos: Relight gives you eight lighting looks from one picture. Outfit swap changes the clothes.",
+   "hl": [
+    "Relight",
+    "Outfit"
+   ],
+   "chip": "Relight"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "For color",
+    "rows": [
+     [
+      "Huedini",
+      "recolor with a palette"
+     ],
+     [
+      "Good for",
+      "matching your brand"
+     ]
+    ]
+   },
+   "say": "Huedini recolors an image with a palette you choose. That's handy when everything has to match your brand.",
+   "hl": [
+    "recolors",
+    "brand"
+   ],
+   "chip": "recolors"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "video",
+    "title": "For video",
+    "rows": [
+     [
+      "Recast",
+      "swap the main character"
+     ],
+     [
+      "Orbit",
+      "a new camera angle"
+     ]
+    ]
+   },
+   "say": "For video: Recast swaps the main character, but keeps the motion, the scene and the camera. Orbit shows the same shot from a new angle.",
+   "hl": [
+    "Recast",
+    "Orbit"
+   ],
+   "chip": "Recast"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "For other languages",
+    "rows": [
+     [
+      "Dub & Sync",
+      "new language + matching lips"
+     ]
+    ]
+   },
+   "say": "Dub and Sync translates a video and matches the lips, in one step. Before, that was two separate jobs.",
+   "hl": [
+    "Dub",
+    "lips"
+   ],
+   "chip": "Dub"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "For voice and music",
+    "rows": [
+     [
+      "Compare voices",
+      "one script, many voices"
+     ],
+     [
+      "Song from lyrics",
+      "words in, song out"
+     ]
+    ]
+   },
+   "say": "And for sound: Compare voices reads one script in several voices, so you can choose. Song from lyrics does exactly what it says.",
+   "hl": [
+    "Compare",
+    "lyrics"
+   ],
+   "chip": "Compare"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Use someone's face without asking",
+    "good": "Use your own, or get permission"
+   },
+   "say": "One rule here. With face, voice and outfit apps, use your own photos, or ask the person first.",
+   "hl": [
+    "rule",
+    "ask"
+   ],
+   "chip": "rule"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Build your own"
+   },
+   "say": "Chapter four. Build your own app.",
+   "hl": [
+    "own"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Meet Producer",
+    "rows": [
+     [
+      "What",
+      "the ElevenCreative agent"
+     ],
+     [
+      "You",
+      "describe the tool"
+     ],
+     [
+      "It",
+      "builds the app"
+     ]
+    ]
+   },
+   "say": "You build it by talking to Producer. That's the agent inside ElevenCreative. You describe the tool, and it builds the app.",
+   "hl": [
+    "Producer",
+    "describe"
+   ],
+   "chip": "Producer"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "The job",
+     "The inputs",
+     "The output"
+    ]
+   },
+   "say": "My advice: say three things. The job, the inputs, and the output.",
+   "hl": [
+    "three",
+    "output"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Example 1: online shop",
+    "rows": [
+     [
+      "Say",
+      "a photoshoot tool for my bag line"
+     ],
+     [
+      "Inputs",
+      "photo and mood"
+     ]
+    ]
+   },
+   "say": "Example one. An online shop. A photoshoot tool for my bag line. Inputs: one photo, and a mood.",
+   "hl": [
+    "shop",
+    "mood"
+   ],
+   "chip": "shop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Example 2: ad maker",
+    "rows": [
+     [
+      "Say",
+      "cut one ad into five formats"
+     ],
+     [
+      "Inputs",
+      "one video"
+     ]
+    ]
+   },
+   "say": "Example two. An ad maker. A tool that cuts one ad into five formats. Input: one video.",
+   "hl": [
+    "ad",
+    "five"
+   ],
+   "chip": "ad"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Example 3: YouTuber",
+    "rows": [
+     [
+      "Say",
+      "dub my video for a new market"
+     ],
+     [
+      "Inputs",
+      "video and language"
+     ]
+    ]
+   },
+   "say": "Example three. A YouTuber. A tool that localizes my video for a new market. Inputs: the video, and the language.",
+   "hl": [
+    "YouTuber",
+    "language"
+   ],
+   "chip": "YouTuber"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Keep it on brand",
+    "rows": [
+     [
+      "Producer uses",
+      "your brand kit"
+     ],
+     [
+      "So",
+      "every output matches"
+     ]
+    ]
+   },
+   "say": "Producer can use your brand kit. So the results keep your look, even when someone else on the team runs the app.",
+   "hl": [
+    "brand",
+    "team"
+   ],
+   "chip": "brand"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "One giant app for everything",
+    "good": "Small apps, one job each"
+   },
+   "say": "Don't ask for one giant app that does everything. Make small apps, with one job each. They're easier to check, and easier to fix.",
+   "hl": [
+    "small",
+    "check"
+   ],
+   "chip": "small"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Cost and catches"
+   },
+   "say": "Chapter five. What does it cost?",
+   "hl": [
+    "cost"
+   ],
+   "chip": "cost"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price per month",
+    "rows": [
+     [
+      "Free",
+      "$0, 10k credits"
+     ],
+     [
+      "Starter",
+      "$6, 30k credits"
+     ],
+     [
+      "Creator",
+      "$22, 121k credits"
+     ]
+    ]
+   },
+   "say": "ElevenLabs plans start at zero dollars with ten thousand credits. Starter is six dollars, and Creator is twenty two.",
+   "hl": [
+    "zero",
+    "Creator"
+   ],
+   "chip": "zero"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "What we don't know",
+    "rows": [
+     [
+      "Credits per app run",
+      "not on the launch page"
+     ],
+     [
+      "So",
+      "test with one run"
+     ]
+    ]
+   },
+   "say": "The catch: the launch page doesn't say how many credits one run costs. So run it once, check your credits, and then decide.",
+   "hl": [
+    "catch",
+    "once"
+   ],
+   "chip": "catch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "Free to try",
+    "rows": [
+     [
+      "Some image apps",
+      "no account needed"
+     ],
+     [
+      "Example",
+      "Photo to Sketch"
+     ]
+    ]
+   },
+   "say": "Some simple image apps are free to try without an account. Photo to Sketch is one of them.",
+   "hl": [
+    "free",
+    "Sketch"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Check the output",
+    "rows": [
+     [
+      "Look at",
+      "hands, text, logos"
+     ],
+     [
+      "Listen to",
+      "names, numbers"
+     ]
+    ]
+   },
+   "say": "And always check the output yourself. Look at hands, text and logos. Listen for names and numbers.",
+   "hl": [
+    "check",
+    "logos"
+   ],
+   "chip": "check"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Verdict"
+   },
+   "say": "Last chapter. Who should use it?",
+   "hl": [
+    "who"
+   ],
+   "chip": "who"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Small shop",
+      "when": "Product photos in new settings"
+     },
+     {
+      "who": "Creator",
+      "when": "Dubbing and video remixes"
+     },
+     {
+      "who": "Marketing team",
+      "when": "One ad in many versions"
+     }
+    ]
+   },
+   "say": "Small shops: product photos in new settings. Creators: dubbing and remixes. Marketing teams: one ad in many versions.",
+   "hl": [
+    "shops",
+    "teams"
+   ],
+   "chip": "shops"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "A one-time picture",
+    "good": "Work you repeat every week"
+   },
+   "say": "If you need one picture, once, you don't need an app. If you repeat the same work every week, build one.",
+   "hl": [
+    "once",
+    "repeat"
+   ],
+   "chip": "once"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Open Apps in ElevenCreative",
+     "Run a ready-made one first",
+     "Then build your own",
+     "Check credits after one run"
+    ]
+   },
+   "say": "Recap: open Apps, run a ready made one first, then build your own, and check your credits after one run.",
+   "hl": [
+    "first",
+    "credits"
+   ],
+   "chip": "first"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "Which job would you turn into an app? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "ElevenLabs",
+  "b": "",
+  "top": "NEW",
+  "hook": "STOP REDOING THIS",
+  "accent": "#7C5CFF",
+  "colorA": "#111111"
+ }
+}

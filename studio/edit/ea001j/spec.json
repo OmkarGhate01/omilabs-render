@@ -1,0 +1,128 @@
+{
+ "id": "ea001j",
+ "series": "ELEVENCREATIVE APPS",
+ "title": "One Product Photo, a Full AI Photoshoot",
+ "search_kw": "AI Photoshoot",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Only one product photo?",
+    "brand": "ElevenCreative Apps",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "photo needed"
+   },
+   "say": "Only have one product photo? Turn it into a full photoshoot.",
+   "hl": [
+    "one",
+    "photoshoot"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: one plain bag photo",
+    "good": "After: the bag in a styled studio"
+   },
+   "say": "Before: a plain bag. After: the same bag in a styled studio.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "elevenlabs.io/creative",
+    "button": "Apps"
+   },
+   "say": "Open ElevenCreative and click Apps. Pick a ready made one.",
+   "hl": [
+    "Apps",
+    "ready"
+   ],
+   "chip": "Apps"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Describe the mood",
+    "rows": [
+     [
+      "ElevenLabs' example",
+      "warm minimalist studio, soft natural light"
+     ]
+    ]
+   },
+   "say": "Add your photo and describe the mood, like: warm studio, soft natural light.",
+   "hl": [
+    "photo",
+    "mood"
+   ],
+   "chip": "photo"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Add photo",
+     "Type the mood",
+     "Run"
+    ]
+   },
+   "say": "Then run it. The app picks the models and settings for you.",
+   "hl": [
+    "run",
+    "settings"
+   ],
+   "chip": "run"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Relight: eight lighting looks",
+     "Outfit swap",
+     "Recast: new person in a video"
+    ]
+   },
+   "say": "Other apps change the lighting, swap outfits, or replace a person in a video.",
+   "hl": [
+    "lighting",
+    "outfits"
+   ],
+   "chip": "lighting"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "New product, start again",
+    "good": "New product, same app"
+   },
+   "say": "Next product? Same app, new photo. So which one goes first?",
+   "hl": [
+    "Same",
+    "first"
+   ],
+   "chip": "Same"
+  }
+ ]
+}

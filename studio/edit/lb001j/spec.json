@@ -1,0 +1,145 @@
+{
+ "id": "lb001j",
+ "series": "LOVABLE MOBILE",
+ "title": "Build an iPhone and Android App by Chatting",
+ "search_kw": "Android App",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#FF5C8A",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "App idea, but can't code?",
+    "brand": "Lovable",
+    "pill": "HOW TO",
+    "stat": "2",
+    "sub": "phones, one chat"
+   },
+   "say": "Have an app idea but can't code? Build it by chatting.",
+   "hl": [
+    "idea",
+    "chatting"
+   ],
+   "chip": "idea"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Two apps, two codebases",
+    "good": "One chat, iPhone and Android"
+   },
+   "say": "One chat makes one app, for both iPhone and Android.",
+   "hl": [
+    "One",
+    "both"
+   ],
+   "chip": "One"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "lovable.dev",
+    "button": "Mobile app"
+   },
+   "say": "Open Lovable, ask for a mobile app, and describe what it should do.",
+   "hl": [
+    "mobile",
+    "describe"
+   ],
+   "chip": "mobile"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Test on your phone",
+    "rows": [
+     [
+      "Android",
+      "scan a QR code"
+     ],
+     [
+      "iPhone",
+      "TestFlight"
+     ]
+    ]
+   },
+   "say": "Test it for real: a QR code on Android, TestFlight on iPhone.",
+   "hl": [
+    "QR",
+    "TestFlight"
+   ],
+   "chip": "QR"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "User accounts",
+     "Database",
+     "File storage"
+    ]
+   },
+   "say": "Logins, a database and file storage are included.",
+   "hl": [
+    "Logins",
+    "database"
+   ],
+   "chip": "Logins"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Google Play catch",
+    "rows": [
+     [
+      "New personal account",
+      "12 testers for 14 days"
+     ]
+    ]
+   },
+   "say": "One catch: new Google Play accounts need twelve testers for fourteen days.",
+   "hl": [
+    "catch",
+    "twelve"
+   ],
+   "chip": "catch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cost",
+    "rows": [
+     [
+      "Plans",
+      "all of them"
+     ],
+     [
+      "Uses",
+      "your normal credits"
+     ]
+    ]
+   },
+   "say": "It's in every plan and uses normal credits. So what's your app idea?",
+   "hl": [
+    "every",
+    "idea"
+   ],
+   "chip": "every"
+  }
+ ]
+}

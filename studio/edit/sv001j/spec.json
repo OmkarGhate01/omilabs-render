@@ -1,0 +1,145 @@
+{
+ "id": "sv001j",
+ "series": "ELEVENAGENTS GUARDRAILS",
+ "title": "Is an AI Bot Calling Your Voice Agent?",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Is the caller even human?",
+    "brand": "ElevenAgents",
+    "pill": "NEW",
+    "stat": "$0.02",
+    "sub": "per check"
+   },
+   "say": "Is the caller human, or another AI? Your voice agent can now check.",
+   "hl": [
+    "human",
+    "check"
+   ],
+   "chip": "human"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "$0.02",
+    "label": "For each voice check"
+   },
+   "say": "Each check costs two cents.",
+   "hl": [
+    "two",
+    "cents"
+   ],
+   "chip": "two"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Caller speaks",
+     "Voice is checked",
+     "Your rule decides"
+    ]
+   },
+   "say": "It listens to how the caller sounds, then your rule decides what happens.",
+   "hl": [
+    "sounds",
+    "rule"
+   ],
+   "chip": "sounds"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Why it matters",
+    "rows": [
+     [
+      "Fake voice asks",
+      "change the bank account"
+     ],
+     [
+      "Or",
+      "reset the password"
+     ]
+    ]
+   },
+   "say": "Think of a cloned voice asking to change a bank account.",
+   "hl": [
+    "cloned",
+    "bank"
+   ],
+   "chip": "cloned"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Turn it on",
+    "rows": [
+     [
+      "Setting",
+      "guardrails.synthetic_voice"
+     ],
+     [
+      "Set",
+      "is_enabled: true"
+     ]
+    ]
+   },
+   "say": "In the agent settings by API, enable the synthetic voice guardrail. It's off by default.",
+   "hl": [
+    "enable",
+    "off"
+   ],
+   "chip": "enable"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "The opposite exists too",
+    "rows": [
+     [
+      "Setting",
+      "guardrails.human_voice"
+     ]
+    ]
+   },
+   "say": "There's also a human voice guardrail, for the opposite case.",
+   "hl": [
+    "human",
+    "opposite"
+   ],
+   "chip": "human"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Assume every caller is a person",
+    "good": "Check first on sensitive calls"
+   },
+   "say": "Use it where a fake voice could hurt. So who called you today?",
+   "hl": [
+    "fake",
+    "today"
+   ],
+   "chip": "fake"
+  }
+ ]
+}

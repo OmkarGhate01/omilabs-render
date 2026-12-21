@@ -1,0 +1,160 @@
+{
+ "id": "vx002j",
+ "series": "VOICE CHANGER V2",
+ "title": "Sing It Badly, Hear It in Another Voice",
+ "search_kw": "Voice",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Song idea, wrong voice?",
+    "brand": "Voice Changer v2",
+    "pill": "NEW",
+    "stat": "24",
+    "sub": "semitones up or down"
+   },
+   "say": "Got a song idea, but not the voice for it? Hum it anyway.",
+   "hl": [
+    "song",
+    "voice"
+   ],
+   "chip": "song"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Before and after",
+    "rows": [
+     [
+      "You",
+      "sing into your phone"
+     ],
+     [
+      "Out comes",
+      "another voice, same melody"
+     ]
+    ]
+   },
+   "say": "You sing. Another voice performs the same melody.",
+   "hl": [
+    "sing",
+    "melody"
+   ],
+   "chip": "sing"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "The one switch",
+    "rows": [
+     [
+      "Turn on",
+      "Expressive"
+     ],
+     [
+      "Made for",
+      "singing, characters"
+     ]
+    ]
+   },
+   "say": "The secret is one switch, called Expressive. It's made for singing.",
+   "hl": [
+    "switch",
+    "Expressive"
+   ],
+   "chip": "switch"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Voice Changer tab",
+     "Upload your take",
+     "Expressive on",
+     "Generate"
+    ]
+   },
+   "say": "Upload your take, turn Expressive on, and press Generate.",
+   "hl": [
+    "Upload",
+    "Generate"
+   ],
+   "chip": "Upload"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "±24",
+    "label": "Semitones of pitch shift"
+   },
+   "say": "Too low for you? Shift the pitch up to twenty four semitones.",
+   "hl": [
+    "pitch",
+    "four"
+   ],
+   "chip": "pitch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Also great for",
+    "rows": [
+     [
+      "Game characters",
+      "yes"
+     ],
+     [
+      "Sports commentary",
+      "yes"
+     ]
+    ]
+   },
+   "say": "It also works for game characters and sports commentary.",
+   "hl": [
+    "characters",
+    "sports"
+   ],
+   "chip": "characters"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Better result",
+    "rows": [
+     [
+      "Record",
+      "clean, no clipping"
+     ],
+     [
+      "Noise?",
+      "Remove Background Noise"
+     ]
+    ]
+   },
+   "say": "Record it clean, or switch on noise removal. So, what will you sing?",
+   "hl": [
+    "clean",
+    "sing"
+   ],
+   "chip": "clean"
+  }
+ ]
+}

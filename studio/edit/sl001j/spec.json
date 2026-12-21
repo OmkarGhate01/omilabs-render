@@ -1,0 +1,147 @@
+{
+ "id": "sl001j",
+ "series": "CLAUDE BROWSER",
+ "title": "Let Claude Sign In Without Your Password",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI stuck at the login page?",
+    "brand": "Saved logins",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "sign-in"
+   },
+   "say": "Does Claude keep stopping at the login page? Sign in once.",
+   "hl": [
+    "stopping",
+    "once"
+   ],
+   "chip": "stopping"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Start a browser task",
+     "Sign in yourself",
+     "Save for next time"
+    ]
+   },
+   "say": "During a browser task, sign in yourself, then choose Save for next time.",
+   "hl": [
+    "yourself",
+    "Save"
+   ],
+   "chip": "yourself"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Claude reads your password",
+    "good": "The browser types it, hidden from Claude"
+   },
+   "say": "Claude never sees it. The browser types the password.",
+   "hl": [
+    "never",
+    "browser"
+   ],
+   "chip": "never"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "You still approve",
+    "rows": [
+     [
+      "Default",
+      "locked with your passkey"
+     ],
+     [
+      "Each sign-in",
+      "you say yes"
+     ]
+    ]
+   },
+   "say": "By default it's locked with your passkey, and you approve every sign in.",
+   "hl": [
+    "passkey",
+    "approve"
+   ],
+   "chip": "passkey"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Think before Always allow",
+    "rows": [
+     [
+      "Then",
+      "Anthropic holds the key"
+     ]
+    ]
+   },
+   "say": "Careful with Always allow. Then Anthropic holds the key to that password.",
+   "hl": [
+    "Careful",
+    "key"
+   ],
+   "chip": "Careful"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Many banks: can't be saved",
+     "Company single sign-on: no"
+    ]
+   },
+   "say": "Many banks and company logins can't be saved.",
+   "hl": [
+    "banks",
+    "company"
+   ],
+   "chip": "banks"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "Pro, Max, Ultra"
+     ],
+     [
+      "Country",
+      "US only for now"
+     ]
+    ]
+   },
+   "say": "It's a beta in the US, on paid plans. So which login stops you?",
+   "hl": [
+    "US",
+    "stops"
+   ],
+   "chip": "US"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "ar001j",
+ "series": "ELEVENAGENTS ARCHITECT",
+ "title": "Let Your Voice Agent Fix Itself Overnight",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent keeps making mistakes?",
+    "brand": "Architect",
+    "pill": "NEW",
+    "stat": "1 AM",
+    "sub": "it starts working"
+   },
+   "say": "Your voice agent keeps making the same mistake? Let it suggest the fix.",
+   "hl": [
+    "mistake",
+    "fix"
+   ],
+   "chip": "mistake"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "It finds the top issue",
+     "Drafts a change",
+     "You approve it"
+    ]
+   },
+   "say": "Every night it takes the top issue, drafts a change, and waits for you.",
+   "hl": [
+    "night",
+    "waits"
+   ],
+   "chip": "night"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Architect tab",
+     "Tasks",
+     "Self-improving",
+     "Set up"
+    ]
+   },
+   "say": "Open your agent's Architect tab, then Tasks, then Self improving.",
+   "hl": [
+    "Architect",
+    "Self"
+   ],
+   "chip": "Architect"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Start small",
+    "rows": [
+     [
+      "Slider",
+      "Fewer to More"
+     ],
+     [
+      "Example",
+      "up to 3 proposals a night"
+     ]
+    ]
+   },
+   "say": "Move the slider to Fewer first. Three proposals a night is plenty.",
+   "hl": [
+    "Fewer",
+    "Three"
+   ],
+   "chip": "Fewer"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Or set a goal",
+    "rows": [
+     [
+      "Template",
+      "resolve more without a hand-off"
+     ],
+     [
+      "Limit",
+      "3 active goals per agent"
+     ]
+    ]
+   },
+   "say": "You can also give it a goal, like: solve more calls without a transfer.",
+   "hl": [
+    "goal",
+    "transfer"
+   ],
+   "chip": "goal"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Goes live by itself",
+    "good": "You read it, test it, merge it"
+   },
+   "say": "Nothing goes live alone. You read it, test it, then merge.",
+   "hl": [
+    "Nothing",
+    "test"
+   ],
+   "chip": "Nothing"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cost",
+    "rows": [
+     [
+      "Billed",
+      "as Architect usage"
+     ],
+     [
+      "Stop",
+      "Turn off, anytime"
+     ]
+    ]
+   },
+   "say": "It's billed by usage. So which mistake should it fix first?",
+   "hl": [
+    "usage",
+    "mistake"
+   ],
+   "chip": "usage"
+  }
+ ]
+}

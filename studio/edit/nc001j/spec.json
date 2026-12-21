@@ -1,0 +1,145 @@
+{
+ "id": "nc001j",
+ "series": "GEMINI COMICS",
+ "title": "Turn Boring Notes into a Comic Book",
+ "search_kw": "Comic",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Notes too boring to read?",
+    "brand": "Gemini Notebook",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "click"
+   },
+   "say": "Notes too boring to read? Turn them into a comic.",
+   "hl": [
+    "boring",
+    "comic"
+   ],
+   "chip": "boring"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: ten pages of text",
+    "good": "After: a comic that explains it"
+   },
+   "say": "Before: pages of text. After: a comic that explains it.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open your notebook",
+     "Studio panel",
+     "Comic"
+    ]
+   },
+   "say": "Open your notebook, go to the Studio panel, and pick Comic.",
+   "hl": [
+    "Studio",
+    "Comic"
+   ],
+   "chip": "Studio"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Visual style",
+     "Language",
+     "Format",
+     "Length"
+    ]
+   },
+   "say": "Choose the style, the language, the format and the length.",
+   "hl": [
+    "style",
+    "language"
+   ],
+   "chip": "style"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Don't like a page?",
+    "rows": [
+     [
+      "Open the comic",
+      "Revise"
+     ],
+     [
+      "Type",
+      "what to change"
+     ]
+    ]
+   },
+   "say": "Don't like one page? Click Revise and type what to change.",
+   "hl": [
+    "Revise",
+    "change"
+   ],
+   "chip": "Revise"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "On your phone",
+    "rows": [
+     [
+      "Google's tip",
+      "use portrait mode"
+     ]
+    ]
+   },
+   "say": "On your phone, portrait mode scrolls page by page.",
+   "hl": [
+    "phone",
+    "portrait"
+   ],
+   "chip": "phone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Before an exam",
+    "rows": [
+     [
+      "Google says",
+      "comics may contain mistakes"
+     ]
+    ]
+   },
+   "say": "It can get facts wrong, so check it. Which chapter becomes a comic?",
+   "hl": [
+    "wrong",
+    "chapter"
+   ],
+   "chip": "wrong"
+  }
+ ]
+}

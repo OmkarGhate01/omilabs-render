@@ -1,0 +1,147 @@
+{
+ "id": "df001j",
+ "series": "DEEPGRAM FLUX 1.5",
+ "title": "Voice Agent Mishears Names? Change One Line",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#13EF95",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent mishears names?",
+    "brand": "Deepgram Flux 1.5",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "line of code"
+   },
+   "say": "Does your voice agent mishear names and account numbers? Change one line.",
+   "hl": [
+    "names",
+    "one"
+   ],
+   "chip": "names"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Hears each reply alone",
+    "good": "Remembers the earlier turns"
+   },
+   "say": "The new model remembers earlier turns, so short replies make sense.",
+   "hl": [
+    "remembers",
+    "short"
+   ],
+   "chip": "remembers"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "A quick yes",
+     "Customer names",
+     "Account numbers"
+    ]
+   },
+   "say": "It's better at a quick yes, at names, and at account numbers.",
+   "hl": [
+    "yes",
+    "numbers"
+   ],
+   "chip": "yes"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "English agents",
+    "rows": [
+     [
+      "model=",
+      "flux-general-en-v1.5"
+     ]
+    ]
+   },
+   "say": "For English, set the model name to the version one point five one.",
+   "hl": [
+    "English",
+    "version"
+   ],
+   "chip": "English"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Many languages",
+    "rows": [
+     [
+      "model=",
+      "flux-general-multi-v1.5"
+     ],
+     [
+      "Languages",
+      "55, up from 10"
+     ]
+    ]
+   },
+   "say": "The multilingual one now covers fifty five languages, up from ten.",
+   "hl": [
+    "fifty",
+    "ten"
+   ],
+   "chip": "fifty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Easy to miss",
+    "rows": [
+     [
+      "No version in the name",
+      "you still get v1.0"
+     ]
+    ]
+   },
+   "say": "Careful: without the version in the name, you still get the old one.",
+   "hl": [
+    "without",
+    "old"
+   ],
+   "chip": "without"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Not everywhere yet",
+    "rows": [
+     [
+      "EU, India, Australia",
+      "coming weeks"
+     ]
+    ]
+   },
+   "say": "EU and India endpoints come later. So what does your agent mishear?",
+   "hl": [
+    "later",
+    "mishear"
+   ],
+   "chip": "later"
+  }
+ ]
+}

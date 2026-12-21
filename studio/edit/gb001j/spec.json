@@ -1,0 +1,152 @@
+{
+ "id": "gb001j",
+ "series": "GROK BUILD",
+ "title": "Build iPhone Apps Without Owning a Mac",
+ "search_kw": "iPhone Apps",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#9CA3AF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "No Mac, no iPhone app?",
+    "brand": "Grok Build",
+    "pill": "NEW",
+    "stat": "0",
+    "sub": "Macs needed"
+   },
+   "say": "No Mac, so no iPhone app? Use one inside your AI agent.",
+   "hl": [
+    "Mac",
+    "inside"
+   ],
+   "chip": "Mac"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "What you get",
+    "rows": [
+     [
+      "A cloud Mac",
+      "with Xcode"
+     ],
+     [
+      "Plus",
+      "the iOS Simulator"
+     ]
+    ]
+   },
+   "say": "The agent gets its own cloud Mac, with Xcode and the iPhone simulator.",
+   "hl": [
+    "cloud",
+    "simulator"
+   ],
+   "chip": "cloud"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open the agent window",
+     "Choose macOS",
+     "Give it the task"
+    ]
+   },
+   "say": "Open the agent window, choose macOS, and give it the task.",
+   "hl": [
+    "macOS",
+    "task"
+   ],
+   "chip": "macOS"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Apple account and signing first",
+    "good": "Simulator runs need neither"
+   },
+   "say": "Simulator runs need no Apple account and no signing.",
+   "hl": [
+    "no",
+    "signing"
+   ],
+   "chip": "no"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mobile",
+    "title": "Android too",
+    "rows": [
+     [
+      "Runs",
+      "the full Android emulator"
+     ],
+     [
+      "Turn on",
+      "nested virtualization"
+     ]
+    ]
+   },
+   "say": "Android? It can run the full emulator on Linux as well.",
+   "hl": [
+    "Android",
+    "emulator"
+   ],
+   "chip": "Android"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "iPhone",
+     "iPad",
+     "Apple Watch"
+    ]
+   },
+   "say": "It also covers iPad and Apple Watch apps.",
+   "hl": [
+    "iPad",
+    "Watch"
+   ],
+   "chip": "iPad"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Status",
+    "rows": [
+     [
+      "Beta",
+      "open to all users"
+     ],
+     [
+      "Since",
+      "17 Dec 2026"
+     ]
+    ]
+   },
+   "say": "It's a beta, open to all users. So what will you build first?",
+   "hl": [
+    "beta",
+    "build"
+   ],
+   "chip": "beta"
+  }
+ ]
+}

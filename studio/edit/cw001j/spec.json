@@ -1,0 +1,151 @@
+{
+ "id": "cw001j",
+ "series": "CLAUDE WHITEBOARDS",
+ "title": "Turn Messy Ideas into a Plan with Claude",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Ideas all over the place?",
+    "brand": "Claude Whiteboards",
+    "pill": "HOW TO",
+    "stat": "$0",
+    "sub": "on the free plan"
+   },
+   "say": "Ideas all over the place? Put them on one board and let Claude sort them.",
+   "hl": [
+    "Ideas",
+    "sort"
+   ],
+   "chip": "Ideas"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "30 random sticky notes",
+    "good": "Groups by theme, with next steps"
+   },
+   "say": "Before: random notes. After: groups by theme.",
+   "hl": [
+    "random",
+    "theme"
+   ],
+   "chip": "random"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Start with this",
+    "rows": [
+     [
+      "Type",
+      "Start a whiteboard to plan our product launch"
+     ]
+    ]
+   },
+   "say": "Say: start a whiteboard to plan our product launch.",
+   "hl": [
+    "whiteboard",
+    "launch"
+   ],
+   "chip": "whiteboard"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Or just talk",
+    "rows": [
+     [
+      "Tap",
+      "the microphone"
+     ],
+     [
+      "Then",
+      "the check mark"
+     ]
+    ]
+   },
+   "say": "Or tap the microphone and think out loud.",
+   "hl": [
+    "microphone",
+    "loud"
+   ],
+   "chip": "microphone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "The best part",
+    "rows": [
+     [
+      "Type",
+      "Turn this board into a project plan"
+     ]
+    ]
+   },
+   "say": "Then the best part: turn this board into a project plan.",
+   "hl": [
+    "best",
+    "plan"
+   ],
+   "chip": "best"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Export as PNG",
+     "Send to Miro or Lucid",
+     "Make it a doc or deck"
+    ]
+   },
+   "say": "Export a picture, or send it to Miro or Lucid.",
+   "hl": [
+    "picture",
+    "Miro"
+   ],
+   "chip": "picture"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Free plan",
+    "rows": [
+     [
+      "Boards",
+      "yes"
+     ],
+     [
+      "Sharing",
+      "paid plans only"
+     ]
+    ]
+   },
+   "say": "Free boards stay private. Sharing needs a paid plan. So what's on your mind?",
+   "hl": [
+    "private",
+    "mind"
+   ],
+   "chip": "private"
+  }
+ ]
+}

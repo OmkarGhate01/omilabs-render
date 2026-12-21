@@ -1,0 +1,161 @@
+{
+ "id": "ct001j",
+ "series": "CLAUDE FILES",
+ "title": "Let Claude File Your Documents for You",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Downloads folder a mess?",
+    "brand": "Claude connectors",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "sentence"
+   },
+   "say": "Is your downloads folder a mess? Let Claude put files where they belong.",
+   "hl": [
+    "mess",
+    "files"
+   ],
+   "chip": "mess"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Say this",
+    "rows": [
+     [
+      "Attach",
+      "a receipt"
+     ],
+     [
+      "Type",
+      "Put this in my Receipts folder"
+     ]
+    ]
+   },
+   "say": "Attach a receipt and say: put this in my Receipts folder.",
+   "hl": [
+    "receipt",
+    "folder"
+   ],
+   "chip": "receipt"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Connect your storage app",
+     "Attach the file",
+     "Say where it goes"
+    ]
+   },
+   "say": "Connect your storage app once, attach the file, and say where it goes.",
+   "hl": [
+    "Connect",
+    "where"
+   ],
+   "chip": "Connect"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "It works both ways",
+    "rows": [
+     [
+      "Type",
+      "Get the Q3 report from my Finance folder"
+     ]
+    ]
+   },
+   "say": "It works backwards too: get the Q three report from my Finance folder.",
+   "hl": [
+    "backwards",
+    "report"
+   ],
+   "chip": "backwards"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "It asks first",
+    "rows": [
+     [
+      "Before",
+      "the first file, for each app"
+     ]
+    ]
+   },
+   "say": "Claude asks before the first file goes to each app.",
+   "hl": [
+    "asks",
+    "first"
+   ],
+   "chip": "asks"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Good to know",
+    "rows": [
+     [
+      "Can send",
+      "files"
+     ],
+     [
+      "Can't send",
+      "whole folders"
+     ]
+    ]
+   },
+   "say": "It sends files, not whole folders.",
+   "hl": [
+    "files",
+    "folders"
+   ],
+   "chip": "files"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Pro, Max, Ultra",
+      "on now"
+     ],
+     [
+      "Free",
+      "rolling out, up to 30 MB"
+     ]
+    ]
+   },
+   "say": "It's on for paid plans, and rolling out on Free. So what gets filed first?",
+   "hl": [
+    "Free",
+    "filed"
+   ],
+   "chip": "Free"
+  }
+ ]
+}

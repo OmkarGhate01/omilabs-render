@@ -1,0 +1,145 @@
+{
+ "id": "in001j",
+ "series": "INWORLD STT 1.5",
+ "title": "Transcribe an Hour of Calls for 10 Cents",
+ "search_kw": "Transcribe",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Transcription bills too high?",
+    "brand": "Realtime STT-1.5",
+    "pill": "NEW",
+    "stat": "$0.10",
+    "sub": "per audio hour"
+   },
+   "say": "Paying too much for transcripts? One hour now costs ten cents.",
+   "hl": [
+    "hour",
+    "ten"
+   ],
+   "chip": "hour"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Do the math",
+    "rows": [
+     [
+      "100 hours",
+      "$10"
+     ],
+     [
+      "1,000 hours",
+      "$100"
+     ]
+    ]
+   },
+   "say": "One hundred hours of calls would cost ten dollars.",
+   "hl": [
+    "hundred",
+    "ten"
+   ],
+   "chip": "hundred"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "platform.inworld.ai",
+    "button": "STT playground"
+   },
+   "say": "Try it first. Open the Inworld playground and speak.",
+   "hl": [
+    "Try",
+    "speak"
+   ],
+   "chip": "Try"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Old: 3.85% word errors",
+    "good": "New: 2.53% word errors"
+   },
+   "say": "Inworld says word errors in English dropped by a third.",
+   "hl": [
+    "errors",
+    "third"
+   ],
+   "chip": "errors"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who said what?",
+    "rows": [
+     [
+      "Add-on",
+      "speaker labels"
+     ],
+     [
+      "Also",
+      "word timestamps"
+     ]
+    ]
+   },
+   "say": "It can also label speakers, but that's a paid add on.",
+   "hl": [
+    "speakers",
+    "paid"
+   ],
+   "chip": "speakers"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Already a customer?",
+    "rows": [
+     [
+      "Change modelId to",
+      "inworld/inworld-stt-1.5"
+     ]
+    ]
+   },
+   "say": "Already use it? Change one line, the model name.",
+   "hl": [
+    "one",
+    "name"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "30 languages",
+     "Files up to 6 hours",
+     "100 key terms"
+    ]
+   },
+   "say": "It covers thirty languages. So which calls would you transcribe?",
+   "hl": [
+    "thirty",
+    "transcribe"
+   ],
+   "chip": "thirty"
+  }
+ ]
+}

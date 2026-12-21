@@ -1,0 +1,147 @@
+{
+ "id": "mi001j",
+ "series": "MUSE INTERESTS",
+ "title": "Stop Muse Chats Shaping Your Instagram Ads",
+ "search_kw": "Instagram Ads",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#0866FF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI chats becoming ads?",
+    "brand": "Muse Interests",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "setting"
+   },
+   "say": "Do you want your AI chats to shape your Instagram ads? Check this.",
+   "hl": [
+    "chats",
+    "ads"
+   ],
+   "chip": "chats"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "What it shares",
+    "rows": [
+     [
+      "Shared",
+      "a summary of your interests"
+     ],
+     [
+      "Not shared",
+      "the whole chat"
+     ]
+    ]
+   },
+   "say": "Muse can share a summary of your interests with Instagram and Facebook.",
+   "hl": [
+    "summary",
+    "Instagram"
+   ],
+   "chip": "summary"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open Muse",
+     "Settings",
+     "Interests connector"
+    ]
+   },
+   "say": "Open Muse, go to Settings, and find the Interests connector.",
+   "hl": [
+    "Settings",
+    "Interests"
+   ],
+   "chip": "Settings"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Connected: summary is shared",
+    "good": "Disconnected: sharing stops"
+   },
+   "say": "Tap disconnect, and the sharing stops.",
+   "hl": [
+    "disconnect",
+    "stops"
+   ],
+   "chip": "disconnect"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Or keep it, but clean it",
+    "rows": [
+     [
+      "Say to Muse",
+      "remove this interest"
+     ]
+    ]
+   },
+   "say": "Or keep it, and just tell Muse to remove one interest.",
+   "hl": [
+    "keep",
+    "remove"
+   ],
+   "chip": "keep"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "On by default for",
+    "rows": [
+     [
+      "New Muse users",
+      "with other Meta profiles"
+     ]
+    ]
+   },
+   "say": "For new users with other Meta profiles, it's on by default.",
+   "hl": [
+    "new",
+    "default"
+   ],
+   "chip": "new"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "When ads start",
+    "rows": [
+     [
+      "Meta says",
+      "not before 31 March"
+     ]
+    ]
+   },
+   "say": "Meta says ads won't use it before March thirty first. So, is yours on?",
+   "hl": [
+    "March",
+    "on"
+   ],
+   "chip": "March"
+  }
+ ]
+}

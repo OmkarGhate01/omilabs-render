@@ -1,0 +1,158 @@
+{
+ "id": "cs001j",
+ "series": "CLAUDE SHEETS",
+ "title": "Get a Budget Sheet with Formulas from One Line",
+ "search_kw": "Budget Sheet",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Hate writing formulas?",
+    "brand": "Claude Sheets",
+    "pill": "HOW TO",
+    "stat": "350+",
+    "sub": "functions"
+   },
+   "say": "Hate writing spreadsheet formulas? Type one line and get the whole sheet.",
+   "hl": [
+    "formulas",
+    "whole"
+   ],
+   "chip": "formulas"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Type this",
+    "rows": [
+     [
+      "Example",
+      "Make a hiring budget by team and quarter"
+     ]
+    ]
+   },
+   "say": "Type: make a hiring budget by team and quarter.",
+   "hl": [
+    "budget",
+    "quarter"
+   ],
+   "chip": "budget"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Empty grid, blinking cursor",
+    "good": "Tabs, formulas, totals"
+   },
+   "say": "You get tabs, formulas and totals, ready to edit.",
+   "hl": [
+    "tabs",
+    "edit"
+   ],
+   "chip": "tabs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Need one formula?",
+    "rows": [
+     [
+      "Type",
+      "= and describe it"
+     ],
+     [
+      "Then",
+      "Write this formula"
+     ]
+    ]
+   },
+   "say": "Need one formula? Type equals, then describe it in plain words.",
+   "hl": [
+    "equals",
+    "plain"
+   ],
+   "chip": "equals"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "x",
+    "title": "Error in a cell?",
+    "rows": [
+     [
+      "Click",
+      "Fix with Claude"
+     ]
+    ]
+   },
+   "say": "See an error? Click Fix with Claude.",
+   "hl": [
+    "error",
+    "Fix"
+   ],
+   "chip": "error"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Take it with you",
+    "rows": [
+     [
+      "Export",
+      "Excel or CSV"
+     ],
+     [
+      "Not yet",
+      "macros, PDF export"
+     ]
+    ]
+   },
+   "say": "Export it to Excel. Macros don't work yet.",
+   "hl": [
+    "Excel",
+    "Macros"
+   ],
+   "chip": "Excel"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "gift",
+    "title": "Free plan too",
+    "rows": [
+     [
+      "Status",
+      "rolling out to every plan"
+     ],
+     [
+      "Works on",
+      "web, desktop, phone"
+     ]
+    ]
+   },
+   "say": "It's rolling out to every plan, even Free. So what's your first sheet?",
+   "hl": [
+    "Free",
+    "first"
+   ],
+   "chip": "Free"
+  }
+ ]
+}

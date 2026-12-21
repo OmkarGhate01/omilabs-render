@@ -1,0 +1,144 @@
+{
+ "id": "pi001j",
+ "series": "PERPLEXITY APPS",
+ "title": "Turn an AI-Made Tool into a Desktop App",
+ "search_kw": "Desktop App",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#20B8CD",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Lost that AI tool again?",
+    "brand": "Perplexity Computer",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "click"
+   },
+   "say": "Built a tool with AI and lost it in your chats? Install it.",
+   "hl": [
+    "lost",
+    "Install"
+   ],
+   "chip": "lost"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "First, make one",
+    "rows": [
+     [
+      "Type",
+      "Build a habit tracker with a weekly streak view"
+     ]
+    ]
+   },
+   "say": "First, make one: build a habit tracker with a weekly streak.",
+   "hl": [
+    "make",
+    "habit"
+   ],
+   "chip": "make"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open the app's menu",
+     "Install as app",
+     "Opens in its own window"
+    ]
+   },
+   "say": "Then open its menu, and choose Install as app.",
+   "hl": [
+    "menu",
+    "Install"
+   ],
+   "chip": "menu"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Buried in an old chat",
+    "good": "Its own window on your desktop"
+   },
+   "say": "Now it opens in its own window, like a normal program.",
+   "hl": [
+    "own",
+    "normal"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Budget dashboard",
+     "Kanban board",
+     "Habit tracker"
+    ]
+   },
+   "say": "Good ones to try: a budget dashboard, or a board for your team.",
+   "hl": [
+    "budget",
+    "board"
+   ],
+   "chip": "budget"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Where it works",
+    "rows": [
+     [
+      "Browser",
+      "desktop Chrome or Edge"
+     ],
+     [
+      "Since",
+      "16 Dec 2026"
+     ]
+    ]
+   },
+   "say": "It works in Chrome and Edge, on a computer.",
+   "hl": [
+    "Chrome",
+    "Edge"
+   ],
+   "chip": "Chrome"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "One idea",
+    "rows": [
+     [
+      "Pick",
+      "a task you do daily"
+     ]
+    ]
+   },
+   "say": "Pick something you do every day. So which tool do you build first?",
+   "hl": [
+    "every",
+    "build"
+   ],
+   "chip": "every"
+  }
+ ]
+}

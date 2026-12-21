@@ -1,0 +1,152 @@
+{
+ "id": "aw001j",
+ "series": "CHATGPT WATCH",
+ "title": "Message Your ChatGPT Dot from Apple Watch",
+ "search_kw": "Apple Watch",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Phone in the other room?",
+    "brand": "ChatGPT dots",
+    "pill": "HOW TO",
+    "stat": "3",
+    "sub": "steps"
+   },
+   "say": "Phone in the other room? Talk to your ChatGPT dot from your watch.",
+   "hl": [
+    "other",
+    "watch"
+   ],
+   "chip": "other"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "iPhone Watch app",
+     "Install ChatGPT",
+     "Sign in with iPhone"
+    ]
+   },
+   "say": "On your iPhone, open the Watch app, install ChatGPT, and sign in.",
+   "hl": [
+    "install",
+    "sign"
+   ],
+   "chip": "install"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Read its messages",
+     "Dictate a reply",
+     "Start a voice call"
+    ]
+   },
+   "say": "Read messages, dictate a reply, or start a voice call.",
+   "hl": [
+    "dictate",
+    "call"
+   ],
+   "chip": "dictate"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Every ChatGPT chat",
+    "good": "Only your dot"
+   },
+   "say": "One catch: normal chats aren't there. Only your dot is.",
+   "hl": [
+    "catch",
+    "dot"
+   ],
+   "chip": "catch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "One-tap access",
+    "rows": [
+     [
+      "Hold",
+      "the watch face"
+     ],
+     [
+      "Tap",
+      "Edit, add ChatGPT"
+     ]
+    ]
+   },
+   "say": "Hold the watch face, tap Edit, and add it for one tap access.",
+   "hl": [
+    "Hold",
+    "Edit"
+   ],
+   "chip": "Hold"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "You need",
+    "rows": [
+     [
+      "Watch",
+      "watchOS 26 or later"
+     ],
+     [
+      "Phone",
+      "paired iPhone, online"
+     ]
+    ]
+   },
+   "say": "You need watchOS twenty six and an iPhone that's online.",
+   "hl": [
+    "need",
+    "online"
+   ],
+   "chip": "need"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "Plus, Pro, Business"
+     ],
+     [
+      "Age",
+      "18+"
+     ]
+    ]
+   },
+   "say": "It's for Plus, Pro and Business. So, where did you leave your phone?",
+   "hl": [
+    "Plus",
+    "phone"
+   ],
+   "chip": "Plus"
+  }
+ ]
+}
