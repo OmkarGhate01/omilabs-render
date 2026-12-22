@@ -64,11 +64,16 @@
   "gta-carry-possessed-c02.mp4",
   "gta-carry-silent-c01.mp4",
   "gta-insaan-bank-c03.mp4",
-  "gta-techno-collection-c01.mp4"
+  "gta-techno-collection-c01.mp4",
+  "gta-carry-silent-c03.mp4",
+  "gta-insaan-bank-c01.mp4",
+  "gta-myth-burnt-c02.mp4",
+  "gta-raka-cop-c02.mp4",
+  "gta-techno-collection-c02.mp4"
  ],
  "part": {
   "funny": 5,
-  "heist": 4,
+  "heist": 5,
   "fails": 4
  }
 }
