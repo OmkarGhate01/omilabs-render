@@ -1,0 +1,24 @@
+{
+ "id": "rank-heist5",
+ "url": "https://www.youtube.com/@TheSixMoments",
+ "streamer": "Various",
+ "channel": "",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "credits": "Clips from GTA 6 streams by CarryisLive, Live Insaan, Mythpat, RakaZone Gaming, Techno Gamerz - full streams on their YouTube channels",
+ "clips": [
+  {
+   "file": "gta-rank-heist5-c01.mp4",
+   "start": 0,
+   "len": 40,
+   "score": 10,
+   "title": "Ranking the Craziest GTA 6 Heists (Part 5) 💰 #gta6 #shorts",
+   "pri": 6,
+   "hook": "",
+   "thumb": "CRAZIEST HEISTS",
+   "caps": false,
+   "cover": "Published-Assets/gta6/covers/rank-heist5.jpg"
+  }
+ ]
+}
