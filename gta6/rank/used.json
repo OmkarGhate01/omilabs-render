@@ -69,11 +69,16 @@
   "gta-insaan-bank-c01.mp4",
   "gta-myth-burnt-c02.mp4",
   "gta-raka-cop-c02.mp4",
-  "gta-techno-collection-c02.mp4"
+  "gta-techno-collection-c02.mp4",
+  "gta-carry-lucia-c03.mp4",
+  "gta-myth-hospital-c04.mp4",
+  "gta-raka-1-c11.mp4",
+  "gta-raka-1-c14.mp4",
+  "gta-raka-cop-c03.mp4"
  ],
  "part": {
   "funny": 5,
   "heist": 5,
-  "fails": 4
+  "fails": 5
  }
 }
