@@ -49,3 +49,9 @@ Covered in `specs_uf.py` (23 Shorts, ids ending in j, + long av22b): ElevenCreat
 Not made, official page not read: Suno v6.1 model, Claude personal finance privacy mode (US only), ChatGPT release-notes extras (new voices, iPhone Reminders).
 Skipped as research / enterprise / niche: INTELLECT-4, Matilda Quokka 1, Noetra, Apple FLiTo, Comfy Tatami, SpannerCG, Model Specializer, TinkerBench, OpenAI Agents SDK 0.28, Perplexity Teammates (Max only) and Time Machine API, Claude Code admin features, Microsoft 365 Copilot admin items.
 Checking layouts without the runner: render stills locally with fake word timings; fonts.gstatic.com is blocked in the cloud session, so load Poppins from the npm package @fontsource/poppins in a scratch copy of reels.
+
+## AI updates covered / skipped (23 Dec 2026 routine, window 20-23 Dec)
+Covered in `specs_ug.py` (7 Shorts, ids ending in k, + long av23): Claude Opus 5.6, Claude Sonnet 5.6 (free default), Claude 3D Builds, Google Antigravity mobile app, Mistral Voxtral 3.1, ElevenLabs designed voices in songs, ElevenLabs early end-of-turn STT events.
+Already covered earlier (not repeated): Eleven Lipsync (API now GA), Dubbing v2.5 sung vocals, Voice Design v4.
+Not made, no official page readable: Kimi K3.2 Flash (only secondhand reports), Meta Muse Network (about.fb.com not readable from the cloud session).
+Skipped as enterprise / vetted / niche: GPT-6.2 Cyber, OpenAI Voyager (GPT-Ada, partners only), OpenAI models on Google Cloud (announcement), Pi Roam, darktable-mcp.

@@ -1,0 +1,150 @@
+{
+ "id": "vo001k",
+ "series": "VOXTRAL 3.1",
+ "title": "Transcribe Audio: One Hour for 21 Cents",
+ "search_kw": "Transcribe Audio",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#FA520F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Transcripts costing too much?",
+    "brand": "Mistral Voxtral 3.1",
+    "pill": "NEW",
+    "stat": "$0.0035",
+    "sub": "per minute"
+   },
+   "say": "Paying too much for transcripts? This costs a third of a cent a minute.",
+   "hl": [
+    "audio",
+    "cent"
+   ],
+   "chip": "audio"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "$0.21",
+    "label": "For one hour of audio"
+   },
+   "say": "So one hour of audio is about twenty one cents.",
+   "hl": [
+    "hour",
+    "twenty"
+   ],
+   "chip": "hour"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Mini Transcribe",
+     "Small Transcribe",
+     "Realtime Transcribe",
+     "Mini TTS"
+    ]
+   },
+   "say": "Mistral released four audio models: three for transcribing, one for speech.",
+   "hl": [
+    "four",
+    "speech"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "console.mistral.ai",
+    "button": "AI Studio"
+   },
+   "say": "Try them in Mistral AI Studio, or by API. They're in public preview.",
+   "hl": [
+    "Studio",
+    "preview"
+   ],
+   "chip": "Studio"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Languages",
+    "rows": [
+     [
+      "Transcribe",
+      "54 languages"
+     ],
+     [
+      "Realtime",
+      "46 languages"
+     ]
+    ]
+   },
+   "say": "Transcription covers fifty four languages, realtime covers forty six.",
+   "hl": [
+    "fifty",
+    "forty"
+   ],
+   "chip": "fifty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "Text to speech",
+    "rows": [
+     [
+      "Price",
+      "$13 per 1M characters"
+     ],
+     [
+      "Voice clone",
+      "30-second clip"
+     ]
+    ]
+   },
+   "say": "The speech model costs thirteen dollars per million characters, and clones from thirty seconds.",
+   "hl": [
+    "thirteen",
+    "thirty"
+   ],
+   "chip": "thirteen"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Big files",
+    "rows": [
+     [
+      "API",
+      "up to 2 GB"
+     ],
+     [
+      "AI Studio",
+      "up to 1 GB"
+     ]
+    ]
+   },
+   "say": "Files can be up to two gigabytes. So, what will you transcribe first?",
+   "hl": [
+    "two",
+    "transcribe"
+   ],
+   "chip": "two"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "sg001k",
+ "series": "ELEVENLABS MUSIC",
+ "title": "Make Your Own AI Voice Sing a Song",
+ "search_kw": "AI Voice",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Want a singer nobody else has?",
+    "brand": "ElevenLabs Music",
+    "pill": "NEW",
+    "stat": "1",
+    "sub": "voice, yours only"
+   },
+   "say": "Want a singer no one else has? Design one, then make it sing.",
+   "hl": [
+    "singer",
+    "sing"
+   ],
+   "chip": "singer"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Voice Design",
+     "Describe the voice",
+     "Save it"
+    ]
+   },
+   "say": "Step one: in Voice Design, describe the voice you want, and save it.",
+   "hl": [
+    "Design",
+    "save"
+   ],
+   "chip": "Design"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Example description",
+    "rows": [
+     [
+      "Try",
+      "warm, husky female voice, slow and soulful"
+     ]
+    ]
+   },
+   "say": "For example: a warm, husky voice, slow and soulful.",
+   "hl": [
+    "warm",
+    "soulful"
+   ],
+   "chip": "warm"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Music",
+     "Pick your designed voice",
+     "Generate the song"
+    ]
+   },
+   "say": "Step two: open Music, pick that voice, and generate your song.",
+   "hl": [
+    "Music",
+    "generate"
+   ],
+   "chip": "Music"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Bonus",
+    "rows": [
+     [
+      "Song with lyrics",
+      "translate it"
+     ],
+     [
+      "Then",
+      "re-sing it"
+     ]
+    ]
+   },
+   "say": "Bonus: a song with lyrics can be translated, and sung again.",
+   "hl": [
+    "translated",
+    "again"
+   ],
+   "chip": "translated"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Also in Flows",
+    "rows": [
+     [
+      "Use",
+      "the Flows music node"
+     ]
+    ]
+   },
+   "say": "It also works in the music node inside Flows.",
+   "hl": [
+    "Flows",
+    "node"
+   ],
+   "chip": "Flows"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "paid plans"
+     ],
+     [
+      "Since",
+      "21 December 2026"
+     ]
+    ]
+   },
+   "say": "It's on paid plans. So what would your singer sound like?",
+   "hl": [
+    "paid",
+    "singer"
+   ],
+   "chip": "paid"
+  }
+ ]
+}

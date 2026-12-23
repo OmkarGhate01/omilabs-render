@@ -1,0 +1,152 @@
+{
+ "id": "o6001k",
+ "series": "CLAUDE OPUS 5.6",
+ "title": "Claude Opus 5.6 Finished a Job Opus 5.5 Couldn't",
+ "search_kw": "Claude Opus 5.6",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Old model gave up halfway?",
+    "brand": "Claude Opus 5.6",
+    "pill": "NEW",
+    "stat": "3/5",
+    "sub": "builds that worked"
+   },
+   "say": "AI gives up on long jobs? Opus 5.6 finished one the old model never did.",
+   "hl": [
+    "gives",
+    "finished"
+   ],
+   "chip": "gives"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The test",
+    "rows": [
+     [
+      "Task",
+      "a Linux desktop in a browser"
+     ],
+     [
+      "Time limit",
+      "10 minutes"
+     ]
+    ]
+   },
+   "say": "Anthropic's test: build a working Linux desktop inside a browser, in ten minutes.",
+   "hl": [
+    "Linux",
+    "ten"
+   ],
+   "chip": "Linux"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Opus 5.5: never finished",
+    "good": "Opus 5.6: worked in 3 of 5 tries"
+   },
+   "say": "Opus 5.5 never finished. Opus 5.6 got it working in three of five tries.",
+   "hl": [
+    "never",
+    "three"
+   ],
+   "chip": "never"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Long jobs",
+    "rows": [
+     [
+      "Works for",
+      "hours, little steering"
+     ],
+     [
+      "Example",
+      "trace an outage to its cause"
+     ]
+    ]
+   },
+   "say": "It can work for hours with little steering, like tracing an outage to its root cause.",
+   "hl": [
+    "hours",
+    "outage"
+   ],
+   "chip": "hours"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Same as",
+      "Opus 5.5"
+     ],
+     [
+      "Plans",
+      "paid plans + API"
+     ]
+    ]
+   },
+   "say": "It costs the same as Opus 5.5, on paid plans and the API.",
+   "hl": [
+    "same",
+    "paid"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Model ID",
+    "rows": [
+     [
+      "API",
+      "claude-opus-5-6"
+     ]
+    ]
+   },
+   "say": "Developers, the model ID is claude opus five six.",
+   "hl": [
+    "Developers",
+    "ID"
+   ],
+   "chip": "Developers"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Short chats",
+    "good": "Long, messy jobs"
+   },
+   "say": "So it shines on long, messy jobs. Which job would you hand it first?",
+   "hl": [
+    "long",
+    "first"
+   ],
+   "chip": "long"
+  }
+ ]
+}

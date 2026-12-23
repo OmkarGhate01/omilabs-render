@@ -1,0 +1,162 @@
+{
+ "id": "td001k",
+ "series": "CLAUDE 3D BUILDS",
+ "title": "3D Printing Without CAD: Just Chat with Claude",
+ "search_kw": "3D Printing",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't use CAD software?",
+    "brand": "Claude 3D Builds",
+    "pill": "HOW TO",
+    "stat": "0",
+    "sub": "CAD skills needed"
+   },
+   "say": "Want to 3D print something, but can't use CAD? Just describe it to Claude.",
+   "hl": [
+    "print",
+    "describe"
+   ],
+   "chip": "print"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Anthropic's example",
+    "rows": [
+     [
+      "Ask",
+      "a low bookshelf, two shelves"
+     ],
+     [
+      "Size",
+      "48 in wide, 28 in tall"
+     ]
+    ]
+   },
+   "say": "Example: design a low bookshelf with two shelves, forty eight inches wide.",
+   "hl": [
+    "bookshelf",
+    "forty"
+   ],
+   "chip": "bookshelf"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Settings",
+     "Capabilities",
+     "Create and edit files: on"
+    ]
+   },
+   "say": "First, in Settings, Capabilities, turn on create and edit files.",
+   "hl": [
+    "Settings",
+    "files"
+   ],
+   "chip": "Settings"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Change: circle a spot",
+     "Parts: type exact size",
+     "Try it: physics test"
+    ]
+   },
+   "say": "Then fix it: circle a spot, type exact sizes, or test it with physics.",
+   "hl": [
+    "circle",
+    "physics"
+   ],
+   "chip": "circle"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Export",
+    "rows": [
+     [
+      "STL",
+      "shape only"
+     ],
+     [
+      "3MF",
+      "colors + print settings"
+     ],
+     [
+      "STEP",
+      "other CAD apps"
+     ]
+    ]
+   },
+   "say": "Export STL, 3MF or STEP, or download the 3MF straight for your printer.",
+   "hl": [
+    "STL",
+    "printer"
+   ],
+   "chip": "STL"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Beta",
+      "Pro, Max, Ultra"
+     ],
+     [
+      "Cost",
+      "uses more of your limit"
+     ]
+    ]
+   },
+   "say": "It's a beta on Pro, Max and Ultra, and each design uses more of your limit.",
+   "hl": [
+    "beta",
+    "limit"
+   ],
+   "chip": "beta"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Remember",
+    "rows": [
+     [
+      "Stress tests",
+      "estimates only"
+     ]
+    ]
+   },
+   "say": "Its stress tests are estimates. So, what would you print first?",
+   "hl": [
+    "estimates",
+    "print"
+   ],
+   "chip": "estimates"
+  }
+ ]
+}

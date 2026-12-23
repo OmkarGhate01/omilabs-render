@@ -1,0 +1,154 @@
+{
+ "id": "am001k",
+ "series": "ANTIGRAVITY MOBILE",
+ "title": "Approve Your AI Coding Agent from Your Phone",
+ "search_kw": "AI Coding Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent stuck while you're out?",
+    "brand": "Antigravity app",
+    "pill": "NEW",
+    "stat": "1",
+    "sub": "hand to approve"
+   },
+   "say": "Coding agent waiting, and you're away from your desk? Answer from your phone.",
+   "hl": [
+    "waiting",
+    "phone"
+   ],
+   "chip": "waiting"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Android",
+     "iPhone and iPad",
+     "Tablets and foldables"
+    ]
+   },
+   "say": "Google's Antigravity is now an app on Android and iPhone.",
+   "hl": [
+    "Android",
+    "iPhone"
+   ],
+   "chip": "Android"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Needs you",
+    "rows": [
+     [
+      "Top of the app",
+      "agents waiting on you"
+     ],
+     [
+      "Alerts",
+      "only when blocked or done"
+     ]
+    ]
+   },
+   "say": "Agents waiting on you show up first. It only pings when one is blocked or done.",
+   "hl": [
+    "first",
+    "pings"
+   ],
+   "chip": "first"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Desktop or CLI",
+     "Pair the app",
+     "Approve with one tap"
+    ]
+   },
+   "say": "Pair it with the desktop app or the command line, then approve from anywhere.",
+   "hl": [
+    "Pair",
+    "approve"
+   ],
+   "chip": "Pair"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "No laptop at all?",
+    "rows": [
+     [
+      "Remote agents",
+      "Google-managed environments"
+     ]
+    ]
+   },
+   "say": "No laptop? Start a task in a Google managed environment instead.",
+   "hl": [
+    "laptop",
+    "Google"
+   ],
+   "chip": "laptop"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who can use it",
+    "rows": [
+     [
+      "Account",
+      "personal Gmail works"
+     ],
+     [
+      "Not in",
+      "EEA, UK, Switzerland"
+     ]
+    ]
+   },
+   "say": "A personal Gmail account works. It's not in Europe, the UK or Switzerland.",
+   "hl": [
+    "Gmail",
+    "Europe"
+   ],
+   "chip": "Gmail"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Try it",
+    "rows": [
+     [
+      "First task",
+      "something small"
+     ]
+    ]
+   },
+   "say": "Give it a small task first. What would you approve from your couch?",
+   "hl": [
+    "small",
+    "couch"
+   ],
+   "chip": "small"
+  }
+ ]
+}

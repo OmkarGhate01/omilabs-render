@@ -1,0 +1,159 @@
+{
+ "id": "et001k",
+ "series": "ELEVENLABS STT",
+ "title": "Make Your Voice Agent Reply Faster",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Voice agent slow to reply?",
+    "brand": "ElevenLabs Speech to Text",
+    "pill": "FIX",
+    "stat": "0.3",
+    "sub": "lowest early threshold"
+   },
+   "say": "Your voice agent waits too long before it answers? Get an early signal.",
+   "hl": [
+    "waits",
+    "early"
+   ],
+   "chip": "waits"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Wait for the final transcript",
+    "good": "Start thinking on an early hint"
+   },
+   "say": "Normally your agent waits for the final transcript. Now it can start early.",
+   "hl": [
+    "final",
+    "early"
+   ],
+   "chip": "final"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Turn it on",
+    "rows": [
+     [
+      "commit_strategy",
+      "turn_prediction"
+     ],
+     [
+      "eager_end_of_turn_threshold",
+      "0.3 to 0.95"
+     ]
+    ]
+   },
+   "say": "Use turn prediction, and set the eager end of turn threshold.",
+   "hl": [
+    "prediction",
+    "eager"
+   ],
+   "chip": "prediction"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "eager_end_of_turn",
+     "turn_resumed",
+     "committed_transcript"
+    ]
+   },
+   "say": "You get eager end of turn first. If the caller keeps talking, turn resumed.",
+   "hl": [
+    "eager",
+    "resumed"
+   ],
+   "chip": "eager"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "What to do",
+    "rows": [
+     [
+      "On eager",
+      "start preparing a reply"
+     ],
+     [
+      "On resumed",
+      "drop it"
+     ]
+    ]
+   },
+   "say": "So start preparing on eager, and drop it if the turn resumes.",
+   "hl": [
+    "preparing",
+    "drop"
+   ],
+   "chip": "preparing"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Defaults",
+    "rows": [
+     [
+      "Eager events",
+      "off by default"
+     ],
+     [
+      "end_of_turn_threshold",
+      "0.9"
+     ]
+    ]
+   },
+   "say": "Eager events are off by default. The normal threshold is zero point nine.",
+   "hl": [
+    "off",
+    "nine"
+   ],
+   "chip": "off"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Where",
+    "rows": [
+     [
+      "Realtime",
+      "Speech to Text API"
+     ],
+     [
+      "Since",
+      "21 December 2026"
+     ]
+    ]
+   },
+   "say": "It's in realtime Speech to Text. So how fast does your agent reply?",
+   "hl": [
+    "realtime",
+    "fast"
+   ],
+   "chip": "realtime"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "s6001k",
+ "series": "CLAUDE SONNET 5.6",
+ "title": "Claude's Free Plan Just Got a Smarter Model",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Using Claude for free?",
+    "brand": "Claude Sonnet 5.6",
+    "pill": "FREE",
+    "stat": "94%",
+    "sub": "planted errors found"
+   },
+   "say": "Using Claude for free? Your default model just got a lot smarter.",
+   "hl": [
+    "free",
+    "smarter"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "What changed",
+    "rows": [
+     [
+      "Free plan default",
+      "Sonnet 5.6"
+     ],
+     [
+      "Since",
+      "21 December 2026"
+     ]
+    ]
+   },
+   "say": "Sonnet 5.6 is now the default on the free plan.",
+   "hl": [
+    "default",
+    "free"
+   ],
+   "chip": "default"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Sonnet 5.5: found 65% of errors",
+    "good": "Sonnet 5.6: found 94%"
+   },
+   "say": "In a big audit, it found ninety four percent of planted errors. The old one, sixty five.",
+   "hl": [
+    "ninety",
+    "sixty"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Slide test",
+    "rows": [
+     [
+      "Edits asked",
+      "1,048"
+     ],
+     [
+      "Sonnet 5.6",
+      "all correct"
+     ]
+    ]
+   },
+   "say": "Asked for over a thousand slide edits, it got every one right.",
+   "hl": [
+    "thousand",
+    "every"
+   ],
+   "chip": "thousand"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Fixing bugs",
+     "Drafting reports",
+     "Filling in forms"
+    ]
+   },
+   "say": "Use it for fixing bugs, drafting reports and filling in forms.",
+   "hl": [
+    "bugs",
+    "forms"
+   ],
+   "chip": "bugs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Do nothing",
+    "rows": [
+     [
+      "Open",
+      "claude.ai"
+     ],
+     [
+      "It's already",
+      "selected"
+     ]
+    ]
+   },
+   "say": "You don't switch anything. Open Claude, and it's already selected.",
+   "hl": [
+    "switch",
+    "selected"
+   ],
+   "chip": "switch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Try this",
+    "rows": [
+     [
+      "Paste",
+      "a long document"
+     ],
+     [
+      "Ask",
+      "find every mistake"
+     ]
+    ]
+   },
+   "say": "Paste a long document and ask: find every mistake. What will you check first?",
+   "hl": [
+    "mistake",
+    "first"
+   ],
+   "chip": "mistake"
+  }
+ ]
+}

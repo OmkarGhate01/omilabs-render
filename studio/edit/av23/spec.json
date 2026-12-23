@@ -1,0 +1,815 @@
+{
+ "id": "av23",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "CLAUDE 5.6",
+ "search_kw": "Claude Opus 5.6",
+ "lang": "en",
+ "title": "Claude Opus 5.6 and Sonnet 5.6: What Changed",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Is the new Claude worth it?",
+    "brand": "Claude Opus 5.6",
+    "pill": "NEW",
+    "stat": "65",
+    "sub": "on the AA Intelligence Index"
+   },
+   "say": "Anthropic just released Claude Opus 5.6 and Sonnet 5.6. Here's what they finished that the old models couldn't.",
+   "hl": [
+    "released",
+    "finished"
+   ],
+   "chip": "released"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "Task",
+      "solve a jigsaw by mouse and keyboard"
+     ],
+     [
+      "Opus 5.6",
+      "5 of 5 runs"
+     ],
+     [
+      "Opus 5.5",
+      "0 of 5"
+     ]
+    ]
+   },
+   "say": "The result first. Anthropic asked the models to solve a jigsaw puzzle with a mouse and keyboard. Opus 5.6 finished all five runs. Opus 5.5 finished none.",
+   "hl": [
+    "five",
+    "none"
+   ],
+   "chip": "five"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Opus 5.6: long, hard jobs",
+     "Sonnet 5.6: free plan default",
+     "Same prices as 5.5"
+    ]
+   },
+   "say": "The short version: Opus 5.6 is for long, hard jobs. Sonnet 5.6 is now the free default. And prices did not go up.",
+   "hl": [
+    "long",
+    "free"
+   ],
+   "chip": "long"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What's new",
+     "Opus 5.6 tests",
+     "Sonnet 5.6 tests",
+     "Prices and plans",
+     "Limits",
+     "Which to use"
+    ]
+   },
+   "say": "In this video: what's new, the tests, prices and plans, the limits, and which one to pick.",
+   "hl": [
+    "tests",
+    "pick"
+   ],
+   "chip": "tests"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What's new"
+   },
+   "say": "Chapter one. What's new?",
+   "hl": [
+    "new"
+   ],
+   "chip": "new"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Released",
+    "rows": [
+     [
+      "Date",
+      "21 December 2026"
+     ],
+     [
+      "Models",
+      "Opus 5.6, Sonnet 5.6"
+     ]
+    ]
+   },
+   "say": "Both models came out on December twenty first, and both are generally available.",
+   "hl": [
+    "twenty",
+    "available"
+   ],
+   "chip": "twenty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Opus 5.6 got better at",
+    "rows": [
+     [
+      "Vision",
+      "dense charts, documents"
+     ],
+     [
+      "Building",
+      "3D models, front-end web"
+     ]
+    ]
+   },
+   "say": "Anthropic says Opus 5.6 got better at vision, dense charts and documents, front end web work, and 3D models.",
+   "hl": [
+    "vision",
+    "3D"
+   ],
+   "chip": "vision"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Thinking",
+    "rows": [
+     [
+      "Now",
+      "always on"
+     ],
+     [
+      "Effort",
+      "Low, Medium, High, Max"
+     ]
+    ]
+   },
+   "say": "Thinking is now always on. You control how hard it works with effort levels, from Low to Max.",
+   "hl": [
+    "always",
+    "effort"
+   ],
+   "chip": "always"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Shipped alongside",
+    "rows": [
+     [
+      "Claude 3D Builds",
+      "design objects to 3D print"
+     ],
+     [
+      "Plans",
+      "beta on Pro, Max, Ultra"
+     ]
+    ]
+   },
+   "say": "Alongside them came Claude 3D Builds, where you design an object in chat and export it for a 3D printer.",
+   "hl": [
+    "3D",
+    "printer"
+   ],
+   "chip": "3D"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Opus 5.6 tests"
+   },
+   "say": "Chapter two. What can Opus 5.6 do?",
+   "hl": [
+    "Opus"
+   ],
+   "chip": "Opus"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Test 1: Linux desktop",
+    "rows": [
+     [
+      "Build",
+      "a desktop in a browser"
+     ],
+     [
+      "Limit",
+      "10 minutes"
+     ],
+     [
+      "Opus 5.6",
+      "worked 3 of 5 times"
+     ]
+    ]
+   },
+   "say": "Test one. Build a working Linux desktop inside a browser in ten minutes. Opus 5.6 did it three times out of five. Opus 5.5 never finished.",
+   "hl": [
+    "three",
+    "never"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Test 2: circuit board",
+    "rows": [
+     [
+      "Task",
+      "a board that is also a motor"
+     ],
+     [
+      "Opus 5.6",
+      "passed 3 of 5"
+     ],
+     [
+      "Opus 5.5",
+      "never passed"
+     ]
+    ]
+   },
+   "say": "Test two. Design a circuit board that doubles as a motor. Opus 5.6 passed every check three times out of five. Opus 5.5 never passed.",
+   "hl": [
+    "motor",
+    "passed"
+   ],
+   "chip": "motor"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Works for hours",
+    "rows": [
+     [
+      "Example",
+      "audit a large codebase"
+     ],
+     [
+      "Or",
+      "trace an outage to its cause"
+     ]
+    ]
+   },
+   "say": "Anthropic says it can work for hours with little steering, like auditing a large codebase, or tracing an outage to its root cause.",
+   "hl": [
+    "hours",
+    "outage"
+   ],
+   "chip": "hours"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Benchmarks (Anthropic's table)",
+    "rows": [
+     [
+      "AA Intelligence Index",
+      "65 vs 61 (GPT-6.3 Astra)"
+     ],
+     [
+      "Terminal-Bench 4.1",
+      "73.0% vs 67.3%"
+     ]
+    ]
+   },
+   "say": "On Anthropic's own table, Opus 5.6 scores sixty five on the Artificial Analysis Intelligence Index, against sixty one for GPT six point three Astra.",
+   "hl": [
+    "sixty",
+    "Astra"
+   ],
+   "chip": "sixty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Not first everywhere",
+    "rows": [
+     [
+      "AutomationBench 1.5",
+      "Opus 5.6: 63%"
+     ],
+     [
+      "Gemini 4 Neon",
+      "71%"
+     ]
+    ]
+   },
+   "say": "But it is not first everywhere. On AutomationBench, Gemini 4 Neon scores seventy one, ahead of Opus at sixty three.",
+   "hl": [
+    "not",
+    "Gemini"
+   ],
+   "chip": "not"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Sonnet 5.6 tests"
+   },
+   "say": "Chapter three. Sonnet 5.6, the free one.",
+   "hl": [
+    "free"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Free plan default",
+    "rows": [
+     [
+      "On claude.ai",
+      "Sonnet 5.6"
+     ],
+     [
+      "You do",
+      "nothing, it's selected"
+     ]
+    ]
+   },
+   "say": "Sonnet 5.6 is the new default model on the free plan. You don't change anything. It's already selected.",
+   "hl": [
+    "default",
+    "selected"
+   ],
+   "chip": "default"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Sonnet 5.5: 65% of errors found",
+    "good": "Sonnet 5.6: 94% found"
+   },
+   "say": "In a 540 page audit with planted errors, Sonnet 5.6 found ninety four percent. Sonnet 5.5 found sixty five.",
+   "hl": [
+    "ninety",
+    "sixty"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Slide edits",
+    "rows": [
+     [
+      "Edits asked",
+      "1,048"
+     ],
+     [
+      "Sonnet 5.6",
+      "all correct"
+     ],
+     [
+      "Sonnet 5.5",
+      "missed 44"
+     ]
+    ]
+   },
+   "say": "Asked for one thousand and forty eight slide edits, Sonnet 5.6 got all of them right. The old one missed forty four.",
+   "hl": [
+    "all",
+    "missed"
+   ],
+   "chip": "all"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Fixing bugs",
+     "Drafting reports",
+     "Filling in forms"
+    ]
+   },
+   "say": "Anthropic built it for everyday work: fixing bugs, drafting reports, and filling in forms.",
+   "hl": [
+    "everyday",
+    "forms"
+   ],
+   "chip": "everyday"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this prompt",
+    "rows": [
+     [
+      "Paste",
+      "a long contract or report"
+     ],
+     [
+      "Ask",
+      "list every mistake with page numbers"
+     ]
+    ]
+   },
+   "say": "Try this on the free plan. Paste a long report and ask: list every mistake, with page numbers.",
+   "hl": [
+    "mistake",
+    "page"
+   ],
+   "chip": "mistake"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Prices and plans"
+   },
+   "say": "Chapter four. Prices and plans.",
+   "hl": [
+    "prices"
+   ],
+   "chip": "prices"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "API price per 1M tokens",
+    "rows": [
+     [
+      "Opus 5.6",
+      "$4 in, $20 out"
+     ],
+     [
+      "Sonnet 5.6",
+      "$2 in, $10 out"
+     ]
+    ]
+   },
+   "say": "On the API, Opus 5.6 costs four dollars per million input tokens and twenty per million output. Sonnet is half that.",
+   "hl": [
+    "four",
+    "half"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "In rupees, roughly",
+    "rows": [
+     [
+      "Opus 5.6",
+      "about ₹340 in, ₹1,700 out"
+     ],
+     [
+      "Sonnet 5.6",
+      "about ₹170 in, ₹850 out"
+     ]
+    ]
+   },
+   "say": "In rupees, that's roughly three hundred forty and one thousand seven hundred for Opus, before tax.",
+   "hl": [
+    "rupees",
+    "tax"
+   ],
+   "chip": "rupees"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Same as before",
+    "rows": [
+     [
+      "Prices",
+      "same as the 5.5 models"
+     ]
+    ]
+   },
+   "say": "Those are the same prices as the 5.5 models. So you get more for the same money.",
+   "hl": [
+    "same",
+    "money"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free: Sonnet 5.6",
+     "Paid: both, in apps and Claude Code",
+     "API, AWS, Google Cloud, Foundry"
+    ]
+   },
+   "say": "Free gets Sonnet. Paid plans get both, in the apps and Claude Code. Developers get them on the API, AWS, Google Cloud and Microsoft Foundry.",
+   "hl": [
+    "Free",
+    "Developers"
+   ],
+   "chip": "Free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Model IDs",
+    "rows": [
+     [
+      "Opus",
+      "claude-opus-5-6"
+     ],
+     [
+      "Sonnet",
+      "claude-sonnet-5-6"
+     ]
+    ]
+   },
+   "say": "The model IDs are claude opus five six, and claude sonnet five six.",
+   "hl": [
+    "IDs",
+    "sonnet"
+   ],
+   "chip": "IDs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Enterprise",
+    "rows": [
+     [
+      "Default",
+      "off"
+     ],
+     [
+      "Turn on",
+      "Organization settings > Models"
+     ]
+    ]
+   },
+   "say": "On Enterprise they are off by default. An owner turns them on in Organization settings, Models.",
+   "hl": [
+    "off",
+    "owner"
+   ],
+   "chip": "off"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Limits"
+   },
+   "say": "Chapter five. The limits.",
+   "hl": [
+    "limits"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Some topics are redirected",
+    "rows": [
+     [
+      "Topics",
+      "biology, cyber, cryptography"
+     ],
+     [
+      "Plus",
+      "LLM pretraining research"
+     ]
+    ]
+   },
+   "say": "Some requests get redirected to an older model: parts of biology, cybersecurity, cryptography, and LLM pretraining research.",
+   "hl": [
+    "redirected",
+    "older"
+   ],
+   "chip": "redirected"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "How often",
+    "rows": [
+     [
+      "Affected",
+      "under 0.5% of sessions"
+     ],
+     [
+      "Everyday coding",
+      "works as usual"
+     ]
+    ]
+   },
+   "say": "Anthropic says that affects under half a percent of sessions. Everyday coding works as usual.",
+   "hl": [
+    "half",
+    "usual"
+   ],
+   "chip": "half"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "For developers",
+    "rows": [
+     [
+      "Structured outputs",
+      "no schema guarantee"
+     ],
+     [
+      "Thinking summaries",
+      "no longer stream"
+     ]
+    ]
+   },
+   "say": "Developers, check two changes: structured outputs no longer guarantee a schema match, and thinking summaries no longer stream.",
+   "hl": [
+    "structured",
+    "stream"
+   ],
+   "chip": "structured"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Save money",
+    "rows": [
+     [
+      "Sonnet 5.6 on Low effort",
+      "cheaper"
+     ],
+     [
+      "Still",
+      "beats Sonnet 5.5"
+     ]
+    ]
+   },
+   "say": "A money tip: Sonnet 5.6 on Low effort costs less, and Anthropic says it still beats Sonnet 5.5.",
+   "hl": [
+    "Low",
+    "beats"
+   ],
+   "chip": "Low"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Which to use"
+   },
+   "say": "Last chapter. Which one should you use?",
+   "hl": [
+    "which"
+   ],
+   "chip": "which"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "Sonnet 5.6, free"
+     },
+     {
+      "who": "Creator",
+      "when": "Sonnet 5.6, Opus for big builds"
+     },
+     {
+      "who": "Business",
+      "when": "Opus 5.6 for long jobs, Sonnet for volume"
+     }
+    ]
+   },
+   "say": "Students: Sonnet, it's free. Creators: Sonnet daily, Opus for big builds. Businesses: Opus for long jobs, Sonnet for volume.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Opus for every small question",
+    "good": "Sonnet daily, Opus for hard jobs"
+   },
+   "say": "Don't use Opus for every small question. Use Sonnet daily, and switch to Opus when a job is long and hard.",
+   "hl": [
+    "small",
+    "hard"
+   ],
+   "chip": "small"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Free: try Sonnet 5.6 today",
+     "Paid: give Opus 5.6 a long job",
+     "Developers: check the API changes"
+    ]
+   },
+   "say": "Recap: on free, try Sonnet today. On paid, give Opus a long job. Developers, check the API changes first.",
+   "hl": [
+    "free",
+    "Developers"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "Which job will you give Claude first? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Claude",
+  "b": "",
+  "top": "NEW",
+  "hook": "FINALLY FINISHED IT",
+  "accent": "#D97757",
+  "colorA": "#111111"
+ }
+}
