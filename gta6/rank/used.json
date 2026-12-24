@@ -74,10 +74,15 @@
   "gta-myth-hospital-c04.mp4",
   "gta-raka-1-c11.mp4",
   "gta-raka-1-c14.mp4",
-  "gta-raka-cop-c03.mp4"
+  "gta-raka-cop-c03.mp4",
+  "gta-carry-fastcar-c01.mp4",
+  "gta-carry-fastcar-c02.mp4",
+  "gta-carry-fastcar-c03.mp4",
+  "gta-carry-fp-c01.mp4",
+  "gta-raka-cop-c01.mp4"
  ],
  "part": {
-  "funny": 5,
+  "funny": 6,
   "heist": 5,
   "fails": 5
  }
