@@ -1,0 +1,24 @@
+{
+ "id": "rank-heist6",
+ "url": "https://www.youtube.com/@TheSixMoments",
+ "streamer": "Various",
+ "channel": "",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "credits": "Clips from GTA 6 streams by CarryisLive - full streams on their YouTube channels",
+ "clips": [
+  {
+   "file": "gta-rank-heist6-c01.mp4",
+   "start": 0,
+   "len": 40,
+   "score": 10,
+   "title": "Ranking the Craziest GTA 6 Heists (Part 6) 💰 #gta6 #shorts",
+   "pri": 6,
+   "hook": "",
+   "thumb": "CRAZIEST HEISTS",
+   "caps": false,
+   "cover": "Published-Assets/gta6/covers/rank-heist6.jpg"
+  }
+ ]
+}
