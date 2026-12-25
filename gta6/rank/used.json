@@ -79,11 +79,16 @@
   "gta-carry-fastcar-c02.mp4",
   "gta-carry-fastcar-c03.mp4",
   "gta-carry-fp-c01.mp4",
-  "gta-raka-cop-c01.mp4"
+  "gta-raka-cop-c01.mp4",
+  "gta-carry-betrayal-c01.mp4",
+  "gta-carry-betrayal-c02.mp4",
+  "gta-carry-betrayal-c03.mp4",
+  "gta-carry-dommy-c03.mp4",
+  "gta-carry-police-c02.mp4"
  ],
  "part": {
   "funny": 6,
-  "heist": 5,
+  "heist": 6,
   "fails": 5
  }
 }
