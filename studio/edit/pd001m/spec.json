@@ -1,0 +1,155 @@
+{
+ "id": "pd001m",
+ "series": "AI VOICE AGENTS",
+ "title": "Voice Agent Says Your Brand Name Wrong? Fix It",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent mispronounces your brand?",
+    "brand": "ElevenLabs Agents",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "dictionary file"
+   },
+   "say": "Your voice agent keeps saying your brand name wrong? Give it a dictionary.",
+   "hl": [
+    "wrong",
+    "dictionary"
+   ],
+   "chip": "wrong"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Agent guesses every name",
+    "good": "Agent reads your dictionary"
+   },
+   "say": "Without one, the agent guesses. With one, it says names your way.",
+   "hl": [
+    "guesses",
+    "way"
+   ],
+   "chip": "guesses"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open your agent",
+     "Voice Settings",
+     "Add pronunciation dictionary"
+    ]
+   },
+   "say": "Open your agent, go to Voice Settings, and add a pronunciation dictionary. Save.",
+   "hl": [
+    "Voice",
+    "Save"
+   ],
+   "chip": "Voice"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "The file",
+    "rows": [
+     [
+      "Format",
+      ".pls (XML)"
+     ],
+     [
+      "Alias",
+      "UN = United Nations"
+     ]
+    ]
+   },
+   "say": "It's a P L S file. The easy way is an alias, like U N becomes United Nations.",
+   "hl": [
+    "alias",
+    "United"
+   ],
+   "chip": "alias"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Exact sounds",
+    "rows": [
+     [
+      "IPA",
+      "precise"
+     ],
+     [
+      "CMU",
+      "T AH M EY T OW"
+     ]
+    ]
+   },
+   "say": "For exact sounds, use IPA or CMU spelling. Claude or ChatGPT can write it for you.",
+   "hl": [
+    "IPA",
+    "write"
+   ],
+   "chip": "IPA"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Model check",
+    "rows": [
+     [
+      "Phonemes work on",
+      "v4, v3, Flash v2"
+     ],
+     [
+      "Other models",
+      "use alias"
+     ]
+    ]
+   },
+   "say": "Phoneme tags work on v4, v3 and Flash v2. On other models, use alias.",
+   "hl": [
+    "v4",
+    "alias"
+   ],
+   "chip": "v4"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Then test",
+    "rows": [
+     [
+      "Call it",
+      "say the name"
+     ]
+    ]
+   },
+   "say": "Then call your agent and test. Which word does yours get wrong?",
+   "hl": [
+    "test",
+    "wrong"
+   ],
+   "chip": "test"
+  }
+ ]
+}

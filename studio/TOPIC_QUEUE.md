@@ -55,3 +55,9 @@ Covered in `specs_ug.py` (7 Shorts, ids ending in k, + long av23): Claude Opus 5
 Already covered earlier (not repeated): Eleven Lipsync (API now GA), Dubbing v2.5 sung vocals, Voice Design v4.
 Not made, no official page readable: Kimi K3.2 Flash (only secondhand reports), Meta Muse Network (about.fb.com not readable from the cloud session).
 Skipped as enterprise / vetted / niche: GPT-6.2 Cyber, OpenAI Voyager (GPT-Ada, partners only), OpenAI models on Google Cloud (announcement), Pi Roam, darktable-mcp.
+
+## AI updates covered / skipped (25 Dec 2026 routine, window 22-25 Dec)
+Covered in `specs_uh.py` (ids ending in m, + long av24): ChatGPT/Codex sound generation (sn), Kimi K3.2 Flash (kf + long av24), Claude projects messaging each other (cp). Evergreen fill: ElevenAgents pronunciation dictionary (pd), ElevenAgents speech speed (sp).
+Not made, no official page readable: Devin iPhone/iPad app (only press; the App Store "devin" hit was an unrelated app), GLM-5.4 open weights (zai-org GitHub copy did not list it yet), ChatGPT meeting follow-along on macOS (help.openai.com not readable; Business/Enterprise only), Tencent Hy4.1 flash (model card not readable).
+Skipped as enterprise / research / niche: ChatGPT for Financial Services, DeepMind agent security oversight (research), OnStar AI assistant (car-only), Harvey/S&P, Cognizant services, TokCAN, Codex CLI 0.180 (minor), MopMonk security LLM, TRELLIS.2 Turbo, MOBIUS-1, Caspian OCR Mini, Pangram 4.2, robotics policies. Grok 4.8 only teased.
+Fetch tip: in the cloud session WebFetch only opens URLs that appeared in a WebSearch result: search for the official page first.

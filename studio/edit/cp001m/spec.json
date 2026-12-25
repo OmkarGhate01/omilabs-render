@@ -1,0 +1,159 @@
+{
+ "id": "cp001m",
+ "series": "CLAUDE PROJECTS",
+ "title": "Let One Claude Project Ask Another for Help",
+ "search_kw": "Claude Project",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Copy-pasting between AI chats?",
+    "brand": "Claude Projects",
+    "pill": "BETA",
+    "stat": "1",
+    "sub": "sentence to hand over work"
+   },
+   "say": "Still copy pasting between your Claude projects? Now they can message each other.",
+   "hl": [
+    "copy",
+    "message"
+   ],
+   "chip": "copy"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Just say it",
+    "rows": [
+     [
+      "Type",
+      "Ask my Docs site project which pages mention the old endpoint"
+     ]
+    ]
+   },
+   "say": "In one project, type: ask my Docs site project which pages mention the old endpoint.",
+   "hl": [
+    "Docs",
+    "endpoint"
+   ],
+   "chip": "Docs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "First time",
+    "rows": [
+     [
+      "Allow once",
+      "sends this message"
+     ],
+     [
+      "Always allow",
+      "lets them talk"
+     ],
+     [
+      "Deny",
+      "nothing sent"
+     ]
+    ]
+   },
+   "say": "The first time, Claude shows the message and asks: allow once, always allow, or deny.",
+   "hl": [
+    "allow",
+    "deny"
+   ],
+   "chip": "allow"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Copy the answer back yourself",
+    "good": "The reply comes back to your chat"
+   },
+   "say": "If the other project replies, the answer lands right back in your chat.",
+   "hl": [
+    "replies",
+    "back"
+   ],
+   "chip": "replies"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Pass on a decision",
+     "Ask a question",
+     "Hand over work"
+    ]
+   },
+   "say": "Use it to pass on a decision, ask a question, or hand over work.",
+   "hl": [
+    "decision",
+    "work"
+   ],
+   "chip": "decision"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Turn it off",
+    "rows": [
+     [
+      "Project settings",
+      "General"
+     ],
+     [
+      "Switch off",
+      "messaging between projects"
+     ]
+    ]
+   },
+   "say": "To stop it, open Project settings, General, and switch messaging off.",
+   "hl": [
+    "settings",
+    "off"
+   ],
+   "chip": "settings"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "Pro, Max, Ultra"
+     ],
+     [
+      "Status",
+      "beta"
+     ]
+    ]
+   },
+   "say": "It's a beta on Pro, Max and Ultra. Which two projects would you connect?",
+   "hl": [
+    "beta",
+    "connect"
+   ],
+   "chip": "beta"
+  }
+ ]
+}

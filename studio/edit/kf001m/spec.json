@@ -1,0 +1,162 @@
+{
+ "id": "kf001m",
+ "series": "KIMI K3.2 FLASH",
+ "title": "1M Tokens of Context for 30 Cents: Kimi Flash",
+ "search_kw": "Kimi",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#2F8CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Long files too costly for AI?",
+    "brand": "Kimi K3.2 Flash",
+    "pill": "NEW",
+    "stat": "$0.30",
+    "sub": "per 1M input tokens"
+   },
+   "say": "Long files too expensive to send to AI? This model reads a million tokens, cheap.",
+   "hl": [
+    "expensive",
+    "million"
+   ],
+   "chip": "expensive"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "What it is",
+    "rows": [
+     [
+      "Model",
+      "Kimi K3.2 Flash"
+     ],
+     [
+      "Context",
+      "1M tokens"
+     ]
+    ]
+   },
+   "say": "Kimi K3.2 Flash is Moonshot's first Flash model, with a one million token window.",
+   "hl": [
+    "first",
+    "million"
+   ],
+   "chip": "first"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "It also reads",
+    "rows": [
+     [
+      "Input",
+      "images and videos"
+     ]
+    ]
+   },
+   "say": "It also takes images and videos as input.",
+   "hl": [
+    "images",
+    "videos"
+   ],
+   "chip": "images"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "kimi.com",
+    "button": "Kimi K3.2 Flash"
+   },
+   "say": "Try it on kimi dot com, the Kimi app, or Kimi Work on your desktop.",
+   "hl": [
+    "kimi",
+    "desktop"
+   ],
+   "chip": "kimi"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "In Kimi Code",
+    "rows": [
+     [
+      "Type",
+      "/model"
+     ],
+     [
+      "Pick",
+      "Kimi K3.2 Flash"
+     ]
+    ]
+   },
+   "say": "In Kimi Code, type slash model and pick it.",
+   "hl": [
+    "slash",
+    "pick"
+   ],
+   "chip": "slash"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "API price, per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$0.30"
+     ],
+     [
+      "Output",
+      "$1.20"
+     ]
+    ]
+   },
+   "say": "API: thirty cents per million input tokens. The API is coming soon.",
+   "hl": [
+    "thirty",
+    "soon"
+   ],
+   "chip": "thirty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Tip",
+    "rows": [
+     [
+      "Effort",
+      "use Low or High"
+     ],
+     [
+      "Max",
+      "overthinks"
+     ]
+    ]
+   },
+   "say": "Tip: use Low or High effort. Max can overthink. What would you feed it first?",
+   "hl": [
+    "Low",
+    "first"
+   ],
+   "chip": "Low"
+  }
+ ]
+}

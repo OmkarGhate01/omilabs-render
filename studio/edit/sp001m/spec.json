@@ -1,0 +1,139 @@
+{
+ "id": "sp001m",
+ "series": "AI VOICE AGENTS",
+ "title": "Voice Agent Talks Too Fast? Change One Number",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent talks too fast?",
+    "brand": "ElevenLabs Agents",
+    "pill": "FIX",
+    "stat": "0.7",
+    "sub": "slowest speed"
+   },
+   "say": "Callers say your voice agent talks too fast? Change one number.",
+   "hl": [
+    "fast",
+    "number"
+   ],
+   "chip": "fast"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "1.0",
+    "label": "Default speed"
+   },
+   "say": "Every agent starts at speed one point zero.",
+   "hl": [
+    "one",
+    "zero"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "0.7: slowest",
+    "good": "1.2: fastest"
+   },
+   "say": "You can go down to zero point seven, or up to one point two.",
+   "hl": [
+    "seven",
+    "two"
+   ],
+   "chip": "seven"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open your agent",
+     "Voice tab",
+     "Move the speed slider",
+     "Save"
+    ]
+   },
+   "say": "Open your agent, go to the Voice tab, move the speed control, and save.",
+   "hl": [
+    "Voice",
+    "save"
+   ],
+   "chip": "Voice"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Slower: older callers",
+     "Slower: teaching",
+     "Faster: quick updates"
+    ]
+   },
+   "say": "Go slower for teaching or older callers, faster for quick updates.",
+   "hl": [
+    "slower",
+    "faster"
+   ],
+   "chip": "slower"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Developers",
+    "rows": [
+     [
+      "Setting",
+      "conversation_config.tts.speed"
+     ],
+     [
+      "Example",
+      "1.1"
+     ]
+    ]
+   },
+   "say": "Developers: set tts speed in the agent config, for example one point one.",
+   "hl": [
+    "speed",
+    "one"
+   ],
+   "chip": "speed"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Then test",
+    "rows": [
+     [
+      "Call it",
+      "listen to a full answer"
+     ]
+    ]
+   },
+   "say": "Then call it and listen. What speed sounds right for your callers?",
+   "hl": [
+    "listen",
+    "right"
+   ],
+   "chip": "listen"
+  }
+ ]
+}

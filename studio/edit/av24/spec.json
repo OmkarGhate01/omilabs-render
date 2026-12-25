@@ -1,0 +1,868 @@
+{
+ "id": "av24",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "KIMI K3.2 FLASH",
+ "search_kw": "Kimi K3.2 Flash",
+ "lang": "en",
+ "title": "Kimi K3.2 Flash: 1M Context for 30 Cents",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Need AI that reads huge files cheaply?",
+    "brand": "Kimi K3.2 Flash",
+    "pill": "NEW",
+    "stat": "1M",
+    "sub": "tokens of context"
+   },
+   "say": "Kimi K3.2 Flash reads a million tokens, images and video, and its API costs thirty cents per million input tokens.",
+   "hl": [
+    "million",
+    "thirty"
+   ],
+   "chip": "million"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "Context",
+      "1M tokens"
+     ],
+     [
+      "Input",
+      "text, images, video"
+     ],
+     [
+      "API input",
+      "$0.30 per 1M tokens"
+     ]
+    ]
+   },
+   "say": "The result first. One million tokens of context, image and video input, and a very low price per token.",
+   "hl": [
+    "million",
+    "price"
+   ],
+   "chip": "million"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Fast and cheap",
+     "Good at coding and agents",
+     "K3.1 Pro still stronger on hard tasks"
+    ]
+   },
+   "say": "The short version: it is fast and cheap, good at coding and agent work, but Kimi K3.1 Pro is still stronger on the hardest tasks.",
+   "hl": [
+    "cheap",
+    "hardest"
+   ],
+   "chip": "cheap"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it is",
+     "Where to try it",
+     "Price",
+     "Best uses",
+     "Limits",
+     "Who should use it"
+    ]
+   },
+   "say": "In this video: what it is, where to try it, the price, best uses, the limits, and who should use it.",
+   "hl": [
+    "try",
+    "limits"
+   ],
+   "chip": "try"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What it is"
+   },
+   "say": "Chapter one. What is Kimi K3.2 Flash?",
+   "hl": [
+    "What"
+   ],
+   "chip": "What"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Moonshot's first Flash",
+    "rows": [
+     [
+      "Model",
+      "Kimi K3.2 Flash"
+     ],
+     [
+      "Released",
+      "22 December 2026"
+     ]
+    ]
+   },
+   "say": "Kimi K3.2 Flash is Moonshot AI's first Flash model, built for everyday work. It came out on December twenty second.",
+   "hl": [
+    "first",
+    "everyday"
+   ],
+   "chip": "first"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Built for",
+    "rows": [
+     [
+      "Speed",
+      "latency-sensitive apps"
+     ],
+     [
+      "Volume",
+      "high-volume work"
+     ]
+    ]
+   },
+   "say": "Moonshot built it for speed and cost: apps where every second counts, and jobs where you send thousands of requests.",
+   "hl": [
+    "speed",
+    "thousands"
+   ],
+   "chip": "speed"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Reads more than text",
+    "rows": [
+     [
+      "Context window",
+      "1M tokens"
+     ],
+     [
+      "Native input",
+      "images and videos"
+     ]
+    ]
+   },
+   "say": "It has a one million token context window, and native support for image and video input.",
+   "hl": [
+    "million",
+    "video"
+   ],
+   "chip": "million"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Moonshot's own chart compares it with",
+    "rows": [
+     [
+      "Open",
+      "DeepSeek V4.1 Flash, MiniMax M4"
+     ],
+     [
+      "Closed",
+      "GPT 6.2 Sol, Claude Opus 5.5"
+     ]
+    ]
+   },
+   "say": "On Moonshot's own chart, it is compared with DeepSeek, MiniMax, GPT six point two Sol and Claude Opus five point five, across coding, agents and reasoning.",
+   "hl": [
+    "chart",
+    "reasoning"
+   ],
+   "chip": "chart"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Strong at",
+    "rows": [
+     [
+      "Coding",
+      "yes"
+     ],
+     [
+      "Reasoning",
+      "yes"
+     ],
+     [
+      "Agent tasks",
+      "yes"
+     ]
+    ]
+   },
+   "say": "Moonshot says it is strong at coding, reasoning and agent tasks, for its size and price.",
+   "hl": [
+    "coding",
+    "price"
+   ],
+   "chip": "coding"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Runs on new chips",
+    "rows": [
+     [
+      "Huawei",
+      "Ascend 950DT"
+     ],
+     [
+      "T-Head",
+      "Zhenwu M890"
+     ]
+    ]
+   },
+   "say": "It is also optimized for two new chips: Huawei's Ascend 950DT, and T-Head's Zhenwu M890.",
+   "hl": [
+    "chips",
+    "Zhenwu"
+   ],
+   "chip": "chips"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who it is for",
+    "rows": [
+     [
+      "Developers",
+      "cheap agent steps"
+     ],
+     [
+      "Everyone",
+      "long files in the app"
+     ]
+    ]
+   },
+   "say": "So who is it for? Developers who need cheap agent steps, and anyone who wants to drop a long file into a chat.",
+   "hl": [
+    "Developers",
+    "file"
+   ],
+   "chip": "Developers"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Where to try it"
+   },
+   "say": "Chapter two. Where can you try it?",
+   "hl": [
+    "try"
+   ],
+   "chip": "try"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "kimi.com",
+    "button": "Kimi K3.2 Flash"
+   },
+   "say": "The easiest way: open kimi dot com in your browser and pick Kimi K3.2 Flash.",
+   "hl": [
+    "kimi",
+    "pick"
+   ],
+   "chip": "kimi"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Kimi app: iOS, Android, HarmonyOS",
+     "Kimi Work: Windows and macOS",
+     "Kimi Code"
+    ]
+   },
+   "say": "It is also in the Kimi app on iPhone and Android, the Kimi Work desktop app, and Kimi Code.",
+   "hl": [
+    "app",
+    "Code"
+   ],
+   "chip": "app"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "In Kimi Code",
+    "rows": [
+     [
+      "Type",
+      "/model"
+     ],
+     [
+      "Pick",
+      "Kimi K3.2 Flash"
+     ]
+    ]
+   },
+   "say": "In Kimi Code, type slash model, and select Kimi K3.2 Flash.",
+   "hl": [
+    "slash",
+    "select"
+   ],
+   "chip": "slash"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Don't see it yet?",
+    "rows": [
+     [
+      "Rollout",
+      "up to 12 hours"
+     ]
+    ]
+   },
+   "say": "Don't see it yet? Moonshot says the rollout can take up to twelve hours to reach everyone.",
+   "hl": [
+    "twelve",
+    "everyone"
+   ],
+   "chip": "twelve"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Price"
+   },
+   "say": "Chapter three. What does it cost?",
+   "hl": [
+    "cost"
+   ],
+   "chip": "cost"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "API price per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$0.30"
+     ],
+     [
+      "Output",
+      "$1.20"
+     ]
+    ]
+   },
+   "say": "On the Kimi API, it costs thirty cents per million input tokens, and one dollar twenty per million output tokens.",
+   "hl": [
+    "thirty",
+    "twenty"
+   ],
+   "chip": "thirty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "In rupees, roughly",
+    "rows": [
+     [
+      "Input",
+      "about ₹26 per 1M"
+     ],
+     [
+      "Output",
+      "about ₹102 per 1M"
+     ]
+    ]
+   },
+   "say": "In rupees, that is roughly twenty six rupees per million input tokens, and about one hundred and two for output, before tax.",
+   "hl": [
+    "rupees",
+    "tax"
+   ],
+   "chip": "rupees"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Cached input",
+    "rows": [
+     [
+      "Cached input",
+      "$0.006 per 1M"
+     ],
+     [
+      "Reuse",
+      "the same long prompt"
+     ]
+    ]
+   },
+   "say": "If you reuse the same long prompt, cached input costs just zero point six cents per million tokens.",
+   "hl": [
+    "cached",
+    "reuse"
+   ],
+   "chip": "cached"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "API timing",
+    "rows": [
+     [
+      "Status",
+      "coming soon on the Kimi API Platform"
+     ]
+    ]
+   },
+   "say": "One catch: the API is coming soon. Right now you use it in the Kimi apps.",
+   "hl": [
+    "soon",
+    "apps"
+   ],
+   "chip": "soon"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cache writes",
+    "rows": [
+     [
+      "5-minute cache",
+      "$0.30 per 1M"
+     ],
+     [
+      "1-hour cache",
+      "$0.60 per 1M"
+     ]
+    ]
+   },
+   "say": "Writing to the cache costs thirty cents per million for five minutes, or sixty cents for one hour.",
+   "hl": [
+    "five",
+    "hour"
+   ],
+   "chip": "five"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Pay full price for the same prompt",
+    "good": "Cache it, pay a tiny part"
+   },
+   "say": "So for long prompts you send again and again, caching saves a lot.",
+   "hl": [
+    "again",
+    "saves"
+   ],
+   "chip": "again"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Best uses"
+   },
+   "say": "Chapter four. What should you use it for?",
+   "hl": [
+    "uses"
+   ],
+   "chip": "uses"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "High-volume jobs",
+     "Fast apps",
+     "Browser use",
+     "Subagents for K3.1 Pro"
+    ]
+   },
+   "say": "Moonshot lists four uses: high volume work, fast apps, browser use, and subagents working under K3.1 Pro.",
+   "hl": [
+    "four",
+    "subagents"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Pro model on every small step",
+    "good": "Pro plans, Flash does the steps"
+   },
+   "say": "That last one is smart. Let the Pro model plan, and let Flash do the many small steps for less money.",
+   "hl": [
+    "plan",
+    "steps"
+   ],
+   "chip": "plan"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this",
+    "rows": [
+     [
+      "Upload",
+      "a long PDF or a screen recording"
+     ],
+     [
+      "Ask",
+      "summarize it with timestamps"
+     ]
+    ]
+   },
+   "say": "Try this: upload a long PDF or a screen recording, and ask it to summarize the key points.",
+   "hl": [
+    "upload",
+    "summarize"
+   ],
+   "chip": "upload"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this too",
+    "rows": [
+     [
+      "Upload",
+      "screenshots of a bug"
+     ],
+     [
+      "Ask",
+      "find the cause, then the fix"
+     ]
+    ]
+   },
+   "say": "Or upload screenshots of a bug, and ask it to find the cause first, then the fix.",
+   "hl": [
+    "screenshots",
+    "fix"
+   ],
+   "chip": "screenshots"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Prompt tip",
+    "rows": [
+     [
+      "Say",
+      "answer in 5 bullet points"
+     ]
+    ]
+   },
+   "say": "And since it can over explain, ask for short answers, like: answer in five bullet points.",
+   "hl": [
+    "short",
+    "five"
+   ],
+   "chip": "short"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Limits"
+   },
+   "say": "Chapter five. The limits.",
+   "hl": [
+    "limits"
+   ],
+   "chip": "limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Moonshot's own list",
+    "rows": [
+     [
+      "1",
+      "it over-explains"
+     ],
+     [
+      "2",
+      "overthinks at Max effort"
+     ]
+    ]
+   },
+   "say": "Moonshot lists its own limits. It can over explain, and it overthinks at Max effort.",
+   "hl": [
+    "explain",
+    "Max"
+   ],
+   "chip": "explain"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Fix",
+    "rows": [
+     [
+      "Everyday use",
+      "Low or High effort"
+     ]
+    ]
+   },
+   "say": "The fix: for everyday use, pick Low or High effort.",
+   "hl": [
+    "Low",
+    "High"
+   ],
+   "chip": "Low"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Coding agents",
+    "rows": [
+     [
+      "Problem",
+      "may open files outside the task"
+     ],
+     [
+      "Fix",
+      "set limits in the prompt or AGENTS.md"
+     ]
+    ]
+   },
+   "say": "In coding, it may open files outside the task. Set clear boundaries in your prompt, or in an AGENTS dot md file.",
+   "hl": [
+    "files",
+    "boundaries"
+   ],
+   "chip": "files"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Open weights",
+    "rows": [
+     [
+      "Status",
+      "coming shortly"
+     ]
+    ]
+   },
+   "say": "Moonshot says the open weights will come shortly, but they are not out yet.",
+   "hl": [
+    "weights",
+    "yet"
+   ],
+   "chip": "weights"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Check the facts",
+    "rows": [
+     [
+      "Benchmarks",
+      "Moonshot's own chart"
+     ],
+     [
+      "Test",
+      "on your own task first"
+     ]
+    ]
+   },
+   "say": "One more thing. The comparison chart is Moonshot's own, so test it on your own task before you switch anything important.",
+   "hl": [
+    "own",
+    "test"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Who should use it"
+   },
+   "say": "Last chapter. Who should use it?",
+   "hl": [
+    "who"
+   ],
+   "chip": "who"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "free in the Kimi app, long notes"
+     },
+     {
+      "who": "Creator",
+      "when": "summaries of long videos and docs"
+     },
+     {
+      "who": "Business",
+      "when": "high-volume jobs once the API is live"
+     }
+    ]
+   },
+   "say": "Students: try it in the Kimi app for long notes. Creators: summaries of long videos and docs. Businesses: high volume jobs, once the API is live.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Flash for the hardest problems",
+    "good": "Flash for fast, everyday work"
+   },
+   "say": "Don't use Flash for your hardest problems. Use it for fast, everyday work, and switch to K3.1 Pro when a job gets hard.",
+   "hl": [
+    "hardest",
+    "Pro"
+   ],
+   "chip": "hardest"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Quick plan",
+    "rows": [
+     [
+      "Today",
+      "try it free in the app"
+     ],
+     [
+      "Later",
+      "move volume jobs to the API"
+     ]
+    ]
+   },
+   "say": "A simple plan: try it today in the app, and move your high volume jobs to the API when it opens.",
+   "hl": [
+    "today",
+    "opens"
+   ],
+   "chip": "today"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Try it on kimi.com",
+     "Use Low or High effort",
+     "Watch for the API launch"
+    ]
+   },
+   "say": "Recap: try it on kimi dot com, use Low or High effort, and watch for the API launch.",
+   "hl": [
+    "kimi",
+    "API"
+   ],
+   "chip": "kimi"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "What would you feed a million token model first? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Kimi Flash",
+  "b": "",
+  "top": "NEW",
+  "hook": "HUGE FILES, TINY PRICE",
+  "accent": "#2F8CFF",
+  "colorA": "#111111"
+ }
+}

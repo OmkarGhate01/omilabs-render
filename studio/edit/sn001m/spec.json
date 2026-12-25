@@ -1,0 +1,159 @@
+{
+ "id": "sn001m",
+ "series": "CHATGPT SOUND",
+ "title": "Make Sound Effects for Your Video in ChatGPT",
+ "search_kw": "Sound Effects",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Video too quiet?",
+    "brand": "ChatGPT Sound",
+    "pill": "NEW",
+    "stat": "4",
+    "sub": "kinds of audio"
+   },
+   "say": "Silent video? ChatGPT can now make the sound effects for it.",
+   "hl": [
+    "Silent",
+    "sound"
+   ],
+   "chip": "Silent"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Sound effects",
+     "Ambience",
+     "Instrumental music",
+     "Speech"
+    ]
+   },
+   "say": "It makes sound effects, ambience, instrumental music and speech, in stereo.",
+   "hl": [
+    "effects",
+    "stereo"
+   ],
+   "chip": "effects"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "ChatGPT desktop",
+     "Plugins > Installed",
+     "Sound: on"
+    ]
+   },
+   "say": "In the desktop app, open Plugins, Installed, and switch on Sound.",
+   "hl": [
+    "Plugins",
+    "Sound"
+   ],
+   "chip": "Plugins"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Then just ask",
+    "rows": [
+     [
+      "Example",
+      "rain on a window, soft thunder"
+     ],
+     [
+      "Layer",
+      "add footsteps on top"
+     ]
+    ]
+   },
+   "say": "Then ask for a sound, and layer more on top of it.",
+   "hl": [
+    "ask",
+    "layer"
+   ],
+   "chip": "ask"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Best with",
+    "rows": [
+     [
+      "GPT-6.3 Astra",
+      "sees and hears the scene"
+     ],
+     [
+      "Syncs",
+      "sounds to visual cues"
+     ]
+    ]
+   },
+   "say": "With GPT 6.3 Astra, it can sync sounds to what happens on screen.",
+   "hl": [
+    "Astra",
+    "sync"
+   ],
+   "chip": "Astra"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Codex too",
+    "rows": [
+     [
+      "CLI",
+      "/plugins > Sound"
+     ]
+    ]
+   },
+   "say": "In Codex, type slash plugins, pick Sound, and press space.",
+   "hl": [
+    "Codex",
+    "space"
+   ],
+   "chip": "Codex"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Plans",
+      "all paid ChatGPT plans"
+     ],
+     [
+      "Where",
+      "desktop and web"
+     ]
+    ]
+   },
+   "say": "It's on all paid plans, desktop and web. What sound would you make first?",
+   "hl": [
+    "paid",
+    "first"
+   ],
+   "chip": "paid"
+  }
+ ]
+}
