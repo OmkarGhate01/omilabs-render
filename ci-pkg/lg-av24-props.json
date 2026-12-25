@@ -1,0 +1,5859 @@
+{
+ "id": "av24",
+ "series": "KIMI K3.2 FLASH",
+ "title": "Kimi K3.2 Flash: 1M Context for 30 Cents",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "audio": "av24/voice.wav",
+ "duration": 242.709,
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Need AI that reads huge files cheaply?",
+    "brand": "Kimi K3.2 Flash",
+    "pill": "NEW",
+    "stat": "1M",
+    "sub": "tokens of context"
+   },
+   "start": 0.0,
+   "end": 8.081,
+   "words": [
+    {
+     "t": "Kimi",
+     "s": 0.0,
+     "e": 0.228,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 0.24,
+     "e": 0.74,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 0.753,
+     "e": 1.078,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "2",
+     "s": 1.09,
+     "e": 1.315,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 1.328,
+     "e": 1.765,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reads",
+     "s": 1.79,
+     "e": 2.003,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 2.015,
+     "e": 2.04,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 2.053,
+     "e": 2.49,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tokens",
+     "s": 2.503,
+     "e": 3.04,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "images",
+     "s": 3.265,
+     "e": 3.64,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 3.653,
+     "e": 3.728,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 3.74,
+     "e": 4.215,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 4.503,
+     "e": 4.615,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "its",
+     "s": 4.628,
+     "e": 4.753,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 4.79,
+     "e": 5.34,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 5.353,
+     "e": 5.79,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thirty",
+     "s": 5.803,
+     "e": 6.065,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "cents",
+     "s": 6.078,
+     "e": 6.365,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 6.378,
+     "e": 6.528,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 6.54,
+     "e": 6.94,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "input",
+     "s": 6.953,
+     "e": 7.265,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 7.278,
+     "e": 7.803,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "Context",
+      "1M tokens"
+     ],
+     [
+      "Input",
+      "text, images, video"
+     ],
+     [
+      "API input",
+      "$0.30 per 1M tokens"
+     ]
+    ]
+   },
+   "start": 8.081,
+   "end": 14.865,
+   "words": [
+    {
+     "t": "The",
+     "s": 8.081,
+     "e": 8.136,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "result",
+     "s": 8.149,
+     "e": 8.511,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 8.524,
+     "e": 9.049,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "One",
+     "s": 9.411,
+     "e": 9.686,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 9.699,
+     "e": 9.986,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "tokens",
+     "s": 9.999,
+     "e": 10.411,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 10.424,
+     "e": 10.511,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "context",
+     "s": 10.524,
+     "e": 11.211,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "image",
+     "s": 11.449,
+     "e": 11.736,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 11.774,
+     "e": 11.861,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 11.874,
+     "e": 12.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 12.261,
+     "e": 12.661,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 13.036,
+     "e": 13.099,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 13.111,
+     "e": 13.149,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "very",
+     "s": 13.174,
+     "e": 13.449,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "low",
+     "s": 13.461,
+     "e": 13.686,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 13.699,
+     "e": 14.011,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 14.024,
+     "e": 14.161,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "token",
+     "s": 14.174,
+     "e": 14.574,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Fast and cheap",
+     "Good at coding and agents",
+     "K3.1 Pro still stronger on hard tasks"
+    ]
+   },
+   "start": 14.865,
+   "end": 23.465,
+   "words": [
+    {
+     "t": "The",
+     "s": 14.865,
+     "e": 14.899,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "short",
+     "s": 14.912,
+     "e": 15.187,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "version",
+     "s": 15.199,
+     "e": 15.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 15.849,
+     "e": 15.912,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 15.924,
+     "e": 16.037,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fast",
+     "s": 16.049,
+     "e": 16.512,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 16.537,
+     "e": 16.612,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cheap",
+     "s": 16.624,
+     "e": 17.024,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "good",
+     "s": 17.412,
+     "e": 17.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 17.562,
+     "e": 17.662,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 17.674,
+     "e": 18.124,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 18.137,
+     "e": 18.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 18.274,
+     "e": 18.599,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 18.612,
+     "e": 18.949,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "but",
+     "s": 19.262,
+     "e": 19.412,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 19.424,
+     "e": 19.724,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 19.737,
+     "e": 20.312,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 20.324,
+     "e": 20.687,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "1",
+     "s": 20.699,
+     "e": 20.862,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pro",
+     "s": 20.874,
+     "e": 21.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 21.199,
+     "e": 21.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "still",
+     "s": 21.337,
+     "e": 21.612,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "stronger",
+     "s": 21.624,
+     "e": 22.099,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 22.112,
+     "e": 22.174,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 22.187,
+     "e": 22.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hardest",
+     "s": 22.274,
+     "e": 22.649,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "tasks",
+     "s": 22.662,
+     "e": 23.199,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it is",
+     "Where to try it",
+     "Price",
+     "Best uses",
+     "Limits",
+     "Who should use it"
+    ]
+   },
+   "start": 23.465,
+   "end": 30.006,
+   "words": [
+    {
+     "t": "In",
+     "s": 23.465,
+     "e": 23.558,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "this",
+     "s": 23.57,
+     "e": 23.758,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 23.77,
+     "e": 24.183,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "what",
+     "s": 24.52,
+     "e": 24.633,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 24.645,
+     "e": 24.733,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 24.745,
+     "e": 25.108,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "where",
+     "s": 25.358,
+     "e": 25.47,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 25.483,
+     "e": 25.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 25.558,
+     "e": 25.858,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "it",
+     "s": 25.87,
+     "e": 25.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 26.32,
+     "e": 26.408,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 26.42,
+     "e": 26.97,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "best",
+     "s": 27.233,
+     "e": 27.495,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "uses",
+     "s": 27.508,
+     "e": 27.945,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 28.183,
+     "e": 28.258,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 28.27,
+     "e": 28.695,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 28.92,
+     "e": 29.02,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "who",
+     "s": 29.033,
+     "e": 29.145,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "should",
+     "s": 29.158,
+     "e": 29.345,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 29.358,
+     "e": 29.57,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 29.583,
+     "e": 29.733,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What it is"
+   },
+   "start": 30.006,
+   "end": 33.289,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 30.006,
+     "e": 30.358,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 30.37,
+     "e": 30.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 30.945,
+     "e": 31.158,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "is",
+     "s": 31.17,
+     "e": 31.27,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 31.283,
+     "e": 31.545,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 31.558,
+     "e": 32.033,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 32.045,
+     "e": 32.32,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "2",
+     "s": 32.333,
+     "e": 32.483,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 32.495,
+     "e": 33.02,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Moonshot's first Flash",
+    "rows": [
+     [
+      "Model",
+      "Kimi K3.2 Flash"
+     ],
+     [
+      "Released",
+      "22 December 2026"
+     ]
+    ]
+   },
+   "start": 33.289,
+   "end": 41.324,
+   "words": [
+    {
+     "t": "Kimi",
+     "s": 33.289,
+     "e": 33.506,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 33.519,
+     "e": 33.994,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 34.006,
+     "e": 34.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "2",
+     "s": 34.306,
+     "e": 34.519,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 34.531,
+     "e": 35.031,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 35.081,
+     "e": 35.206,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Moonshot",
+     "s": 35.219,
+     "e": 35.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI's",
+     "s": 35.781,
+     "e": 36.256,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 36.269,
+     "e": 36.619,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Flash",
+     "s": 36.631,
+     "e": 36.906,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 36.919,
+     "e": 37.269,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "built",
+     "s": 37.606,
+     "e": 37.794,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 37.806,
+     "e": 37.969,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "everyday",
+     "s": 37.981,
+     "e": 38.344,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 38.356,
+     "e": 38.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 39.094,
+     "e": 39.281,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "came",
+     "s": 39.294,
+     "e": 39.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 39.569,
+     "e": 39.731,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 39.744,
+     "e": 39.844,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "December",
+     "s": 39.856,
+     "e": 40.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 40.306,
+     "e": 40.569,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 40.581,
+     "e": 41.056,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Built for",
+    "rows": [
+     [
+      "Speed",
+      "latency-sensitive apps"
+     ],
+     [
+      "Volume",
+      "high-volume work"
+     ]
+    ]
+   },
+   "start": 41.324,
+   "end": 47.594,
+   "words": [
+    {
+     "t": "Moonshot",
+     "s": 41.324,
+     "e": 41.727,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "built",
+     "s": 41.739,
+     "e": 41.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 41.952,
+     "e": 42.027,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 42.039,
+     "e": 42.189,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "speed",
+     "s": 42.202,
+     "e": 42.577,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 42.589,
+     "e": 42.702,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 42.714,
+     "e": 43.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "apps",
+     "s": 43.614,
+     "e": 43.814,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "where",
+     "s": 43.827,
+     "e": 43.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "every",
+     "s": 43.977,
+     "e": 44.164,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "second",
+     "s": 44.177,
+     "e": 44.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "counts",
+     "s": 44.527,
+     "e": 44.964,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 45.202,
+     "e": 45.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "jobs",
+     "s": 45.314,
+     "e": 45.652,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "where",
+     "s": 45.664,
+     "e": 45.789,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 45.802,
+     "e": 45.889,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "send",
+     "s": 45.902,
+     "e": 46.189,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thousands",
+     "s": 46.202,
+     "e": 46.627,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 46.639,
+     "e": 46.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "requests",
+     "s": 46.702,
+     "e": 47.327,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Reads more than text",
+    "rows": [
+     [
+      "Context window",
+      "1M tokens"
+     ],
+     [
+      "Native input",
+      "images and videos"
+     ]
+    ]
+   },
+   "start": 47.594,
+   "end": 52.599,
+   "words": [
+    {
+     "t": "It",
+     "s": 47.594,
+     "e": 47.649,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "has",
+     "s": 47.662,
+     "e": 47.812,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 47.824,
+     "e": 47.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 47.899,
+     "e": 48.149,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 48.162,
+     "e": 48.499,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "token",
+     "s": 48.512,
+     "e": 48.849,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "context",
+     "s": 48.862,
+     "e": 49.387,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "window",
+     "s": 49.399,
+     "e": 49.774,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 50.049,
+     "e": 50.187,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "native",
+     "s": 50.199,
+     "e": 50.474,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "support",
+     "s": 50.487,
+     "e": 50.849,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 50.862,
+     "e": 51.012,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "image",
+     "s": 51.037,
+     "e": 51.387,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 51.437,
+     "e": 51.512,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "video",
+     "s": 51.524,
+     "e": 51.912,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 51.924,
+     "e": 52.324,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Moonshot's own chart compares it with",
+    "rows": [
+     [
+      "Open",
+      "DeepSeek V4.1 Flash, MiniMax M4"
+     ],
+     [
+      "Closed",
+      "GPT 6.2 Sol, Claude Opus 5.5"
+     ]
+    ]
+   },
+   "start": 52.599,
+   "end": 63.306,
+   "words": [
+    {
+     "t": "On",
+     "s": 52.599,
+     "e": 52.703,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Moonshot's",
+     "s": 52.716,
+     "e": 53.228,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 53.241,
+     "e": 53.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chart",
+     "s": 53.441,
+     "e": 53.841,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "it",
+     "s": 54.141,
+     "e": 54.216,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 54.228,
+     "e": 54.328,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "compared",
+     "s": 54.341,
+     "e": 54.716,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "with",
+     "s": 54.728,
+     "e": 54.853,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "DeepSeek",
+     "s": 54.866,
+     "e": 55.441,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "MiniMax",
+     "s": 55.791,
+     "e": 56.453,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "GPT",
+     "s": 56.728,
+     "e": 57.403,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 57.416,
+     "e": 57.703,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 57.716,
+     "e": 58.003,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 58.016,
+     "e": 58.253,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Sol",
+     "s": 58.266,
+     "e": 58.628,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 58.641,
+     "e": 58.728,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Claude",
+     "s": 58.741,
+     "e": 59.178,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Opus",
+     "s": 59.203,
+     "e": 59.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 59.491,
+     "e": 59.816,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 59.828,
+     "e": 60.116,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 60.128,
+     "e": 60.516,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "across",
+     "s": 60.891,
+     "e": 61.241,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 61.253,
+     "e": 61.716,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agents",
+     "s": 62.053,
+     "e": 62.416,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 62.428,
+     "e": 62.566,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reasoning",
+     "s": 62.578,
+     "e": 63.016,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Strong at",
+    "rows": [
+     [
+      "Coding",
+      "yes"
+     ],
+     [
+      "Reasoning",
+      "yes"
+     ],
+     [
+      "Agent tasks",
+      "yes"
+     ]
+    ]
+   },
+   "start": 63.306,
+   "end": 68.566,
+   "words": [
+    {
+     "t": "Moonshot",
+     "s": 63.306,
+     "e": 63.747,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 63.76,
+     "e": 63.96,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 63.972,
+     "e": 64.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 64.06,
+     "e": 64.147,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "strong",
+     "s": 64.16,
+     "e": 64.522,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 64.535,
+     "e": 64.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 64.647,
+     "e": 65.122,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "reasoning",
+     "s": 65.41,
+     "e": 65.835,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 65.847,
+     "e": 65.96,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 65.972,
+     "e": 66.272,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tasks",
+     "s": 66.285,
+     "e": 66.86,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 66.96,
+     "e": 67.097,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "its",
+     "s": 67.11,
+     "e": 67.247,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "size",
+     "s": 67.26,
+     "e": 67.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 67.672,
+     "e": 67.76,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "price",
+     "s": 67.772,
+     "e": 68.297,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Runs on new chips",
+    "rows": [
+     [
+      "Huawei",
+      "Ascend 950DT"
+     ],
+     [
+      "T-Head",
+      "Zhenwu M890"
+     ]
+    ]
+   },
+   "start": 68.566,
+   "end": 75.248,
+   "words": [
+    {
+     "t": "It",
+     "s": 68.566,
+     "e": 68.629,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 68.641,
+     "e": 68.729,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "also",
+     "s": 68.741,
+     "e": 69.116,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "optimized",
+     "s": 69.129,
+     "e": 69.679,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 69.691,
+     "e": 69.829,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 69.841,
+     "e": 70.066,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "new",
+     "s": 70.079,
+     "e": 70.254,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chips",
+     "s": 70.266,
+     "e": 70.741,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Huawei's",
+     "s": 71.129,
+     "e": 71.579,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Ascend",
+     "s": 71.591,
+     "e": 71.929,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "950DT",
+     "s": 71.941,
+     "e": 73.054,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 73.341,
+     "e": 73.454,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "T-Head's",
+     "s": 73.466,
+     "e": 73.879,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Zhenwu",
+     "s": 73.891,
+     "e": 74.204,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "M890",
+     "s": 74.216,
+     "e": 74.966,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who it is for",
+    "rows": [
+     [
+      "Developers",
+      "cheap agent steps"
+     ],
+     [
+      "Everyone",
+      "long files in the app"
+     ]
+    ]
+   },
+   "start": 75.248,
+   "end": 81.729,
+   "words": [
+    {
+     "t": "So",
+     "s": 75.248,
+     "e": 75.364,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "who",
+     "s": 75.376,
+     "e": 75.564,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 75.576,
+     "e": 75.676,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 75.689,
+     "e": 75.764,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 75.776,
+     "e": 76.164,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Developers",
+     "s": 76.526,
+     "e": 77.189,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "who",
+     "s": 77.201,
+     "e": 77.289,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "need",
+     "s": 77.301,
+     "e": 77.489,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cheap",
+     "s": 77.501,
+     "e": 77.801,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "agent",
+     "s": 77.814,
+     "e": 78.076,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "steps",
+     "s": 78.089,
+     "e": 78.526,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 78.789,
+     "e": 78.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "anyone",
+     "s": 78.951,
+     "e": 79.276,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "who",
+     "s": 79.289,
+     "e": 79.389,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "wants",
+     "s": 79.401,
+     "e": 79.626,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 79.639,
+     "e": 79.701,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "drop",
+     "s": 79.714,
+     "e": 79.976,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 79.989,
+     "e": 80.039,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 80.051,
+     "e": 80.426,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "file",
+     "s": 80.439,
+     "e": 80.801,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "into",
+     "s": 80.814,
+     "e": 81.001,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 81.014,
+     "e": 81.076,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chat",
+     "s": 81.089,
+     "e": 81.464,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Where to try it"
+   },
+   "start": 81.729,
+   "end": 83.783,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 81.729,
+     "e": 82.068,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 82.081,
+     "e": 82.381,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Where",
+     "s": 82.743,
+     "e": 82.968,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 82.981,
+     "e": 83.081,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 83.093,
+     "e": 83.156,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 83.168,
+     "e": 83.418,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "it",
+     "s": 83.431,
+     "e": 83.543,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "kimi.com",
+    "button": "Kimi K3.2 Flash"
+   },
+   "start": 83.783,
+   "end": 89.544,
+   "words": [
+    {
+     "t": "The",
+     "s": 83.783,
+     "e": 83.849,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "easiest",
+     "s": 83.862,
+     "e": 84.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "way",
+     "s": 84.337,
+     "e": 84.624,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 84.924,
+     "e": 85.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "kimi",
+     "s": 85.224,
+     "e": 85.524,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "dot",
+     "s": 85.537,
+     "e": 85.787,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "com",
+     "s": 85.799,
+     "e": 86.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 86.074,
+     "e": 86.137,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 86.149,
+     "e": 86.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "browser",
+     "s": 86.262,
+     "e": 86.812,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 86.862,
+     "e": 86.962,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pick",
+     "s": 86.974,
+     "e": 87.187,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 87.199,
+     "e": 87.512,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "K3",
+     "s": 87.524,
+     "e": 88.149,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 88.162,
+     "e": 88.474,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "2",
+     "s": 88.487,
+     "e": 88.699,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 88.712,
+     "e": 89.274,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Kimi app: iOS, Android, HarmonyOS",
+     "Kimi Work: Windows and macOS",
+     "Kimi Code"
+    ]
+   },
+   "start": 89.544,
+   "end": 95.126,
+   "words": [
+    {
+     "t": "It",
+     "s": 89.544,
+     "e": 89.623,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 89.636,
+     "e": 89.723,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "also",
+     "s": 89.736,
+     "e": 90.061,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 90.073,
+     "e": 90.161,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 90.173,
+     "e": 90.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 90.286,
+     "e": 90.623,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 90.636,
+     "e": 90.848,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "on",
+     "s": 90.861,
+     "e": 90.973,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "iPhone",
+     "s": 90.986,
+     "e": 91.411,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 91.423,
+     "e": 91.548,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Android",
+     "s": 91.561,
+     "e": 92.098,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 92.398,
+     "e": 92.486,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 92.498,
+     "e": 92.748,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Work",
+     "s": 92.761,
+     "e": 93.036,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "desktop",
+     "s": 93.048,
+     "e": 93.598,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 93.611,
+     "e": 93.836,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 94.098,
+     "e": 94.186,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 94.198,
+     "e": 94.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Code",
+     "s": 94.486,
+     "e": 94.848,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "In Kimi Code",
+    "rows": [
+     [
+      "Type",
+      "/model"
+     ],
+     [
+      "Pick",
+      "Kimi K3.2 Flash"
+     ]
+    ]
+   },
+   "start": 95.126,
+   "end": 100.075,
+   "words": [
+    {
+     "t": "In",
+     "s": 95.126,
+     "e": 95.219,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 95.231,
+     "e": 95.494,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Code",
+     "s": 95.506,
+     "e": 95.794,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "type",
+     "s": 96.106,
+     "e": 96.356,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "slash",
+     "s": 96.369,
+     "e": 96.681,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "model",
+     "s": 96.694,
+     "e": 97.056,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 97.344,
+     "e": 97.406,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "select",
+     "s": 97.419,
+     "e": 97.794,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 97.806,
+     "e": 98.119,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 98.131,
+     "e": 98.706,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 98.719,
+     "e": 99.019,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "2",
+     "s": 99.031,
+     "e": 99.231,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 99.244,
+     "e": 99.806,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "Don't see it yet?",
+    "rows": [
+     [
+      "Rollout",
+      "up to 12 hours"
+     ]
+    ]
+   },
+   "start": 100.075,
+   "end": 104.719,
+   "words": [
+    {
+     "t": "Don't",
+     "s": 100.075,
+     "e": 100.215,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "see",
+     "s": 100.227,
+     "e": 100.415,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 100.427,
+     "e": 100.515,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "yet",
+     "s": 100.527,
+     "e": 100.765,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Moonshot",
+     "s": 101.127,
+     "e": 101.677,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 101.69,
+     "e": 101.902,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 101.915,
+     "e": 102.002,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rollout",
+     "s": 102.015,
+     "e": 102.377,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 102.39,
+     "e": 102.502,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "take",
+     "s": 102.515,
+     "e": 102.715,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "up",
+     "s": 102.727,
+     "e": 102.802,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 102.815,
+     "e": 102.877,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twelve",
+     "s": 102.89,
+     "e": 103.227,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "hours",
+     "s": 103.24,
+     "e": 103.59,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 103.602,
+     "e": 103.715,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reach",
+     "s": 103.727,
+     "e": 103.952,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "everyone",
+     "s": 103.965,
+     "e": 104.415,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Price"
+   },
+   "start": 104.719,
+   "end": 106.886,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 104.719,
+     "e": 105.046,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "three",
+     "s": 105.058,
+     "e": 105.433,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 105.796,
+     "e": 105.946,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "does",
+     "s": 105.958,
+     "e": 106.071,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 106.083,
+     "e": 106.158,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cost",
+     "s": 106.171,
+     "e": 106.621,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "API price per 1M tokens",
+    "rows": [
+     [
+      "Input",
+      "$0.30"
+     ],
+     [
+      "Output",
+      "$1.20"
+     ]
+    ]
+   },
+   "start": 106.886,
+   "end": 113.582,
+   "words": [
+    {
+     "t": "On",
+     "s": 106.886,
+     "e": 106.954,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 106.967,
+     "e": 107.042,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 107.054,
+     "e": 107.342,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 107.354,
+     "e": 107.967,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 108.092,
+     "e": 108.192,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 108.204,
+     "e": 108.629,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thirty",
+     "s": 108.642,
+     "e": 108.917,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "cents",
+     "s": 108.929,
+     "e": 109.204,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 109.217,
+     "e": 109.367,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 109.379,
+     "e": 109.842,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 109.854,
+     "e": 110.204,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 110.217,
+     "e": 110.779,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 110.967,
+     "e": 111.117,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 111.129,
+     "e": 111.292,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dollar",
+     "s": 111.304,
+     "e": 111.604,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 111.617,
+     "e": 111.892,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 111.904,
+     "e": 112.054,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 112.067,
+     "e": 112.404,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 112.417,
+     "e": 112.767,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 112.779,
+     "e": 113.304,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "In rupees, roughly",
+    "rows": [
+     [
+      "Input",
+      "about ₹26 per 1M"
+     ],
+     [
+      "Output",
+      "about ₹102 per 1M"
+     ]
+    ]
+   },
+   "start": 113.582,
+   "end": 121.32,
+   "words": [
+    {
+     "t": "In",
+     "s": 113.582,
+     "e": 113.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rupees",
+     "s": 113.675,
+     "e": 114.263,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "that",
+     "s": 114.438,
+     "e": 114.563,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 114.575,
+     "e": 114.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "roughly",
+     "s": 114.688,
+     "e": 115.013,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "twenty",
+     "s": 115.025,
+     "e": 115.313,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 115.325,
+     "e": 115.663,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "rupees",
+     "s": 115.675,
+     "e": 116.15,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "per",
+     "s": 116.163,
+     "e": 116.313,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 116.325,
+     "e": 116.763,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "input",
+     "s": 116.825,
+     "e": 117.15,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 117.163,
+     "e": 117.725,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 117.975,
+     "e": 118.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "about",
+     "s": 118.113,
+     "e": 118.363,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 118.375,
+     "e": 118.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hundred",
+     "s": 118.513,
+     "e": 118.825,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 118.838,
+     "e": 118.938,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "two",
+     "s": 118.95,
+     "e": 119.2,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 119.213,
+     "e": 119.388,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "output",
+     "s": 119.4,
+     "e": 119.825,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "before",
+     "s": 120.188,
+     "e": 120.5,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tax",
+     "s": 120.513,
+     "e": 121.05,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Cached input",
+    "rows": [
+     [
+      "Cached input",
+      "$0.006 per 1M"
+     ],
+     [
+      "Reuse",
+      "the same long prompt"
+     ]
+    ]
+   },
+   "start": 121.32,
+   "end": 126.876,
+   "words": [
+    {
+     "t": "If",
+     "s": 121.32,
+     "e": 121.399,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 121.411,
+     "e": 121.499,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "reuse",
+     "s": 121.511,
+     "e": 121.874,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 121.886,
+     "e": 121.974,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "same",
+     "s": 121.986,
+     "e": 122.286,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 122.299,
+     "e": 122.524,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 122.536,
+     "e": 122.936,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cached",
+     "s": 123.086,
+     "e": 123.411,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "input",
+     "s": 123.424,
+     "e": 123.736,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 123.749,
+     "e": 124.111,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "just",
+     "s": 124.124,
+     "e": 124.374,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "zero",
+     "s": 124.386,
+     "e": 124.661,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "point",
+     "s": 124.674,
+     "e": 124.974,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "six",
+     "s": 124.986,
+     "e": 125.286,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cents",
+     "s": 125.299,
+     "e": 125.549,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 125.561,
+     "e": 125.699,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 125.711,
+     "e": 126.036,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tokens",
+     "s": 126.049,
+     "e": 126.599,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "API timing",
+    "rows": [
+     [
+      "Status",
+      "coming soon on the Kimi API Platform"
+     ]
+    ]
+   },
+   "start": 126.876,
+   "end": 131.708,
+   "words": [
+    {
+     "t": "One",
+     "s": 126.876,
+     "e": 127.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "catch",
+     "s": 127.065,
+     "e": 127.453,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 127.74,
+     "e": 127.853,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 127.89,
+     "e": 128.503,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 128.515,
+     "e": 128.64,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coming",
+     "s": 128.653,
+     "e": 128.928,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "soon",
+     "s": 128.94,
+     "e": 129.303,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "Right",
+     "s": 129.665,
+     "e": 129.94,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "now",
+     "s": 129.953,
+     "e": 130.103,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 130.115,
+     "e": 130.253,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 130.265,
+     "e": 130.478,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 130.49,
+     "e": 130.578,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 130.59,
+     "e": 130.653,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 130.665,
+     "e": 130.74,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 130.753,
+     "e": 131.04,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "apps",
+     "s": 131.053,
+     "e": 131.44,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cache writes",
+    "rows": [
+     [
+      "5-minute cache",
+      "$0.30 per 1M"
+     ],
+     [
+      "1-hour cache",
+      "$0.60 per 1M"
+     ]
+    ]
+   },
+   "start": 131.708,
+   "end": 136.802,
+   "words": [
+    {
+     "t": "Writing",
+     "s": 131.708,
+     "e": 131.95,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 131.963,
+     "e": 132.013,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 132.025,
+     "e": 132.125,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cache",
+     "s": 132.138,
+     "e": 132.425,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "costs",
+     "s": 132.438,
+     "e": 132.838,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thirty",
+     "s": 132.85,
+     "e": 133.1,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cents",
+     "s": 133.113,
+     "e": 133.375,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "per",
+     "s": 133.388,
+     "e": 133.55,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 133.563,
+     "e": 133.9,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 133.913,
+     "e": 134.063,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 134.075,
+     "e": 134.463,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "minutes",
+     "s": 134.475,
+     "e": 134.863,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 135.05,
+     "e": 135.15,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "sixty",
+     "s": 135.163,
+     "e": 135.588,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cents",
+     "s": 135.6,
+     "e": 135.888,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 135.9,
+     "e": 136.038,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 136.05,
+     "e": 136.213,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hour",
+     "s": 136.225,
+     "e": 136.525,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Pay full price for the same prompt",
+    "good": "Cache it, pay a tiny part"
+   },
+   "start": 136.802,
+   "end": 140.572,
+   "words": [
+    {
+     "t": "So",
+     "s": 136.802,
+     "e": 136.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 136.944,
+     "e": 137.056,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 137.069,
+     "e": 137.319,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompts",
+     "s": 137.331,
+     "e": 137.681,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 137.694,
+     "e": 137.781,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "send",
+     "s": 137.794,
+     "e": 138.031,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "again",
+     "s": 138.044,
+     "e": 138.381,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 138.406,
+     "e": 138.506,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "again",
+     "s": 138.519,
+     "e": 138.919,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "caching",
+     "s": 139.181,
+     "e": 139.581,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "saves",
+     "s": 139.594,
+     "e": 139.881,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 139.894,
+     "e": 139.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "lot",
+     "s": 139.944,
+     "e": 140.306,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Best uses"
+   },
+   "start": 140.572,
+   "end": 142.967,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 140.572,
+     "e": 140.924,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 140.936,
+     "e": 141.286,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "What",
+     "s": 141.649,
+     "e": 141.824,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "should",
+     "s": 141.836,
+     "e": 141.961,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 141.974,
+     "e": 142.024,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 142.036,
+     "e": 142.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 142.261,
+     "e": 142.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 142.361,
+     "e": 142.699,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "High-volume jobs",
+     "Fast apps",
+     "Browser use",
+     "Subagents for K3.1 Pro"
+    ]
+   },
+   "start": 142.967,
+   "end": 150.985,
+   "words": [
+    {
+     "t": "Moonshot",
+     "s": 142.967,
+     "e": 143.41,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "lists",
+     "s": 143.422,
+     "e": 143.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "four",
+     "s": 143.672,
+     "e": 143.91,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "uses",
+     "s": 143.922,
+     "e": 144.385,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 144.76,
+     "e": 144.91,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "volume",
+     "s": 144.922,
+     "e": 145.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 145.347,
+     "e": 145.66,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fast",
+     "s": 145.947,
+     "e": 146.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "apps",
+     "s": 146.347,
+     "e": 146.735,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "browser",
+     "s": 146.91,
+     "e": 147.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 147.347,
+     "e": 147.635,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 147.822,
+     "e": 147.935,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subagents",
+     "s": 147.947,
+     "e": 148.597,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "working",
+     "s": 148.61,
+     "e": 149.047,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "under",
+     "s": 149.06,
+     "e": 149.285,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 149.297,
+     "e": 149.835,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 149.847,
+     "e": 150.16,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "1",
+     "s": 150.172,
+     "e": 150.335,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pro",
+     "s": 150.347,
+     "e": 150.685,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Pro model on every small step",
+    "good": "Pro plans, Flash does the steps"
+   },
+   "start": 150.985,
+   "end": 156.907,
+   "words": [
+    {
+     "t": "That",
+     "s": 150.985,
+     "e": 151.083,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "last",
+     "s": 151.095,
+     "e": 151.408,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "one",
+     "s": 151.42,
+     "e": 151.533,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 151.545,
+     "e": 151.633,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "smart",
+     "s": 151.645,
+     "e": 152.07,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Let",
+     "s": 152.433,
+     "e": 152.633,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 152.645,
+     "e": 152.72,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pro",
+     "s": 152.733,
+     "e": 152.958,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 152.97,
+     "e": 153.258,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plan",
+     "s": 153.27,
+     "e": 153.658,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 153.995,
+     "e": 154.07,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "let",
+     "s": 154.083,
+     "e": 154.22,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 154.233,
+     "e": 154.645,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "do",
+     "s": 154.658,
+     "e": 154.77,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 154.783,
+     "e": 154.845,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "many",
+     "s": 154.858,
+     "e": 155.245,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "small",
+     "s": 155.258,
+     "e": 155.583,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "steps",
+     "s": 155.595,
+     "e": 155.908,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 155.92,
+     "e": 156.045,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "less",
+     "s": 156.058,
+     "e": 156.27,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "money",
+     "s": 156.283,
+     "e": 156.62,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this",
+    "rows": [
+     [
+      "Upload",
+      "a long PDF or a screen recording"
+     ],
+     [
+      "Ask",
+      "summarize it with timestamps"
+     ]
+    ]
+   },
+   "start": 156.907,
+   "end": 162.986,
+   "words": [
+    {
+     "t": "Try",
+     "s": 156.907,
+     "e": 157.077,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "this",
+     "s": 157.09,
+     "e": 157.427,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "upload",
+     "s": 157.84,
+     "e": 158.127,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "a",
+     "s": 158.14,
+     "e": 158.19,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 158.202,
+     "e": 158.577,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "PDF",
+     "s": 158.59,
+     "e": 159.34,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 159.49,
+     "e": 159.577,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 159.59,
+     "e": 159.652,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "screen",
+     "s": 159.665,
+     "e": 160.002,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "recording",
+     "s": 160.015,
+     "e": 160.477,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 160.815,
+     "e": 160.915,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 160.927,
+     "e": 161.177,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 161.19,
+     "e": 161.252,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 161.265,
+     "e": 161.315,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summarize",
+     "s": 161.327,
+     "e": 161.902,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 161.915,
+     "e": 162.002,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "key",
+     "s": 162.015,
+     "e": 162.19,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "points",
+     "s": 162.202,
+     "e": 162.715,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Try this too",
+    "rows": [
+     [
+      "Upload",
+      "screenshots of a bug"
+     ],
+     [
+      "Ask",
+      "find the cause, then the fix"
+     ]
+    ]
+   },
+   "start": 162.986,
+   "end": 167.882,
+   "words": [
+    {
+     "t": "Or",
+     "s": 162.986,
+     "e": 163.078,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "upload",
+     "s": 163.09,
+     "e": 163.428,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "screenshots",
+     "s": 163.44,
+     "e": 164.028,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "of",
+     "s": 164.04,
+     "e": 164.103,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 164.115,
+     "e": 164.19,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "bug",
+     "s": 164.203,
+     "e": 164.578,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 164.878,
+     "e": 164.965,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 164.978,
+     "e": 165.215,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 165.228,
+     "e": 165.29,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 165.303,
+     "e": 165.365,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "find",
+     "s": 165.378,
+     "e": 165.715,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 165.728,
+     "e": 165.79,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "cause",
+     "s": 165.803,
+     "e": 166.053,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 166.065,
+     "e": 166.565,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "then",
+     "s": 166.903,
+     "e": 167.003,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 167.015,
+     "e": 167.09,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fix",
+     "s": 167.103,
+     "e": 167.615,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Prompt tip",
+    "rows": [
+     [
+      "Say",
+      "answer in 5 bullet points"
+     ]
+    ]
+   },
+   "start": 167.882,
+   "end": 173.233,
+   "words": [
+    {
+     "t": "And",
+     "s": 167.882,
+     "e": 167.962,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "since",
+     "s": 167.975,
+     "e": 168.175,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 168.187,
+     "e": 168.262,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 168.275,
+     "e": 168.4,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "over",
+     "s": 168.412,
+     "e": 168.675,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "explain",
+     "s": 168.687,
+     "e": 169.212,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "ask",
+     "s": 169.525,
+     "e": 169.737,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 169.75,
+     "e": 169.85,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "short",
+     "s": 169.862,
+     "e": 170.087,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "answers",
+     "s": 170.1,
+     "e": 170.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "like",
+     "s": 170.825,
+     "e": 171.025,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "answer",
+     "s": 171.425,
+     "e": 171.687,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 171.7,
+     "e": 171.812,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 171.825,
+     "e": 172.187,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "bullet",
+     "s": 172.2,
+     "e": 172.475,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "points",
+     "s": 172.487,
+     "e": 172.962,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Limits"
+   },
+   "start": 173.233,
+   "end": 175.338,
+   "words": [
+    {
+     "t": "Chapter",
+     "s": 173.233,
+     "e": 173.595,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "five",
+     "s": 173.607,
+     "e": 174.045,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 174.407,
+     "e": 174.582,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 174.595,
+     "e": 175.07,
+     "hl": true,
+     "chip": true
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Moonshot's own list",
+    "rows": [
+     [
+      "1",
+      "it over-explains"
+     ],
+     [
+      "2",
+      "overthinks at Max effort"
+     ]
+    ]
+   },
+   "start": 175.338,
+   "end": 180.397,
+   "words": [
+    {
+     "t": "Moonshot",
+     "s": 175.338,
+     "e": 175.786,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "lists",
+     "s": 175.799,
+     "e": 176.024,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "its",
+     "s": 176.036,
+     "e": 176.186,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 176.199,
+     "e": 176.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "limits",
+     "s": 176.374,
+     "e": 176.824,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "It",
+     "s": 177.186,
+     "e": 177.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "can",
+     "s": 177.374,
+     "e": 177.461,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "over",
+     "s": 177.474,
+     "e": 177.699,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "explain",
+     "s": 177.711,
+     "e": 178.249,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 178.611,
+     "e": 178.686,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 178.699,
+     "e": 178.786,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "overthinks",
+     "s": 178.799,
+     "e": 179.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "at",
+     "s": 179.361,
+     "e": 179.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Max",
+     "s": 179.449,
+     "e": 179.761,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "effort",
+     "s": 179.774,
+     "e": 180.124,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Fix",
+    "rows": [
+     [
+      "Everyday use",
+      "Low or High effort"
+     ]
+    ]
+   },
+   "start": 180.397,
+   "end": 184.156,
+   "words": [
+    {
+     "t": "The",
+     "s": 180.397,
+     "e": 180.463,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fix",
+     "s": 180.476,
+     "e": 180.988,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 181.313,
+     "e": 181.438,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "everyday",
+     "s": 181.451,
+     "e": 181.788,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 181.801,
+     "e": 182.176,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "pick",
+     "s": 182.413,
+     "e": 182.626,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Low",
+     "s": 182.638,
+     "e": 182.926,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "or",
+     "s": 183.113,
+     "e": 183.238,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "High",
+     "s": 183.251,
+     "e": 183.488,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "effort",
+     "s": 183.501,
+     "e": 183.888,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Coding agents",
+    "rows": [
+     [
+      "Problem",
+      "may open files outside the task"
+     ],
+     [
+      "Fix",
+      "set limits in the prompt or AGENTS.md"
+     ]
+    ]
+   },
+   "start": 184.156,
+   "end": 191.086,
+   "words": [
+    {
+     "t": "In",
+     "s": 184.156,
+     "e": 184.261,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "coding",
+     "s": 184.274,
+     "e": 184.674,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 184.749,
+     "e": 184.824,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "may",
+     "s": 184.836,
+     "e": 185.061,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 185.074,
+     "e": 185.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "files",
+     "s": 185.374,
+     "e": 185.849,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "outside",
+     "s": 185.861,
+     "e": 186.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 186.261,
+     "e": 186.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "task",
+     "s": 186.336,
+     "e": 186.811,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Set",
+     "s": 187.174,
+     "e": 187.486,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "clear",
+     "s": 187.499,
+     "e": 187.749,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "boundaries",
+     "s": 187.761,
+     "e": 188.211,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 188.224,
+     "e": 188.286,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 188.299,
+     "e": 188.386,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "prompt",
+     "s": 188.399,
+     "e": 188.824,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 189.161,
+     "e": 189.224,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 189.236,
+     "e": 189.336,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "an",
+     "s": 189.349,
+     "e": 189.436,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AGENTS",
+     "s": 189.449,
+     "e": 189.811,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "dot",
+     "s": 189.824,
+     "e": 190.024,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "md",
+     "s": 190.061,
+     "e": 190.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "file",
+     "s": 190.361,
+     "e": 190.811,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Open weights",
+    "rows": [
+     [
+      "Status",
+      "coming shortly"
+     ]
+    ]
+   },
+   "start": 191.086,
+   "end": 195.026,
+   "words": [
+    {
+     "t": "Moonshot",
+     "s": 191.086,
+     "e": 191.561,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "says",
+     "s": 191.573,
+     "e": 191.798,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 191.811,
+     "e": 191.948,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "open",
+     "s": 191.961,
+     "e": 192.261,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "weights",
+     "s": 192.273,
+     "e": 192.536,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "will",
+     "s": 192.548,
+     "e": 192.648,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "come",
+     "s": 192.661,
+     "e": 192.836,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "shortly",
+     "s": 192.848,
+     "e": 193.361,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "but",
+     "s": 193.636,
+     "e": 193.761,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "they",
+     "s": 193.773,
+     "e": 193.886,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "are",
+     "s": 193.898,
+     "e": 193.986,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "not",
+     "s": 193.998,
+     "e": 194.273,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "out",
+     "s": 194.286,
+     "e": 194.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "yet",
+     "s": 194.486,
+     "e": 194.761,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Check the facts",
+    "rows": [
+     [
+      "Benchmarks",
+      "Moonshot's own chart"
+     ],
+     [
+      "Test",
+      "on your own task first"
+     ]
+    ]
+   },
+   "start": 195.026,
+   "end": 202.084,
+   "words": [
+    {
+     "t": "One",
+     "s": 195.026,
+     "e": 195.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "more",
+     "s": 195.182,
+     "e": 195.357,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "thing",
+     "s": 195.369,
+     "e": 195.694,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "The",
+     "s": 196.057,
+     "e": 196.244,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "comparison",
+     "s": 196.257,
+     "e": 196.844,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chart",
+     "s": 196.857,
+     "e": 197.194,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 197.207,
+     "e": 197.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Moonshot's",
+     "s": 197.307,
+     "e": 197.894,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 197.919,
+     "e": 198.169,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "so",
+     "s": 198.519,
+     "e": 198.657,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "test",
+     "s": 198.669,
+     "e": 198.957,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 198.969,
+     "e": 199.057,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 199.069,
+     "e": 199.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 199.182,
+     "e": 199.344,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "own",
+     "s": 199.357,
+     "e": 199.582,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "task",
+     "s": 199.594,
+     "e": 199.982,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "before",
+     "s": 199.994,
+     "e": 200.357,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 200.369,
+     "e": 200.469,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "switch",
+     "s": 200.482,
+     "e": 200.794,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "anything",
+     "s": 200.919,
+     "e": 201.294,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "important",
+     "s": 201.307,
+     "e": 201.819,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Who should use it"
+   },
+   "start": 202.084,
+   "end": 204.169,
+   "words": [
+    {
+     "t": "Last",
+     "s": 202.084,
+     "e": 202.379,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "chapter",
+     "s": 202.391,
+     "e": 202.854,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Who",
+     "s": 203.216,
+     "e": 203.366,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "should",
+     "s": 203.379,
+     "e": 203.541,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 203.554,
+     "e": 203.741,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 203.754,
+     "e": 203.904,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "free in the Kimi app, long notes"
+     },
+     {
+      "who": "Creator",
+      "when": "summaries of long videos and docs"
+     },
+     {
+      "who": "Business",
+      "when": "high-volume jobs once the API is live"
+     }
+    ]
+   },
+   "start": 204.169,
+   "end": 214.609,
+   "words": [
+    {
+     "t": "Students",
+     "s": 204.169,
+     "e": 204.731,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "try",
+     "s": 204.994,
+     "e": 205.219,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 205.231,
+     "e": 205.306,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 205.319,
+     "e": 205.381,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 205.394,
+     "e": 205.481,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Kimi",
+     "s": 205.494,
+     "e": 205.806,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 205.819,
+     "e": 206.019,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 206.031,
+     "e": 206.144,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 206.156,
+     "e": 206.406,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "notes",
+     "s": 206.419,
+     "e": 206.844,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Creators",
+     "s": 207.206,
+     "e": 207.869,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "summaries",
+     "s": 208.156,
+     "e": 208.544,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "of",
+     "s": 208.556,
+     "e": 208.644,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "long",
+     "s": 208.656,
+     "e": 209.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "videos",
+     "s": 209.019,
+     "e": 209.519,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 209.531,
+     "e": 209.619,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "docs",
+     "s": 209.631,
+     "e": 210.169,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Businesses",
+     "s": 210.531,
+     "e": 211.219,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 211.544,
+     "e": 211.706,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "volume",
+     "s": 211.719,
+     "e": 212.081,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "jobs",
+     "s": 212.094,
+     "e": 212.556,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "once",
+     "s": 212.794,
+     "e": 213.006,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 213.019,
+     "e": 213.131,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 213.156,
+     "e": 213.769,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "is",
+     "s": 213.781,
+     "e": 213.931,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "live",
+     "s": 213.944,
+     "e": 214.331,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Flash for the hardest problems",
+    "good": "Flash for fast, everyday work"
+   },
+   "start": 214.609,
+   "end": 222.419,
+   "words": [
+    {
+     "t": "Don't",
+     "s": 214.609,
+     "e": 214.764,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 214.777,
+     "e": 214.939,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Flash",
+     "s": 214.952,
+     "e": 215.277,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 215.289,
+     "e": 215.414,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 215.427,
+     "e": 215.539,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hardest",
+     "s": 215.552,
+     "e": 215.939,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "problems",
+     "s": 215.952,
+     "e": 216.514,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Use",
+     "s": 216.877,
+     "e": 217.127,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 217.139,
+     "e": 217.214,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 217.227,
+     "e": 217.364,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "fast",
+     "s": 217.377,
+     "e": 217.927,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "everyday",
+     "s": 218.164,
+     "e": 218.527,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "work",
+     "s": 218.539,
+     "e": 218.889,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 219.227,
+     "e": 219.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "switch",
+     "s": 219.314,
+     "e": 219.602,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 219.614,
+     "e": 219.689,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "K3",
+     "s": 219.702,
+     "e": 220.252,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": ".",
+     "s": 220.264,
+     "e": 220.602,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "1",
+     "s": 220.614,
+     "e": 220.777,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Pro",
+     "s": 220.789,
+     "e": 221.089,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "when",
+     "s": 221.114,
+     "e": 221.239,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 221.252,
+     "e": 221.302,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "job",
+     "s": 221.314,
+     "e": 221.627,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "gets",
+     "s": 221.639,
+     "e": 221.802,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "hard",
+     "s": 221.814,
+     "e": 222.139,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Quick plan",
+    "rows": [
+     [
+      "Today",
+      "try it free in the app"
+     ],
+     [
+      "Later",
+      "move volume jobs to the API"
+     ]
+    ]
+   },
+   "start": 222.419,
+   "end": 228.339,
+   "words": [
+    {
+     "t": "A",
+     "s": 222.419,
+     "e": 222.462,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simple",
+     "s": 222.474,
+     "e": 222.812,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "plan",
+     "s": 222.824,
+     "e": 223.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 223.562,
+     "e": 223.799,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 223.812,
+     "e": 223.887,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "today",
+     "s": 223.899,
+     "e": 224.162,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "in",
+     "s": 224.174,
+     "e": 224.249,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 224.262,
+     "e": 224.349,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "app",
+     "s": 224.362,
+     "e": 224.637,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 224.924,
+     "e": 224.999,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "move",
+     "s": 225.012,
+     "e": 225.237,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "your",
+     "s": 225.249,
+     "e": 225.362,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "high",
+     "s": 225.374,
+     "e": 225.637,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "volume",
+     "s": 225.649,
+     "e": 226.062,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "jobs",
+     "s": 226.074,
+     "e": 226.474,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 226.487,
+     "e": 226.587,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 226.599,
+     "e": 226.699,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 226.712,
+     "e": 227.324,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "when",
+     "s": 227.349,
+     "e": 227.474,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 227.487,
+     "e": 227.574,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "opens",
+     "s": 227.587,
+     "e": 228.062,
+     "hl": true,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Try it on kimi.com",
+     "Use Low or High effort",
+     "Watch for the API launch"
+    ]
+   },
+   "start": 228.339,
+   "end": 234.494,
+   "words": [
+    {
+     "t": "Recap",
+     "s": 228.339,
+     "e": 228.804,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "try",
+     "s": 229.104,
+     "e": 229.304,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "it",
+     "s": 229.316,
+     "e": 229.379,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "on",
+     "s": 229.391,
+     "e": 229.529,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "kimi",
+     "s": 229.541,
+     "e": 229.854,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "dot",
+     "s": 229.866,
+     "e": 230.066,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "com",
+     "s": 230.079,
+     "e": 230.429,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "use",
+     "s": 230.766,
+     "e": 230.941,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Low",
+     "s": 230.954,
+     "e": 231.291,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "or",
+     "s": 231.429,
+     "e": 231.566,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "High",
+     "s": 231.579,
+     "e": 231.841,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "effort",
+     "s": 231.854,
+     "e": 232.254,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "and",
+     "s": 232.616,
+     "e": 232.691,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "watch",
+     "s": 232.704,
+     "e": 232.929,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 232.941,
+     "e": 233.054,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 233.066,
+     "e": 233.166,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "API",
+     "s": 233.179,
+     "e": 233.679,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "launch",
+     "s": 233.691,
+     "e": 234.216,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "start": 234.494,
+   "end": 242.709,
+   "words": [
+    {
+     "t": "What",
+     "s": 234.494,
+     "e": 234.585,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "would",
+     "s": 234.598,
+     "e": 234.698,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "you",
+     "s": 234.71,
+     "e": 234.81,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "feed",
+     "s": 234.823,
+     "e": 235.035,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "a",
+     "s": 235.048,
+     "e": 235.085,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "million",
+     "s": 235.098,
+     "e": 235.498,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "token",
+     "s": 235.51,
+     "e": 235.873,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "model",
+     "s": 235.885,
+     "e": 236.173,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "first",
+     "s": 236.185,
+     "e": 236.71,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Tell",
+     "s": 237.073,
+     "e": 237.31,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "me",
+     "s": 237.323,
+     "e": 237.398,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "in",
+     "s": 237.41,
+     "e": 237.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "the",
+     "s": 237.485,
+     "e": 237.56,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "comments",
+     "s": 237.573,
+     "e": 238.123,
+     "hl": true,
+     "chip": true
+    },
+    {
+     "t": "and",
+     "s": 238.36,
+     "e": 238.473,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "subscribe",
+     "s": 238.485,
+     "e": 238.973,
+     "hl": true,
+     "chip": false
+    },
+    {
+     "t": "to",
+     "s": 238.985,
+     "e": 239.06,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "Omilabs",
+     "s": 239.073,
+     "e": 239.648,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "for",
+     "s": 239.66,
+     "e": 239.835,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "AI",
+     "s": 239.86,
+     "e": 240.173,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "tools",
+     "s": 240.185,
+     "e": 240.56,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "explained",
+     "s": 240.573,
+     "e": 241.01,
+     "hl": false,
+     "chip": false
+    },
+    {
+     "t": "simply",
+     "s": 241.023,
+     "e": 241.41,
+     "hl": false,
+     "chip": false
+    }
+   ]
+  }
+ ]
+}
