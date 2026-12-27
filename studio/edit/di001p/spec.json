@@ -1,0 +1,138 @@
+{
+ "id": "di001p",
+ "series": "DEEPSEEK SEARCH",
+ "title": "Find Where an Image Came From with DeepSeek",
+ "search_kw": "DeepSeek",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4D6BFE",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Where is this image from?",
+    "brand": "DeepSeek Search API",
+    "pill": "NEW",
+    "stat": "50",
+    "sub": "results per search"
+   },
+   "say": "Found an image and need its source? DeepSeek's search API now searches by image.",
+   "hl": [
+    "source",
+    "image"
+   ],
+   "chip": "source"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Text to image: describe it",
+    "good": "Image to image: upload it"
+   },
+   "say": "Two ways: describe the picture in text, or send the picture itself.",
+   "hl": [
+    "describe",
+    "picture"
+   ],
+   "chip": "describe"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "The call",
+    "rows": [
+     [
+      "POST",
+      "/v1/tools/search"
+     ],
+     [
+      "type",
+      "image_to_image"
+     ],
+     [
+      "image",
+      "url or base64"
+     ]
+    ]
+   },
+   "say": "Post to the search tool with type image to image, and an image URL or base64.",
+   "hl": [
+    "image",
+    "base64"
+   ],
+   "chip": "image"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "image",
+    "title": "Just one part",
+    "rows": [
+     [
+      "image.region",
+      "x_min, y_min, x_max, y_max"
+     ]
+    ]
+   },
+   "say": "Only care about one object? Add a region box, and it searches just that part.",
+   "hl": [
+    "region",
+    "part"
+   ],
+   "chip": "region"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "1,000 searches",
+      "$0.75"
+     ],
+     [
+      "Same as",
+      "text search"
+     ]
+    ]
+   },
+   "say": "It costs seventy five cents per thousand searches, same as text search.",
+   "hl": [
+    "seventy",
+    "thousand"
+   ],
+   "chip": "seventy"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Heads up",
+    "rows": [
+     [
+      "Image links",
+      "expire after 7 days"
+     ]
+    ]
+   },
+   "say": "Image links expire after seven days, so save what you need. What would you search first?",
+   "hl": [
+    "seven",
+    "first"
+   ],
+   "chip": "seven"
+  }
+ ]
+}

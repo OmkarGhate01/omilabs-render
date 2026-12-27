@@ -61,3 +61,9 @@ Covered in `specs_uh.py` (ids ending in m, + long av24): ChatGPT/Codex sound gen
 Not made, no official page readable: Devin iPhone/iPad app (only press; the App Store "devin" hit was an unrelated app), GLM-5.4 open weights (zai-org GitHub copy did not list it yet), ChatGPT meeting follow-along on macOS (help.openai.com not readable; Business/Enterprise only), Tencent Hy4.1 flash (model card not readable).
 Skipped as enterprise / research / niche: ChatGPT for Financial Services, DeepMind agent security oversight (research), OnStar AI assistant (car-only), Harvey/S&P, Cognizant services, TokCAN, Codex CLI 0.180 (minor), MopMonk security LLM, TRELLIS.2 Turbo, MOBIUS-1, Caspian OCR Mini, Pangram 4.2, robotics policies. Grok 4.8 only teased.
 Fetch tip: in the cloud session WebFetch only opens URLs that appeared in a WebSearch result: search for the official page first.
+
+## AI updates covered / skipped (27 Dec 2026 routine, window 25-27 Dec)
+Covered in `specs_uj.py` (ids ending in p, + long av25): Vercel AI Gateway Auto Routing (vr + long av25), DeepSeek Search API image search (di). Evergreen fill: ElevenAgents success evaluation (ev), ElevenAgents agent testing (at).
+News not made, no company page: Claude spotting a likely 1968 Chinese nuclear test in an Apollo 8 photo (only an Anthropic researcher's X post + press), AI-driven cyberattacks on Chinese payment firms (press only), Claude Opus removing protein data (X post).
+Already covered: Claude saved logins (specs_uf).
+Skipped as niche / research / no user value: Ling 3.3 Flash, Tencent Hy4.1 flash (model cards only), Drex Max v2.5, llm-jp-4.2, Antigravity v2.43.1 (bug fix), SK hynix HBM4E, policy items.

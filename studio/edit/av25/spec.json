@@ -1,0 +1,845 @@
+{
+ "id": "av25",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "VERCEL AUTO ROUTING",
+ "search_kw": "AI Model Routing",
+ "lang": "en",
+ "title": "AI Model Routing: Let Vercel Pick the Model",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Paying top price for easy AI prompts?",
+    "brand": "Vercel AI Gateway",
+    "pill": "BETA",
+    "stat": "4",
+    "sub": "difficulty tiers"
+   },
+   "say": "Set one model name, vercel slash auto, and Vercel picks cheap models for easy prompts, strong ones for hard prompts.",
+   "hl": [
+    "auto",
+    "hard"
+   ],
+   "chip": "auto"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "You write",
+      "model: vercel/auto"
+     ],
+     [
+      "Easy prompt",
+      "lower-cost model"
+     ],
+     [
+      "Hard prompt",
+      "most capable model"
+     ]
+    ]
+   },
+   "say": "Here is the result first. You write one model name. Easy prompts land on lower cost models, and hard ones on the most capable.",
+   "hl": [
+    "one",
+    "capable"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "And the fee",
+    "rows": [
+     [
+      "Subscription",
+      "none"
+     ],
+     [
+      "Routing surcharge",
+      "none"
+     ]
+    ]
+   },
+   "say": "There is no subscription and no routing surcharge. You pay normal model prices.",
+   "hl": [
+    "no",
+    "normal"
+   ],
+   "chip": "no"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it is",
+     "How it picks",
+     "Set it up",
+     "Change it in chat",
+     "Price",
+     "Limits and who it's for"
+    ]
+   },
+   "say": "In this video: what it is, how it picks, setup, changing it in chat, price, and the limits.",
+   "hl": [
+    "picks",
+    "limits"
+   ],
+   "chip": "picks"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What it is"
+   },
+   "say": "Chapter one. What is Auto Routing?",
+   "hl": [
+    "What"
+   ],
+   "chip": "What"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Auto Routing",
+    "rows": [
+     [
+      "Part of",
+      "Vercel AI Gateway"
+     ],
+     [
+      "Status",
+      "public beta"
+     ]
+    ]
+   },
+   "say": "Auto Routing is part of Vercel's AI Gateway, and it is in public beta.",
+   "hl": [
+    "Gateway",
+    "beta"
+   ],
+   "chip": "Gateway"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "What it does",
+    "rows": [
+     [
+      "For each request",
+      "picks a model"
+     ],
+     [
+      "Goal",
+      "best fit for the price"
+     ]
+    ]
+   },
+   "say": "For every text request you send to vercel slash auto, it picks the model that best covers that difficulty for its price.",
+   "hl": [
+    "every",
+    "price"
+   ],
+   "chip": "every"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Hard-code one big model",
+    "good": "Let each prompt get its own model"
+   },
+   "say": "Instead of hard coding one expensive model, each prompt gets the model it needs.",
+   "hl": [
+    "expensive",
+    "needs"
+   ],
+   "chip": "expensive"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Always current",
+    "rows": [
+     [
+      "Target models",
+      "updated by Vercel"
+     ],
+     [
+      "See them",
+      "Auto Routing page in your dashboard"
+     ]
+    ]
+   },
+   "say": "Vercel updates the target models as new ones launch. Your dashboard's Auto Routing page shows the current list.",
+   "hl": [
+    "updates",
+    "list"
+   ],
+   "chip": "updates"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "How it picks"
+   },
+   "say": "Chapter two. How does it pick?",
+   "hl": [
+    "pick"
+   ],
+   "chip": "pick"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Step 1: a rating call",
+    "rows": [
+     [
+      "Decision model",
+      "rates the request"
+     ],
+     [
+      "It does not",
+      "answer your prompt"
+     ]
+    ]
+   },
+   "say": "First, a small decision model rates your request. It does not answer it.",
+   "hl": [
+    "rates",
+    "answer"
+   ],
+   "chip": "rates"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Light: fix a typo",
+     "Standard: one function",
+     "Advanced: multi-file changes",
+     "Frontier: architecture"
+    ]
+   },
+   "say": "It rates it light, standard, advanced, or frontier. A typo is light. Architecture decisions are frontier.",
+   "hl": [
+    "light",
+    "frontier"
+   ],
+   "chip": "light"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Step 2: rank",
+    "rows": [
+     [
+      "Simple",
+      "favors lower-cost models"
+     ],
+     [
+      "Hard",
+      "prioritizes capability"
+     ]
+    ]
+   },
+   "say": "Then the gateway ranks the models. Simple requests favor cheaper ones. Hard requests favor capability.",
+   "hl": [
+    "cheaper",
+    "capability"
+   ],
+   "chip": "cheaper"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "clock",
+    "title": "If rating is slow",
+    "rows": [
+     [
+      "Deadline",
+      "1.5 seconds"
+     ],
+     [
+      "Fallback",
+      "leans to Standard"
+     ]
+    ]
+   },
+   "say": "The rating call has one and a half seconds. If it runs out, it falls back to an estimate that leans to standard.",
+   "hl": [
+    "half",
+    "standard"
+   ],
+   "chip": "half"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "If a model fails",
+    "rows": [
+     [
+      "Then",
+      "tries the next one on the ranked list"
+     ]
+    ]
+   },
+   "say": "And if a model fails, it tries the next one down the ranked list.",
+   "hl": [
+    "fails",
+    "next"
+   ],
+   "chip": "fails"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Session affinity",
+    "rows": [
+     [
+      "Same chat",
+      "stays on the same model"
+     ],
+     [
+      "Why",
+      "reuses the warm prompt cache"
+     ]
+    ]
+   },
+   "say": "In one conversation, it stays on the same model, so the warm prompt cache can be reused.",
+   "hl": [
+    "same",
+    "cache"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Give it a session",
+    "rows": [
+     [
+      "providerOptions.gateway",
+      "sessionId"
+     ],
+     [
+      "Or header",
+      "x-session-id"
+     ]
+    ]
+   },
+   "say": "Pass a session ID in the gateway options, or an x session id header.",
+   "hl": [
+    "session",
+    "header"
+   ],
+   "chip": "session"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Set it up"
+   },
+   "say": "Chapter three. Set it up.",
+   "hl": [
+    "Set"
+   ],
+   "chip": "Set"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "AI SDK",
+    "rows": [
+     [
+      "generateText",
+      "model: 'vercel/auto'"
+     ],
+     [
+      "Needs",
+      "AI SDK 6 or later"
+     ]
+    ]
+   },
+   "say": "With the AI SDK, call generate text with model vercel slash auto. You need AI SDK six or later.",
+   "hl": [
+    "vercel",
+    "six"
+   ],
+   "chip": "vercel"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Plain HTTP",
+    "rows": [
+     [
+      "POST",
+      "ai-gateway.vercel.sh/v1/chat/completions"
+     ],
+     [
+      "Body",
+      "\"model\": \"vercel/auto\""
+     ]
+    ]
+   },
+   "say": "Without the SDK, post to the gateway's chat completions endpoint with the same model name.",
+   "hl": [
+    "post",
+    "name"
+   ],
+   "chip": "post"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "OpenAI Chat Completions",
+     "OpenAI Responses",
+     "Anthropic Messages"
+    ]
+   },
+   "say": "It also works with the OpenAI Responses and Anthropic Messages formats.",
+   "hl": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "chip": "OpenAI"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "search",
+    "title": "Which model answered?",
+    "rows": [
+     [
+      "AI SDK",
+      "providerMetadata.gateway.routing"
+     ],
+     [
+      "Field",
+      "canonicalSlug"
+     ]
+    ]
+   },
+   "say": "To see which model answered, read provider metadata, gateway, routing. The canonical slug is the model.",
+   "hl": [
+    "metadata",
+    "model"
+   ],
+   "chip": "metadata"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "In the logs",
+    "rows": [
+     [
+      "Router row",
+      "vercel/auto"
+     ],
+     [
+      "Panel",
+      "Routing Decision"
+     ]
+    ]
+   },
+   "say": "In the gateway logs, each request shows a Routing Decision panel: the order it tried, and why.",
+   "hl": [
+    "logs",
+    "why"
+   ],
+   "chip": "logs"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Change it in chat"
+   },
+   "say": "Chapter four. Change the model just by asking.",
+   "hl": [
+    "asking"
+   ],
+   "chip": "asking"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Say it in the chat",
+    "rows": [
+     [
+      "Up",
+      "use your smartest model for this"
+     ],
+     [
+      "Down",
+      "switch to a cheaper model"
+     ]
+    ]
+   },
+   "say": "Your users can just say: use your smartest model for this. Or: switch to a cheaper model.",
+   "hl": [
+    "smartest",
+    "cheaper"
+   ],
+   "chip": "smartest"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "And back",
+    "rows": [
+     [
+      "Say",
+      "go back to picking the model automatically"
+     ]
+    ]
+   },
+   "say": "And: go back to picking the model automatically.",
+   "hl": [
+    "back",
+    "automatically"
+   ],
+   "chip": "back"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "One catch",
+    "rows": [
+     [
+      "Can't",
+      "pick a model by name"
+     ],
+     [
+      "Can",
+      "one step up, down, or the top"
+     ]
+    ]
+   },
+   "say": "One catch: you can't name a specific model. It moves one step up, one step down, or to the top.",
+   "hl": [
+    "name",
+    "top"
+   ],
+   "chip": "name"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Remembered?",
+    "rows": [
+     [
+      "With a session ID",
+      "until you switch back"
+     ],
+     [
+      "Without",
+      "this request only"
+     ]
+    ]
+   },
+   "say": "With a session ID, the choice is remembered. Without one, it applies only to that request.",
+   "hl": [
+    "remembered",
+    "request"
+   ],
+   "chip": "remembered"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Price"
+   },
+   "say": "Chapter five. What does it cost?",
+   "hl": [
+    "cost"
+   ],
+   "chip": "cost"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Up to two charges",
+    "rows": [
+     [
+      "1",
+      "the rating call, vercel/decision"
+     ],
+     [
+      "2",
+      "the chosen model, normal rate"
+     ]
+    ]
+   },
+   "say": "Each request bills as up to two normal requests: the rating call, and the model it picked.",
+   "hl": [
+    "two",
+    "picked"
+   ],
+   "chip": "two"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "No rating call when",
+    "rows": [
+     [
+      "Tool-result turns",
+      "stay on the warm model"
+     ],
+     [
+      "Rating",
+      "reused between tool steps"
+     ]
+    ]
+   },
+   "say": "Agent tool steps that stay on the warm model skip the rating call, so they cost less.",
+   "hl": [
+    "skip",
+    "less"
+   ],
+   "chip": "skip"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Still billed",
+    "rows": [
+     [
+      "Rating call",
+      "even if the model stays the same"
+     ],
+     [
+      "Switch note",
+      "about 100 input tokens"
+     ]
+    ]
+   },
+   "say": "But the rating call is billed even if the model doesn't change. A chat switch adds about a hundred input tokens.",
+   "hl": [
+    "billed",
+    "hundred"
+   ],
+   "chip": "billed"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "All prompts on the top model",
+    "good": "Only hard prompts on the top model"
+   },
+   "say": "So it saves money when most of your prompts are easy, and only a few are hard.",
+   "hl": [
+    "easy",
+    "hard"
+   ],
+   "chip": "easy"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Limits and who it's for"
+   },
+   "say": "Last chapter. Limits, and who should use it.",
+   "hl": [
+    "Limits"
+   ],
+   "chip": "Limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Limits",
+    "rows": [
+     [
+      "Works with",
+      "HTTP text requests"
+     ],
+     [
+      "Not with",
+      "batch, WebSocket, BYOK"
+     ]
+    ]
+   },
+   "say": "It only handles HTTP text requests. No batch jobs, no WebSockets, and no bring your own key.",
+   "hl": [
+    "text",
+    "key"
+   ],
+   "chip": "text"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Team controls still apply",
+    "rows": [
+     [
+      "Allowlists",
+      "models and providers"
+     ],
+     [
+      "Privacy",
+      "Zero Data Retention option"
+     ]
+    ]
+   },
+   "say": "Your team's model and provider allowlists still apply, and you can ask for zero data retention per request.",
+   "hl": [
+    "allowlists",
+    "retention"
+   ],
+   "chip": "allowlists"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Use a fixed model for evals",
+    "good": "Use vercel/auto for mixed prompts"
+   },
+   "say": "Use a fixed model for evals and reproducible output. Use auto when your prompts vary in difficulty.",
+   "hl": [
+    "evals",
+    "vary"
+   ],
+   "chip": "evals"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "side projects: one name, cheaper easy calls"
+     },
+     {
+      "who": "Creator",
+      "when": "AI tools with mixed prompts"
+     },
+     {
+      "who": "Business",
+      "when": "agents and chat apps at volume"
+     }
+    ]
+   },
+   "say": "Students: side projects with one model name. Creators: AI tools with mixed prompts. Businesses: chat apps and agents at volume.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Set model to vercel/auto",
+     "Pass a session ID",
+     "Check the Routing Decision panel"
+    ]
+   },
+   "say": "Recap: set the model to vercel slash auto, pass a session ID, and check the routing panel.",
+   "hl": [
+    "auto",
+    "panel"
+   ],
+   "chip": "auto"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "Which of your prompts are easy enough for a cheaper model? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Vercel Auto",
+  "b": "",
+  "top": "NEW",
+  "hook": "STOP OVERPAYING",
+  "accent": "#7C5CFF",
+  "colorA": "#111111"
+ }
+}

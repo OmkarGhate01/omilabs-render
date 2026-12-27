@@ -1,0 +1,156 @@
+{
+ "id": "vr001p",
+ "series": "VERCEL AUTO ROUTING",
+ "title": "Stop Picking AI Models: Let One Line Do It",
+ "search_kw": "AI Models",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#EDEDED",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Paying top price for easy prompts?",
+    "brand": "Vercel AI Gateway",
+    "pill": "BETA",
+    "stat": "1",
+    "sub": "model name to type"
+   },
+   "say": "Paying for your smartest AI model on easy prompts? Type one model name instead.",
+   "hl": [
+    "easy",
+    "one"
+   ],
+   "chip": "easy"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "The model name",
+    "rows": [
+     [
+      "model",
+      "vercel/auto"
+     ]
+    ]
+   },
+   "say": "In Vercel AI Gateway, set the model to vercel slash auto.",
+   "hl": [
+    "vercel",
+    "auto"
+   ],
+   "chip": "vercel"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Light: fix a typo",
+     "Standard: one function",
+     "Advanced: multi-file changes",
+     "Frontier: architecture"
+    ]
+   },
+   "say": "It rates each prompt: light, standard, advanced or frontier.",
+   "hl": [
+    "light",
+    "frontier"
+   ],
+   "chip": "light"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Every prompt on the top model",
+    "good": "Easy prompts on cheaper models"
+   },
+   "say": "Easy prompts go to cheaper models. Hard ones go to the most capable.",
+   "hl": [
+    "cheaper",
+    "capable"
+   ],
+   "chip": "cheaper"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Change it in chat",
+    "rows": [
+     [
+      "Say",
+      "use your smartest model for this"
+     ],
+     [
+      "Or",
+      "switch to a cheaper model"
+     ]
+    ]
+   },
+   "say": "You can even say: use your smartest model for this.",
+   "hl": [
+    "smartest",
+    "this"
+   ],
+   "chip": "smartest"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Routing fee",
+      "none"
+     ],
+     [
+      "You pay",
+      "a small rating call + the model"
+     ]
+    ]
+   },
+   "say": "No routing fee. You pay a small rating call, plus the model it picks.",
+   "hl": [
+    "No",
+    "picks"
+   ],
+   "chip": "No"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Limits",
+    "rows": [
+     [
+      "Works with",
+      "text requests"
+     ],
+     [
+      "Needs",
+      "AI SDK 6+"
+     ]
+    ]
+   },
+   "say": "Text requests only, AI SDK six or later. Which prompts are you overpaying for?",
+   "hl": [
+    "Text",
+    "overpaying"
+   ],
+   "chip": "Text"
+  }
+ ]
+}

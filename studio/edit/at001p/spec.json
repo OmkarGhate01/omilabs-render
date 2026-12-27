@@ -1,0 +1,134 @@
+{
+ "id": "at001p",
+ "series": "AI VOICE AGENTS",
+ "title": "Test Your Voice Agent Before Real Callers Do",
+ "search_kw": "Voice Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Agent broke after one prompt change?",
+    "brand": "ElevenLabs Agents",
+    "pill": "FIX",
+    "stat": "50",
+    "sub": "turns per test"
+   },
+   "say": "Changed one prompt line and your voice agent broke? Test it first.",
+   "hl": [
+    "broke",
+    "test"
+   ],
+   "chip": "broke"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Simulation: a fake caller",
+     "Next reply: one answer",
+     "Tool call: right tool, right data"
+    ]
+   },
+   "say": "There are three test types: a full fake conversation, one next reply, or a tool call.",
+   "hl": [
+    "three",
+    "tool"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Simulation example",
+    "rows": [
+     [
+      "Scenario",
+      "tourist, not fluent in English, orders food"
+     ],
+     [
+      "Pass if",
+      "order confirmed, no mix-ups"
+     ]
+    ]
+   },
+   "say": "Example: a tourist who isn't fluent in English orders food. It passes if the order is confirmed.",
+   "hl": [
+    "tourist",
+    "confirmed"
+   ],
+   "chip": "tourist"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Fastest way",
+    "rows": [
+     [
+      "Call history",
+      "open a bad call"
+     ],
+     [
+      "Click",
+      "Create test from this conversation"
+     ]
+    ]
+   },
+   "say": "Fastest way: open a bad call and click: create test from this conversation.",
+   "hl": [
+    "bad",
+    "conversation"
+   ],
+   "chip": "bad"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Tests tab",
+     "Run All Tests",
+     "See 4/5 passed"
+    ]
+   },
+   "say": "Then open the Tests tab, hit Run All Tests, and see your pass rate.",
+   "hl": [
+    "Tests",
+    "rate"
+   ],
+   "chip": "Tests"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Developers",
+    "rows": [
+     [
+      "CLI",
+      "elevenlabs agents test <agent-id>"
+     ]
+    ]
+   },
+   "say": "Developers can run them from the command line. Which call would you test first?",
+   "hl": [
+    "command",
+    "first"
+   ],
+   "chip": "command"
+  }
+ ]
+}

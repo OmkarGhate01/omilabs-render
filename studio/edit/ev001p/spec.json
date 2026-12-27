@@ -1,0 +1,134 @@
+{
+ "id": "ev001p",
+ "series": "AI VOICE AGENTS",
+ "title": "Know Which AI Calls Failed Without Listening",
+ "search_kw": "AI Calls",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Listening to every AI call?",
+    "brand": "ElevenLabs Agents",
+    "pill": "FIX",
+    "stat": "30",
+    "sub": "checks per agent"
+   },
+   "say": "Listening to every call to check your voice agent? Let it grade itself.",
+   "hl": [
+    "every",
+    "grade"
+   ],
+   "chip": "every"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Open your agent",
+     "Analysis tab",
+     "Add evaluation"
+    ]
+   },
+   "say": "Open your agent, go to the Analysis tab, and click Add evaluation.",
+   "hl": [
+    "Analysis",
+    "evaluation"
+   ],
+   "chip": "Analysis"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Write one check",
+    "rows": [
+     [
+      "Name",
+      "Booking done"
+     ],
+     [
+      "Prompt",
+      "Successful if the customer completed the booking"
+     ]
+    ]
+   },
+   "say": "Give it a name, and a prompt, like: successful if the customer completed the booking.",
+   "hl": [
+    "name",
+    "booking"
+   ],
+   "chip": "name"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Success",
+     "Failure",
+     "Unknown"
+    ]
+   },
+   "say": "After each call, AI marks it success, failure, or unknown, with a reason.",
+   "hl": [
+    "success",
+    "reason"
+   ],
+   "chip": "success"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Where to see it",
+    "rows": [
+     [
+      "Conversation history",
+      "result for every call"
+     ],
+     [
+      "Limit",
+      "30 checks per agent"
+     ]
+    ]
+   },
+   "say": "Results show in conversation history. You can add up to thirty checks.",
+   "hl": [
+    "history",
+    "thirty"
+   ],
+   "chip": "history"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Start with",
+    "rows": [
+     [
+      "Check 1",
+      "the customer was not upset"
+     ]
+    ]
+   },
+   "say": "Start with one: the customer was not upset. What would your first check be?",
+   "hl": [
+    "upset",
+    "first"
+   ],
+   "chip": "upset"
+  }
+ ]
+}
