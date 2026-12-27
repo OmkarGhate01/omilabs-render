@@ -48,7 +48,7 @@ SHORTS["at001p"] = ("AI VOICE AGENTS", EL, "Test Your Voice Agent Before Real Ca
 ])
 
 LONG = {}
-LONG["av25"] = dict(
+LONG["av25b"] = dict(   # av25 rendered at 3:29 (under the 4-6 min rule): extended and re-rendered as av25b
     series="VERCEL AUTO ROUTING", music="KLING 4.0", search_kw="AI Model Routing", lang="en",
     title="AI Model Routing: Let Vercel Pick the Model",
     beats=[
@@ -69,9 +69,13 @@ LONG["av25"] = dict(
     card("star", "Step 2: rank", [["Simple", "favors lower-cost models"], ["Hard", "prioritizes capability"]], "Then the gateway ranks the models. Simple requests favor cheaper ones. Hard requests favor capability.", "cheaper", "capability"),
     card("clock", "If rating is slow", [["Deadline", "1.5 seconds"], ["Fallback", "leans to Standard"]], "The rating call has one and a half seconds. If it runs out, it falls back to an estimate that leans to standard.", "half", "standard"),
     card("check", "If a model fails", [["Then", "tries the next one on the ranked list"]], "And if a model fails, it tries the next one down the ranked list.", "fails", "next"),
+    card("star", "What the rater sees", [["Reads", "the latest message + recent context"], ["Returns", "a likelihood for each tier"]], "The rater reads your latest message plus recent context, and gives a likelihood for each of the four tiers.", "latest", "likelihood"),
+    card("check", "No rating call when", [["Only", "a system prompt"], ["No", "user text"]], "If there is only a system prompt, or no user text at all, no rating call runs.", "system", "runs"),
 
     card("users", "Session affinity", [["Same chat", "stays on the same model"], ["Why", "reuses the warm prompt cache"]], "In one conversation, it stays on the same model, so the warm prompt cache can be reused.", "same", "cache"),
     card("code", "Give it a session", [["providerOptions.gateway", "sessionId"], ["Or header", "x-session-id"]], "Pass a session ID in the gateway options, or an x session id header.", "session", "header"),
+    card("bolt", "Cache rules", [["Warm cache", "never moves to a weaker model"], ["Cold cache", "can move to any model, even cheaper"]], "A warm conversation never moves to a less capable model. Once the cache goes cold, it can move anywhere, even to a cheaper one.", "warm", "cheaper"),
+    card("warning", "Opt out", [["sessionAffinity", "false"], ["Result", "every request is rated"]], "Want every message rated fresh? Set session affinity to false.", "affinity", "fresh"),
 
     CH(3, "Set it up", "Chapter three. Set it up.", ["Set"], "Set"),
     card("code", "AI SDK", [["generateText", "model: 'vercel/auto'"], ["Needs", "AI SDK 6 or later"]], "With the AI SDK, call generate text with model vercel slash auto. You need AI SDK six or later.", "vercel", "six"),
@@ -79,12 +83,15 @@ LONG["av25"] = dict(
     lst(["OpenAI Chat Completions", "OpenAI Responses", "Anthropic Messages"], "It also works with the OpenAI Responses and Anthropic Messages formats.", "OpenAI", "Anthropic"),
     card("search", "Which model answered?", [["AI SDK", "providerMetadata.gateway.routing"], ["Field", "canonicalSlug"]], "To see which model answered, read provider metadata, gateway, routing. The canonical slug is the model.", "metadata", "model"),
     card("chart", "In the logs", [["Router row", "vercel/auto"], ["Panel", "Routing Decision"]], "In the gateway logs, each request shows a Routing Decision panel: the order it tried, and why.", "logs", "why"),
+    lst(["rated", "pin", "skipped", "timeout", "failed"], "The decision outcome tells you what happened: rated, pinned, skipped, timed out, or failed.", "rated", "failed"),
+    card("globe", "Check it's there", [["GET", "ai-gateway.vercel.sh/v1/models"], ["Lists", "vercel/auto"]], "And the gateway's models list includes vercel slash auto, so your tools can find it.", "models", "auto"),
 
     CH(4, "Change it in chat", "Chapter four. Change the model just by asking.", ["asking"], "asking"),
     card("chat", "Say it in the chat", [["Up", "use your smartest model for this"], ["Down", "switch to a cheaper model"]], "Your users can just say: use your smartest model for this. Or: switch to a cheaper model.", "smartest", "cheaper"),
     card("chat", "And back", [["Say", "go back to picking the model automatically"]], "And: go back to picking the model automatically.", "back", "automatically"),
     card("warning", "One catch", [["Can't", "pick a model by name"], ["Can", "one step up, down, or the top"]], "One catch: you can't name a specific model. It moves one step up, one step down, or to the top.", "name", "top"),
     card("users", "Remembered?", [["With a session ID", "until you switch back"], ["Without", "this request only"]], "With a session ID, the choice is remembered. Without one, it applies only to that request.", "remembered", "request"),
+    card("bolt", "Reasoning effort", [["More effort", "next more capable model"], ["Less effort", "next less capable model"]], "Asking for more or less reasoning effort also moves it one model up or down.", "effort", "down"),
 
     CH(5, "Price", "Chapter five. What does it cost?", ["cost"], "cost"),
     card("wallet", "Up to two charges", [["1", "the rating call, vercel/decision"], ["2", "the chosen model, normal rate"]], "Each request bills as up to two normal requests: the rating call, and the model it picked.", "two", "picked"),
@@ -95,6 +102,8 @@ LONG["av25"] = dict(
     CH(6, "Limits and who it's for", "Last chapter. Limits, and who should use it.", ["Limits"], "Limits"),
     card("warning", "Limits", [["Works with", "HTTP text requests"], ["Not with", "batch, WebSocket, BYOK"]], "It only handles HTTP text requests. No batch jobs, no WebSockets, and no bring your own key.", "text", "key"),
     card("lock", "Team controls still apply", [["Allowlists", "models and providers"], ["Privacy", "Zero Data Retention option"]], "Your team's model and provider allowlists still apply, and you can ask for zero data retention per request.", "allowlists", "retention"),
+    card("warning", "You can't edit the list", [["Target models", "set by Vercel"], ["Narrow it", "with allowlists and routing rules"]], "You can't edit the target list directly. You narrow it with allowlists and routing rules.", "edit", "narrow"),
+    card("globe", "Your dashboard", [["AI Gateway", "Auto Routing page"], ["Shows", "the current configuration"]], "To see which models it can use today, open the Auto Routing page in your AI Gateway dashboard.", "page", "today"),
     vs("Use a fixed model for evals", "Use vercel/auto for mixed prompts", "Use a fixed model for evals and reproducible output. Use auto when your prompts vary in difficulty.", "evals", "vary"),
     b("verdict", dict(items=[dict(who="Student", when="side projects: one name, cheaper easy calls"), dict(who="Creator", when="AI tools with mixed prompts"),
                              dict(who="Business", when="agents and chat apps at volume")]),

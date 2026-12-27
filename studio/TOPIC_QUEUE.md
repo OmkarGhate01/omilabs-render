@@ -63,7 +63,7 @@ Skipped as enterprise / research / niche: ChatGPT for Financial Services, DeepMi
 Fetch tip: in the cloud session WebFetch only opens URLs that appeared in a WebSearch result: search for the official page first.
 
 ## AI updates covered / skipped (27 Dec 2026 routine, window 25-27 Dec)
-Covered in `specs_uj.py` (ids ending in p, + long av25): Vercel AI Gateway Auto Routing (ag001p + long av25; first render vr001p had a near-white accent, invisible on the light cards, not published), DeepSeek Search API image search (di). Evergreen fill: ElevenAgents success evaluation (ev), ElevenAgents agent testing (at).
+Covered in `specs_uj.py` (ids ending in p, + long av25): Vercel AI Gateway Auto Routing (ag001p + long av25b, extended after av25 rendered at 3:29; first render vr001p had a near-white accent, invisible on the light cards, not published), DeepSeek Search API image search (di). Evergreen fill: ElevenAgents success evaluation (ev), ElevenAgents agent testing (at).
 News not made, no company page: Claude spotting a likely 1968 Chinese nuclear test in an Apollo 8 photo (only an Anthropic researcher's X post + press), AI-driven cyberattacks on Chinese payment firms (press only), Claude Opus removing protein data (X post).
 Already covered: Claude saved logins (specs_uf).
 Skipped as niche / research / no user value: Ling 3.3 Flash, Tencent Hy4.1 flash (model cards only), Drex Max v2.5, llm-jp-4.2, Antigravity v2.43.1 (bug fix), SK hynix HBM4E, policy items.
