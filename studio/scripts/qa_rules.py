@@ -50,8 +50,9 @@ def check(spec):
         if any(b.get("v") == "cta" for b in beats):
             errs.append("Shorts end without a CTA beat (loop into replay)")
         est = sum(len(b.get("say", "")) for b in beats) / CHARS_PER_SEC + 0.12 * len(beats)
-        if est > 40:
-            errs.append("estimated %.0f s > 40 s" % est)
+        cap = 60 if spec.get("style") == "news" else 40   # news story Shorts (Omkar 27 Dec 2026) may run to ~60 s
+        if est > cap:
+            errs.append("estimated %.0f s > %d s" % (est, cap))
         for b in beats:
             if len(b.get("say", "")) / CHARS_PER_SEC > 6.5:
                 errs.append("beat %s too long for one visual (>6.5 s): split it" % b.get("tag"))

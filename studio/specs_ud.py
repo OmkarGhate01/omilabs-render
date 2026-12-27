@@ -299,6 +299,9 @@ LONG["av20c"] = dict(
 )
 
 
+EXTRA = {}   # per-Short spec extras, set by a batch file before write()
+
+
 def write(root):
     sys.path.insert(0, os.path.join(root, "scripts"))
     import qa_rules as Q
@@ -313,6 +316,7 @@ def write(root):
     for vid, (series, acc, title, kw, beats) in SHORTS.items():
         spec = dict(id=vid, series=series, title=title, search_kw=kw, voice=VOICE_EN, rate="+8%", lang="en",
                     accent=acc, watermark="omilabs", music="KLING 4.0", rules="v3", beats=beats)
+        spec.update(EXTRA.get(vid, {}))   # e.g. style="news" (OmiNews composition)
         errs = Q.check(spec); est = sum(len(x["say"]) for x in beats) / Q.CHARS_PER_SEC
         if est < 23: errs.append("too short")
         print(vid, len(title), len(beats), "beats ~%.1f s" % est, "OK" if not errs else errs); bad += bool(errs)

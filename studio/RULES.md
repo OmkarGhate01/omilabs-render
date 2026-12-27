@@ -72,3 +72,9 @@ Studio, last 7 days: practical "do X with a tool" Shorts keep viewers, news/pric
 ## Research → video rule (Omkar, 15 Dec 2026)
 - Every new AI update the every-2-days "Omilabs – New AI model" task finds in research becomes at least one Short (how-to or "the model does X" framing, official facts only), made, rendered and scheduled in the same run. Research is never only reported.
 - Update Shorts take the earliest free Short slots (front of `_order` in the publisher's hinglish_v2.py); evergreen how-to Shorts fill the rest so at least 6 days of Shorts stay queued (2 a day). The biggest update of the run also gets the long video.
+
+## News rule + news style (Omkar, 27 Dec 2026)
+- Big AI news (not only launches: safety reports, incidents, viral AI stories) becomes a strictly factual Short without asking; facts only from the company's own page. News dated today goes live today (publisher CLAUDE.md §24).
+- Style: `style: "news"` in the Short spec (set via `U.EXTRA` in the batch file, see `specs_ui.py`) renders the `OmiNews` composition: animated robot story scenes (hook/pair/crowd/solo with props chip, poem, laptop, baby, globe, heart), our own source headline cards (`headline`), `counter`, `terminal`, red `pause` stamp, `alert` ("PLOT TWIST"), yellow/black story title, pop badges (`d.badge`), white captions with a black stroke where the spoken word turns yellow. Reference: the "AI Agents Wedding" Short Omkar shared (youtube.com/shorts/eqvcKNvxegg). English only, ~45-60 s (qa cap 60 s for news), loop question at the end, no outro.
+- Never copy screenshots of other outlets; the headline card cites the official source by name and date.
+- All news Shorts go into the "AI News & Reports" playlist (publisher hinglish_v2.py NEWS_SERIES).

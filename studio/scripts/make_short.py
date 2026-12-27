@@ -131,7 +131,8 @@ def main():
     run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[out]", wav])
 
     LONG = spec.get("format") == "long"
-    COMP = "OmiLong" if LONG else "OmiShort"
+    NEWS = spec.get("style") == "news"
+    COMP = "OmiLong" if LONG else ("OmiNews" if NEWS else "OmiShort")
     props = {"id": vid, "series": spec["series"], "title": spec.get("title", ""), "accent": spec["accent"], "watermark": spec["watermark"],
              "audio": f"{vid}/voice.wav", "duration": round(t, 3), "beats": beats}
     pp = os.path.join(ed, "props.json")
@@ -150,6 +151,10 @@ def main():
                 snd.append(dict(file=os.path.join(sd, "pop.wav"), at=w["s"], gain_db=-20, what="chip " + w["t"])); break
         if b["v"] == "browser":
             snd.append(dict(file=os.path.join(sd, "click.wav"), at=b["start"] + 46 / FPS, gain_db=-18, what="click"))
+        if NEWS and i > 0 and (b["d"] or {}).get("badge"):
+            snd.append(dict(file=os.path.join(sd, "pop.wav"), at=b["start"] + 8 / FPS, gain_db=-18, what="badge"))
+        if NEWS and b["v"] in ("alert", "pause"):
+            snd.append(dict(file=os.path.join(sd, "ding.wav"), at=b["start"] + 0.1, gain_db=-20, what=b["v"]))
         if b["v"] == "cta":
             snd.append(dict(file=os.path.join(sd, "ding.wav"), at=b["start"] + 0.6, gain_db=-26, what="cta"))
     snd = [x for x in snd if x["at"] < t - 0.2]
