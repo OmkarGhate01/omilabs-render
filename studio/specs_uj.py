@@ -11,9 +11,9 @@ import specs_ud as U
 from specs_ud import b, hook, vs, card, flow, lst, web, stat, EL
 from specs_long import B, CH
 
-VER, DSK = "#EDEDED", "#4D6BFE"
+VER, DSK = "#0070F3", "#4D6BFE"
 SHORTS = {}
-SHORTS["vr001p"] = ("VERCEL AUTO ROUTING", VER, "Stop Picking AI Models: Let One Line Do It", "AI Models", [
+SHORTS["ag001p"] = ("VERCEL AUTO ROUTING", VER, "Stop Picking AI Models: Let One Line Do It", "AI Models", [
   hook("Paying top price for easy prompts?", "Vercel AI Gateway", "BETA", "1", "model name to type", "Paying for your smartest AI model on easy prompts? Type one model name instead.", "easy", "one"),
   card("code", "The model name", [["model", "vercel/auto"]], "In Vercel AI Gateway, set the model to vercel slash auto.", "vercel", "auto"),
   lst(["Light: fix a typo", "Standard: one function", "Advanced: multi-file changes", "Frontier: architecture"], "It rates each prompt: light, standard, advanced or frontier.", "light", "frontier"),
