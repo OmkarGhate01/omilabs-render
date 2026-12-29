@@ -62,11 +62,11 @@ SHORTS["vm001q"] = ("AI VOICE AGENTS", EL, "AI Calls Hit Voicemail? Leave a Mess
 ])
 
 LONG = {}
-LONG["av26"] = dict(
+LONG["av26b"] = dict(   # av26 script said "days away"; the long goes out mid-Jan (next el* slot), so date-neutral wording
     series="ELEVENLABS VOICES", music="KLING 4.0", search_kw="ElevenLabs Default Voices", lang="en",
     title="ElevenLabs Default Voices Expire: How to Switch",
     beats=[
-    hook("Your ElevenLabs voice ends Dec 31?", "ElevenLabs", "DEADLINE", "19", "default voices", "ElevenLabs says its default voices, like Sarah, George and Brian, expire on December thirty first. Here is how to switch.", "expire", "switch"),
+    hook("Your ElevenLabs voice is ending?", "ElevenLabs", "END DATE", "19", "default voices", "ElevenLabs set an end date for default voices like Sarah, George and Brian: December thirty first. Here is how to switch.", "end", "switch"),
     card("star", "The result first", [["Sarah", "becomes Talia"], ["George", "becomes Eldrin"], ["Brian", "becomes Sawyer"]], "Here is the result first. Each old default voice has a named replacement. Sarah becomes Talia. George becomes Eldrin. Brian becomes Sawyer.", "replacement", "Sawyer"),
     card("check", "Why it's safer", [["New voices", "Infinity voices"], ["Notice period", "infinite"]], "The replacements are Infinity voices, which ElevenLabs gives an infinite notice period.", "Infinity", "infinite"),
     lst(["What default voices are", "Who is affected", "Find the voices you use", "The full swap table", "Test and switch", "Or make your own voice"], "In this video: what default voices are, who is affected, how to find yours, the full swap table, testing, and making your own voice.", "affected", "own"),
@@ -76,7 +76,7 @@ LONG["av26"] = dict(
     card("warning", "The date", [["Help page", "expire on December 31, 2026"], ["After that", "no longer accessible"]], "The help page says they will expire on December thirty first, and will no longer be accessible after that date.", "thirty", "accessible"),
     card("warning", "A second page", [["Access page", "may stop working at any time in 2027"]], "A second help page says voices that are not re routed can stop working at any time in twenty twenty seven. Either way, switch now.", "second", "now"),
     card("chat", "Why it matters", [["Same voice", "your brand sound"], ["After Dec 31", "no longer accessible"]], "If your channel, product or phone agent uses one of these voices, that voice is part of your brand. Plan the switch now.", "brand", "switch"),
-    vs("Wait and hope", "Switch before Dec 31", "So don't wait. Switching takes a few minutes, and the deadline is days away.", "wait", "days"),
+    vs("Wait and hope", "Switch now", "So don't wait. Switching takes only a few minutes.", "wait", "minutes"),
 
     CH(2, "Who is affected", "Chapter two. Who is affected?", ["affected"], "affected"),
     card("users", "Accounts", [["Default voices", "accounts created before March 2026"]], "Default voices are only available on accounts created before March twenty twenty six. Newer accounts never had them.", "before", "never"),
@@ -112,7 +112,7 @@ LONG["av26"] = dict(
     b("verdict", dict(items=[dict(who="Student", when="swap to the listed Infinity voice"), dict(who="Creator", when="test 2-3 voices on a real script"),
                              dict(who="Business", when="update every agent and API voice ID now")]),
       "Students: just swap to the listed voice. Creators: test two or three voices on a real script. Businesses: update every agent and voice ID now.", "Students", "Businesses"),
-    lst(["Find: filter Type Default", "Swap: use the table", "Test before Dec 31"], "Recap: find your default voices, swap with the table, and test before December thirty first.", "find", "test"),
+    lst(["Find: filter Type Default", "Swap: use the table", "Test on a real script"], "Recap: find your default voices, swap with the table, and test the new voice on a real script.", "find", "test"),
     B("CTA", "cta", dict(title="Comment below", follow="Omilabs"), "Which default voice were you using, and what did you switch to? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.", ["comments", "subscribe"], "comments"),
     ],
     thumb=dict(a="ElevenLabs", b="", top="DEC 31", hook="VOICE ENDS?", accent="#FF4D4D", colorA="#111111"),

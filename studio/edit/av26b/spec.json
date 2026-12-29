@@ -1,0 +1,881 @@
+{
+ "id": "av26b",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "ELEVENLABS VOICES",
+ "search_kw": "ElevenLabs Default Voices",
+ "lang": "en",
+ "title": "ElevenLabs Default Voices Expire: How to Switch",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Your ElevenLabs voice is ending?",
+    "brand": "ElevenLabs",
+    "pill": "END DATE",
+    "stat": "19",
+    "sub": "default voices"
+   },
+   "say": "ElevenLabs set an end date for default voices like Sarah, George and Brian: December thirty first. Here is how to switch.",
+   "hl": [
+    "end",
+    "switch"
+   ],
+   "chip": "end"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "Sarah",
+      "becomes Talia"
+     ],
+     [
+      "George",
+      "becomes Eldrin"
+     ],
+     [
+      "Brian",
+      "becomes Sawyer"
+     ]
+    ]
+   },
+   "say": "Here is the result first. Each old default voice has a named replacement. Sarah becomes Talia. George becomes Eldrin. Brian becomes Sawyer.",
+   "hl": [
+    "replacement",
+    "Sawyer"
+   ],
+   "chip": "replacement"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Why it's safer",
+    "rows": [
+     [
+      "New voices",
+      "Infinity voices"
+     ],
+     [
+      "Notice period",
+      "infinite"
+     ]
+    ]
+   },
+   "say": "The replacements are Infinity voices, which ElevenLabs gives an infinite notice period.",
+   "hl": [
+    "Infinity",
+    "infinite"
+   ],
+   "chip": "Infinity"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What default voices are",
+     "Who is affected",
+     "Find the voices you use",
+     "The full swap table",
+     "Test and switch",
+     "Or make your own voice"
+    ]
+   },
+   "say": "In this video: what default voices are, who is affected, how to find yours, the full swap table, testing, and making your own voice.",
+   "hl": [
+    "affected",
+    "own"
+   ],
+   "chip": "affected"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What default voices are"
+   },
+   "say": "Chapter one. What are default voices?",
+   "hl": [
+    "What"
+   ],
+   "chip": "What"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Default voices",
+    "rows": [
+     [
+      "Made by",
+      "ElevenLabs"
+     ],
+     [
+      "Where",
+      "in the voice selection menu"
+     ]
+    ]
+   },
+   "say": "Default voices are the ready made voices you could pick from the voice menu, without adding them to My Voices.",
+   "hl": [
+    "ready",
+    "menu"
+   ],
+   "chip": "ready"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "The date",
+    "rows": [
+     [
+      "Help page",
+      "expire on December 31, 2026"
+     ],
+     [
+      "After that",
+      "no longer accessible"
+     ]
+    ]
+   },
+   "say": "The help page says they will expire on December thirty first, and will no longer be accessible after that date.",
+   "hl": [
+    "thirty",
+    "accessible"
+   ],
+   "chip": "thirty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "A second page",
+    "rows": [
+     [
+      "Access page",
+      "may stop working at any time in 2027"
+     ]
+    ]
+   },
+   "say": "A second help page says voices that are not re routed can stop working at any time in twenty twenty seven. Either way, switch now.",
+   "hl": [
+    "second",
+    "now"
+   ],
+   "chip": "second"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Why it matters",
+    "rows": [
+     [
+      "Same voice",
+      "your brand sound"
+     ],
+     [
+      "After Dec 31",
+      "no longer accessible"
+     ]
+    ]
+   },
+   "say": "If your channel, product or phone agent uses one of these voices, that voice is part of your brand. Plan the switch now.",
+   "hl": [
+    "brand",
+    "switch"
+   ],
+   "chip": "brand"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Wait and hope",
+    "good": "Switch now"
+   },
+   "say": "So don't wait. Switching takes only a few minutes.",
+   "hl": [
+    "wait",
+    "minutes"
+   ],
+   "chip": "wait"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Who is affected"
+   },
+   "say": "Chapter two. Who is affected?",
+   "hl": [
+    "affected"
+   ],
+   "chip": "affected"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Accounts",
+    "rows": [
+     [
+      "Default voices",
+      "accounts created before March 2026"
+     ]
+    ]
+   },
+   "say": "Default voices are only available on accounts created before March twenty twenty six. Newer accounts never had them.",
+   "hl": [
+    "before",
+    "never"
+   ],
+   "chip": "before"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Text to Speech projects",
+     "Voice agents",
+     "Apps calling the API"
+    ]
+   },
+   "say": "If you are on an older account, check your text to speech projects, your voice agents, and any app that calls the API with a voice ID.",
+   "hl": [
+    "agents",
+    "ID"
+   ],
+   "chip": "agents"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Not the same as Legacy",
+    "rows": [
+     [
+      "Legacy voices",
+      "already removed earlier"
+     ],
+     [
+      "API",
+      "Legacy IDs route to replacements"
+     ]
+    ]
+   },
+   "say": "This is not the old Legacy voice change. Legacy voices were removed earlier, and their API IDs route to replacements.",
+   "hl": [
+    "Legacy",
+    "replacements"
+   ],
+   "chip": "Legacy"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Find the voices you use"
+   },
+   "say": "Chapter three. Find the voices you use.",
+   "hl": [
+    "Find"
+   ],
+   "chip": "Find"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "My Voices",
+     "Filter: Type Default",
+     "More actions",
+     "Copy voice ID"
+    ]
+   },
+   "say": "Open My Voices and filter by type default. On each voice, open more actions and click copy voice ID.",
+   "hl": [
+    "default",
+    "ID"
+   ],
+   "chip": "default"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Developers",
+    "rows": [
+     [
+      "API",
+      "List voices endpoint"
+     ],
+     [
+      "Look for",
+      "default voice IDs in your code"
+     ]
+    ]
+   },
+   "say": "Developers can call the list voices endpoint, then search your code for those voice IDs.",
+   "hl": [
+    "list",
+    "code"
+   ],
+   "chip": "list"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "No need to add them",
+    "rows": [
+     [
+      "Default voices",
+      "already in the voice menu"
+     ],
+     [
+      "My Voices",
+      "filter shows them"
+     ]
+    ]
+   },
+   "say": "You don't need to add default voices to My Voices. They already appear in the voice menu, and the filter shows them.",
+   "hl": [
+    "menu",
+    "filter"
+   ],
+   "chip": "menu"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Make a list",
+    "rows": [
+     [
+      "Voice",
+      "where it is used"
+     ],
+     [
+      "Sarah",
+      "support agent, intro video"
+     ]
+    ]
+   },
+   "say": "Make a simple list: each default voice you use, and every place it is used, like a support agent or an intro video.",
+   "hl": [
+    "list",
+    "used"
+   ],
+   "chip": "list"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "search",
+    "title": "Example IDs",
+    "rows": [
+     [
+      "Sarah",
+      "EXAVITQu4vr4xnSDxMaL"
+     ],
+     [
+      "George",
+      "JBFqnCBsd6RMkjVDRZzb"
+     ]
+    ]
+   },
+   "say": "For example, Sarah's ID starts with E X A V. George's starts with J B F Q.",
+   "hl": [
+    "Sarah's",
+    "George's"
+   ],
+   "chip": "Sarah's"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "The full swap table"
+   },
+   "say": "Chapter four. The swap table, from ElevenLabs' own help page.",
+   "hl": [
+    "swap"
+   ],
+   "chip": "swap"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Swap 1 of 5",
+    "rows": [
+     [
+      "Roger",
+      "Darian, warm storyteller"
+     ],
+     [
+      "Sarah",
+      "Talia, warm soft guide"
+     ],
+     [
+      "Laura",
+      "Elara, crisp narrator"
+     ]
+    ]
+   },
+   "say": "Roger becomes Darian. Sarah becomes Talia. Laura becomes Elara.",
+   "hl": [
+    "Darian",
+    "Elara"
+   ],
+   "chip": "Darian"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Swap 2 of 5",
+    "rows": [
+     [
+      "Charlie",
+      "Baxter, calm Aussie"
+     ],
+     [
+      "George",
+      "Eldrin, British baritone"
+     ],
+     [
+      "Callum",
+      "Callum, husky trickster"
+     ]
+    ]
+   },
+   "say": "Charlie becomes Baxter. George becomes Eldrin. Callum keeps his name, as a new husky trickster voice.",
+   "hl": [
+    "Baxter",
+    "husky"
+   ],
+   "chip": "Baxter"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Swap 3 of 5",
+    "rows": [
+     [
+      "River",
+      "Elowen, upbeat narrator"
+     ],
+     [
+      "Harry",
+      "Kaelen"
+     ],
+     [
+      "Liam",
+      "Lawrence, bright"
+     ],
+     [
+      "Alice",
+      "Alicia, global anchor"
+     ]
+    ]
+   },
+   "say": "River becomes Elowen. Harry becomes Kaelen. Liam becomes Lawrence. Alice becomes Alicia.",
+   "hl": [
+    "Elowen",
+    "Alicia"
+   ],
+   "chip": "Elowen"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Swap 4 of 5",
+    "rows": [
+     [
+      "Matilda",
+      "Maisie, friendly"
+     ],
+     [
+      "Will",
+      "Warren, cool"
+     ],
+     [
+      "Jessica",
+      "Jade, upbeat"
+     ],
+     [
+      "Eric",
+      "Eddie, helpful"
+     ]
+    ]
+   },
+   "say": "Matilda becomes Maisie. Will becomes Warren. Jessica becomes Jade. Eric becomes Eddie.",
+   "hl": [
+    "Maisie",
+    "Eddie"
+   ],
+   "chip": "Maisie"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Swap 5 of 5",
+    "rows": [
+     [
+      "Chris",
+      "Caleb, trusted guide"
+     ],
+     [
+      "Brian",
+      "Sawyer, storyteller"
+     ],
+     [
+      "Daniel",
+      "Finley, anchor"
+     ],
+     [
+      "Lily",
+      "Florence"
+     ],
+     [
+      "Bill",
+      "Wyatt, mentor"
+     ]
+    ]
+   },
+   "say": "Chris becomes Caleb. Brian becomes Sawyer. Daniel becomes Finley. Lily becomes Florence. And Bill becomes Wyatt.",
+   "hl": [
+    "Caleb",
+    "Wyatt"
+   ],
+   "chip": "Caleb"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Test and switch"
+   },
+   "say": "Chapter five. Test, then switch.",
+   "hl": [
+    "Test"
+   ],
+   "chip": "Test"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Not a perfect match",
+    "rows": [
+     [
+      "ElevenLabs says",
+      "not a strict 1-to-1 replacement"
+     ],
+     [
+      "May differ",
+      "tone and style"
+     ]
+    ]
+   },
+   "say": "ElevenLabs says this is not a strict one to one replacement. Tone and style may differ.",
+   "hl": [
+    "strict",
+    "differ"
+   ],
+   "chip": "strict"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Copy a real script",
+     "Play old voice",
+     "Play new voice",
+     "Pick the best fit"
+    ]
+   },
+   "say": "So paste a real script, play the old voice, then the new one, and pick the best fit.",
+   "hl": [
+    "real",
+    "fit"
+   ],
+   "chip": "real"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Then update",
+    "rows": [
+     [
+      "Agents",
+      "change the voice in the agent"
+     ],
+     [
+      "API",
+      "replace the voice ID"
+     ]
+    ]
+   },
+   "say": "Then update each voice agent, and replace the old voice ID in your code.",
+   "hl": [
+    "agent",
+    "code"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Voice agents",
+    "rows": [
+     [
+      "Agent settings",
+      "pick the new voice"
+     ],
+     [
+      "Then",
+      "run a test call"
+     ]
+    ]
+   },
+   "say": "For a voice agent, pick the new voice in the agent's settings, then run a test call to hear it in a real conversation.",
+   "hl": [
+    "agent's",
+    "conversation"
+   ],
+   "chip": "agent's"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "What Infinity voices are",
+    "rows": [
+     [
+      "Made by",
+      "ElevenLabs"
+     ],
+     [
+      "Built from",
+      "licensed recordings"
+     ]
+    ]
+   },
+   "say": "Infinity voices are created by ElevenLabs from licensed recordings, and they stay in the Voice Library.",
+   "hl": [
+    "licensed",
+    "Library"
+   ],
+   "chip": "licensed"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "search",
+    "title": "Not happy?",
+    "rows": [
+     [
+      "Voice Library",
+      "try other Infinity voices"
+     ]
+    ]
+   },
+   "say": "Not happy with the match? Try other Infinity voices in the Voice Library.",
+   "hl": [
+    "Library",
+    "Infinity"
+   ],
+   "chip": "Library"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Or make your own voice"
+   },
+   "say": "Last chapter. Or make a voice that's only yours.",
+   "hl": [
+    "own"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Voice Design: describe it",
+     "Voice Remixing: change one",
+     "Instant Voice Clone: 10 seconds",
+     "Professional Voice Clone: 10 minutes"
+    ]
+   },
+   "say": "Your options: design a voice from a description, remix one, an instant clone from ten seconds of audio, or a professional clone from ten minutes.",
+   "hl": [
+    "design",
+    "minutes"
+   ],
+   "chip": "design"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Only clone with consent",
+    "rows": [
+     [
+      "Clone",
+      "your own voice"
+     ],
+     [
+      "Or",
+      "a voice you have rights to"
+     ]
+    ]
+   },
+   "say": "Only clone your own voice, or a voice you have clear permission to use.",
+   "hl": [
+    "own",
+    "permission"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Clone tip",
+    "rows": [
+     [
+      "Instant clone",
+      "each file at least 5 seconds"
+     ]
+    ]
+   },
+   "say": "For an instant clone, each audio file must be at least five seconds long.",
+   "hl": [
+    "five",
+    "long"
+   ],
+   "chip": "five"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "swap to the listed Infinity voice"
+     },
+     {
+      "who": "Creator",
+      "when": "test 2-3 voices on a real script"
+     },
+     {
+      "who": "Business",
+      "when": "update every agent and API voice ID now"
+     }
+    ]
+   },
+   "say": "Students: just swap to the listed voice. Creators: test two or three voices on a real script. Businesses: update every agent and voice ID now.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Find: filter Type Default",
+     "Swap: use the table",
+     "Test on a real script"
+    ]
+   },
+   "say": "Recap: find your default voices, swap with the table, and test the new voice on a real script.",
+   "hl": [
+    "find",
+    "test"
+   ],
+   "chip": "find"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "Which default voice were you using, and what did you switch to? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "ElevenLabs",
+  "b": "",
+  "top": "DEC 31",
+  "hook": "VOICE ENDS?",
+  "accent": "#FF4D4D",
+  "colorA": "#111111"
+ }
+}
