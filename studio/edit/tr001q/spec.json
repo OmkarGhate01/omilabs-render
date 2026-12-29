@@ -1,0 +1,111 @@
+{
+ "id": "tr001q",
+ "series": "AI VOICE AGENTS",
+ "title": "Let Your AI Agent Hand the Call to a Human",
+ "search_kw": "AI Agent",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Caller wants a real human?",
+    "brand": "ElevenLabs Agents",
+    "pill": "FIX",
+    "stat": "3",
+    "sub": "phone providers"
+   },
+   "say": "Caller keeps asking for a real person? Let your voice agent transfer the call.",
+   "hl": [
+    "person",
+    "transfer"
+   ],
+   "chip": "person"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Agent tab",
+     "Add tool",
+     "Transfer to Human"
+    ]
+   },
+   "say": "In the Agent tab, add the transfer to number system tool, and choose Transfer to Human.",
+   "hl": [
+    "Agent",
+    "Human"
+   ],
+   "chip": "Agent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Add a rule",
+    "rows": [
+     [
+      "Condition",
+      "User explicitly asks for a human"
+     ],
+     [
+      "Number",
+      "+12125551234"
+     ]
+    ]
+   },
+   "say": "Click Add Rule. Write the condition in plain words, and the phone number to call.",
+   "hl": [
+    "condition",
+    "number"
+   ],
+   "chip": "condition"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Cold: no summary",
+    "good": "Warm: human gets a summary"
+   },
+   "say": "Pick cold, with no summary, or warm, where your team hears a summary first.",
+   "hl": [
+    "cold",
+    "summary"
+   ],
+   "chip": "cold"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Works with",
+    "rows": [
+     [
+      "Phone",
+      "Twilio, Exotel, SIP trunk"
+     ],
+     [
+      "Not in",
+      "the chat widget"
+     ]
+    ]
+   },
+   "say": "It works on Twilio, Exotel and SIP trunk calls. When should your agent hand over?",
+   "hl": [
+    "Twilio",
+    "over"
+   ],
+   "chip": "Twilio"
+  }
+ ]
+}

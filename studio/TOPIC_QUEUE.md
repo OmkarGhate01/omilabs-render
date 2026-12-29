@@ -67,3 +67,9 @@ Covered in `specs_uj.py` (ids ending in p, + long av25): Vercel AI Gateway Auto 
 News not made, no company page: Claude spotting a likely 1968 Chinese nuclear test in an Apollo 8 photo (only an Anthropic researcher's X post + press), AI-driven cyberattacks on Chinese payment firms (press only), Claude Opus removing protein data (X post).
 Already covered: Claude saved logins (specs_uf).
 Skipped as niche / research / no user value: Ling 3.3 Flash, Tencent Hy4.1 flash (model cards only), Drex Max v2.5, llm-jp-4.2, Antigravity v2.43.1 (bug fix), SK hynix HBM4E, policy items.
+
+## AI updates covered / skipped (29 Dec 2026 routine, window 27-29 Dec)
+Covered in `specs_uk.py` (ids ending in q, + long av26): ElevenLabs default voices expire 31 Dec 2026 (dv001q + long av26, swap table from the help page), news: Google DeepMind cryptanalysis safeguards for Gemini Carbon/Neon (cg001q, 27 Dec). Evergreen fill: ElevenAgents transfer to a human (tr), voicemail detection (vm).
+Note: ElevenLabs' access help page says not-re-routed default voices "can stop working at any time in 2027"; the default-voices page says 31 Dec 2026. Scripts quote the 31 Dec page only.
+Not made, no company page: Mistral Vibe workspace intrusion (press only; Mistral's status/advisory pages show no such notice), OpenAI Birch–Swinnerton-Dyer proof claim (no openai.com page found), Claude Desktop "Umber Finch" scanner removal (X post + press), Codex prototype iPhone apps (9to5Mac only). Codex in ChatGPT mobile is from May 2026 (old).
+Skipped as research / niche / no user value: DM1-Flash, C-RADIOv5-B, Duo 1.2, Unsloth/vLLM releases, Rabbit R1 pricing, regional product launches, policy and funding items.

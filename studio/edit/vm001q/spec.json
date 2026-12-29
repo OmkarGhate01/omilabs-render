@@ -1,0 +1,120 @@
+{
+ "id": "vm001q",
+ "series": "AI VOICE AGENTS",
+ "title": "AI Calls Hit Voicemail? Leave a Message",
+ "search_kw": "AI Calls",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI agent talking to voicemail?",
+    "brand": "ElevenLabs Agents",
+    "pill": "FIX",
+    "stat": "1",
+    "sub": "message, then hang up"
+   },
+   "say": "Your AI agent keeps talking to voicemail greetings? Turn on voicemail detection.",
+   "hl": [
+    "voicemail",
+    "detection"
+   ],
+   "chip": "voicemail"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "What it does",
+    "rows": [
+     [
+      "Detects",
+      "an automated greeting"
+     ],
+     [
+      "Then",
+      "leaves a message, ends the call"
+     ]
+    ]
+   },
+   "say": "The agent spots the automated greeting, can leave a message, and then ends the call.",
+   "hl": [
+    "spots",
+    "ends"
+   ],
+   "chip": "spots"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Voicemail Message",
+    "rows": [
+     [
+      "Text",
+      "Sorry I missed you, {{user_name}}. I will call back later."
+     ]
+    ]
+   },
+   "say": "Write the voicemail message. Variables like user name work too.",
+   "hl": [
+    "message",
+    "name"
+   ],
+   "chip": "message"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "After voicemail",
+    "rows": [
+     [
+      "Run a tool",
+      "send a WhatsApp or SMS"
+     ],
+     [
+      "Or",
+      "log the missed call in your CRM"
+     ]
+    ]
+   },
+   "say": "Then pick an after voicemail tool, like a WhatsApp text, or a note in your CRM.",
+   "hl": [
+    "WhatsApp",
+    "CRM"
+   ],
+   "chip": "WhatsApp"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "See it later",
+    "rows": [
+     [
+      "Logged in",
+      "conversation history + batch call results"
+     ]
+    ]
+   },
+   "say": "Every voicemail shows in your call history. What would your message say?",
+   "hl": [
+    "history",
+    "say"
+   ],
+   "chip": "history"
+  }
+ ]
+}

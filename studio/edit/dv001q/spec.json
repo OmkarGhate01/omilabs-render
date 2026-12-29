@@ -1,0 +1,138 @@
+{
+ "id": "dv001q",
+ "series": "ELEVENLABS VOICES",
+ "title": "Your ElevenLabs Voice Ends Dec 31: Swap It",
+ "search_kw": "ElevenLabs Voice",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Your AI voice ends Dec 31?",
+    "brand": "ElevenLabs",
+    "pill": "DEADLINE",
+    "stat": "31",
+    "sub": "December 2026"
+   },
+   "say": "Sarah, George or Brian? ElevenLabs says default voices expire December thirty first.",
+   "hl": [
+    "Sarah",
+    "expire"
+   ],
+   "chip": "Sarah"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who is affected",
+    "rows": [
+     [
+      "Default voices",
+      "accounts created before March 2026"
+     ]
+    ]
+   },
+   "say": "Default voices are only on accounts created before March twenty twenty six.",
+   "hl": [
+    "before",
+    "March"
+   ],
+   "chip": "before"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "search",
+    "title": "Find yours",
+    "rows": [
+     [
+      "My Voices",
+      "filter Type: Default"
+     ],
+     [
+      "Menu",
+      "More actions, Copy voice ID"
+     ]
+    ]
+   },
+   "say": "In My Voices, filter type default, and copy each voice ID you use.",
+   "hl": [
+    "default",
+    "ID"
+   ],
+   "chip": "default"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Sarah: Talia",
+     "George: Eldrin",
+     "Brian: Sawyer",
+     "Liam: Lawrence"
+    ]
+   },
+   "say": "Then swap. Sarah becomes Talia, George becomes Eldrin, Brian becomes Sawyer.",
+   "hl": [
+    "Talia",
+    "Sawyer"
+   ],
+   "chip": "Talia"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Replacements",
+    "rows": [
+     [
+      "Type",
+      "Infinity voices"
+     ],
+     [
+      "Notice period",
+      "infinite"
+     ]
+    ]
+   },
+   "say": "The new ones are Infinity voices, with an infinite notice period.",
+   "hl": [
+    "Infinity",
+    "infinite"
+   ],
+   "chip": "Infinity"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Test first",
+    "rows": [
+     [
+      "ElevenLabs says",
+      "not a strict 1-to-1 match"
+     ]
+    ]
+   },
+   "say": "Tone can differ, so test before the thirty first. Which voice are you using?",
+   "hl": [
+    "test",
+    "using"
+   ],
+   "chip": "test"
+  }
+ ]
+}

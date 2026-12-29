@@ -1,0 +1,153 @@
+{
+ "id": "cg001q",
+ "series": "GEMINI SAFEGUARDS",
+ "title": "Google Blocks Gemini from Breaking Encryption",
+ "search_kw": "Gemini",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI could break encryption?",
+    "pill": "TRUE STORY",
+    "scene": "solo",
+    "stat": "7",
+    "sub": "other labs pledged",
+    "brand": "Google DeepMind"
+   },
+   "say": "Google just stopped its newest Gemini models from helping anyone break encryption.",
+   "hl": [
+    "stopped",
+    "encryption"
+   ],
+   "chip": "stopped"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Google DeepMind",
+    "date": "27 Dec 2026",
+    "text": "Dedicated cryptanalysis safeguards for Gemini",
+    "hl": [
+     "cryptanalysis",
+     "safeguards"
+    ],
+    "badge": "OFFICIAL BLOG"
+   },
+   "say": "This is from Google DeepMind's own blog, December twenty seventh.",
+   "hl": [
+    "DeepMind's",
+    "blog"
+   ],
+   "chip": "DeepMind's"
+  },
+  {
+   "tag": "SOLO",
+   "v": "solo",
+   "d": {
+    "prop": "laptop",
+    "text": "Gemini Carbon + Neon",
+    "badge": "NEWEST MODELS"
+   },
+   "say": "The safeguards are rolling out on its latest models, Gemini Carbon and Neon.",
+   "hl": [
+    "Carbon",
+    "Neon"
+   ],
+   "chip": "Carbon"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "THE RISK",
+    "sub": "AI is speeding up code-breaking"
+   },
+   "say": "Why? Google says AI is rapidly speeding up the risk of breaking widely used cryptography.",
+   "hl": [
+    "speeding",
+    "cryptography"
+   ],
+   "chip": "speeding"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "break widely used crypto",
+      "blocked"
+     ],
+     [
+      "weaken hardness assumptions",
+      "blocked"
+     ]
+    ],
+    "badge": "NOW REFUSED"
+   },
+   "say": "So Gemini now refuses to break those schemes, or weaken the math they rely on.",
+   "hl": [
+    "refuses",
+    "math"
+   ],
+   "chip": "refuses"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "move code to post-quantum",
+      "allowed"
+     ],
+     [
+      "security reviews",
+      "allowed"
+     ],
+     [
+      "learn cryptography",
+      "allowed"
+     ]
+    ],
+    "badge": "STILL ALLOWED"
+   },
+   "say": "Defenders can still move code to post quantum encryption, run security reviews, and study.",
+   "hl": [
+    "post",
+    "study"
+   ],
+   "chip": "post"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Google DeepMind",
+    "date": "27 Dec 2026",
+    "text": "Guardrails can occasionally result in unnecessary refusals",
+    "hl": [
+     "unnecessary",
+     "refusals"
+    ],
+    "badge": "GOOGLE ADMITS"
+   },
+   "say": "Google admits it may sometimes refuse things it shouldn't. Should every AI lab do this?",
+   "hl": [
+    "refuse",
+    "lab"
+   ],
+   "chip": "refuse"
+  }
+ ],
+ "style": "news"
+}
