@@ -1,6 +1,6 @@
 # Update batch (29 Dec 2026, every-2-days Omilabs routine): ids ending in q.
 # Update Short dv001q (ElevenLabs default voices expire 31 Dec 2026) + long av26 on the same topic,
-# news Short cg001q (Google DeepMind cryptanalysis safeguards for Gemini, 27 Dec, style "news"),
+# news Short cg002q (cg001q first render not used) (Google DeepMind cryptanalysis safeguards for Gemini, 27 Dec, style "news"),
 # evergreen ElevenAgents fill: tr001q (transfer to a human), vm001q (voicemail detection).
 # Rules v3/v4 + viral audit (4 Dec) + English only (9 Dec) + topic mix (12 Dec) + research->video (15 Dec) + news rule (27 Dec).
 # Facts ONLY from these official pages (read 29 Dec 2026):
@@ -28,12 +28,12 @@ SHORTS["dv001q"] = ("ELEVENLABS VOICES", EL, "Your ElevenLabs Voice Ends Dec 31:
   card("warning", "Test first", [["ElevenLabs says", "not a strict 1-to-1 match"]], "Tone can differ, so test before the thirty first. Which voice are you using?", "test", "using"),
 ])
 
-SHORTS["cg001q"] = ("GEMINI SAFEGUARDS", "#4285F4", "Google Blocks Gemini from Breaking Encryption", "Gemini", [
+SHORTS["cg002q"] = ("GEMINI SAFEGUARDS", "#4285F4", "Google Blocks Gemini from Breaking Encryption", "Gemini", [
   N("hook", dict(problem="AI could break encryption?", pill="TRUE STORY", scene="solo", stat="7", sub="other labs pledged", brand="Google DeepMind"),
     "Google just stopped its newest Gemini models from helping anyone break encryption.", "stopped", "encryption"),
   N("headline", dict(outlet="Google DeepMind", date="27 Dec 2026", text="Dedicated cryptanalysis safeguards for Gemini", hl=["cryptanalysis", "safeguards"], badge="OFFICIAL BLOG"),
     "This is from Google DeepMind's own blog, December twenty seventh.", "DeepMind's", "blog"),
-  N("solo", dict(prop="laptop", text="Gemini Carbon + Neon", badge="NEWEST MODELS"),
+  N("solo", dict(prop="laptop", text="Carbon + Neon", badge="NEWEST MODELS"),
     "The safeguards are rolling out on its latest models, Gemini Carbon and Neon.", "Carbon", "Neon"),
   N("alert", dict(text="THE RISK", sub="AI is speeding up code-breaking"),
     "Why? Google says AI is rapidly speeding up the risk of breaking widely used cryptography.", "speeding", "cryptography"),
@@ -120,5 +120,5 @@ LONG["av26b"] = dict(   # av26 script said "days away"; the long goes out mid-Ja
 
 if __name__ == "__main__":
     U.SHORTS, U.LONG = SHORTS, LONG
-    U.EXTRA = {"cg001q": dict(style="news")}
+    U.EXTRA = {"cg002q": dict(style="news")}
     sys.exit(1 if U.write(os.path.dirname(os.path.abspath(__file__))) else 0)

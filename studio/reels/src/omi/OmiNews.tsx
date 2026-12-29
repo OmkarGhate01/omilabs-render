@@ -295,7 +295,7 @@ const Terminal: React.FC<{ d: any }> = ({ d }) => {
           return (
             <div key={i} style={{ opacity: o, display: "flex", justifyContent: "space-between", color: "#d6deeb" }}>
               <span>$ {t}</span>
-              {st && <span style={{ fontWeight: 900, color: st === "fail" ? "#ff4d4d" : "#3ddc84" }}>{st === "fail" ? "FAIL" : "PASS"}</span>}
+              {st && <span style={{ fontWeight: 900, color: (st === "fail" || st === "blocked") ? "#ff4d4d" : "#3ddc84" }}>{st === "fail" ? "FAIL" : st === "pass" ? "PASS" : st.toUpperCase()}</span>}
             </div>
           );
         })}
