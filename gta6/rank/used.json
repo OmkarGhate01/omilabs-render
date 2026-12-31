@@ -109,11 +109,16 @@
   "gta-techno-city-c03.mp4",
   "gta-techno-house-c04.mp4",
   "gta-techno-lambo-c03.mp4",
-  "gta-carry-airport-c03.mp4"
+  "gta-carry-airport-c03.mp4",
+  "gta-raka-2-c06.mp4",
+  "gta-speed-s2-c01.mp4",
+  "gta-speed-s2-c03.mp4",
+  "gta-speed-s2-c14.mp4",
+  "gta-speed-s2-c15.mp4"
  ],
  "part": {
   "funny": 8,
-  "heist": 7,
+  "heist": 8,
   "fails": 7
  }
 }
