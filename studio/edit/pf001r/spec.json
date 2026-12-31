@@ -1,0 +1,132 @@
+{
+ "id": "pf001r",
+ "series": "PILLOWFORT",
+ "title": "Turn a Sketch into a Game with Google Pillowfort",
+ "search_kw": "Pillowfort",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Make a game with no code?",
+    "brand": "Google Pillowfort",
+    "pill": "HOW TO",
+    "stat": "0",
+    "sub": "lines of code"
+   },
+   "say": "Want your own game without code? Sketch it, and Google Pillowfort makes it playable.",
+   "hl": [
+    "code",
+    "playable"
+   ],
+   "chip": "code"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: a sketch on paper",
+    "good": "After: a playable 2D or 3D game"
+   },
+   "say": "From a hand drawn sketch to a playable two D or three D game.",
+   "hl": [
+    "sketch",
+    "playable"
+   ],
+   "chip": "sketch"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "labs.google/pillowfort",
+    "button": "Start"
+   },
+   "say": "Open labs dot google slash pillowfort. Start from an idea, a sketch, or remix another game.",
+   "hl": [
+    "idea",
+    "remix"
+   ],
+   "chip": "idea"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Fix it on screen",
+    "rows": [
+     [
+      "Pause",
+      "circle, sketch or pin a comment"
+     ],
+     [
+      "Then",
+      "ask for the change in chat"
+     ]
+    ]
+   },
+   "say": "Pause your game, circle the problem right on screen, and ask for the change.",
+   "hl": [
+    "circle",
+    "change"
+   ],
+   "chip": "circle"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Share it",
+    "rows": [
+     [
+      "Hosted link",
+      "friends play in a browser"
+     ],
+     [
+      "Or",
+      "export the project as a ZIP"
+     ]
+    ]
+   },
+   "say": "Share a link so friends can play in a browser, or export the whole project.",
+   "hl": [
+    "link",
+    "export"
+   ],
+   "chip": "link"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Where it works",
+    "rows": [
+     [
+      "First in",
+      "US, India, Japan and more"
+     ],
+     [
+      "Age",
+      "18+"
+     ]
+    ]
+   },
+   "say": "Rolling out first in the US, India and more, for eighteen plus. What game would you sketch?",
+   "hl": [
+    "India",
+    "sketch"
+   ],
+   "chip": "India"
+  }
+ ]
+}

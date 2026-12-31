@@ -1,0 +1,916 @@
+{
+ "id": "av27",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "QWEN IMAGE 3.5",
+ "search_kw": "Qwen-Image 3.5",
+ "lang": "en",
+ "title": "Qwen-Image 3.5 Tutorial: Posters, Edits, Cutouts",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Text in AI images comes out wrong?",
+    "brand": "Qwen-Image 3.5",
+    "pill": "TUTORIAL",
+    "stat": "10",
+    "sub": "reference images"
+   },
+   "say": "AI images still mess up poster text? With Qwen-Image three point five, you quote the exact words. Here's how.",
+   "hl": [
+    "text",
+    "quote"
+   ],
+   "chip": "text"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "Poster",
+      "your exact quoted text"
+     ],
+     [
+      "Edit",
+      "day poster becomes night"
+     ],
+     [
+      "Cutout",
+      "transparent PNG"
+     ]
+    ]
+   },
+   "say": "Here is the result first. A poster with your exact text, a day poster turned into a night edition, and a clean transparent cutout.",
+   "hl": [
+    "poster",
+    "cutout"
+   ],
+   "chip": "poster"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "One model, four jobs",
+    "rows": [
+     [
+      "Model",
+      "qwen-image-3.5"
+     ],
+     [
+      "On",
+      "Alibaba Cloud Model Studio"
+     ]
+    ]
+   },
+   "say": "All of it comes from one model, qwen image three point five, on Alibaba Cloud Model Studio.",
+   "hl": [
+    "one",
+    "Studio"
+   ],
+   "chip": "one"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "What it can do",
+     "Posters with exact text",
+     "Edit over several turns",
+     "Sketches and combining images",
+     "Transparent cutouts",
+     "Limits and where it runs"
+    ]
+   },
+   "say": "In this video: what it can do, posters with exact text, multi turn edits, sketches and combining images, cutouts, and the limits.",
+   "hl": [
+    "posters",
+    "limits"
+   ],
+   "chip": "posters"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "What it can do"
+   },
+   "say": "Chapter one. What Qwen-Image three point five can do.",
+   "hl": [
+    "What"
+   ],
+   "chip": "What"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Generate posters",
+     "Refine over several edits",
+     "Combine reference images",
+     "Make transparent PNGs"
+    ]
+   },
+   "say": "Alibaba's own guide lists four jobs: generate posters, refine an image over several edits, combine reference images, and create transparent PNGs.",
+   "hl": [
+    "posters",
+    "transparent"
+   ],
+   "chip": "posters"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Two ways to call it",
+    "rows": [
+     [
+      "DashScope API",
+      "Alibaba's own API"
+     ],
+     [
+      "OpenAI-compatible",
+      "same request style"
+     ]
+    ]
+   },
+   "say": "You can call it through the DashScope API, or an OpenAI compatible endpoint, if your code already uses that style.",
+   "hl": [
+    "DashScope",
+    "compatible"
+   ],
+   "chip": "DashScope"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "You need",
+    "rows": [
+     [
+      "API key",
+      "DASHSCOPE_API_KEY"
+     ],
+     [
+      "Workspace",
+      "your workspace ID"
+     ]
+    ]
+   },
+   "say": "You need a DashScope API key and your workspace ID.",
+   "hl": [
+    "key",
+    "workspace"
+   ],
+   "chip": "key"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Version 3.0: 1-3 reference images",
+    "good": "Version 3.5: 1-10 reference images"
+   },
+   "say": "The big jump from version three: edits now take up to ten reference images instead of three.",
+   "hl": [
+    "three",
+    "ten"
+   ],
+   "chip": "three"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Who it's for",
+    "rows": [
+     [
+      "Developers",
+      "calling it from code"
+     ],
+     [
+      "Teams",
+      "posters and product shots"
+     ]
+    ]
+   },
+   "say": "It's built for developers calling it from code, and teams making posters and product shots at scale.",
+   "hl": [
+    "developers",
+    "posters"
+   ],
+   "chip": "developers"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Posters with exact text"
+   },
+   "say": "Chapter two. Posters with exact text.",
+   "hl": [
+    "exact"
+   ],
+   "chip": "exact"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Quote the words",
+    "rows": [
+     [
+      "Rule",
+      "put exact text in quotation marks"
+     ],
+     [
+      "End with",
+      "Print only the quoted text"
+     ]
+    ]
+   },
+   "say": "The guide's trick: put the exact text in quotation marks, and end with: print only the quoted text, exactly as written.",
+   "hl": [
+    "quotation",
+    "exactly"
+   ],
+   "chip": "quotation"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Example",
+    "rows": [
+     [
+      "Stamp",
+      "\"DAY\""
+     ],
+     [
+      "Events",
+      "each time paired with its event"
+     ]
+    ]
+   },
+   "say": "For an event poster, pair each time with its event, so the model knows which line goes where.",
+   "hl": [
+    "pair",
+    "event"
+   ],
+   "chip": "pair"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Prompt language",
+    "rows": [
+     [
+      "Use",
+      "English or Chinese"
+     ],
+     [
+      "Length",
+      "up to 4,500 tokens"
+     ]
+    ]
+   },
+   "say": "Write the prompt in English or Chinese. Alibaba recommends up to four thousand five hundred tokens.",
+   "hl": [
+    "English",
+    "tokens"
+   ],
+   "chip": "English"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Example size",
+    "rows": [
+     [
+      "Poster",
+      "1536 x 1920"
+     ],
+     [
+      "Images per call",
+      "1 to 6"
+     ]
+    ]
+   },
+   "say": "The guide's poster uses fifteen thirty six by nineteen twenty, and one call can return up to six images.",
+   "hl": [
+    "poster",
+    "six"
+   ],
+   "chip": "poster"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Save your files",
+    "rows": [
+     [
+      "Image URLs",
+      "expire after 24 hours"
+     ]
+    ]
+   },
+   "say": "One catch: generated image links expire after twenty four hours, so download them right away.",
+   "hl": [
+    "expire",
+    "download"
+   ],
+   "chip": "expire"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Edit over several turns"
+   },
+   "say": "Chapter three. Edit the same image over several turns.",
+   "hl": [
+    "Edit"
+   ],
+   "chip": "Edit"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Day poster",
+     "Edit 1: night edition",
+     "Edit 2: teal stamp"
+    ]
+   },
+   "say": "The guide shows a day poster, then edit one makes a night edition, then edit two turns the stamp teal.",
+   "hl": [
+    "night",
+    "teal"
+   ],
+   "chip": "night"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Edit 1 prompt",
+    "rows": [
+     [
+      "Ask",
+      "night edition of the same poster"
+     ],
+     [
+      "Change",
+      "\"DAY\" stamp to \"NIGHT\""
+     ]
+    ]
+   },
+   "say": "Edit one asks for a night edition of the same festival poster, and changes the day stamp to night.",
+   "hl": [
+    "night",
+    "stamp"
+   ],
+   "chip": "night"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Edit 2 prompt",
+    "rows": [
+     [
+      "Ask",
+      "change ONLY the stamp background"
+     ],
+     [
+      "To",
+      "teal"
+     ]
+    ]
+   },
+   "say": "Edit two changes only the background color of the stamp to teal. Everything else stays.",
+   "hl": [
+    "only",
+    "teal"
+   ],
+   "chip": "only"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "How to chain edits",
+    "rows": [
+     [
+      "Send",
+      "the previous image + new instruction"
+     ],
+     [
+      "Skip",
+      "the message history"
+     ]
+    ]
+   },
+   "say": "The key rule: send the previous image and the new instruction in each request. Don't send the message history.",
+   "hl": [
+    "previous",
+    "history"
+   ],
+   "chip": "previous"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Say what to keep",
+    "rows": [
+     [
+      "Name",
+      "the new text"
+     ],
+     [
+      "And",
+      "which text and objects to keep"
+     ]
+    ]
+   },
+   "say": "In each edit, give the new text, describe the changes, and say which text and objects to keep.",
+   "hl": [
+    "new",
+    "keep"
+   ],
+   "chip": "new"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Edits can cost more",
+    "rows": [
+     [
+      "Charges",
+      "may also apply to input images"
+     ]
+    ]
+   },
+   "say": "Note: when you edit, charges may also apply to the input images you send.",
+   "hl": [
+    "charges",
+    "input"
+   ],
+   "chip": "charges"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Sketches and combining images"
+   },
+   "say": "Chapter four. Sketches, your own photos, and combining images.",
+   "hl": [
+    "Sketches"
+   ],
+   "chip": "Sketches"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Use your own image",
+     "Render a sketch",
+     "Combine images"
+    ]
+   },
+   "say": "The guide also shows editing your own image, rendering a sketch, and combining several images into one.",
+   "hl": [
+    "sketch",
+    "combining"
+   ],
+   "chip": "sketch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Your own photo",
+    "rows": [
+     [
+      "Send",
+      "your image + an instruction"
+     ],
+     [
+      "Say",
+      "what to change and what to keep"
+     ]
+    ]
+   },
+   "say": "To edit your own photo, send it with an instruction, and say what to change and what to keep.",
+   "hl": [
+    "photo",
+    "keep"
+   ],
+   "chip": "photo"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Combine example",
+    "rows": [
+     [
+      "Input",
+      "4 reference images"
+     ],
+     [
+      "Output",
+      "a widescreen stop-motion still"
+     ]
+    ]
+   },
+   "say": "In the combine example, four reference images become one widescreen still from a stop motion film.",
+   "hl": [
+    "four",
+    "stop"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Example size",
+    "rows": [
+     [
+      "Widescreen",
+      "1728 x 1152"
+     ]
+    ]
+   },
+   "say": "That still is seventeen twenty eight by eleven fifty two.",
+   "hl": [
+    "seventeen",
+    "eleven"
+   ],
+   "chip": "seventeen"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Input images",
+    "rows": [
+     [
+      "Each side",
+      "up to 8,000 pixels"
+     ],
+     [
+      "File size",
+      "up to 10 MB"
+     ]
+    ]
+   },
+   "say": "Each input image can be up to eight thousand pixels a side and ten megabytes. Alibaba recommends three eighty four to two thousand forty eight pixels.",
+   "hl": [
+    "eight",
+    "megabytes"
+   ],
+   "chip": "eight"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Transparent cutouts"
+   },
+   "say": "Chapter five. Transparent cutouts.",
+   "hl": [
+    "cutouts"
+   ],
+   "chip": "cutouts"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "One flag",
+    "rows": [
+     [
+      "force_rgba",
+      "true"
+     ],
+     [
+      "Output",
+      "PNG with an alpha channel"
+     ]
+    ]
+   },
+   "say": "Set force RGBA to true, and you get a PNG with an alpha channel.",
+   "hl": [
+    "force",
+    "alpha"
+   ],
+   "chip": "force"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "In the prompt",
+    "rows": [
+     [
+      "Say",
+      "which areas become transparent"
+     ],
+     [
+      "Leave off",
+      "consistent_edit"
+     ]
+    ]
+   },
+   "say": "In the prompt, say which areas should be transparent, and leave consistent edit off.",
+   "hl": [
+    "areas",
+    "off"
+   ],
+   "chip": "areas"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Check it",
+    "rows": [
+     [
+      "Alpha 0",
+      "fully transparent"
+     ],
+     [
+      "Alpha 255",
+      "fully opaque"
+     ]
+    ]
+   },
+   "say": "Then read the alpha channel, for example with Pillow in Python. Zero is fully transparent, two fifty five is fully opaque.",
+   "hl": [
+    "Pillow",
+    "opaque"
+   ],
+   "chip": "Pillow"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Use cases",
+    "rows": [
+     [
+      "Product shots",
+      "drop on any background"
+     ],
+     [
+      "Stickers and logos",
+      "for thumbnails"
+     ]
+    ]
+   },
+   "say": "Cutouts are handy for product shots on any background, or stickers for your thumbnails.",
+   "hl": [
+    "product",
+    "stickers"
+   ],
+   "chip": "product"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Ask for transparency while refining",
+    "good": "Refine first, cut out last"
+   },
+   "say": "When you refine a normal image, leave force RGBA off and don't ask for a transparent background.",
+   "hl": [
+    "refine",
+    "off"
+   ],
+   "chip": "refine"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Limits and where it runs"
+   },
+   "say": "Last chapter. Limits, and where it runs.",
+   "hl": [
+    "Limits"
+   ],
+   "chip": "Limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Output size",
+    "rows": [
+     [
+      "Total pixels",
+      "512x512 to 2048x2048"
+     ],
+     [
+      "Aspect ratio",
+      "1:8 to 8:1"
+     ]
+    ]
+   },
+   "say": "Output images range from five twelve by five twelve to two thousand forty eight square, in aspect ratios from one to eight up to eight to one.",
+   "hl": [
+    "five",
+    "eight"
+   ],
+   "chip": "five"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Regions",
+    "rows": [
+     [
+      "Asia",
+      "Singapore, Beijing, Hong Kong, Tokyo"
+     ],
+     [
+      "West",
+      "US Virginia, Frankfurt"
+     ]
+    ]
+   },
+   "say": "It's deployed in Singapore, Beijing, Hong Kong, Tokyo, US Virginia and Frankfurt.",
+   "hl": [
+    "Singapore",
+    "Frankfurt"
+   ],
+   "chip": "Singapore"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Check",
+      "the Qwen-Image 3.5 pricing page"
+     ]
+    ]
+   },
+   "say": "Prices are on Alibaba's pricing page, so check it before you run big batches.",
+   "hl": [
+    "pricing",
+    "batches"
+   ],
+   "chip": "pricing"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Quick checklist",
+    "rows": [
+     [
+      "Key + workspace",
+      "set up first"
+     ],
+     [
+      "Model",
+      "qwen-image-3.5"
+     ],
+     [
+      "Download",
+      "within 24 hours"
+     ]
+    ]
+   },
+   "say": "Quick checklist: set up your key and workspace, call qwen image three point five, and download results within a day.",
+   "hl": [
+    "checklist",
+    "download"
+   ],
+   "chip": "checklist"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "try one quoted-text poster"
+     },
+     {
+      "who": "Creator",
+      "when": "chain edits for thumbnails and variants"
+     },
+     {
+      "who": "Business",
+      "when": "batch product cutouts as PNGs"
+     }
+    ]
+   },
+   "say": "Students: try one poster with quoted text. Creators: chain edits for thumbnails and variants. Businesses: batch product cutouts as transparent PNGs.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Quote the exact text",
+     "Send the previous image to edit",
+     "force_rgba for cutouts"
+    ]
+   },
+   "say": "Recap: quote the exact text, send the previous image for each edit, and use force RGBA for cutouts.",
+   "hl": [
+    "quote",
+    "cutouts"
+   ],
+   "chip": "quote"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "What would you make first with it, a poster or a cutout? Tell me in the comments, and subscribe to Omilabs for AI tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Qwen-Image 3.5",
+  "b": "",
+  "top": "NEW",
+  "hook": "QUOTE YOUR TEXT",
+  "accent": "#FFD23F",
+  "colorA": "#111111"
+ }
+}

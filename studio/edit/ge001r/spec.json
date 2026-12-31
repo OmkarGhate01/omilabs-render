@@ -1,0 +1,166 @@
+{
+ "id": "ge001r",
+ "series": "GEMINI BREACH",
+ "title": "Hacker Copied Gemini Model Code Over Christmas",
+ "search_kw": "Gemini",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Gemini code stolen?",
+    "pill": "TRUE STORY",
+    "scene": "solo",
+    "stat": "2",
+    "sub": "Gemini models' code copied",
+    "brand": "Google"
+   },
+   "say": "A hacker copied code from two Gemini models over Christmas, and Google confirmed it.",
+   "hl": [
+    "copied",
+    "Gemini"
+   ],
+   "chip": "copied"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Google",
+    "date": "29 Dec 2026",
+    "text": "Unauthorized exfiltration from a testing environment",
+    "hl": [
+     "Unauthorized",
+     "exfiltration"
+    ],
+    "badge": "OFFICIAL BLOG"
+   },
+   "say": "This is from Google's own blog, December twenty ninth.",
+   "hl": [
+    "Google's",
+    "blog"
+   ],
+   "chip": "Google's"
+  },
+  {
+   "tag": "SOLO",
+   "v": "solo",
+   "d": {
+    "prop": "laptop",
+    "text": "Dec 24-25",
+    "badge": "CHRISTMAS BREAK-IN"
+   },
+   "say": "On December twenty fourth and fifth, an attacker broke into a standalone test environment.",
+   "hl": [
+    "fourth",
+    "test"
+   ],
+   "chip": "fourth"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "HOW?",
+    "sub": "a flaw involving an employee credential"
+   },
+   "say": "How? They exploited a vulnerability involving an employee credential.",
+   "hl": [
+    "vulnerability",
+    "credential"
+   ],
+   "chip": "vulnerability"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "Gemini 4 Hydrogen",
+      "code copied"
+     ],
+     [
+      "Gemini 4 Carbon",
+      "code copied"
+     ]
+    ],
+    "badge": "WHAT WAS TAKEN"
+   },
+   "say": "And copied code from versions of Gemini four Hydrogen and Gemini four Carbon.",
+   "hl": [
+    "Hydrogen",
+    "Carbon"
+   ],
+   "chip": "Hydrogen"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "customer and user data",
+      "no sign of access"
+     ],
+     [
+      "model tampering",
+      "no signs"
+     ],
+     [
+      "unreleased models",
+      "no indication"
+     ]
+    ],
+    "badge": "GOOGLE SAYS"
+   },
+   "say": "Google says no signs of user data access, model tampering, or unreleased models reached.",
+   "hl": [
+    "user",
+    "unreleased"
+   ],
+   "chip": "user"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Google",
+    "date": "29 Dec 2026",
+    "text": "Our products and operations continue to operate normally",
+    "hl": [
+     "normally"
+    ],
+    "badge": "STATUS"
+   },
+   "say": "Google blocked the attacker and is working with law enforcement.",
+   "hl": [
+    "blocked",
+    "law"
+   ],
+   "chip": "blocked"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "YOUR TAKE?",
+    "sub": "model code is now a target"
+   },
+   "say": "Should AI labs guard model code like banks guard money?",
+   "hl": [
+    "guard",
+    "banks"
+   ],
+   "chip": "guard"
+  }
+ ],
+ "style": "news"
+}

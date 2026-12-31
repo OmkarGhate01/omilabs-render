@@ -1,0 +1,142 @@
+{
+ "id": "qi001r",
+ "series": "QWEN IMAGE 3.5",
+ "title": "Make a Transparent PNG with Qwen-Image 3.5",
+ "search_kw": "Qwen-Image 3.5",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8B5CF6",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Need a transparent PNG?",
+    "brand": "Qwen-Image 3.5",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "flag to set"
+   },
+   "say": "Need a product cutout? Qwen-Image three point five outputs a transparent PNG in one request.",
+   "hl": [
+    "cutout",
+    "transparent"
+   ],
+   "chip": "cutout"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: product on a busy background",
+    "good": "After: the same product, transparent PNG"
+   },
+   "say": "Before: a busy background. After: a clean cutout you can drop anywhere.",
+   "hl": [
+    "Before",
+    "After"
+   ],
+   "chip": "Before"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Set one flag",
+    "rows": [
+     [
+      "Model",
+      "qwen-image-3.5"
+     ],
+     [
+      "force_rgba",
+      "true"
+     ]
+    ]
+   },
+   "say": "Call the model qwen image three point five, and set force RGBA to true.",
+   "hl": [
+    "force",
+    "true"
+   ],
+   "chip": "force"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Say what to remove",
+    "rows": [
+     [
+      "Prompt",
+      "make the background transparent"
+     ],
+     [
+      "Leave off",
+      "consistent_edit"
+     ]
+    ]
+   },
+   "say": "In the prompt, say which areas should be transparent, and leave consistent edit off.",
+   "hl": [
+    "transparent",
+    "off"
+   ],
+   "chip": "transparent"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Check the alpha",
+    "rows": [
+     [
+      "Alpha 0",
+      "fully transparent"
+     ],
+     [
+      "Alpha 255",
+      "fully opaque"
+     ]
+    ]
+   },
+   "say": "Check the alpha channel. Zero is fully transparent, two fifty five is solid.",
+   "hl": [
+    "Zero",
+    "solid"
+   ],
+   "chip": "Zero"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Where it runs",
+    "rows": [
+     [
+      "Alibaba Cloud",
+      "Model Studio API"
+     ],
+     [
+      "Edits",
+      "up to 10 reference images"
+     ]
+    ]
+   },
+   "say": "It runs on Alibaba Cloud Model Studio. So what would you cut out first?",
+   "hl": [
+    "Model",
+    "first"
+   ],
+   "chip": "Model"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "fp001r",
+ "series": "CLAUDE DESKTOP",
+ "title": "Claude App Checked Users' PCs. Now It's Removed",
+ "search_kw": "Claude",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Claude app scanned your PC?",
+    "pill": "TRUE STORY",
+    "scene": "solo",
+    "stat": "<10%",
+    "sub": "of accounts were in the test",
+    "brand": "Anthropic"
+   },
+   "say": "Anthropic just pulled a test from the Claude desktop app that checked people's devices.",
+   "hl": [
+    "pulled",
+    "devices"
+   ],
+   "chip": "pulled"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Claude Help Center",
+    "date": "Dec 2026",
+    "text": "Removing a fraud prevention test from Claude",
+    "hl": [
+     "fraud",
+     "prevention"
+    ],
+    "badge": "OFFICIAL PAGE"
+   },
+   "say": "This is from Anthropic's own help center page.",
+   "hl": [
+    "Anthropic's",
+    "help"
+   ],
+   "chip": "Anthropic's"
+  },
+  {
+   "tag": "SOLO",
+   "v": "solo",
+   "d": {
+    "prop": "laptop",
+    "text": "Dec 15-27",
+    "badge": "TEST DATES"
+   },
+   "say": "The check ran December fifteenth to twenty seventh, on under ten percent of accounts.",
+   "hl": [
+    "fifteenth",
+    "ten"
+   ],
+   "chip": "fifteenth"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "hardware and OS",
+      "collected"
+     ],
+     [
+      "VPN and proxy settings",
+      "collected"
+     ],
+     [
+      "your chats and documents",
+      "not read"
+     ]
+    ],
+    "badge": "WHAT IT SAW"
+   },
+   "say": "It collected hardware and VPN settings, but not chats or documents, Anthropic says.",
+   "hl": [
+    "VPN",
+    "chats"
+   ],
+   "chip": "VPN"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "ANTHROPIC ADMITS",
+    "sub": "the code was broader than the test needed"
+   },
+   "say": "And Anthropic admits the code was broader than the test required.",
+   "hl": [
+    "admits",
+    "broader"
+   ],
+   "chip": "admits"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "the test",
+      "turned off"
+     ],
+     [
+      "collected data",
+      "being deleted"
+     ],
+     [
+      "your move",
+      "update Claude Desktop"
+     ]
+    ],
+    "badge": "WHAT NOW"
+   },
+   "say": "The test is off, the data is being deleted, and you just update Claude Desktop.",
+   "hl": [
+    "deleted",
+    "update"
+   ],
+   "chip": "deleted"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Claude Help Center",
+    "date": "Dec 2026",
+    "text": "We did not read your chats, your documents, or anything you typed",
+    "hl": [
+     "did",
+     "not"
+    ],
+    "badge": "ANTHROPIC SAYS"
+   },
+   "say": "Free, Pro, Max and Ultra accounts could be in it. Would you have noticed the test?",
+   "hl": [
+    "Free",
+    "noticed"
+   ],
+   "chip": "Free"
+  }
+ ],
+ "style": "news"
+}
