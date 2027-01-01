@@ -114,10 +114,15 @@
   "gta-speed-s2-c01.mp4",
   "gta-speed-s2-c03.mp4",
   "gta-speed-s2-c14.mp4",
-  "gta-speed-s2-c15.mp4"
+  "gta-speed-s2-c15.mp4",
+  "gta-techno-2-c08.mp4",
+  "gta-techno-2-c09.mp4",
+  "gta-techno-2-c10.mp4",
+  "gta-techno-2-c11.mp4",
+  "gta-techno-2-c12.mp4"
  ],
  "part": {
-  "funny": 8,
+  "funny": 9,
   "heist": 8,
   "fails": 7
  }
