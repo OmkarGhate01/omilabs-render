@@ -51,19 +51,13 @@ SHORTS["pa001s"] = ("PRODUCTIVITY APPS", OAI, "The Ultimate Productivity Apps Yo
   card("search", "5. NotebookLM", [["Job", "ask questions about your PDFs"]], "Five, NotebookLM: upload your PDFs and ask them questions. Which one do you use most?", "NotebookLM", "most"),
 ])
 
-SHORTS["gi001s"] = ("AI BASICS", AI, "Artificial General Intelligence Podcast", "Artificial", [
-  N("hook", dict(problem="Is AGI already here?", pill="AI PODCAST", scene="pair", stat="0", sub="agreed definitions", brand="AGI"),
-    "The artificial general intelligence podcast: is AGI already here? Nobody agrees.", "AGI", "agrees"),
-  N("pair", dict(text="Narrow AI vs AGI", badge="EPISODE 1"),
-    "Today's AI is narrow. AGI means one system that learns almost any task a human can.", "narrow", "any"),
-  N("terminal", dict(lines=[["writes code, passes exams", "yes"], ["learns any new job like a person", "not yet"]], badge="WHERE WE ARE"),
-    "Models write code and pass exams, but learning any new job the way a person does is still open.", "exams", "open"),
-  N("alert", dict(text="THE DEBATE", sub="no agreed test or date"),
-    "Labs and researchers don't share one definition, one test, or one date for AGI.", "definition", "date"),
-  N("pair", dict(text="Safety first?", badge="BIG QUESTION"),
-    "That's why safety research matters now, before systems get more general.", "safety", "general"),
-  N("alert", dict(text="YOUR TAKE?", sub="what would prove AGI to you?"),
-    "So what would prove AGI to you?", "prove", "you"),
+SHORTS["gi002s"] = ("AGI PODCAST", AI, "Artificial General Intelligence Podcast", "Artificial", [
+  hook("Is AGI already here?", "AGI Podcast", "EPISODE 1", "0", "agreed definitions", "The artificial general intelligence podcast: is AGI already here? Nobody agrees.", "AGI", "agrees"),
+  vs("Narrow AI: great at chosen tasks", "AGI: learns almost any task a human can", "Today's AI is narrow. AGI means one system that learns almost any task a human can.", "narrow", "any"),
+  card("check", "Where we are", [["Writes code, passes exams", "yes"], ["Learns any new job like a person", "not yet"]], "Models write code and pass exams. Learning any new job like a person? Still open.", "exams", "open"),
+  card("warning", "The debate", [["Definition", "no single one"], ["Test or date", "none agreed"]], "Labs and researchers share no single definition, test, or date for AGI.", "definition", "date"),
+  card("lock", "Why safety now", [["Before", "systems get more general"]], "That's why safety research matters now, before systems get more general.", "safety", "general"),
+  card("chat", "Your take", [["Question", "what would prove AGI to you?"]], "So what would prove AGI to you?", "prove", "you"),
 ])
 
 SHORTS["ab001s"] = ("A/B TESTING", "#F59E0B", "Trustworthy Online Controlled Experiments", "Online", [
@@ -158,5 +152,5 @@ SHORTS["an001s"] = ("AI AGENTS", AI, "Agent Native", "Agent Native", [
 
 if __name__ == "__main__":
     U.SHORTS, U.LONG = SHORTS, {}
-    U.EXTRA = {"au001s": dict(style="news"), "gi001s": dict(style="news")}
+    U.EXTRA = {"au001s": dict(style="news")}
     sys.exit(1 if U.write(os.path.dirname(os.path.abspath(__file__))) else 0)

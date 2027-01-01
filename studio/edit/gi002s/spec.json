@@ -1,0 +1,134 @@
+{
+ "id": "gi002s",
+ "series": "AGI PODCAST",
+ "title": "Artificial General Intelligence Podcast",
+ "search_kw": "Artificial",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Is AGI already here?",
+    "brand": "AGI Podcast",
+    "pill": "EPISODE 1",
+    "stat": "0",
+    "sub": "agreed definitions"
+   },
+   "say": "The artificial general intelligence podcast: is AGI already here? Nobody agrees.",
+   "hl": [
+    "AGI",
+    "agrees"
+   ],
+   "chip": "AGI"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Narrow AI: great at chosen tasks",
+    "good": "AGI: learns almost any task a human can"
+   },
+   "say": "Today's AI is narrow. AGI means one system that learns almost any task a human can.",
+   "hl": [
+    "narrow",
+    "any"
+   ],
+   "chip": "narrow"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Where we are",
+    "rows": [
+     [
+      "Writes code, passes exams",
+      "yes"
+     ],
+     [
+      "Learns any new job like a person",
+      "not yet"
+     ]
+    ]
+   },
+   "say": "Models write code and pass exams. Learning any new job like a person? Still open.",
+   "hl": [
+    "exams",
+    "open"
+   ],
+   "chip": "exams"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "The debate",
+    "rows": [
+     [
+      "Definition",
+      "no single one"
+     ],
+     [
+      "Test or date",
+      "none agreed"
+     ]
+    ]
+   },
+   "say": "Labs and researchers share no single definition, test, or date for AGI.",
+   "hl": [
+    "definition",
+    "date"
+   ],
+   "chip": "definition"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "lock",
+    "title": "Why safety now",
+    "rows": [
+     [
+      "Before",
+      "systems get more general"
+     ]
+    ]
+   },
+   "say": "That's why safety research matters now, before systems get more general.",
+   "hl": [
+    "safety",
+    "general"
+   ],
+   "chip": "safety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Your take",
+    "rows": [
+     [
+      "Question",
+      "what would prove AGI to you?"
+     ]
+    ]
+   },
+   "say": "So what would prove AGI to you?",
+   "hl": [
+    "prove",
+    "you"
+   ],
+   "chip": "prove"
+  }
+ ]
+}
