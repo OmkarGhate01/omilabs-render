@@ -138,7 +138,7 @@ SHORTS["gz001s"] = ("AI AGENTS", AI, "Agent Gateway", "Agent Gateway", [
   card("book", "Source", [["Definition", "IBM Think: What is an agent gateway?"]], "That's IBM's definition. How many agents are you running without one?", "IBM", "without"),
 ])
 
-SHORTS["tc001s"] = ("AI WORDS", "#F97316", "Thus Spoke Compute", "Compute", [
+SHORTS["tc002s"] = ("AI WORDS", "#F97316", "Thus Spoke Compute", "Compute", [
   hook("Why does AI say 'compute'?", "AI Words", "EXPLAINED", "1483", "first recorded as a noun", "Why does every AI boss say compute, like it's money? Thus spoke compute.", "compute", "money"),
   vs("Verb: to compute a sum", "Noun: computing power", "You know it as a verb. In AI, compute is a noun: computing power.", "verb", "power"),
   card("chat", "Sam Altman, 2024", [["Quote", "compute is going to be the currency of the future"]], "Sam Altman said compute is going to be the currency of the future.", "currency", "future"),
