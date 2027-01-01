@@ -1,0 +1,113 @@
+{
+ "id": "gi001s",
+ "series": "AI BASICS",
+ "title": "Artificial General Intelligence Podcast",
+ "search_kw": "Artificial",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Is AGI already here?",
+    "pill": "AI PODCAST",
+    "scene": "pair",
+    "stat": "0",
+    "sub": "agreed definitions",
+    "brand": "AGI"
+   },
+   "say": "The artificial general intelligence podcast: is AGI already here? Nobody agrees.",
+   "hl": [
+    "AGI",
+    "agrees"
+   ],
+   "chip": "AGI"
+  },
+  {
+   "tag": "PAIR",
+   "v": "pair",
+   "d": {
+    "text": "Narrow AI vs AGI",
+    "badge": "EPISODE 1"
+   },
+   "say": "Today's AI is narrow. AGI means one system that learns almost any task a human can.",
+   "hl": [
+    "narrow",
+    "any"
+   ],
+   "chip": "narrow"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "writes code, passes exams",
+      "yes"
+     ],
+     [
+      "learns any new job like a person",
+      "not yet"
+     ]
+    ],
+    "badge": "WHERE WE ARE"
+   },
+   "say": "Models write code and pass exams, but learning any new job the way a person does is still open.",
+   "hl": [
+    "exams",
+    "open"
+   ],
+   "chip": "exams"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "THE DEBATE",
+    "sub": "no agreed test or date"
+   },
+   "say": "Labs and researchers don't share one definition, one test, or one date for AGI.",
+   "hl": [
+    "definition",
+    "date"
+   ],
+   "chip": "definition"
+  },
+  {
+   "tag": "PAIR",
+   "v": "pair",
+   "d": {
+    "text": "Safety first?",
+    "badge": "BIG QUESTION"
+   },
+   "say": "That's why safety research matters now, before systems get more general.",
+   "hl": [
+    "safety",
+    "general"
+   ],
+   "chip": "safety"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "YOUR TAKE?",
+    "sub": "what would prove AGI to you?"
+   },
+   "say": "So what would prove AGI to you?",
+   "hl": [
+    "prove",
+    "you"
+   ],
+   "chip": "prove"
+  }
+ ],
+ "style": "news"
+}

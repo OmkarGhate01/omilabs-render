@@ -1,0 +1,146 @@
+{
+ "id": "sr001s",
+ "series": "SPEECH RECOGNITION",
+ "title": "Automatic Speech Recognition",
+ "search_kw": "Speech Recognition",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "How does AI hear you?",
+    "brand": "Speech Recognition",
+    "pill": "EXPLAINED",
+    "stat": "3",
+    "sub": "steps from voice to text"
+   },
+   "say": "How does your phone turn voice into text? Automatic speech recognition, in three steps.",
+   "hl": [
+    "voice",
+    "three"
+   ],
+   "chip": "voice"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Sound wave",
+     "Audio features",
+     "Model",
+     "Text"
+    ]
+   },
+   "say": "Your voice becomes a sound wave, then audio features, then a model predicts the words.",
+   "hl": [
+    "wave",
+    "words"
+   ],
+   "chip": "wave"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "How it's scored",
+    "rows": [
+     [
+      "WER",
+      "word error rate"
+     ],
+     [
+      "Lower",
+      "is better"
+     ]
+    ]
+   },
+   "say": "Quality is scored with word error rate. Lower is better.",
+   "hl": [
+    "error",
+    "lower"
+   ],
+   "chip": "error"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "What breaks it",
+    "rows": [
+     [
+      "Noise",
+      "traffic, music"
+     ],
+     [
+      "Accents + names",
+      "rare words"
+     ]
+    ]
+   },
+   "say": "What breaks it? Background noise, strong accents, and rare names.",
+   "hl": [
+    "noise",
+    "names"
+   ],
+   "chip": "noise"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Try one",
+    "rows": [
+     [
+      "Gemini Transcribe 1",
+      "93 languages, files up to 8 hours"
+     ],
+     [
+      "Also",
+      "ElevenLabs Scribe, Whisper"
+     ]
+    ]
+   },
+   "say": "Try Gemini Transcribe one, ninety three languages, or ElevenLabs Scribe and Whisper.",
+   "hl": [
+    "ninety",
+    "Scribe"
+   ],
+   "chip": "ninety"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Used in",
+    "rows": [
+     [
+      "Voice agents",
+      "calls and bookings"
+     ],
+     [
+      "Subtitles",
+      "and meeting notes"
+     ]
+    ]
+   },
+   "say": "It powers voice agents, subtitles and meeting notes. What do you transcribe most?",
+   "hl": [
+    "agents",
+    "most"
+   ],
+   "chip": "agents"
+  }
+ ]
+}

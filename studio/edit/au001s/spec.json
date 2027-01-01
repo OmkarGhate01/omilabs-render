@@ -1,0 +1,145 @@
+{
+ "id": "au001s",
+ "series": "AI SECURITY",
+ "title": "Authentication Vulnerability",
+ "search_kw": "Authentication",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#EF4444",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "One password away from a breach?",
+    "pill": "SECURITY",
+    "scene": "solo",
+    "stat": "1",
+    "sub": "employee credential",
+    "brand": "Authentication"
+   },
+   "say": "One weak login can open everything. That's an authentication vulnerability.",
+   "hl": [
+    "login",
+    "vulnerability"
+   ],
+   "chip": "login"
+  },
+  {
+   "tag": "HEADLINE",
+   "v": "headline",
+   "d": {
+    "outlet": "Google",
+    "date": "29 Dec 2026",
+    "text": "A vulnerability involving an employee credential",
+    "hl": [
+     "employee",
+     "credential"
+    ],
+    "badge": "REAL EXAMPLE"
+   },
+   "say": "Google says a flaw involving one employee credential let an attacker copy Gemini code.",
+   "hl": [
+    "credential",
+    "Gemini"
+   ],
+   "chip": "credential"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "weak or reused passwords",
+      "risk"
+     ],
+     [
+      "no multi-factor login",
+      "risk"
+     ],
+     [
+      "unlimited login attempts",
+      "risk"
+     ]
+    ],
+    "badge": "COMMON HOLES"
+   },
+   "say": "The usual holes: weak or reused passwords, no second factor, and unlimited login attempts.",
+   "hl": [
+    "reused",
+    "unlimited"
+   ],
+   "chip": "reused"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "turn on MFA or passkeys",
+      "fix"
+     ],
+     [
+      "rate-limit logins",
+      "fix"
+     ],
+     [
+      "hash passwords (bcrypt, Argon2)",
+      "fix"
+     ]
+    ],
+    "badge": "THE FIX"
+   },
+   "say": "The fix: turn on multi factor or passkeys, limit login attempts, and hash stored passwords.",
+   "hl": [
+    "passkeys",
+    "hash"
+   ],
+   "chip": "passkeys"
+  },
+  {
+   "tag": "TERMINAL",
+   "v": "terminal",
+   "d": {
+    "lines": [
+     [
+      "new session ID after login",
+      "fix"
+     ],
+     [
+      "keep API keys out of code",
+      "fix"
+     ]
+    ],
+    "badge": "FOR AI APPS"
+   },
+   "say": "Building an AI app? Issue a new session after login, and never put API keys in your code.",
+   "hl": [
+    "session",
+    "keys"
+   ],
+   "chip": "session"
+  },
+  {
+   "tag": "ALERT",
+   "v": "alert",
+   "d": {
+    "text": "YOUR TURN",
+    "sub": "is MFA on for every account?"
+   },
+   "say": "So which of your accounts still has no second factor?",
+   "hl": [
+    "second",
+    "factor"
+   ],
+   "chip": "second"
+  }
+ ],
+ "style": "news"
+}

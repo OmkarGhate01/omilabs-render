@@ -1,0 +1,132 @@
+{
+ "id": "pa001s",
+ "series": "PRODUCTIVITY APPS",
+ "title": "The Ultimate Productivity Apps You Need Right Now",
+ "search_kw": "Productivity Apps",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#10A37F",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Still doing it all by hand?",
+    "brand": "Productivity Apps",
+    "pill": "TOP 5",
+    "stat": "5",
+    "sub": "AI apps, one job each"
+   },
+   "say": "Still doing everything by hand? Here are five AI productivity apps, one job each.",
+   "hl": [
+    "hand",
+    "five"
+   ],
+   "chip": "hand"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "1. ChatGPT",
+    "rows": [
+     [
+      "Job",
+      "draft emails and plans"
+     ]
+    ]
+   },
+   "say": "One, ChatGPT: paste a messy note, get a clean email or plan.",
+   "hl": [
+    "ChatGPT",
+    "email"
+   ],
+   "chip": "ChatGPT"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "2. Claude Projects",
+    "rows": [
+     [
+      "Job",
+      "keep your files and context in one place"
+     ]
+    ]
+   },
+   "say": "Two, Claude Projects: keep your docs in one project, so every chat knows your context.",
+   "hl": [
+    "Claude",
+    "context"
+   ],
+   "chip": "Claude"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "3. Gemini in Gmail",
+    "rows": [
+     [
+      "Job",
+      "summarize long threads"
+     ]
+    ]
+   },
+   "say": "Three, Gemini in Gmail: summarize a long thread in one click.",
+   "hl": [
+    "Gemini",
+    "summarize"
+   ],
+   "chip": "Gemini"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wave",
+    "title": "4. ElevenLabs",
+    "rows": [
+     [
+      "Job",
+      "turn text into voice"
+     ]
+    ]
+   },
+   "say": "Four, ElevenLabs: turn any script into a natural voice.",
+   "hl": [
+    "ElevenLabs",
+    "voice"
+   ],
+   "chip": "ElevenLabs"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "search",
+    "title": "5. NotebookLM",
+    "rows": [
+     [
+      "Job",
+      "ask questions about your PDFs"
+     ]
+    ]
+   },
+   "say": "Five, NotebookLM: upload your PDFs and ask them questions. Which one do you use most?",
+   "hl": [
+    "NotebookLM",
+    "most"
+   ],
+   "chip": "NotebookLM"
+  }
+ ]
+}

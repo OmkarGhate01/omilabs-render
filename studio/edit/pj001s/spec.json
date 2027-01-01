@@ -1,0 +1,135 @@
+{
+ "id": "pj001s",
+ "series": "CLAUDE PROJECTS",
+ "title": "Claude Projects 2.0",
+ "search_kw": "Claude Projects",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#D97757",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "What is Claude Projects 2.0?",
+    "brand": "Claude Projects",
+    "pill": "NEW",
+    "stat": "1",
+    "sub": "coordinator, many threads"
+   },
+   "say": "Claude Projects two point oh? Projects now do the work, not just store files.",
+   "hl": [
+    "Projects",
+    "work"
+   ],
+   "chip": "Projects"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Old: a folder of files",
+    "good": "New: a goal Claude works on"
+   },
+   "say": "Before, a project was a folder. Now you give it a goal, and Claude directs the work.",
+   "hl": [
+    "folder",
+    "goal"
+   ],
+   "chip": "folder"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "You brief the coordinator",
+     "Threads do the work",
+     "Shared memory"
+    ]
+   },
+   "say": "You brief a coordinator chat. It sends work to threads, and every thread shares one memory.",
+   "hl": [
+    "coordinator",
+    "memory"
+   ],
+   "chip": "coordinator"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "With a repo",
+    "rows": [
+     [
+      "Each thread",
+      "its own branch + cloud session"
+     ],
+     [
+      "Threads",
+      "open PRs, run tests"
+     ]
+    ]
+   },
+   "say": "Connect a repo, and each thread works on its own branch, opens pull requests and runs tests.",
+   "hl": [
+    "branch",
+    "tests"
+   ],
+   "chip": "branch"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "You stay in control",
+    "rows": [
+     [
+      "Pick",
+      "model and effort"
+     ],
+     [
+      "Set",
+      "how often it checks in"
+     ]
+    ]
+   },
+   "say": "You pick the model and effort, and how often it checks in with you.",
+   "hl": [
+    "model",
+    "checks"
+   ],
+   "chip": "model"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Who gets it",
+    "rows": [
+     [
+      "Beta",
+      "select Pro and Max users in Claude Code"
+     ],
+     [
+      "Later",
+      "all of Claude, Team, Enterprise"
+     ]
+    ]
+   },
+   "say": "It's a beta in Claude Code for select Pro and Max users first. What goal would you hand it?",
+   "hl": [
+    "beta",
+    "goal"
+   ],
+   "chip": "beta"
+  }
+ ]
+}

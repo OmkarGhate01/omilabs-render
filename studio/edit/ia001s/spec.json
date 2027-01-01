@@ -1,0 +1,130 @@
+{
+ "id": "ia001s",
+ "series": "AI BASICS",
+ "title": "Agents in Artificial Intelligence",
+ "search_kw": "Artificial Intelligence",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "What is an AI agent?",
+    "brand": "AI Basics",
+    "pill": "EXPLAINED",
+    "stat": "4",
+    "sub": "parts of every agent"
+   },
+   "say": "An agent in artificial intelligence? Anything that senses, decides and acts by itself.",
+   "hl": [
+    "agent",
+    "acts"
+   ],
+   "chip": "agent"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Sense",
+     "Think",
+     "Act",
+     "Repeat"
+    ]
+   },
+   "say": "Every agent runs one loop: sense the world, think, act, and repeat.",
+   "hl": [
+    "sense",
+    "repeat"
+   ],
+   "chip": "sense"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Chatbot: answers and stops",
+    "good": "Agent: keeps acting toward a goal"
+   },
+   "say": "A chatbot answers and stops. An agent keeps acting until the goal is done.",
+   "hl": [
+    "stops",
+    "goal"
+   ],
+   "chip": "stops"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Simple reflex: if this, then that",
+     "Model-based: remembers the world",
+     "Goal-based: plans ahead",
+     "Learning: gets better"
+    ]
+   },
+   "say": "The classic types: reflex, model based, goal based, and learning agents.",
+   "hl": [
+    "reflex",
+    "learning"
+   ],
+   "chip": "reflex"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Today's AI agents",
+    "rows": [
+     [
+      "Brain",
+      "a language model"
+     ],
+     [
+      "Hands",
+      "tools: search, email, code"
+     ]
+    ]
+   },
+   "say": "Today's agents use a language model as the brain, and tools as the hands.",
+   "hl": [
+    "brain",
+    "hands"
+   ],
+   "chip": "brain"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Example",
+    "rows": [
+     [
+      "Goal",
+      "book a doctor's call"
+     ],
+     [
+      "Agent",
+      "checks calendar, calls, confirms"
+     ]
+    ]
+   },
+   "say": "Like a voice agent that checks your calendar, calls, and confirms. So, is your app an agent yet?",
+   "hl": [
+    "calendar",
+    "agent"
+   ],
+   "chip": "calendar"
+  }
+ ]
+}

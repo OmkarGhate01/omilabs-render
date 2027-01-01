@@ -1,0 +1,144 @@
+{
+ "id": "ab001s",
+ "series": "A/B TESTING",
+ "title": "Trustworthy Online Controlled Experiments",
+ "search_kw": "Online",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#F59E0B",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Is your A/B test lying?",
+    "brand": "A/B Testing",
+    "pill": "EXPLAINED",
+    "stat": "3",
+    "sub": "checks before you trust it"
+   },
+   "say": "Your A B test says you won? Check these three things before you trust it.",
+   "hl": [
+    "won",
+    "trust"
+   ],
+   "chip": "won"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "The idea",
+    "rows": [
+     [
+      "Online controlled experiment",
+      "an A/B test"
+     ],
+     [
+      "From the book by",
+      "Kohavi, Tang and Xu"
+     ]
+    ]
+   },
+   "say": "It's from Trustworthy Online Controlled Experiments, by Kohavi, Tang and Xu.",
+   "hl": [
+    "Trustworthy",
+    "book"
+   ],
+   "chip": "Trustworthy"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "1. Sample ratio",
+    "rows": [
+     [
+      "Planned",
+      "50 / 50 split"
+     ],
+     [
+      "Got",
+      "52 / 48? Investigate"
+     ]
+    ]
+   },
+   "say": "One: sample ratio. Planned fifty fifty, got fifty two, forty eight? Something's broken.",
+   "hl": [
+    "ratio",
+    "broken"
+   ],
+   "chip": "ratio"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "2. Run an A/A test",
+    "rows": [
+     [
+      "Same page",
+      "both groups"
+     ],
+     [
+      "Expect",
+      "no difference"
+     ]
+    ]
+   },
+   "say": "Two: an A A test, same page for both. A winner means your setup is lying.",
+   "hl": [
+    "same",
+    "lying"
+   ],
+   "chip": "same"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "3. Twyman's law",
+    "rows": [
+     [
+      "Rule",
+      "too good to be true? It usually is"
+     ]
+    ]
+   },
+   "say": "Three: Twyman's law. If a result looks too good to be true, it usually is.",
+   "hl": [
+    "Twyman's",
+    "true"
+   ],
+   "chip": "Twyman's"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Pick one metric",
+    "rows": [
+     [
+      "Decide first",
+      "your main success metric"
+     ]
+    ]
+   },
+   "say": "And pick your main metric before the test. What are you testing next?",
+   "hl": [
+    "metric",
+    "next"
+   ],
+   "chip": "metric"
+  }
+ ]
+}

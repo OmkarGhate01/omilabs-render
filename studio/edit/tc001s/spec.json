@@ -1,0 +1,124 @@
+{
+ "id": "tc001s",
+ "series": "AI WORDS",
+ "title": "Thus Spoke Compute",
+ "search_kw": "Compute",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#F97316",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Why does AI say 'compute'?",
+    "brand": "AI Words",
+    "pill": "EXPLAINED",
+    "stat": "1483",
+    "sub": "first recorded as a noun"
+   },
+   "say": "Why does every AI boss say compute, like it's money? Thus spoke compute.",
+   "hl": [
+    "compute",
+    "money"
+   ],
+   "chip": "compute"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Verb: to compute a sum",
+    "good": "Noun: computing power"
+   },
+   "say": "You know it as a verb. In AI, compute is a noun: computing power.",
+   "hl": [
+    "verb",
+    "power"
+   ],
+   "chip": "verb"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Sam Altman, 2024",
+    "rows": [
+     [
+      "Quote",
+      "compute is going to be the currency of the future"
+     ]
+    ]
+   },
+   "say": "Sam Altman said compute is going to be the currency of the future.",
+   "hl": [
+    "currency",
+    "future"
+   ],
+   "chip": "currency"
+  },
+  {
+   "tag": "STAT",
+   "v": "stat",
+   "d": {
+    "value": "1483",
+    "label": "Oxford dates 'compute' as a noun to at least 1483"
+   },
+   "say": "It's not new. The Oxford English Dictionary dates the noun to at least fourteen eighty three.",
+   "hl": [
+    "fourteen",
+    "eighty"
+   ],
+   "chip": "fourteen"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "The comeback",
+    "rows": [
+     [
+      "Around 2006",
+      "Amazon's cloud (EC2)"
+     ],
+     [
+      "2026",
+      "Merriam-Webster adds the noun"
+     ]
+    ]
+   },
+   "say": "It came back with Amazon's cloud around two thousand six, and Merriam Webster added it in twenty twenty six.",
+   "hl": [
+    "Amazon",
+    "Merriam"
+   ],
+   "chip": "Amazon"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Every question",
+    "rows": [
+     [
+      "Each ChatGPT answer",
+      "uses compute"
+     ]
+    ]
+   },
+   "say": "Every time you ask a chatbot something, you use compute. So, is compute the new oil?",
+   "hl": [
+    "use",
+    "oil"
+   ],
+   "chip": "use"
+  }
+ ]
+}

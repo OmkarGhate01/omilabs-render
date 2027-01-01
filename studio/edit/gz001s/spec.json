@@ -1,0 +1,121 @@
+{
+ "id": "gz001s",
+ "series": "AI AGENTS",
+ "title": "Agent Gateway",
+ "search_kw": "Agent Gateway",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "AI agents running wild?",
+    "brand": "Agent Gateway",
+    "pill": "EXPLAINED",
+    "stat": "1",
+    "sub": "control point for all agents"
+   },
+   "say": "Your AI agents call tools and models with no one watching? You need an agent gateway.",
+   "hl": [
+    "watching",
+    "gateway"
+   ],
+   "chip": "watching"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "AI agents",
+     "Agent gateway",
+     "Models, tools, other agents"
+    ]
+   },
+   "say": "An agent gateway sits between your agents and everything they use, as one control point.",
+   "hl": [
+    "between",
+    "control"
+   ],
+   "chip": "between"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Checks who each agent is",
+     "Enforces rules and budgets",
+     "Routes to the right model",
+     "Logs every tool call"
+    ]
+   },
+   "say": "It checks each agent, enforces rules and budgets, routes to the right model, and logs every call.",
+   "hl": [
+    "rules",
+    "logs"
+   ],
+   "chip": "rules"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Blocks bad tools",
+    "rows": [
+     [
+      "Example",
+      "an agent connecting to an unvetted MCP server"
+     ]
+    ]
+   },
+   "say": "It can stop an agent from connecting to an unvetted MCP server.",
+   "hl": [
+    "unvetted",
+    "MCP"
+   ],
+   "chip": "unvetted"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "API gateway: routes app requests",
+    "good": "Agent gateway: governs agent traffic"
+   },
+   "say": "An API gateway routes app requests. An agent gateway governs what autonomous agents do.",
+   "hl": [
+    "API",
+    "autonomous"
+   ],
+   "chip": "API"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Source",
+    "rows": [
+     [
+      "Definition",
+      "IBM Think: What is an agent gateway?"
+     ]
+    ]
+   },
+   "say": "That's IBM's definition. How many agents are you running without one?",
+   "hl": [
+    "IBM",
+    "without"
+   ],
+   "chip": "IBM"
+  }
+ ]
+}

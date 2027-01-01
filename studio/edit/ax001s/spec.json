@@ -1,0 +1,128 @@
+{
+ "id": "ax001s",
+ "series": "AI BASICS",
+ "title": "Axiomatic System in Artificial Intelligence",
+ "search_kw": "Artificial Intelligence",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "How does AI prove things?",
+    "brand": "AI Basics",
+    "pill": "EXPLAINED",
+    "stat": "2",
+    "sub": "ingredients"
+   },
+   "say": "How can artificial intelligence prove something is true? With an axiomatic system.",
+   "hl": [
+    "prove",
+    "axiomatic"
+   ],
+   "chip": "prove"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Axioms: facts you accept",
+    "good": "Rules: how you combine them"
+   },
+   "say": "Two ingredients: axioms, facts you accept without proof, and rules to combine them.",
+   "hl": [
+    "axioms",
+    "rules"
+   ],
+   "chip": "axioms"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Axioms",
+     "Apply rules",
+     "New theorems"
+    ]
+   },
+   "say": "Apply the rules to the axioms, and you get new true statements, called theorems.",
+   "hl": [
+    "rules",
+    "theorems"
+   ],
+   "chip": "rules"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Tiny example",
+    "rows": [
+     [
+      "Axiom",
+      "All humans are mortal. Omkar is human."
+     ],
+     [
+      "Theorem",
+      "Omkar is mortal."
+     ]
+    ]
+   },
+   "say": "All humans are mortal. Omkar is human. So, Omkar is mortal.",
+   "hl": [
+    "mortal",
+    "Omkar"
+   ],
+   "chip": "mortal"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Expert systems",
+     "Prolog and logic programming",
+     "Proof checkers like Lean"
+    ]
+   },
+   "say": "AI uses this in expert systems, logic programming, and proof checkers like Lean.",
+   "hl": [
+    "expert",
+    "Lean"
+   ],
+   "chip": "expert"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Why it matters",
+    "rows": [
+     [
+      "Every step",
+      "can be checked"
+     ],
+     [
+      "Unlike",
+      "a guess from a chatbot"
+     ]
+    ]
+   },
+   "say": "Every step can be checked, unlike a chatbot's guess. So, should AI show its proofs?",
+   "hl": [
+    "checked",
+    "proofs"
+   ],
+   "chip": "checked"
+  }
+ ]
+}

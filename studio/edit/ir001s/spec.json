@@ -1,0 +1,135 @@
+{
+ "id": "ir001s",
+ "series": "AI BASICS",
+ "title": "Inference Rules in Artificial Intelligence",
+ "search_kw": "Artificial Intelligence",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "How does AI reason with logic?",
+    "brand": "AI Basics",
+    "pill": "EXPLAINED",
+    "stat": "3",
+    "sub": "rules to know"
+   },
+   "say": "How does artificial intelligence reason step by step? With inference rules.",
+   "hl": [
+    "reason",
+    "inference"
+   ],
+   "chip": "reason"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "1. Modus ponens",
+    "rows": [
+     [
+      "If",
+      "it rains, the road is wet"
+     ],
+     [
+      "It rains",
+      "so the road is wet"
+     ]
+    ]
+   },
+   "say": "One, modus ponens. If it rains, the road is wet. It rains, so the road is wet.",
+   "hl": [
+    "ponens",
+    "wet"
+   ],
+   "chip": "ponens"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "2. Modus tollens",
+    "rows": [
+     [
+      "If",
+      "it rains, the road is wet"
+     ],
+     [
+      "Road is dry",
+      "so it did not rain"
+     ]
+    ]
+   },
+   "say": "Two, modus tollens. The road is dry, so it did not rain.",
+   "hl": [
+    "tollens",
+    "dry"
+   ],
+   "chip": "tollens"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "3. Resolution",
+    "rows": [
+     [
+      "A or B",
+      "and not A"
+     ],
+     [
+      "So",
+      "B"
+     ]
+    ]
+   },
+   "say": "Three, resolution. A or B is true, A is false, so B is true.",
+   "hl": [
+    "resolution",
+    "B"
+   ],
+   "chip": "resolution"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Expert systems",
+     "Prolog",
+     "Theorem provers"
+    ]
+   },
+   "say": "Expert systems, Prolog and theorem provers all run on these rules.",
+   "hl": [
+    "Prolog",
+    "rules"
+   ],
+   "chip": "Prolog"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Language model: likely answer",
+    "good": "Inference rules: provable answer"
+   },
+   "say": "A language model gives a likely answer. Inference rules give a provable one. Which do you trust?",
+   "hl": [
+    "likely",
+    "trust"
+   ],
+   "chip": "likely"
+  }
+ ]
+}

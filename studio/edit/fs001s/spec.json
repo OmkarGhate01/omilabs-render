@@ -1,0 +1,138 @@
+{
+ "id": "fs001s",
+ "series": "AI VOICE MESSAGE",
+ "title": "A Message from Your Future Self",
+ "search_kw": "Message",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Hear a message from future you?",
+    "brand": "ElevenLabs",
+    "pill": "HOW TO",
+    "stat": "3",
+    "sub": "steps"
+   },
+   "say": "Want a message from your future self, in your own voice? Here's how with ElevenLabs.",
+   "hl": [
+    "future",
+    "voice"
+   ],
+   "chip": "future"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "1. Write the letter",
+    "rows": [
+     [
+      "Start with",
+      "Hey, it's you, ten years from now"
+     ]
+    ]
+   },
+   "say": "Step one: write the letter. Start with: hey, it's you, ten years from now.",
+   "hl": [
+    "letter",
+    "years"
+   ],
+   "chip": "letter"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "2. Clone YOUR voice",
+    "rows": [
+     [
+      "Tool",
+      "Instant Voice Clone"
+     ],
+     [
+      "Only",
+      "your own voice, with consent"
+     ]
+    ]
+   },
+   "say": "Step two: clone your own voice with Instant Voice Clone. Only ever clone your own voice.",
+   "hl": [
+    "clone",
+    "own"
+   ],
+   "chip": "clone"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Text to Speech",
+     "Pick your clone",
+     "Paste letter",
+     "Generate"
+    ]
+   },
+   "say": "Step three: open Text to Speech, pick your clone, paste the letter, and generate.",
+   "hl": [
+    "paste",
+    "generate"
+   ],
+   "chip": "paste"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Make it land",
+    "rows": [
+     [
+      "Add",
+      "a pause before the big line"
+     ],
+     [
+      "Save",
+      "the MP3 for next year"
+     ]
+    ]
+   },
+   "say": "Add a pause before the big line, and save the file for next year.",
+   "hl": [
+    "pause",
+    "save"
+   ],
+   "chip": "pause"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Your turn",
+    "rows": [
+     [
+      "First line",
+      "what would future you say?"
+     ]
+    ]
+   },
+   "say": "So what would your future self say first?",
+   "hl": [
+    "future",
+    "first"
+   ],
+   "chip": "future"
+  }
+ ]
+}

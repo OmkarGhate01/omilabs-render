@@ -1,0 +1,132 @@
+{
+ "id": "an001s",
+ "series": "AI AGENTS",
+ "title": "Agent Native",
+ "search_kw": "Agent Native",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Ready for AI agents?",
+    "brand": "Agent Native",
+    "pill": "EXPLAINED",
+    "stat": "2",
+    "sub": "kinds of users now"
+   },
+   "say": "Your app was built for humans. Agent native means it's built for AI agents too.",
+   "hl": [
+    "humans",
+    "agents"
+   ],
+   "chip": "humans"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Human-first: buttons and screens",
+    "good": "Agent native: APIs and tools agents can call"
+   },
+   "say": "Human first apps have buttons. Agent native apps also give agents tools they can call.",
+   "hl": [
+    "buttons",
+    "tools"
+   ],
+   "chip": "buttons"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "Clear API or MCP server",
+     "Readable docs and errors",
+     "Safe permissions per agent",
+     "Actions that can be undone"
+    ]
+   },
+   "say": "That means a clear API or MCP server, readable docs and errors, safe permissions, and undo.",
+   "hl": [
+    "MCP",
+    "undo"
+   ],
+   "chip": "MCP"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "Example",
+    "rows": [
+     [
+      "You say",
+      "book my usual table for Friday"
+     ],
+     [
+      "Agent",
+      "calls the app's booking tool"
+     ]
+    ]
+   },
+   "say": "You tell your agent: book my usual table. It calls the restaurant app's booking tool directly.",
+   "hl": [
+    "book",
+    "tool"
+   ],
+   "chip": "book"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Not the same as",
+    "rows": [
+     [
+      "AI feature",
+      "a chatbot inside the app"
+     ],
+     [
+      "Agent native",
+      "the app is usable BY agents"
+     ]
+    ]
+   },
+   "say": "It's not a chatbot inside your app. It's your app being usable by agents.",
+   "hl": [
+    "chatbot",
+    "usable"
+   ],
+   "chip": "chatbot"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Why now",
+    "rows": [
+     [
+      "2026",
+      "personal agents in Gemini, Claude, ChatGPT"
+     ]
+    ]
+   },
+   "say": "With personal agents everywhere, agents are becoming users. Is your app agent native yet?",
+   "hl": [
+    "users",
+    "yet"
+   ],
+   "chip": "users"
+  }
+ ]
+}

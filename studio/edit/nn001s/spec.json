@@ -1,0 +1,132 @@
+{
+ "id": "nn001s",
+ "series": "AI BASICS",
+ "title": "Connectionist Models in Artificial Intelligence",
+ "search_kw": "Artificial Intelligence",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#22C55E",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "How do neural networks learn?",
+    "brand": "AI Basics",
+    "pill": "EXPLAINED",
+    "stat": "1",
+    "sub": "idea behind ChatGPT"
+   },
+   "say": "Why does ChatGPT work? Because of connectionist models in artificial intelligence.",
+   "hl": [
+    "ChatGPT",
+    "connectionist"
+   ],
+   "chip": "ChatGPT"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Symbolic AI: humans write rules",
+    "good": "Connectionist AI: it learns from examples"
+   },
+   "say": "Old AI followed rules humans wrote. Connectionist AI learns from examples instead.",
+   "hl": [
+    "rules",
+    "examples"
+   ],
+   "chip": "rules"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Inputs",
+     "Connected nodes",
+     "Weighted links",
+     "Output"
+    ]
+   },
+   "say": "It's a network of simple nodes. Each link has a weight, a number for how strong it is.",
+   "hl": [
+    "nodes",
+    "weight"
+   ],
+   "chip": "nodes"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "How it learns",
+    "rows": [
+     [
+      "Guess",
+      "compare to the right answer"
+     ],
+     [
+      "Fix",
+      "nudge the weights (backpropagation)"
+     ]
+    ]
+   },
+   "say": "It guesses, checks the error, and nudges the weights. That's backpropagation.",
+   "hl": [
+    "error",
+    "backpropagation"
+   ],
+   "chip": "error"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "book",
+    "title": "Where it started",
+    "rows": [
+     [
+      "1986",
+      "Parallel Distributed Processing"
+     ],
+     [
+      "By",
+      "Rumelhart and McClelland"
+     ]
+    ]
+   },
+   "say": "It took off with Rumelhart and McClelland's nineteen eighty six book.",
+   "hl": [
+    "Rumelhart",
+    "eighty"
+   ],
+   "chip": "Rumelhart"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Today",
+    "rows": [
+     [
+      "Same idea",
+      "in ChatGPT, Gemini and Claude"
+     ]
+    ]
+   },
+   "say": "Today's language models are giant connectionist networks. Rules or examples: which wins?",
+   "hl": [
+    "giant",
+    "wins"
+   ],
+   "chip": "giant"
+  }
+ ]
+}
