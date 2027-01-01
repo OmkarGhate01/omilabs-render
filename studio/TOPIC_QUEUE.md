@@ -79,3 +79,10 @@ Covered in `specs_ul.py` (ids ending in r, + long av27): Qwen-Image 3.5 transpar
 Not made, no official page readable: Qwen-Audio-4 (aggregators only), Codex Cloud iPhone/iPad app previews (developers.openai.com redirects to learn.chatgpt.com, not readable), Mistral Vibe code-exposure warning, NYT report on SpaceX/Claude.
 Skipped as research / enterprise / niche: MiniCPM-o 5.5, LLaDA3.0-Air, Xing4.1-Flash, MAGI-2 weights, AWS Bedrock Managed Agents preview, Google Flow agent (Ultra early access), Databricks/Modal tools, GPUs and hardware, policy items (China AI law draft, US House hearing).
 Note: the Gemini breach page says "copies of code"; it never mentions weights, so no script says weights were stolen. Qwen-Image 3.5 pricing is not on the guide page: no price stated.
+
+## AI updates covered / skipped (1 Jan 2027 routine, window 30 Dec-1 Jan)
+Covered in `specs_ut.py` (ids ending in t, + long av28): Alibaba Qwen-Audio-4 (30 Dec, Model Studio release notes + voice cloning guide): voice cloning with qwen-audio-4-tts (qa), full-duplex qwen-audio-4-live (ql), speaker labels with qwen-audio-4-asr (qs), long av28 explainer. Fill: ElevenAgents multi-voice support (mv).
+Note: the cloning guide's language list has no Hindi; scripts say so. No prices on the release page: none stated. Leaderboard claims (aggregators only) not used.
+News not made, no company page readable: Grok 5 beta (SpaceXSI X post, blocked for fetch; spacexsi.com not in search results), ChatGPT Desktop uploading code diffs (researcher blog + X post, no openai.com page), Boswell v. Anthropic lawsuit over the Claude Desktop device check (court filing / press), Claude Sift beacon (researcher GitHub), European bank AI-enabled attacks (press), OpenAI tensor-geometry math (press; openai.com math page is from 6 Oct).
+Skipped as research / niche / no user value: River-1-Base (2.66T open base model), Agnes 3.1, Xing4.1-Flash, LLaDA 3.0 Air/Live, Tencent Cube Sandbox preview, Xiaomi robotics model, funding and policy items (Manifold AI, FAA/ASI, state AI laws).
+

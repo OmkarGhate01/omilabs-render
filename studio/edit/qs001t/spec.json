@@ -1,0 +1,142 @@
+{
+ "id": "qs001t",
+ "series": "QWEN AUDIO 4",
+ "title": "Who Said What? Qwen-Audio-4 Labels Speakers",
+ "search_kw": "Qwen-Audio-4",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8B5CF6",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Who said what in the call?",
+    "brand": "Qwen-Audio-4 ASR",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "model does both"
+   },
+   "say": "Messy meeting transcript? Qwen-Audio-4 ASR writes the words and labels who said them.",
+   "hl": [
+    "transcript",
+    "who"
+   ],
+   "chip": "transcript"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: one wall of text",
+    "good": "After: Speaker 1, Speaker 2, clearly split"
+   },
+   "say": "Before, one wall of text. After, every line tagged speaker one or speaker two.",
+   "hl": [
+    "wall",
+    "tagged"
+   ],
+   "chip": "wall"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Pick the model",
+    "rows": [
+     [
+      "Files",
+      "qwen-audio-4-asr"
+     ],
+     [
+      "Live audio",
+      "qwen-audio-4-asr-streaming"
+     ]
+    ]
+   },
+   "say": "Use qwen audio four ASR for files, or the streaming version for live audio.",
+   "hl": [
+    "files",
+    "streaming"
+   ],
+   "chip": "files"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Language",
+    "rows": [
+     [
+      "Auto",
+      "detects the language"
+     ],
+     [
+      "Or",
+      "set a target language"
+     ]
+    ]
+   },
+   "say": "It detects the language on its own, or you set the target language yourself.",
+   "hl": [
+    "detects",
+    "target"
+   ],
+   "chip": "detects"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Streaming extras",
+    "rows": [
+     [
+      "Hotwords",
+      "your product and brand names"
+     ],
+     [
+      "Overlap",
+      "people talking at once"
+     ]
+    ]
+   },
+   "say": "The streaming model adds custom hotwords, and handles people talking over each other.",
+   "hl": [
+    "hotwords",
+    "over"
+   ],
+   "chip": "hotwords"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Use it for",
+    "rows": [
+     [
+      "Sales calls",
+      "who promised what"
+     ],
+     [
+      "Meetings",
+      "notes per person"
+     ]
+    ]
+   },
+   "say": "Great for sales calls and meeting notes. Whose words would you check first?",
+   "hl": [
+    "sales",
+    "first"
+   ],
+   "chip": "sales"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "mv001t",
+ "series": "AI AGENT FIX",
+ "title": "One ElevenLabs Agent, Many Voices",
+ "search_kw": "ElevenLabs",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#7C5CFF",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "One boring agent voice?",
+    "brand": "ElevenLabs Agents",
+    "pill": "HOW TO",
+    "stat": "1",
+    "sub": "agent, many voices"
+   },
+   "say": "Your AI agent stuck with one voice? ElevenLabs agents can switch voices mid-call.",
+   "hl": [
+    "stuck",
+    "switch"
+   ],
+   "chip": "stuck"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: one voice for every role",
+    "good": "After: narrator, teacher, character"
+   },
+   "say": "Before, one flat voice for everything. After, a narrator, a teacher, or a character.",
+   "hl": [
+    "flat",
+    "character"
+   ],
+   "chip": "flat"
+  },
+  {
+   "tag": "BROWSER",
+   "v": "browser",
+   "d": {
+    "url": "Agent > Voice > Multi-voice support",
+    "button": "Add voice"
+   },
+   "say": "Open your agent, go to the Voice tab, find Multi-voice support, and click Add voice.",
+   "hl": [
+    "Voice",
+    "Add"
+   ],
+   "chip": "Voice"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Set up each voice",
+    "rows": [
+     [
+      "Label",
+      "e.g. Spanish, Happy, Teacher"
+     ],
+     [
+      "Description",
+      "when to use this voice"
+     ]
+    ]
+   },
+   "say": "Give it a label, pick the voice, and describe when the agent should use it.",
+   "hl": [
+    "label",
+    "describe"
+   ],
+   "chip": "label"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "How it switches",
+    "rows": [
+     [
+      "Tag",
+      "<spanish>Hola!</spanish>"
+     ],
+     [
+      "No tag",
+      "back to the default voice"
+     ]
+    ]
+   },
+   "say": "The agent wraps lines in tags like Spanish, then returns to its default voice.",
+   "hl": [
+    "tags",
+    "default"
+   ],
+   "chip": "tags"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Great for",
+    "rows": [
+     [
+      "Tutors",
+      "a native voice per language"
+     ],
+     [
+      "Stories",
+      "a voice per character"
+     ]
+    ]
+   },
+   "say": "Perfect for language tutors and stories. Which voices would your agent need?",
+   "hl": [
+    "tutors",
+    "voices"
+   ],
+   "chip": "tutors"
+  }
+ ]
+}

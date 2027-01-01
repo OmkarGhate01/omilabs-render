@@ -1,0 +1,136 @@
+{
+ "id": "ql001t",
+ "series": "QWEN AUDIO 4",
+ "title": "Qwen-Audio-4 Live Listens While It Talks",
+ "search_kw": "Qwen-Audio-4",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8B5CF6",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Can't interrupt your AI voice?",
+    "brand": "Qwen-Audio-4 Live",
+    "pill": "NEW",
+    "stat": "2",
+    "sub": "ways at once"
+   },
+   "say": "Tired of waiting for an AI voice? Qwen-Audio-4 Live listens while it talks.",
+   "hl": [
+    "waiting",
+    "listens"
+   ],
+   "chip": "waiting"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Old: talk, wait, then it replies",
+    "good": "Live: both speak and listen at once"
+   },
+   "say": "Old voice bots take turns. Live is full duplex, so both sides can speak at once.",
+   "hl": [
+    "turns",
+    "once"
+   ],
+   "chip": "turns"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "You speak",
+     "It listens as it talks",
+     "Reasoning in the background",
+     "Tool call"
+    ]
+   },
+   "say": "While it talks, a reasoning model works in the background, and it can call tools.",
+   "hl": [
+    "background",
+    "tools"
+   ],
+   "chip": "background"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mic",
+    "title": "Use your own voice",
+    "rows": [
+     [
+      "Clone for",
+      "qwen-audio-4-live"
+     ],
+     [
+      "Set",
+      "session.voice in session.update"
+     ]
+    ]
+   },
+   "say": "You can even clone a voice for Live and set it in the first session update.",
+   "hl": [
+    "clone",
+    "session"
+   ],
+   "chip": "clone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Where it runs",
+    "rows": [
+     [
+      "Alibaba Cloud",
+      "Model Studio"
+     ],
+     [
+      "Regions",
+      "Singapore and Beijing"
+     ]
+    ]
+   },
+   "say": "It's on Alibaba Cloud Model Studio, in Singapore and Beijing.",
+   "hl": [
+    "Model",
+    "Singapore"
+   ],
+   "chip": "Model"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Built for",
+    "rows": [
+     [
+      "Voice agents",
+      "calls that feel natural"
+     ],
+     [
+      "Support bots",
+      "that can be interrupted"
+     ]
+    ]
+   },
+   "say": "Perfect for voice agents you can interrupt. Would your callers notice the difference?",
+   "hl": [
+    "interrupt",
+    "notice"
+   ],
+   "chip": "interrupt"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "qa001t",
+ "series": "QWEN AUDIO 4",
+ "title": "Clone Your Voice in 20s with Qwen-Audio-4",
+ "search_kw": "Qwen-Audio-4",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+8%",
+ "lang": "en",
+ "accent": "#8B5CF6",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Clone your voice fast?",
+    "brand": "Qwen-Audio-4",
+    "pill": "HOW TO",
+    "stat": "20s",
+    "sub": "of clear audio"
+   },
+   "say": "Want an AI voice like yours? Qwen-Audio-4 needs ten to twenty seconds.",
+   "hl": [
+    "you",
+    "twenty"
+   ],
+   "chip": "you"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Before: hours of studio recording",
+    "good": "After: one 10-20 second clip"
+   },
+   "say": "No hours of recording. One short, clear clip of you reading is enough.",
+   "hl": [
+    "hours",
+    "clip"
+   ],
+   "chip": "hours"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mic",
+    "title": "Record the clip",
+    "rows": [
+     [
+      "Length",
+      "10-20 seconds, max 60"
+     ],
+     [
+      "Quality",
+      "16 kHz or more, under 10 MB"
+     ]
+    ]
+   },
+   "say": "Record ten to twenty seconds, at sixteen kilohertz or better, under ten megabytes.",
+   "hl": [
+    "twenty",
+    "megabytes"
+   ],
+   "chip": "twenty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Create the voice",
+    "rows": [
+     [
+      "Target model",
+      "qwen-audio-4-tts"
+     ],
+     [
+      "Cost",
+      "voice creation is free"
+     ]
+    ]
+   },
+   "say": "Create the voice for qwen audio four TTS. Alibaba says creating a voice is free.",
+   "hl": [
+    "TTS",
+    "free"
+   ],
+   "chip": "TTS"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "play",
+    "title": "Speak any text",
+    "rows": [
+     [
+      "Use",
+      "your new voice ID"
+     ],
+     [
+      "Billed",
+      "per synthesis, not per voice"
+     ]
+    ]
+   },
+   "say": "Then send any text with your new voice ID, and it speaks in your voice.",
+   "hl": [
+    "text",
+    "voice"
+   ],
+   "chip": "text"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "One catch",
+    "rows": [
+     [
+      "Hindi",
+      "not in the language list"
+     ],
+     [
+      "Voice ID",
+      "works with one model only"
+     ]
+    ]
+   },
+   "say": "One catch: Hindi isn't on the list yet. So which language would you clone first?",
+   "hl": [
+    "Hindi",
+    "first"
+   ],
+   "chip": "Hindi"
+  }
+ ]
+}

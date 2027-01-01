@@ -1,0 +1,961 @@
+{
+ "id": "av28",
+ "format": "long",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "accent": "#4285F4",
+ "watermark": "omilabs",
+ "music": "KLING 4.0",
+ "rules": "v3",
+ "series": "QWEN AUDIO 4",
+ "search_kw": "Qwen-Audio-4",
+ "lang": "en",
+ "title": "Qwen-Audio-4 Explained: TTS, Cloning, ASR, Live",
+ "beats": [
+  {
+   "tag": "HOOK",
+   "v": "hook",
+   "d": {
+    "problem": "Need one voice AI for everything?",
+    "brand": "Qwen-Audio-4",
+    "pill": "EXPLAINED",
+    "stat": "4",
+    "sub": "new audio models"
+   },
+   "say": "Alibaba just shipped four voice models at once: cloning, speaker-labeled transcripts, and a voice you can interrupt.",
+   "hl": [
+    "four",
+    "interrupt"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "The result first",
+    "rows": [
+     [
+      "Your voice",
+      "cloned from 10-20 s"
+     ],
+     [
+      "Transcripts",
+      "with speaker labels"
+     ],
+     [
+      "Live",
+      "talks while it listens"
+     ]
+    ]
+   },
+   "say": "Here's the result first. Your own voice cloned from a short clip, transcripts that label every speaker, and a live voice that talks while it listens.",
+   "hl": [
+    "cloned",
+    "listens"
+   ],
+   "chip": "cloned"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Released",
+    "rows": [
+     [
+      "Date",
+      "30 December 2026"
+     ],
+     [
+      "Where",
+      "Alibaba Cloud Model Studio"
+     ]
+    ]
+   },
+   "say": "All four are in Alibaba Cloud Model Studio's release notes, dated December thirtieth, twenty twenty six.",
+   "hl": [
+    "December",
+    "Studio"
+   ],
+   "chip": "December"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "The four models",
+     "Text to speech controls",
+     "Clone your own voice",
+     "Transcripts and speaker labels",
+     "Live full-duplex voice",
+     "Limits and where it runs"
+    ]
+   },
+   "say": "In this video: the four models, speech controls, cloning your voice, transcripts with speaker labels, the live model, and the limits.",
+   "hl": [
+    "models",
+    "limits"
+   ],
+   "chip": "models"
+  },
+  {
+   "tag": "CH1",
+   "v": "chapter",
+   "d": {
+    "num": 1,
+    "title": "The four models"
+   },
+   "say": "Chapter one. The four Qwen-Audio-4 models.",
+   "hl": [
+    "four"
+   ],
+   "chip": "four"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "play",
+    "title": "qwen-audio-4-tts",
+    "rows": [
+     [
+      "Job",
+      "text to natural speech"
+     ],
+     [
+      "Extra",
+      "multiple voice cloning modes"
+     ]
+    ]
+   },
+   "say": "First, qwen audio four TTS turns text into natural speech in multiple languages, with multiple voice cloning modes.",
+   "hl": [
+    "TTS",
+    "cloning"
+   ],
+   "chip": "TTS"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "qwen-audio-4-asr",
+    "rows": [
+     [
+      "Job",
+      "speech to text"
+     ],
+     [
+      "Extra",
+      "speaker diarization"
+     ]
+    ]
+   },
+   "say": "Second, qwen audio four ASR turns speech into text and does speaker diarization, meaning it labels who spoke.",
+   "hl": [
+    "ASR",
+    "diarization"
+   ],
+   "chip": "ASR"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "qwen-audio-4-asr-streaming",
+    "rows": [
+     [
+      "Job",
+      "real-time transcription"
+     ],
+     [
+      "Extra",
+      "hotwords, overlapping speech"
+     ]
+    ]
+   },
+   "say": "Third, the streaming ASR model transcribes in real time, with hotwords and overlapping speech.",
+   "hl": [
+    "streaming",
+    "real"
+   ],
+   "chip": "streaming"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chat",
+    "title": "qwen-audio-4-live",
+    "rows": [
+     [
+      "Job",
+      "speech to speech"
+     ],
+     [
+      "Extra",
+      "natively full-duplex"
+     ]
+    ]
+   },
+   "say": "And fourth, qwen audio four Live, a natively full duplex speech to speech model for voice conversations.",
+   "hl": [
+    "Live",
+    "duplex"
+   ],
+   "chip": "Live"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Text",
+     "TTS voice",
+     "ASR transcript",
+     "Live conversation"
+    ]
+   },
+   "say": "So you get speaking, listening, and talking back, all from one family.",
+   "hl": [
+    "speaking",
+    "talking"
+   ],
+   "chip": "speaking"
+  },
+  {
+   "tag": "CH2",
+   "v": "chapter",
+   "d": {
+    "num": 2,
+    "title": "Text to speech controls"
+   },
+   "say": "Chapter two. What you can control in text to speech.",
+   "hl": [
+    "control"
+   ],
+   "chip": "control"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mic",
+    "title": "Timbre and style",
+    "rows": [
+     [
+      "Timbre",
+      "what the voice sounds like"
+     ],
+     [
+      "Style",
+      "how it speaks"
+     ]
+    ]
+   },
+   "say": "Alibaba says timbre and speaking style are controlled separately. So the same voice can speak in a different style.",
+   "hl": [
+    "timbre",
+    "style"
+   ],
+   "chip": "timbre"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "chart",
+    "title": "Target duration",
+    "rows": [
+     [
+      "Set",
+      "how long the audio should run"
+     ],
+     [
+      "Use",
+      "fit a slot in your video"
+     ]
+    ]
+   },
+   "say": "You can set a target duration, handy when the audio has to fit an exact slot in a video or an ad.",
+   "hl": [
+    "duration",
+    "slot"
+   ],
+   "chip": "duration"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "edit",
+    "title": "Word emphasis",
+    "rows": [
+     [
+      "Stress",
+      "the words that matter"
+     ],
+     [
+      "Example",
+      "a price or a deadline"
+     ]
+    ]
+   },
+   "say": "And word emphasis, so the voice stresses the words that matter, like a price or a deadline.",
+   "hl": [
+    "emphasis",
+    "stresses"
+   ],
+   "chip": "emphasis"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Multiple languages",
+    "rows": [
+     [
+      "Includes",
+      "English, Chinese, Japanese, Arabic"
+     ],
+     [
+      "Plus",
+      "Spanish, French, German and more"
+     ]
+    ]
+   },
+   "say": "It speaks multiple languages, including English, Chinese, Japanese, Arabic, Spanish, French and German.",
+   "hl": [
+    "languages",
+    "German"
+   ],
+   "chip": "languages"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Hindi?",
+    "rows": [
+     [
+      "Voice cloning list",
+      "Hindi not listed"
+     ],
+     [
+      "Check",
+      "the docs before you build"
+     ]
+    ]
+   },
+   "say": "Important for India: Hindi is not in the voice cloning language list right now, so check the docs before you build.",
+   "hl": [
+    "Hindi",
+    "docs"
+   ],
+   "chip": "Hindi"
+  },
+  {
+   "tag": "CH3",
+   "v": "chapter",
+   "d": {
+    "num": 3,
+    "title": "Clone your own voice"
+   },
+   "say": "Chapter three. Clone your own voice.",
+   "hl": [
+    "Clone"
+   ],
+   "chip": "Clone"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mic",
+    "title": "The clip",
+    "rows": [
+     [
+      "Length",
+      "10-20 seconds recommended"
+     ],
+     [
+      "Max",
+      "60 seconds, 10 MB"
+     ]
+    ]
+   },
+   "say": "Record a clip of ten to twenty seconds. The maximum is sixty seconds and ten megabytes.",
+   "hl": [
+    "twenty",
+    "sixty"
+   ],
+   "chip": "twenty"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "check",
+    "title": "Clip quality",
+    "rows": [
+     [
+      "Format",
+      "WAV 16-bit, MP3 or M4A"
+     ],
+     [
+      "Sample rate",
+      "16 kHz or more"
+     ]
+    ]
+   },
+   "say": "Use WAV, MP3 or M4A at sixteen kilohertz or more, with at least five seconds of continuous, clear reading.",
+   "hl": [
+    "sixteen",
+    "clear"
+   ],
+   "chip": "sixteen"
+  },
+  {
+   "tag": "FLOW",
+   "v": "flow",
+   "d": {
+    "nodes": [
+     "Upload clip URL",
+     "Create voice for a target model",
+     "Get a voice ID",
+     "Synthesize text"
+    ]
+   },
+   "say": "The flow: give the clip, create a voice for a target model, get a voice ID, then synthesize any text with it.",
+   "hl": [
+    "voice",
+    "synthesize"
+   ],
+   "chip": "voice"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "Target models",
+    "rows": [
+     [
+      "Speech",
+      "qwen-audio-4-tts"
+     ],
+     [
+      "Conversation",
+      "qwen-audio-4-live"
+     ]
+    ]
+   },
+   "say": "The target model is qwen audio four TTS for speech, or qwen audio four Live for conversations.",
+   "hl": [
+    "TTS",
+    "Live"
+   ],
+   "chip": "TTS"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "One voice, one model",
+    "rows": [
+     [
+      "Rule",
+      "a voice ID works with one model"
+     ],
+     [
+      "So",
+      "create it again for the other"
+     ]
+    ]
+   },
+   "say": "Note: a voice is tied to one model. You can't use the same voice ID across models, so create it again for the other.",
+   "hl": [
+    "tied",
+    "again"
+   ],
+   "chip": "tied"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Cost",
+    "rows": [
+     [
+      "Creating a voice",
+      "free"
+     ],
+     [
+      "Speaking",
+      "billed per model"
+     ]
+    ]
+   },
+   "say": "Alibaba says creating a voice is free. You pay when it speaks, billed by the target model.",
+   "hl": [
+    "free",
+    "billed"
+   ],
+   "chip": "free"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Limit",
+    "rows": [
+     [
+      "Custom voices",
+      "1,000 per account"
+     ],
+     [
+      "Shared with",
+      "voice design"
+     ]
+    ]
+   },
+   "say": "Each account can hold one thousand custom voices, shared with voice design.",
+   "hl": [
+    "thousand",
+    "design"
+   ],
+   "chip": "thousand"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "warning",
+    "title": "Only clone with consent",
+    "rows": [
+     [
+      "Your voice",
+      "yes"
+     ],
+     [
+      "Someone else's",
+      "only with permission"
+     ]
+    ]
+   },
+   "say": "And only clone your own voice, or a voice you have clear permission to use.",
+   "hl": [
+    "own",
+    "permission"
+   ],
+   "chip": "own"
+  },
+  {
+   "tag": "CH4",
+   "v": "chapter",
+   "d": {
+    "num": 4,
+    "title": "Transcripts and speaker labels"
+   },
+   "say": "Chapter four. Transcripts and speaker labels.",
+   "hl": [
+    "Transcripts"
+   ],
+   "chip": "Transcripts"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Plain transcript: one block of text",
+    "good": "Diarized: Speaker 1, Speaker 2"
+   },
+   "say": "A plain transcript is one block of text. With diarization, every line says who spoke it.",
+   "hl": [
+    "block",
+    "who"
+   ],
+   "chip": "block"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Language",
+    "rows": [
+     [
+      "Auto",
+      "detects the language"
+     ],
+     [
+      "Or",
+      "set a target language"
+     ]
+    ]
+   },
+   "say": "The ASR model detects the language automatically, or you can set a target language.",
+   "hl": [
+    "detects",
+    "target"
+   ],
+   "chip": "detects"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Streaming version",
+    "rows": [
+     [
+      "Speaker labels",
+      "in real time, optional"
+     ],
+     [
+      "Languages",
+      "many, plus Chinese dialects"
+     ]
+    ]
+   },
+   "say": "The streaming model can label speakers in real time, and covers a wide range of languages and Chinese dialects.",
+   "hl": [
+    "real",
+    "dialects"
+   ],
+   "chip": "real"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "key",
+    "title": "Custom hotwords",
+    "rows": [
+     [
+      "Add",
+      "product and brand names"
+     ],
+     [
+      "Result",
+      "fewer spelling mistakes"
+     ]
+    ]
+   },
+   "say": "Custom hotwords let you add your product and brand names, so they come out right.",
+   "hl": [
+    "hotwords",
+    "right"
+   ],
+   "chip": "hotwords"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "users",
+    "title": "Overlapping speech",
+    "rows": [
+     [
+      "When",
+      "two people talk at once"
+     ],
+     [
+      "Model",
+      "still recognizes both"
+     ]
+    ]
+   },
+   "say": "And it's built to recognize overlapping speech, when two people talk at once.",
+   "hl": [
+    "overlapping",
+    "once"
+   ],
+   "chip": "overlapping"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Use cases",
+    "rows": [
+     [
+      "Sales calls",
+      "who promised what"
+     ],
+     [
+      "Meetings",
+      "notes per person"
+     ],
+     [
+      "Support",
+      "agent vs customer"
+     ]
+    ]
+   },
+   "say": "Use it for sales calls, meeting notes per person, and support calls split into agent and customer.",
+   "hl": [
+    "sales",
+    "support"
+   ],
+   "chip": "sales"
+  },
+  {
+   "tag": "CH5",
+   "v": "chapter",
+   "d": {
+    "num": 5,
+    "title": "Live full-duplex voice"
+   },
+   "say": "Chapter five. The live model for voice agents.",
+   "hl": [
+    "Live"
+   ],
+   "chip": "Live"
+  },
+  {
+   "tag": "VERSUS",
+   "v": "versus",
+   "d": {
+    "bad": "Half-duplex: talk, wait, reply",
+    "good": "Full-duplex: both sides at once"
+   },
+   "say": "Most voice bots take turns. Full duplex means both sides can speak and listen at the same time.",
+   "hl": [
+    "turns",
+    "same"
+   ],
+   "chip": "turns"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "bolt",
+    "title": "Background reasoning",
+    "rows": [
+     [
+      "While talking",
+      "a reasoning model works"
+     ],
+     [
+      "Plus",
+      "tool calling"
+     ]
+    ]
+   },
+   "say": "Alibaba says Live has a background reasoning model and tool calling, so it can look things up while the chat goes on.",
+   "hl": [
+    "reasoning",
+    "tool"
+   ],
+   "chip": "reasoning"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "mic",
+    "title": "Your voice in Live",
+    "rows": [
+     [
+      "Create",
+      "voice for qwen-audio-4-live"
+     ],
+     [
+      "Then",
+      "set session.voice in session.update"
+     ]
+    ]
+   },
+   "say": "You can give Live a cloned voice: create it for qwen audio four Live, wait until it's ready, then set it in the first session update.",
+   "hl": [
+    "cloned",
+    "session"
+   ],
+   "chip": "cloned"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "star",
+    "title": "Good for",
+    "rows": [
+     [
+      "Voice agents",
+      "callers can interrupt"
+     ],
+     [
+      "Assistants",
+      "that act with tools"
+     ]
+    ]
+   },
+   "say": "That makes it a fit for voice agents callers can interrupt, and assistants that act with tools.",
+   "hl": [
+    "interrupt",
+    "tools"
+   ],
+   "chip": "interrupt"
+  },
+  {
+   "tag": "CH6",
+   "v": "chapter",
+   "d": {
+    "num": 6,
+    "title": "Limits and where it runs"
+   },
+   "say": "Last chapter. Limits, and where it runs.",
+   "hl": [
+    "Limits"
+   ],
+   "chip": "Limits"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "globe",
+    "title": "Regions",
+    "rows": [
+     [
+      "Release notes",
+      "Singapore"
+     ],
+     [
+      "Voice cloning",
+      "Singapore and Beijing"
+     ]
+    ]
+   },
+   "say": "The release notes list these models under Singapore, and voice cloning runs in Singapore and Beijing.",
+   "hl": [
+    "Singapore",
+    "Beijing"
+   ],
+   "chip": "Singapore"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "code",
+    "title": "How to call it",
+    "rows": [
+     [
+      "API",
+      "DashScope"
+     ],
+     [
+      "Python SDK",
+      "version 2.0.1 or later"
+     ]
+    ]
+   },
+   "say": "You call it through Alibaba's DashScope API. The cloning example needs the DashScope Python SDK two point zero point one or later.",
+   "hl": [
+    "DashScope",
+    "later"
+   ],
+   "chip": "DashScope"
+  },
+  {
+   "tag": "CARD",
+   "v": "card",
+   "d": {
+    "icon": "wallet",
+    "title": "Price",
+    "rows": [
+     [
+      "Check",
+      "Model Studio pricing page"
+     ]
+    ]
+   },
+   "say": "The release notes don't list prices, so check Model Studio's pricing page before you scale up.",
+   "hl": [
+    "prices",
+    "pricing"
+   ],
+   "chip": "prices"
+  },
+  {
+   "tag": "VERDICT",
+   "v": "verdict",
+   "d": {
+    "items": [
+     {
+      "who": "Student",
+      "when": "clone your voice and test TTS"
+     },
+     {
+      "who": "Creator",
+      "when": "set target duration for voiceovers"
+     },
+     {
+      "who": "Business",
+      "when": "speaker labels for calls, Live for agents"
+     }
+    ]
+   },
+   "say": "Students: clone your voice and test it. Creators: use target duration for voiceovers. Businesses: speaker labels for calls, and Live for voice agents.",
+   "hl": [
+    "Students",
+    "Businesses"
+   ],
+   "chip": "Students"
+  },
+  {
+   "tag": "LIST",
+   "v": "list",
+   "d": {
+    "items": [
+     "TTS: timbre, style, duration",
+     "Clone from 10-20 seconds",
+     "ASR labels every speaker",
+     "Live talks while it listens"
+    ]
+   },
+   "say": "Recap: TTS with style and duration control, cloning from a short clip, transcripts that label speakers, and Live that talks while it listens.",
+   "hl": [
+    "cloning",
+    "Live"
+   ],
+   "chip": "cloning"
+  },
+  {
+   "tag": "CTA",
+   "v": "cta",
+   "d": {
+    "title": "Comment below",
+    "follow": "Omilabs"
+   },
+   "say": "Which one would you try first, cloning or Live? Tell me in the comments, and subscribe to Omilabs for AI voice tools explained simply.",
+   "hl": [
+    "comments",
+    "subscribe"
+   ],
+   "chip": "comments"
+  }
+ ],
+ "thumb": {
+  "a": "Qwen-Audio-4",
+  "b": "",
+  "top": "NEW",
+  "hook": "4 VOICE AIs",
+  "accent": "#FFD23F",
+  "colorA": "#111111"
+ }
+}
