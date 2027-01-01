@@ -143,7 +143,7 @@ SHORTS["tc001s"] = ("AI WORDS", "#F97316", "Thus Spoke Compute", "Compute", [
   vs("Verb: to compute a sum", "Noun: computing power", "You know it as a verb. In AI, compute is a noun: computing power.", "verb", "power"),
   card("chat", "Sam Altman, 2024", [["Quote", "compute is going to be the currency of the future"]], "Sam Altman said compute is going to be the currency of the future.", "currency", "future"),
   stat("1483", "Oxford dates 'compute' as a noun to at least 1483", "It's not new. The Oxford English Dictionary dates the noun to at least fourteen eighty three.", "fourteen", "eighty"),
-  card("globe", "The comeback", [["Around 2006", "Amazon's cloud (EC2)"], ["2026", "Merriam-Webster adds the noun"]], "It returned with Amazon's cloud in two thousand six. Merriam Webster added it in twenty twenty six.", "Amazon", "Merriam"),
+  card("globe", "The comeback", [["Around 2006", "Amazon's cloud (EC2)"], ["2026", "Merriam-Webster adds the noun"]], "Its comeback: Amazon's cloud, two thousand six.", "Amazon", "cloud"),
   card("bolt", "Every question", [["Each ChatGPT answer", "uses compute"]], "Every time you ask a chatbot something, you use compute. So, is compute the new oil?", "use", "oil"),
 ])
 
