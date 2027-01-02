@@ -34,6 +34,18 @@ def hook(problem, brand, pill, stat, sub, say, *hl):
     return b("hook", dict(problem=problem, brand=brand, pill=pill, stat=stat, sub=sub), say, *hl)
 
 
+def rh(beat):   # TRAP R: this beat re-hooks (new open loop / stakes); one every 15-20 s
+    beat["d"]["rehook"] = True; return beat
+
+
+def pay(beat):  # TRAP A: the answer / payoff, placed late
+    beat["d"]["payoff"] = True; return beat
+
+
+def push(beat):  # TRAP P: right after the payoff, send the viewer to the next video
+    beat["d"]["push"] = True; return beat
+
+
 def vs(bad, good, say, *hl): return b("versus", dict(bad=bad, good=good), say, *hl)
 def card(icon, title, rows, say, *hl): return b("card", dict(icon=icon, title=title, rows=rows), say, *hl)
 def flow(nodes, say, *hl): return b("flow", dict(nodes=nodes), say, *hl)
@@ -299,6 +311,7 @@ LONG["av20c"] = dict(
 )
 
 
+RULES = "v3"   # batch files from 2 Jan 2027 set U.RULES = "v5" (TRAP formula)
 EXTRA = {}   # per-Short spec extras, set by a batch file before write()
 
 
@@ -308,14 +321,14 @@ def write(root):
     bad = 0
     for vid, sp in LONG.items():
         sp = dict(sp); music = sp.pop("music")
-        spec = dict(id=vid, format="long", voice=VOICE_EN, rate="+0%", accent=GOO, watermark="omilabs", music=music, rules="v3", **sp)
+        spec = dict(id=vid, format="long", voice=VOICE_EN, rate="+0%", accent=GOO, watermark="omilabs", music=music, rules=RULES, **sp)
         errs = Q.check(spec); est = sum(len(x["say"]) for x in spec["beats"]) / 13.0
         print(vid, len(spec["beats"]), "beats ~%.1f min" % (est / 60), "OK" if not errs else errs); bad += bool(errs)
         d = os.path.join(root, "edit", vid); os.makedirs(d, exist_ok=True)
         json.dump(spec, open(os.path.join(d, "spec.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for vid, (series, acc, title, kw, beats) in SHORTS.items():
         spec = dict(id=vid, series=series, title=title, search_kw=kw, voice=VOICE_EN, rate="+8%", lang="en",
-                    accent=acc, watermark="omilabs", music="KLING 4.0", rules="v3", beats=beats)
+                    accent=acc, watermark="omilabs", music="KLING 4.0", rules=RULES, beats=beats)
         spec.update(EXTRA.get(vid, {}))   # e.g. style="news" (OmiNews composition)
         errs = Q.check(spec); est = sum(len(x["say"]) for x in beats) / Q.CHARS_PER_SEC
         if est < 23: errs.append("too short")

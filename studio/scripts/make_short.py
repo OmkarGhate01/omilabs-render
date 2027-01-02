@@ -92,7 +92,7 @@ def main():
         return
     ed = os.path.join(ROOT, "edit", vid); spec = json.load(open(os.path.join(ed, "spec.json"), encoding="utf-8"))
     errs = qa_rules.check(spec)
-    if errs and spec.get("rules", "v3") == "v3" and "--no-rules" not in sys.argv:
+    if errs and spec.get("rules", "v3") in ("v3", "v5") and "--no-rules" not in sys.argv:
         print("RULES FAILED for %s:\n  - " % vid + "\n  - ".join(errs)); sys.exit(2)
     GAP, TAIL = (GAP_LONG, TAIL_LONG) if spec.get("format") == "long" else (GAP_SHORT, TAIL_SHORT)
     tmp = os.path.join(ed, "tts"); os.makedirs(tmp, exist_ok=True)

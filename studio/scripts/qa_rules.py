@@ -1,5 +1,6 @@
 """Omilabs upload rules (YouTube audit, 11 Nov 2026). make_short.py refuses to render a spec that breaks them.
 Shorts: problem on frame 0, no outro/subscribe beat (loop), tight pacing, <=40 s.
+v5 (2 Jan 2027, Omilabs only): TRAP formula checks, see trap().
 All: title <=50 chars, thumbnail hook <=4 words that does not repeat the title."""
 import re
 
@@ -56,4 +57,44 @@ def check(spec):
         for b in beats:
             if len(b.get("say", "")) / CHARS_PER_SEC > 6.5:
                 errs.append("beat %s too long for one visual (>6.5 s): split it" % b.get("tag"))
+    if spec.get("rules") == "v5":
+        errs += trap(spec, beats, long)
+    return errs
+
+
+TEASE = re.compile(r"\b(end|last|stay|till|until|reveal|show you|i'll show|here's how|by the end|wait|watch)\b", re.I)
+PUSH = re.compile(r"\b(next|related|linked|part 2|full guide|full video|watch this)\b", re.I)
+
+
+def trap(spec, beats, long):
+    """TRAP formula (Omkar 2 Jan 2027, Omilabs only): Tease+payoff, Re-hook every 15-20 s, Answer late, Push to next.
+    Beats flag themselves with d.rehook / d.payoff / d.push (see specs_ud.rh/pay/push)."""
+    errs, t, marks = [], 0.0, []
+    for i, b in enumerate(beats):
+        d = b.get("d") or {}
+        marks.append((t, i, d))
+        t += len(b.get("say", "")) / CHARS_PER_SEC + 0.12
+    total = t or 1
+    if not TEASE.search(beats[0].get("say", "")):
+        errs.append("TRAP T: line 1 must tease the payoff (promise it: 'stay till the end', 'I'll show you', ...)")
+    pts = [0.0] + [x for x, i, d in marks if d.get("rehook")]
+    pay = [(x, i) for x, i, d in marks if d.get("payoff")]
+    if not pay:
+        errs.append("TRAP A: mark the answer beat with payoff (answer it late, not in the middle)")
+    else:
+        x, i = pay[0]
+        if x / total < (0.6 if not long else 0.7):
+            errs.append("TRAP A: payoff starts at %.0f%% of the video; answer late (>= %d%%)" % (100 * x / total, 60 if not long else 70))
+        pts.append(x)
+        if not any(d.get("push") for _, j, d in marks if j > i):
+            errs.append("TRAP P: a push beat must follow right after the payoff")
+        elif not any(d.get("push") for _, j, d in marks if j in (i + 1, i + 2)):
+            errs.append("TRAP P: push to the next video right after the payoff (within 2 beats)")
+    for _, _, d in marks:
+        if d.get("push") and not PUSH.search(str(d.get("say_hint", "")) + " " + " ".join(b.get("say", "") for b in beats if (b.get("d") or {}).get("push"))):
+            errs.append("TRAP P: the push line must point to the next/related video"); break
+    pts.append(total)
+    gap = max(b - a for a, b in zip(pts, pts[1:]))
+    if total > 22 and gap > 20:
+        errs.append("TRAP R: %.0f s without a re-hook; add rehook beats every 15-20 s" % gap)
     return errs
