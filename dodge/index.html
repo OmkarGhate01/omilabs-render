@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}
+#wrap{position:relative;width:720px;height:1280px}
+canvas{display:block}
+.ov{position:absolute;left:0;right:0;text-align:center;font-family:Anton;color:#fff;-webkit-text-stroke:0;text-shadow:0 0 2px #000,0 4px 0 #000,3px 3px 0 #000,-3px 3px 0 #000,3px -3px 0 #000,-3px -3px 0 #000;letter-spacing:1px}
+#count{top:46px;font-size:34px;opacity:.95}
+#cue{top:470px;font-size:78px;display:none}
+#cue .ar{display:block;font-size:110px;line-height:1}
+#phase{top:250px;display:none}
+#phase .a{font-size:74px;color:#FFE600;line-height:1.05}
+#phase .b{font-size:34px;font-family:Arial Black,Arial;font-weight:900}
+#title{top:170px;display:none}
+#title .t1{font-size:70px;line-height:1}
+#title .t2{font-size:112px;color:#FFE600;line-height:1}
+#title .t3{display:inline-block;font-size:58px;background:#ff2d6f;padding:2px 22px;border-radius:14px;margin-top:10px;transform:rotate(-3deg);border:5px solid #fff}
+#title .t4{font-size:32px;font-family:Arial Black,Arial;font-weight:900;margin-top:14px}
+#end{top:520px;display:none}
+#end .a{font-size:84px;color:#FFE600;line-height:1.05}
+#end .b{font-size:40px;font-family:Arial Black,Arial;font-weight:900}
+#wm{bottom:60px;font-size:24px;opacity:.55;font-family:Arial Black,Arial}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head>
+<body><div id="wrap"><canvas id="c" width="720" height="1280"></canvas>
+<div id="flash"></div>
+<div id="count" class="ov"></div>
+<div id="title" class="ov"><div class="t1"></div><div class="t2"></div><div class="t3"></div><div class="t4">move your real head</div></div>
+<div id="phase" class="ov"><div class="a"></div><div class="b"></div></div>
+<div id="cue" class="ov"><span class="ar"></span><span class="tx"></span></div>
+<div id="end" class="ov"><div class="a"></div><div class="b"></div></div>
+<div id="wm" class="ov">@_gta_06_moments</div>
+</div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module" src="scene.js"></script>
+</body></html>
