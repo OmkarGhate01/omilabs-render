@@ -119,11 +119,16 @@
   "gta-techno-2-c09.mp4",
   "gta-techno-2-c10.mp4",
   "gta-techno-2-c11.mp4",
-  "gta-techno-2-c12.mp4"
+  "gta-techno-2-c12.mp4",
+  "gta-insaan-bank-c04.mp4",
+  "gta-insaan-bikes-c04.mp4",
+  "gta-raka-1-c09.mp4",
+  "gta-raka-2-c05.mp4",
+  "gta-techno-truck-c01.mp4"
  ],
  "part": {
   "funny": 9,
-  "heist": 8,
+  "heist": 9,
   "fails": 7
  }
 }
