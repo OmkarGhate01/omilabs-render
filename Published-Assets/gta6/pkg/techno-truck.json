@@ -1,0 +1,41 @@
+{
+ "id": "techno-truck",
+ "url": "https://www.youtube.com/watch?v=nHJiakctXQs",
+ "streamer": "Techno Gamerz",
+ "channel": "https://www.youtube.com/@TechnoGamerzOfficial",
+ "game": "GTA 6",
+ "tpl": 2,
+ "lang": "hi",
+ "clips": [
+  {
+   "file": "gta-techno-truck-c01.mp4",
+   "start": 1517,
+   "len": 48,
+   "score": 10,
+   "title": "GTA 6 Truck Heist: He Jumped In and Stole a Lamborghini 🏎️ Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "He jumped INTO a moving truck for a Lamborghini 🏎️",
+   "thumb": "STOLE A LAMBO"
+  },
+  {
+   "file": "gta-techno-truck-c02.mp4",
+   "start": 2129,
+   "len": 42,
+   "score": 9,
+   "title": "GTA 6 Bus Crash: Lucia's Car Got Destroyed and She Lost It 💀 Techno Gamerz #shorts",
+   "pri": 5,
+   "hook": "Lucia's car vs a city bus 💀",
+   "thumb": "BUS CRASH"
+  },
+  {
+   "file": "gta-techno-truck-c03.mp4",
+   "start": 1376,
+   "len": 34,
+   "score": 8,
+   "title": "GTA 6 Shipping Container Mission: He Found a Body Inside 😱 Techno Gamerz #shorts",
+   "pri": 4,
+   "hook": "He opened the container... and found a BODY 😱",
+   "thumb": "BODY INSIDE"
+  }
+ ]
+}
